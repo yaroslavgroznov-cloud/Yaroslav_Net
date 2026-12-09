@@ -15,22 +15,70 @@
     "compare_col_rynok": "Как обычно",
     "compare_col_rod": "Как в РОДе",
     "compare": [
-      { "tema": "Где живут ваши фото и память", "rynok": "В облаке компании. Доступ есть, пока вы платите и пока компания жива.", "rod": "На вашем компьютере дома. Облака нет, учётной записи у нас тоже нет." },
-      { "tema": "Кто ещё на них смотрит", "rynok": "Сервис анализирует ваши данные, учит на них свои модели, показывает рекламу.", "rod": "Слежки нет. Три двери наружу (модель, голос, Telegram) закрыты, пока вы сами их не откроете. Каждое такое обещание проверяется автоматическим тестом." },
-      { "tema": "Помощник с ИИ", "rynok": "Один помощник на всех, а то, что он о вас помнит, хранится у чужих людей.", "rod": "Шесть помощников вашего рода: Секретарь, Летописец, Управляющий, Наставник, Советник, Смотритель. У каждого своё дело и свои границы. Думают они на вашей машине." },
-      { "tema": "Семья", "rynok": "Учётная запись — это один человек. Дети — «под родительским контролем».", "rod": "Семья — это род: роли, опека детей, право вето. Помощник получает доступ к детям только с явного разрешения." },
-      { "tema": "Родословная и факты", "rynok": "Древо в облачном сервисе, факты без указания, откуда они взялись.", "rod": "У каждого факта видно, откуда он: документ, фото, слова родных. Машина может предложить, подтверждает человек. Ничего не стирается молча." },
-      { "tema": "Если перестать платить", "rynok": "Доступ закрывается, архив приходится выкупать или выгружать.", "rod": "Право пользоваться бессрочное. Лицензия проверяется без интернета, и коробка работает, даже если производителя больше нет." },
-      { "tema": "Честность о состоянии", "rynok": "«Всё хорошо», пока однажды не окажется, что нет.", "rod": "Коробка сама себя проверяет и всегда говорит одно из трёх: «порядок», «отказ» или «не смог проверить». Неизвестное не выдаётся за порядок." }
+      {
+        "tema": "Где живут ваши фото и память",
+        "rynok": "В облаке компании. Доступ есть, пока вы платите и пока компания жива.",
+        "rod": "На вашем компьютере дома. Облака нет, учётной записи у нас тоже нет."
+      },
+      {
+        "tema": "Кто ещё на них смотрит",
+        "rynok": "Сервис анализирует ваши данные, учит на них свои модели, показывает рекламу.",
+        "rod": "Слежки нет. Три двери наружу (модель, голос, Telegram) закрыты, пока вы сами их не откроете. Каждое такое обещание проверяется автоматическим тестом."
+      },
+      {
+        "tema": "Помощник с ИИ",
+        "rynok": "Один помощник на всех, а то, что он о вас помнит, хранится у чужих людей.",
+        "rod": "Шесть помощников вашего рода: Секретарь, Летописец, Управляющий, Наставник, Советник, Смотритель. У каждого своё дело и свои границы. Думают они на вашей машине."
+      },
+      {
+        "tema": "Семья",
+        "rynok": "Учётная запись — это один человек. Дети — «под родительским контролем».",
+        "rod": "Семья — это род: роли, опека детей, право вето. Помощник получает доступ к детям только с явного разрешения."
+      },
+      {
+        "tema": "Родословная и факты",
+        "rynok": "Древо в облачном сервисе, факты без указания, откуда они взялись.",
+        "rod": "У каждого факта видно, откуда он: документ, фото, слова родных. Машина может предложить, подтверждает человек. Ничего не стирается молча."
+      },
+      {
+        "tema": "Если перестать платить",
+        "rynok": "Доступ закрывается, архив приходится выкупать или выгружать.",
+        "rod": "Право пользоваться бессрочное. Лицензия проверяется без интернета, и коробка работает, даже если производителя больше нет."
+      },
+      {
+        "tema": "Честность о состоянии",
+        "rynok": "«Всё хорошо», пока однажды не окажется, что нет.",
+        "rod": "Коробка сама себя проверяет и всегда говорит одно из трёх: «порядок», «отказ» или «не смог проверить». Неизвестное не выдаётся за порядок."
+      }
     ],
     "vygoda_eyebrow": "Что получает ваш род",
     "vygoda_title": "Польза — сегодня и для внуков",
     "vygoda": [
-      { "num": "I", "title": "Семейный архив в одном месте", "desc": "Фото, видео, аудио, письма и документы принимаются целой папкой. Дата съёмки берётся из самого файла, а не из даты копирования. Повторный приём ничего не дублирует, а прерванный продолжается с того же места." },
-      { "num": "II", "title": "Книга Рода", "desc": "Древо, люди, хронология, список источников и честный раздел «чего род не знает» — в одном файле. Его можно открыть на любом компьютере, распечатать и передать." },
-      { "num": "III", "title": "Копия всего рода", "desc": "Снимок архива и памяти, зашифрованный ключом, который есть только у вас. Он проверяется и разворачивается на новой машине, если старая сломалась." },
-      { "num": "IV", "title": "Дела семьи", "desc": "Напоминания, поручения, общий календарь. Помощники готовят и ставят задачи, человек принимает. Никто не действует от имени семьи без её ведома." },
-      { "num": "V", "title": "Летопись решений", "desc": "Каждое решение записывается в журнал, и каждая запись связана с предыдущей. Если запись тихо исправить задним числом, это будет видно. Это то, что останется детям: не только фото, но и почему семья поступала так, а не иначе." }
+      {
+        "num": "I",
+        "title": "Семейный архив в одном месте",
+        "desc": "Фото, видео, аудио, письма и документы принимаются целой папкой. Дата съёмки берётся из самого файла, а не из даты копирования. Повторный приём ничего не дублирует, а прерванный продолжается с того же места."
+      },
+      {
+        "num": "II",
+        "title": "Книга Рода",
+        "desc": "Древо, люди, хронология, список источников и честный раздел «чего род не знает» — в одном файле. Его можно открыть на любом компьютере, распечатать и передать."
+      },
+      {
+        "num": "III",
+        "title": "Копия всего рода",
+        "desc": "Снимок архива и памяти, зашифрованный ключом, который есть только у вас. Он проверяется и разворачивается на новой машине, если старая сломалась."
+      },
+      {
+        "num": "IV",
+        "title": "Дела семьи",
+        "desc": "Напоминания, поручения, общий календарь. Помощники готовят и ставят задачи, человек принимает. Никто не действует от имени семьи без её ведома."
+      },
+      {
+        "num": "V",
+        "title": "Летопись решений",
+        "desc": "Каждое решение записывается в журнал, и каждая запись связана с предыдущей. Если запись тихо исправить задним числом, это будет видно. Это то, что останется детям: не только фото, но и почему семья поступала так, а не иначе."
+      }
     ],
     "ustanovka_eyebrow": "Установка",
     "ustanovka_title": "Одна строка — и коробка в доме",
@@ -41,8 +89,6 @@
     "chestno_eyebrow": "Честно — до того, как вы решите",
     "chestno_title": "Чего пока нет",
     "chestno": [
-      "Коробка не узнаёт лица и не читает текст на фото и в PDF: она их хранит, но не читает.",
-      "Отдельного окна-программы пока нет. Работа идёт через команды и через Кабинет в браузере на этом же компьютере (ранняя версия).",
       "Только Linux. Windows и Mac — позже.",
       "Вторую копию на другой диск переносит человек, коробка сама этого не делает."
     ],
@@ -50,7 +96,11 @@
     "beta_title": "Мы берём немного семей и работаем с каждой лично",
     "beta_p1": "Это ранний этап. Нам важны семьи, которым есть что беречь: архив, история, дети, которым это достанется. Напишите нам пару слов о своей семье, и мы ответим сами, без автоответчика.",
     "beta_knopka": "Написать о своей семье",
-    "beta_tema": "РОД — бета для семьи"
+    "beta_tema": "РОД — бета для семьи",
+    "razum_eyebrow": "Свой Разум",
+    "razum_title": "Модель — ваша, правила — тоже ваши",
+    "razum_p1": "Думают помощники РОДа на той модели, которую выберете вы. Можно поставить любую местную модель на этот же компьютер: открытую, без чужих фильтров, дообученную под вашу семью. Можно подключить облачную, если захотите: эта дверь наружу закрыта, пока хозяин сам её не откроет. Можно держать несколько моделей сразу, и Советник спросит каждую и покажет ответы рядом.",
+    "razum_p2": "Коробка не навязывает чужую цензуру. Что можно, а что нельзя, решают правила вашего рода: кому из помощников что разрешено, кто из детей к чему допущен, какие действия ждут решения взрослого. Всё, чем одна семья отличается от другой, — настройка, а не код: хозяин меняет, дополняет и собирает коробку под себя."
   },
   "en": {
     "title_tag": "ROD — your family's memory and life, kept at home",
@@ -68,22 +118,70 @@
     "compare_col_rynok": "The usual way",
     "compare_col_rod": "The ROD way",
     "compare": [
-      { "tema": "Where your photos and memories live", "rynok": "In a company's cloud. You keep access while you pay and while the company exists.", "rod": "On your computer at home. There is no cloud, and no account with us." },
-      { "tema": "Who else looks at them", "rynok": "The service analyses your data, trains its models on it and shows you ads.", "rod": "No tracking. Three doors to the outside (model, voice, Telegram) stay closed until you open them yourself. Every one of these promises is checked by an automated test." },
-      { "tema": "The AI helper", "rynok": "One helper for everyone, and what it remembers about you is stored by strangers.", "rod": "Six helpers of your family: Secretary, Chronicler, Steward, Mentor, Advisor, Warden. Each has its own job and its own limits. They think on your machine." },
-      { "tema": "Family", "rynok": "An account is one person. Children are “under parental control”.", "rod": "A family is a lineage: roles, guardianship of children, the right of veto. A helper gets access to children only with explicit permission." },
-      { "tema": "Family tree and facts", "rynok": "A tree in a cloud service, with facts that don't say where they came from.", "rod": "Every fact shows where it came from: a document, a photo, a relative's words. The machine may suggest, a person confirms. Nothing is ever erased silently." },
-      { "tema": "If you stop paying", "rynok": "Access closes; you have to buy back or export your archive.", "rod": "The right to use it is perpetual. The licence is checked without the internet, and the box keeps working even if the maker is gone." },
-      { "tema": "Honesty about its state", "rynok": "“All good” — until the day it turns out it isn't.", "rod": "The box checks itself and always says one of three things: “in order”, “failed” or “could not check”. Unknown is never passed off as fine." }
+      {
+        "tema": "Where your photos and memories live",
+        "rynok": "In a company's cloud. You keep access while you pay and while the company exists.",
+        "rod": "On your computer at home. There is no cloud, and no account with us."
+      },
+      {
+        "tema": "Who else looks at them",
+        "rynok": "The service analyses your data, trains its models on it and shows you ads.",
+        "rod": "No tracking. Three doors to the outside (model, voice, Telegram) stay closed until you open them yourself. Every one of these promises is checked by an automated test."
+      },
+      {
+        "tema": "The AI helper",
+        "rynok": "One helper for everyone, and what it remembers about you is stored by strangers.",
+        "rod": "Six helpers of your family: Secretary, Chronicler, Steward, Mentor, Advisor, Warden. Each has its own job and its own limits. They think on your machine."
+      },
+      {
+        "tema": "Family",
+        "rynok": "An account is one person. Children are “under parental control”.",
+        "rod": "A family is a lineage: roles, guardianship of children, the right of veto. A helper gets access to children only with explicit permission."
+      },
+      {
+        "tema": "Family tree and facts",
+        "rynok": "A tree in a cloud service, with facts that don't say where they came from.",
+        "rod": "Every fact shows where it came from: a document, a photo, a relative's words. The machine may suggest, a person confirms. Nothing is ever erased silently."
+      },
+      {
+        "tema": "If you stop paying",
+        "rynok": "Access closes; you have to buy back or export your archive.",
+        "rod": "The right to use it is perpetual. The licence is checked without the internet, and the box keeps working even if the maker is gone."
+      },
+      {
+        "tema": "Honesty about its state",
+        "rynok": "“All good” — until the day it turns out it isn't.",
+        "rod": "The box checks itself and always says one of three things: “in order”, “failed” or “could not check”. Unknown is never passed off as fine."
+      }
     ],
     "vygoda_eyebrow": "What your family gets",
     "vygoda_title": "Useful today — and for the grandchildren",
     "vygoda": [
-      { "num": "I", "title": "The family archive in one place", "desc": "Photos, video, audio, letters and documents are taken in a whole folder at a time. The shooting date is read from the file itself, not from the date it was copied. Taking the same folder twice duplicates nothing, and an interrupted intake picks up where it stopped." },
-      { "num": "II", "title": "The Family Book", "desc": "Tree, people, timeline, list of sources and an honest chapter on “what the family doesn't know” — in one file that opens on any computer, prints and can be handed down." },
-      { "num": "III", "title": "A copy of the whole family", "desc": "A snapshot of the archive and memory, encrypted with a key only you hold. It is checked and restored on a new machine if the old one fails." },
-      { "num": "IV", "title": "Family affairs", "desc": "Reminders, errands, a shared calendar. The helpers prepare and assign, a person accepts. Nobody acts in the family's name without the family knowing." },
-      { "num": "V", "title": "A chronicle of decisions", "desc": "Every decision is written to a journal, and every entry is linked to the one before it. Quietly rewriting an entry after the fact shows. This is what stays for the children: not only photos, but why the family did what it did." }
+      {
+        "num": "I",
+        "title": "The family archive in one place",
+        "desc": "Photos, video, audio, letters and documents are taken in a whole folder at a time. The shooting date is read from the file itself, not from the date it was copied. Taking the same folder twice duplicates nothing, and an interrupted intake picks up where it stopped."
+      },
+      {
+        "num": "II",
+        "title": "The Family Book",
+        "desc": "Tree, people, timeline, list of sources and an honest chapter on “what the family doesn't know” — in one file that opens on any computer, prints and can be handed down."
+      },
+      {
+        "num": "III",
+        "title": "A copy of the whole family",
+        "desc": "A snapshot of the archive and memory, encrypted with a key only you hold. It is checked and restored on a new machine if the old one fails."
+      },
+      {
+        "num": "IV",
+        "title": "Family affairs",
+        "desc": "Reminders, errands, a shared calendar. The helpers prepare and assign, a person accepts. Nobody acts in the family's name without the family knowing."
+      },
+      {
+        "num": "V",
+        "title": "A chronicle of decisions",
+        "desc": "Every decision is written to a journal, and every entry is linked to the one before it. Quietly rewriting an entry after the fact shows. This is what stays for the children: not only photos, but why the family did what it did."
+      }
     ],
     "ustanovka_eyebrow": "Installation",
     "ustanovka_title": "One line — and the box is in your home",
@@ -94,8 +192,6 @@
     "chestno_eyebrow": "Honestly — before you decide",
     "chestno_title": "What isn't there yet",
     "chestno": [
-      "The box doesn't recognise faces or read text in photos and PDFs: it keeps them, but doesn't read them.",
-      "There is no separate desktop app yet. You work through commands and the Cabinet in a browser on the same computer (early version).",
       "Linux only. Windows and Mac come later.",
       "A second copy on another drive is carried over by a person; the box doesn't do that by itself."
     ],
@@ -103,7 +199,11 @@
     "beta_title": "We take a few families and work with each one personally",
     "beta_p1": "This is an early stage. We are looking for families who have something to keep: an archive, a history, children who will inherit it. Write us a few words about your family, and a person will answer, not an autoresponder.",
     "beta_knopka": "Tell us about your family",
-    "beta_tema": "ROD — beta for a family"
+    "beta_tema": "ROD — beta for a family",
+    "razum_eyebrow": "Your own Mind",
+    "razum_title": "The model is yours, and so are the rules",
+    "razum_p1": "ROD's helpers think on the model you choose. Put any local model on the same computer: open, free of someone else's filters, fine-tuned for your family. Connect a cloud model if you want to: that door to the outside stays closed until the owner opens it. Keep several models at once, and the Advisor will ask each of them and show the answers side by side.",
+    "razum_p2": "The box doesn't impose anyone else's censorship. What is allowed is decided by your family's rules: which helper may do what, which child has access to what, which actions wait for an adult. Everything that makes one family different from another is a setting, not code: the owner changes it, extends it and shapes the box to suit."
   },
   "uk": {
     "title_tag": "РОД — пам'ять і справи родини у вас вдома",
@@ -121,22 +221,70 @@
     "compare_col_rynok": "Як зазвичай",
     "compare_col_rod": "Як у РОДі",
     "compare": [
-      { "tema": "Де живуть ваші фото і пам'ять", "rynok": "У хмарі компанії. Доступ є, поки ви платите і поки компанія жива.", "rod": "На вашому комп'ютері вдома. Хмари немає, облікового запису в нас теж немає." },
-      { "tema": "Хто ще на них дивиться", "rynok": "Сервіс аналізує ваші дані, вчить на них свої моделі, показує рекламу.", "rod": "Стеження немає. Троє дверей назовні (модель, голос, Telegram) зачинені, доки ви самі їх не відчините. Кожну таку обіцянку перевіряє автоматичний тест." },
-      { "tema": "Помічник зі ШІ", "rynok": "Один помічник на всіх, а те, що він про вас пам'ятає, зберігається в чужих людей.", "rod": "Шість помічників вашого роду: Секретар, Літописець, Управитель, Наставник, Радник, Доглядач. У кожного своя справа і свої межі. Думають вони на вашій машині." },
-      { "tema": "Родина", "rynok": "Обліковий запис — це одна людина. Діти — «під батьківським контролем».", "rod": "Родина — це рід: ролі, опіка над дітьми, право вето. Помічник отримує доступ до дітей лише з явного дозволу." },
-      { "tema": "Родовід і факти", "rynok": "Дерево в хмарному сервісі, факти без зазначення, звідки вони взялися.", "rod": "У кожного факту видно, звідки він: документ, фото, слова рідних. Машина може запропонувати, підтверджує людина. Ніщо не стирається мовчки." },
-      { "tema": "Якщо перестати платити", "rynok": "Доступ закривається, архів доводиться викуповувати або вивантажувати.", "rod": "Право користування безстрокове. Ліцензія перевіряється без інтернету, і коробка працює, навіть якщо виробника більше немає." },
-      { "tema": "Чесність про стан", "rynok": "«Усе добре», поки одного дня не виявиться, що ні.", "rod": "Коробка сама себе перевіряє і завжди каже одне з трьох: «порядок», «відмова» або «не зміг перевірити». Невідоме не видається за порядок." }
+      {
+        "tema": "Де живуть ваші фото і пам'ять",
+        "rynok": "У хмарі компанії. Доступ є, поки ви платите і поки компанія жива.",
+        "rod": "На вашому комп'ютері вдома. Хмари немає, облікового запису в нас теж немає."
+      },
+      {
+        "tema": "Хто ще на них дивиться",
+        "rynok": "Сервіс аналізує ваші дані, вчить на них свої моделі, показує рекламу.",
+        "rod": "Стеження немає. Троє дверей назовні (модель, голос, Telegram) зачинені, доки ви самі їх не відчините. Кожну таку обіцянку перевіряє автоматичний тест."
+      },
+      {
+        "tema": "Помічник зі ШІ",
+        "rynok": "Один помічник на всіх, а те, що він про вас пам'ятає, зберігається в чужих людей.",
+        "rod": "Шість помічників вашого роду: Секретар, Літописець, Управитель, Наставник, Радник, Доглядач. У кожного своя справа і свої межі. Думають вони на вашій машині."
+      },
+      {
+        "tema": "Родина",
+        "rynok": "Обліковий запис — це одна людина. Діти — «під батьківським контролем».",
+        "rod": "Родина — це рід: ролі, опіка над дітьми, право вето. Помічник отримує доступ до дітей лише з явного дозволу."
+      },
+      {
+        "tema": "Родовід і факти",
+        "rynok": "Дерево в хмарному сервісі, факти без зазначення, звідки вони взялися.",
+        "rod": "У кожного факту видно, звідки він: документ, фото, слова рідних. Машина може запропонувати, підтверджує людина. Ніщо не стирається мовчки."
+      },
+      {
+        "tema": "Якщо перестати платити",
+        "rynok": "Доступ закривається, архів доводиться викуповувати або вивантажувати.",
+        "rod": "Право користування безстрокове. Ліцензія перевіряється без інтернету, і коробка працює, навіть якщо виробника більше немає."
+      },
+      {
+        "tema": "Чесність про стан",
+        "rynok": "«Усе добре», поки одного дня не виявиться, що ні.",
+        "rod": "Коробка сама себе перевіряє і завжди каже одне з трьох: «порядок», «відмова» або «не зміг перевірити». Невідоме не видається за порядок."
+      }
     ],
     "vygoda_eyebrow": "Що отримує ваш рід",
     "vygoda_title": "Користь — сьогодні і для онуків",
     "vygoda": [
-      { "num": "I", "title": "Родинний архів в одному місці", "desc": "Фото, відео, аудіо, листи і документи приймаються цілою текою. Дата зйомки береться з самого файлу, а не з дати копіювання. Повторне приймання нічого не дублює, а перерване продовжується з того ж місця." },
-      { "num": "II", "title": "Книга Роду", "desc": "Дерево, люди, хронологія, список джерел і чесний розділ «чого рід не знає» — в одному файлі. Його можна відкрити на будь-якому комп'ютері, надрукувати і передати." },
-      { "num": "III", "title": "Копія всього роду", "desc": "Знімок архіву і пам'яті, зашифрований ключем, який є лише у вас. Він перевіряється і розгортається на новій машині, якщо стара зламалася." },
-      { "num": "IV", "title": "Справи родини", "desc": "Нагадування, доручення, спільний календар. Помічники готують і ставлять завдання, людина приймає. Ніхто не діє від імені родини без її відома." },
-      { "num": "V", "title": "Літопис рішень", "desc": "Кожне рішення записується в журнал, і кожен запис пов'язаний з попереднім. Якщо запис тихо виправити заднім числом, це буде видно. Це те, що залишиться дітям: не лише фото, а й чому родина чинила саме так." }
+      {
+        "num": "I",
+        "title": "Родинний архів в одному місці",
+        "desc": "Фото, відео, аудіо, листи і документи приймаються цілою текою. Дата зйомки береться з самого файлу, а не з дати копіювання. Повторне приймання нічого не дублює, а перерване продовжується з того ж місця."
+      },
+      {
+        "num": "II",
+        "title": "Книга Роду",
+        "desc": "Дерево, люди, хронологія, список джерел і чесний розділ «чого рід не знає» — в одному файлі. Його можна відкрити на будь-якому комп'ютері, надрукувати і передати."
+      },
+      {
+        "num": "III",
+        "title": "Копія всього роду",
+        "desc": "Знімок архіву і пам'яті, зашифрований ключем, який є лише у вас. Він перевіряється і розгортається на новій машині, якщо стара зламалася."
+      },
+      {
+        "num": "IV",
+        "title": "Справи родини",
+        "desc": "Нагадування, доручення, спільний календар. Помічники готують і ставлять завдання, людина приймає. Ніхто не діє від імені родини без її відома."
+      },
+      {
+        "num": "V",
+        "title": "Літопис рішень",
+        "desc": "Кожне рішення записується в журнал, і кожен запис пов'язаний з попереднім. Якщо запис тихо виправити заднім числом, це буде видно. Це те, що залишиться дітям: не лише фото, а й чому родина чинила саме так."
+      }
     ],
     "ustanovka_eyebrow": "Встановлення",
     "ustanovka_title": "Один рядок — і коробка в домі",
@@ -147,8 +295,6 @@
     "chestno_eyebrow": "Чесно — до того, як ви вирішите",
     "chestno_title": "Чого поки немає",
     "chestno": [
-      "Коробка не впізнає облич і не читає текст на фото та в PDF: вона їх зберігає, але не читає.",
-      "Окремої віконної програми поки немає. Робота йде через команди і через Кабінет у браузері на цьому ж комп'ютері (рання версія).",
       "Лише Linux. Windows і Mac — пізніше.",
       "Другу копію на інший диск переносить людина, коробка сама цього не робить."
     ],
@@ -156,6 +302,10 @@
     "beta_title": "Ми беремо небагато родин і працюємо з кожною особисто",
     "beta_p1": "Це ранній етап. Нам важливі родини, яким є що берегти: архів, історія, діти, яким це дістанеться. Напишіть нам кілька слів про свою родину, і ми відповімо самі, без автовідповідача.",
     "beta_knopka": "Написати про свою родину",
-    "beta_tema": "РОД — бета для родини"
+    "beta_tema": "РОД — бета для родини",
+    "razum_eyebrow": "Свій Розум",
+    "razum_title": "Модель — ваша, правила — теж ваші",
+    "razum_p1": "Думають помічники РОДу на тій моделі, яку оберете ви. Можна поставити будь-яку локальну модель на цей самий комп'ютер: відкриту, без чужих фільтрів, донавчену під вашу родину. Можна підключити хмарну, якщо захочете: ці двері назовні зачинені, доки господар сам їх не відчинить. Можна тримати кілька моделей одразу, і Радник спитає кожну й покаже відповіді поруч.",
+    "razum_p2": "Коробка не нав'язує чужої цензури. Що можна, а що ні, вирішують правила вашого роду: кому з помічників що дозволено, хто з дітей до чого допущений, які дії чекають рішення дорослого. Усе, чим одна родина відрізняється від іншої, — налаштування, а не код: господар змінює, доповнює і збирає коробку під себя."
   }
 }
