@@ -100,7 +100,13 @@
     "razum_eyebrow": "Свой Разум",
     "razum_title": "Модель — ваша, правила — тоже ваши",
     "razum_p1": "Думают помощники РОДа на той модели, которую выберете вы. Можно поставить любую местную модель на этот же компьютер: открытую, без чужих фильтров, дообученную под вашу семью. Можно подключить облачную, если захотите: эта дверь наружу закрыта, пока хозяин сам её не откроет. Можно держать несколько моделей сразу, и Советник спросит каждую и покажет ответы рядом.",
-    "razum_p2": "Коробка не навязывает чужую цензуру. Что можно, а что нельзя, решают правила вашего рода: кому из помощников что разрешено, кто из детей к чему допущен, какие действия ждут решения взрослого. Всё, чем одна семья отличается от другой, — настройка, а не код: хозяин меняет, дополняет и собирает коробку под себя."
+    "razum_p2": "Коробка не навязывает чужую цензуру. Что можно, а что нельзя, решают правила вашего рода: кому из помощников что разрешено, кто из детей к чему допущен, какие действия ждут решения взрослого. Всё, чем одна семья отличается от другой, — настройка, а не код: хозяин меняет, дополняет и собирает коробку под себя.",
+    "dom_eyebrow": "Строим сейчас · Домашний помощник",
+    "dom_title": "Дом, который узнаёт каждого по голосу",
+    "dom_p1": "Следующий шаг РОДа — домашний помощник для всей семьи. Он слышит, кто говорит: маму, отца, бабушку, ребёнка — и отвечает каждому как своему, с его правами и его памятью. С ним можно просто поговорить, попросить напомнить, записать, найти в архиве рода.",
+    "dom_p2": "Если в доме есть умные устройства, помощник ими управляет: свет, отопление, розетки, шторы, датчики, бытовая техника. Подключение — через открытые стандарты умного дома, своих закрытых «коробочек» мы не делаем. Он ведёт хозяйство: запасы и холодильник, список покупок, сроки годности, счета, дни рождения, лекарства по расписанию, дела по дому.",
+    "dom_p3": "Разница с колонками больших компаний: голос не уходит в чужое облако и не хранится, всё понимание — на вашем компьютере. Опасные действия — открыть замок, включить котёл, перекрыть газ — помощник выполняет только по решению взрослого, а ребёнку отказывает по правилам вашей семьи.",
+    "dom_note": "Пишем честно: память рода, напоминания и дела уже есть; разговор голосом коробка ведёт, если на этом же компьютере стоит сервер распознавания речи. Узнавание каждого по голосу и управление устройствами — в постройке. Каждую способность добавим на эту страницу в день, когда она проверена."
   },
   "en": {
     "title_tag": "ROD — your family's memory and life, kept at home",
@@ -203,7 +209,13 @@
     "razum_eyebrow": "Your own Mind",
     "razum_title": "The model is yours, and so are the rules",
     "razum_p1": "ROD's helpers think on the model you choose. Put any local model on the same computer: open, free of someone else's filters, fine-tuned for your family. Connect a cloud model if you want to: that door to the outside stays closed until the owner opens it. Keep several models at once, and the Advisor will ask each of them and show the answers side by side.",
-    "razum_p2": "The box doesn't impose anyone else's censorship. What is allowed is decided by your family's rules: which helper may do what, which child has access to what, which actions wait for an adult. Everything that makes one family different from another is a setting, not code: the owner changes it, extends it and shapes the box to suit."
+    "razum_p2": "The box doesn't impose anyone else's censorship. What is allowed is decided by your family's rules: which helper may do what, which child has access to what, which actions wait for an adult. Everything that makes one family different from another is a setting, not code: the owner changes it, extends it and shapes the box to suit.",
+    "dom_eyebrow": "Building now · Home assistant",
+    "dom_title": "A home that knows everyone by their voice",
+    "dom_p1": "ROD's next step is a home assistant for the whole family. It hears who is speaking — mother, father, grandmother, child — and answers each one as themselves, with their own permissions and their own memory. You can simply talk to it, ask it to remind you, write something down, or find something in the family archive.",
+    "dom_p2": "If your home has smart devices, the assistant runs them: lights, heating, sockets, blinds, sensors, appliances. It connects through open smart-home standards; we don't make closed gadgets of our own. It keeps the household going: pantry and fridge, shopping list, expiry dates, bills, birthdays, medicine on schedule, chores.",
+    "dom_p3": "The difference from big-company speakers: your voice doesn't go to someone else's cloud and isn't stored; all the understanding happens on your own computer. Dangerous actions — unlocking a door, turning on the boiler, shutting off gas — happen only on an adult's decision, and a child is refused by your family's rules.",
+    "dom_note": "Plainly: family memory, reminders and chores are already there; the box holds a voice conversation if a speech-recognition server runs on the same computer. Recognising each person by voice and controlling devices are being built. We'll add each capability to this page on the day it's proven."
   },
   "uk": {
     "title_tag": "РОД — пам'ять і справи родини у вас вдома",
@@ -306,6 +318,12 @@
     "razum_eyebrow": "Свій Розум",
     "razum_title": "Модель — ваша, правила — теж ваші",
     "razum_p1": "Думають помічники РОДу на тій моделі, яку оберете ви. Можна поставити будь-яку локальну модель на цей самий комп'ютер: відкриту, без чужих фільтрів, донавчену під вашу родину. Можна підключити хмарну, якщо захочете: ці двері назовні зачинені, доки господар сам їх не відчинить. Можна тримати кілька моделей одразу, і Радник спитає кожну й покаже відповіді поруч.",
-    "razum_p2": "Коробка не нав'язує чужої цензури. Що можна, а що ні, вирішують правила вашого роду: кому з помічників що дозволено, хто з дітей до чого допущений, які дії чекають рішення дорослого. Усе, чим одна родина відрізняється від іншої, — налаштування, а не код: господар змінює, доповнює і збирає коробку під себя."
+    "razum_p2": "Коробка не нав'язує чужої цензури. Що можна, а що ні, вирішують правила вашого роду: кому з помічників що дозволено, хто з дітей до чого допущений, які дії чекають рішення дорослого. Усе, чим одна родина відрізняється від іншої, — налаштування, а не код: господар змінює, доповнює і збирає коробку під себя.",
+    "dom_eyebrow": "Будуємо зараз · Домашній помічник",
+    "dom_title": "Дім, який впізнає кожного за голосом",
+    "dom_p1": "Наступний крок РОДу — домашній помічник для всієї родини. Він чує, хто говорить: маму, батька, бабусю, дитину — і відповідає кожному як своєму, з його правами і його пам'яттю. З ним можна просто поговорити, попросити нагадати, записати, знайти в архіві роду.",
+    "dom_p2": "Якщо в домі є розумні пристрої, помічник ними керує: світло, опалення, розетки, штори, датчики, побутова техніка. Підключення — через відкриті стандарти розумного дому, своїх закритих «коробочок» ми не робимо. Він веде господарство: запаси й холодильник, список покупок, терміни придатності, рахунки, дні народження, ліки за розкладом, справи по дому.",
+    "dom_p3": "Різниця з колонками великих компаній: голос не йде в чужу хмару і не зберігається, усе розуміння — на вашому комп'ютері. Небезпечні дії — відчинити замок, увімкнути котел, перекрити газ — помічник виконує лише за рішенням дорослого, а дитині відмовляє за правилами вашої родини.",
+    "dom_note": "Пишемо чесно: пам'ять роду, нагадування і справи вже є; розмову голосом коробка веде, якщо на цьому ж комп'ютері стоїть сервер розпізнавання мовлення. Впізнавання кожного за голосом і керування пристроями — у будівництві. Кожну здатність додамо на цю сторінку в день, коли її перевірено."
   }
 }
