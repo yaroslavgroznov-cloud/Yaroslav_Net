@@ -1,0 +1,96 @@
+---
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { p: any; locale: Locale; }
+const { p, locale } = Astro.props;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const pismo = `mailto:contact@groznov.net?subject=${encodeURIComponent(p.beta_tema)}`;
+---
+
+<main>
+  <section class="relative">
+    <div class="max-w-5xl mx-auto px-6 pt-16 pb-12 md:pt-24 md:pb-16">
+      <a href={`${prefix}/`} class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-gold-deep)] no-underline hover:underline">{p.back}</a>
+      <p class="eyebrow mt-10 reveal">{p.kicker}</p>
+      <h1 class="mt-4 font-serif text-4xl md:text-6xl text-[color:var(--color-burgundy)] leading-[1.05] reveal" data-reveal-delay="60">{p.title}</h1>
+      <p class="mt-8 lead max-w-3xl reveal" data-reveal-delay="180">{p.sub}</p>
+      <blockquote class="mt-10 border-l-4 border-[color:var(--color-burgundy)]/60 pl-6 italic font-serif text-xl md:text-2xl text-[color:var(--color-sepia)] max-w-3xl reveal" data-reveal-delay="240">«{p.motto}»</blockquote>
+      <a href={pismo} class="inline-block mt-10 font-sans text-sm uppercase tracking-widest px-6 py-3 border border-[color:var(--color-burgundy)] text-[color:var(--color-burgundy)] no-underline hover:bg-[color:var(--color-burgundy)] hover:text-[color:var(--color-parchment)]">{p.beta_knopka}</a>
+    </div>
+  </section>
+
+  <section class="bg-[color:var(--color-parchment-soft)]">
+    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
+      <p class="eyebrow reveal">{p.idea_eyebrow}</p>
+      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.idea_title}</h2>
+      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.idea_p1}</p>
+      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="180">{p.idea_p2}</p>
+    </div>
+  </section>
+
+  <section class="bg-[color:var(--color-parchment-deep)]/40 border-y border-[color:var(--color-parchment-deep)]">
+    <div class="max-w-5xl mx-auto px-6 py-16 md:py-24">
+      <p class="eyebrow reveal">{p.compare_eyebrow}</p>
+      <h2 class="mt-4 font-serif text-3xl md:text-5xl reveal" data-reveal-delay="60">{p.compare_title}</h2>
+      <div class="mt-10 hidden md:grid grid-cols-[1fr_1.2fr_1.4fr] gap-6 font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)]">
+        <span></span><span>{p.compare_col_rynok}</span><span class="text-[color:var(--color-burgundy)]">{p.compare_col_rod}</span>
+      </div>
+      <div class="mt-4 divide-y divide-[color:var(--color-parchment-deep)]">
+        {p.compare.map((r: any, i: number) => (
+          <article class="grid md:grid-cols-[1fr_1.2fr_1.4fr] gap-3 md:gap-6 py-6 reveal" data-reveal-delay={80 + i * 60}>
+            <h3 class="font-serif text-lg md:text-xl text-[color:var(--color-burgundy)]">{r.tema}</h3>
+            <p class="text-base leading-relaxed text-[color:var(--color-sepia)]"><span class="md:hidden font-sans text-xs uppercase tracking-widest mr-2">{p.compare_col_rynok}:</span>{r.rynok}</p>
+            <p class="text-base leading-relaxed text-[color:var(--color-umber)] font-medium"><span class="md:hidden font-sans text-xs uppercase tracking-widest mr-2 text-[color:var(--color-burgundy)]">{p.compare_col_rod}:</span>{r.rod}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="max-w-5xl mx-auto px-6 py-16 md:py-24">
+      <p class="eyebrow reveal">{p.vygoda_eyebrow}</p>
+      <h2 class="mt-4 font-serif text-3xl md:text-5xl reveal" data-reveal-delay="60">{p.vygoda_title}</h2>
+      <div class="mt-12 divide-y divide-[color:var(--color-parchment-deep)]">
+        {p.vygoda.map((s: any, i: number) => (
+          <article class="grid grid-cols-[auto_1fr] gap-6 md:gap-10 py-7 reveal reveal--left" data-reveal-delay={120 + i * 80}>
+            <span class="font-serif text-3xl md:text-4xl text-[color:var(--color-gold-deep)] tabular-nums">{s.num}</span>
+            <div>
+              <h3 class="font-serif text-xl md:text-2xl text-[color:var(--color-burgundy)]">{s.title}</h3>
+              <p class="mt-2 text-base md:text-lg leading-relaxed text-[color:var(--color-umber)]">{s.desc}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[color:var(--color-parchment-soft)]">
+    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
+      <p class="eyebrow reveal">{p.ustanovka_eyebrow}</p>
+      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.ustanovka_title}</h2>
+      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.ustanovka_p1}</p>
+      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="160">{p.ustanovka_p2}</p>
+      <pre class="mt-8 overflow-x-auto p-5 font-mono text-sm bg-[color:var(--color-umber)] text-[color:var(--color-parchment)] rounded"><code>{p.ustanovka_stroka}</code></pre>
+      <p class="mt-4 text-base leading-relaxed text-[color:var(--color-sepia)]">{p.ustanovka_dalee}</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
+      <p class="eyebrow reveal">{p.chestno_eyebrow}</p>
+      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.chestno_title}</h2>
+      <ul class="mt-8 space-y-4 list-disc pl-6 text-lg leading-relaxed">
+        {p.chestno.map((s: string) => <li>{s}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="bg-[color:var(--color-parchment-deep)]/40 border-t border-[color:var(--color-parchment-deep)]">
+    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
+      <p class="eyebrow reveal">{p.beta_eyebrow}</p>
+      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.beta_title}</h2>
+      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.beta_p1}</p>
+      <a href={pismo} class="inline-block mt-8 font-sans text-sm uppercase tracking-widest px-6 py-3 border border-[color:var(--color-burgundy)] text-[color:var(--color-burgundy)] no-underline hover:bg-[color:var(--color-burgundy)] hover:text-[color:var(--color-parchment)]">{p.beta_knopka}</a>
+    </div>
+  </section>
+</main>

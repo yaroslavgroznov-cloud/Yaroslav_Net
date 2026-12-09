@@ -1,0 +1,18 @@
+---
+// 09.12.2026: без своей 404 Cloudflare Pages отдавал главную со статусом 200 на любой несуществующий адрес
+// (поисковик видит дубли). Со страницей 404 Pages отвечает честным 404.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import t from "../i18n/en.json";
+const locale = "en" as const;
+---
+<BaseLayout locale={locale} pageTitle="Not found — House of Groznov" pageDescription="This page does not exist." path="/404">
+  <Header locale={locale} t={t} />
+  <main class="max-w-3xl mx-auto px-6 py-24">
+    <h1 class="font-serif text-4xl text-[color:var(--color-burgundy)]">404</h1>
+    <p class="mt-6 text-lg">This page does not exist. · Такой страницы нет. · Такої сторінки немає.</p>
+    <p class="mt-6"><a href="/">House of Groznov →</a></p>
+  </main>
+  <Footer t={t} />
+</BaseLayout>
