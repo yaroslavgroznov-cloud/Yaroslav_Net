@@ -8,7 +8,7 @@
     "motto": "Служит роду поколениями и никому, кроме рода, не отвечает.",
     "idea_eyebrow": "Главная мысль",
     "idea_title": "Это не приложение. Это операционная система для семьи",
-    "idea_p1": "Обычный компьютер знает «пользователей» и «программы». РОД знает людей и их помощников. В нём есть глава рода, хранитель очага, взрослые, подростки, дети и гости, и у каждого свои права. Ребёнок в роду всегда под опекой взрослого. У главы и хранителя очага есть право последнего слова.",
+    "idea_p1": "Обычный компьютер знает «пользователей» и «программы». РОД знает людей и их помощников. В нём есть глава рода, хранитель очага, взрослые, подростки, дети и гости, и у каждого свои права. Ребёнок в роду всегда под опекой взрослого. У главы и хранителя очага есть право последнего слова, и все настройки коробки — в их руках: что включить, что выключить, какую дверь наружу открыть.",
     "idea_p2": "Помощники ничего не делают за спиной. Они просят. Обычное делают сразу, о важном сообщают семье, а серьёзное ждёт решения человека. Всё неизвестное запрещено. Если что-то сломалось, ответ один: «нет».",
     "compare_eyebrow": "Чем мы отличаемся",
     "compare_title": "Как принято на рынке — и как в РОДе",
@@ -23,7 +23,7 @@
       {
         "tema": "Кто ещё на них смотрит",
         "rynok": "Сервис анализирует ваши данные, учит на них свои модели, показывает рекламу.",
-        "rod": "Слежки нет. Три двери наружу (модель, голос, Telegram) закрыты, пока вы сами их не откроете. Каждое такое обещание проверяется автоматическим тестом."
+        "rod": "Слежки нет. Три двери наружу (облачная модель, облачный голос, Telegram) закрыты, пока вы сами их не откроете. Каждое такое обещание проверяется автоматическим тестом."
       },
       {
         "tema": "Помощник с ИИ",
@@ -78,14 +78,29 @@
         "num": "V",
         "title": "Летопись решений",
         "desc": "Каждое решение записывается в журнал, и каждая запись связана с предыдущей. Если запись тихо исправить задним числом, это будет видно. Это то, что останется детям: не только фото, но и почему семья поступала так, а не иначе."
+      },
+      {
+        "num": "VI",
+        "title": "Чтение фото и документов",
+        "desc": "Коробка читает текст на фотографиях, сканах и в PDF — по-русски, по-украински и по-английски — и находит документ по любому слову из него. Летописец предлагает из прочитанного факты о людях рода; верны они или нет, решает человек."
+      },
+      {
+        "num": "VII",
+        "title": "Лица на семейных фото",
+        "desc": "Коробка может узнавать лица на фото рода. По умолчанию это выключено: включают только глава рода или хранитель очага, с согласия взрослых и за детей — их опекуны. Машина лишь подсказывает «похоже на…», имя даёт человек. Отпечатки лиц не покидают компьютер, и любой может стереть своё лицо одной кнопкой."
+      },
+      {
+        "num": "VIII",
+        "title": "Семейный кабинет — отдельная программа",
+        "desc": "Программа «РОД» в меню компьютера: древо по поколениям, карточки людей с годами жизни, архив с превью и поиском по словам с фото, дела семьи, разговор с помощниками. Крупный шрифт и тёмная тема — одной кнопкой. Взрослый входит по одноразовому коду, который выдаёт коробка."
       }
     ],
     "ustanovka_eyebrow": "Установка",
     "ustanovka_title": "Одна строка — и коробка в доме",
-    "ustanovka_p1": "РОД ставится на компьютер с Linux (Ubuntu и похожие системы) одной командой за несколько секунд. Перед установкой он сам проверяет, что скачанный пакет — тот самый, без подмены.",
+    "ustanovka_p1": "РОД ставится на компьютер с Linux (Ubuntu и похожие системы) одной командой. Перед установкой он сам проверяет, что скачанный пакет — тот самый, без подмены. Сама коробка встаёт за минуту-две; дольше всего качается своя модель — 5 или 21 ГБ. Если связь оборвётся, запустите ту же строку ещё раз: скачивание продолжится с того места, где остановилось.",
     "ustanovka_p2": "Бета-семья получает от нас личную ссылку со своим ключом. Скачать по ней можно в течение 30 дней, а поставленная коробка после этого работает бессрочно.",
     "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<ваш ключ>/install.sh | sudo sh",
-    "ustanovka_dalee": "Потом одна команда — rod start — и глава рода открывает свою коробку.",
+    "ustanovka_dalee": "После установки глава рода заводит свой род одной командой — rod start — и открывает программу «РОД» из меню компьютера. Дальше всё делается в окне: добавить людей, принять первые фото, включить то, что нужно семье.",
     "chestno_eyebrow": "Честно — до того, как вы решите",
     "chestno_title": "Чего пока нет",
     "chestno": [
@@ -99,7 +114,7 @@
     "beta_tema": "РОД — бета для семьи",
     "razum_eyebrow": "Свой Разум",
     "razum_title": "Модель — ваша, правила — тоже ваши",
-    "razum_p1": "Думают помощники РОДа на той модели, которую выберете вы. Можно поставить любую местную модель на этот же компьютер: открытую, без чужих фильтров, дообученную под вашу семью. Можно подключить облачную, если захотите: эта дверь наружу закрыта, пока хозяин сам её не откроет. Можно держать несколько моделей сразу, и Советник спросит каждую и покажет ответы рядом.",
+    "razum_p1": "Коробка приходит со своей моделью и ставит её сама, по памяти вашего компьютера: меньшую (около 5 ГБ, нужно 8 ГБ свободной памяти) или большую (около 21 ГБ, нужно 26 ГБ). Обе открытые, без чужих фильтров, и работают без интернета. Без видеокарты короткий ответ приходит за секунды, разбор документа занимает минуты. Модель можно заменить любой другой местной, дообученной под вашу семью, или подключить облачную, если захотите: эта дверь наружу закрыта, пока хозяин сам её не откроет. Можно держать несколько моделей сразу, и Советник спросит каждую и покажет ответы рядом.",
     "razum_p2": "Коробка не навязывает чужую цензуру. Что можно, а что нельзя, решают правила вашего рода: кому из помощников что разрешено, кто из детей к чему допущен, какие действия ждут решения взрослого. Всё, чем одна семья отличается от другой, — настройка, а не код: хозяин меняет, дополняет и собирает коробку под себя.",
     "dom_eyebrow": "Строим сейчас · Домашний помощник",
     "dom_title": "Дом, который узнаёт каждого по голосу",
@@ -117,7 +132,7 @@
     "motto": "Serves the family for generations and answers to no one else.",
     "idea_eyebrow": "The core idea",
     "idea_title": "Not an app. An operating system for a family",
-    "idea_p1": "An ordinary computer knows “users” and “programs”. ROD knows people and their helpers. It has the head of the family, the keeper of the hearth, adults, teenagers, children and guests, each with their own rights. A child in the family always has an adult guardian. The head and the keeper of the hearth have the final say.",
+    "idea_p1": "An ordinary computer knows “users” and “programs”. ROD knows people and their helpers. It has the head of the family, the keeper of the hearth, adults, teenagers, children and guests, each with their own rights. A child in the family always has an adult guardian. The head and the keeper of the hearth have the final say, and every setting of the box is in their hands: what to turn on, what to turn off, which door to the outside to open.",
     "idea_p2": "The helpers never act behind your back. They ask. Routine things they just do, important things they report to the family, and serious things wait for a person's decision. Anything unknown is forbidden. If something breaks, the answer is “no”.",
     "compare_eyebrow": "What makes us different",
     "compare_title": "How the market does it — and how ROD does it",
@@ -132,7 +147,7 @@
       {
         "tema": "Who else looks at them",
         "rynok": "The service analyses your data, trains its models on it and shows you ads.",
-        "rod": "No tracking. Three doors to the outside (model, voice, Telegram) stay closed until you open them yourself. Every one of these promises is checked by an automated test."
+        "rod": "No tracking. Three doors to the outside (a cloud model, a cloud voice, Telegram) stay closed until you open them yourself. Every one of these promises is checked by an automated test."
       },
       {
         "tema": "The AI helper",
@@ -187,14 +202,29 @@
         "num": "V",
         "title": "A chronicle of decisions",
         "desc": "Every decision is written to a journal, and every entry is linked to the one before it. Quietly rewriting an entry after the fact shows. This is what stays for the children: not only photos, but why the family did what it did."
+      },
+      {
+        "num": "VI",
+        "title": "Reading photos and documents",
+        "desc": "The box reads the text in photos, scans and PDFs — in Russian, Ukrainian and English — and finds a document by any word in it. The Chronicler suggests facts about your family from what it has read; a person decides whether they are right."
+      },
+      {
+        "num": "VII",
+        "title": "Faces in family photos",
+        "desc": "The box can recognise faces in your family photos. It is off by default: only the head of the family or the keeper of the hearth can turn it on, with the consent of the adults and, for children, of their guardians. The machine only suggests “looks like…”; a person gives the name. Face prints never leave the computer, and anyone can erase their own face with one button."
+      },
+      {
+        "num": "VIII",
+        "title": "The family cabinet — a program of its own",
+        "desc": "The ROD program in your computer's menu: a tree by generations, cards of people with their years of life, an archive with previews and search by words from photos, family tasks, conversation with the helpers. Large text and a dark theme are one button away. An adult signs in with a one-time code issued by the box."
       }
     ],
     "ustanovka_eyebrow": "Installation",
     "ustanovka_title": "One line — and the box is in your home",
-    "ustanovka_p1": "ROD installs on a Linux computer (Ubuntu and similar) with one command in a few seconds. Before installing, it checks by itself that the downloaded package is exactly the one we published, not a substitute.",
+    "ustanovka_p1": "ROD installs on a Linux computer (Ubuntu and similar) with one command. Before installing, it checks by itself that the downloaded package is exactly the one we published, not a substitute. The box itself is ready in a minute or two; the longest part is downloading its own model — 5 or 21 GB. If the connection drops, run the same line again: the download continues from where it stopped.",
     "ustanovka_p2": "A beta family receives a personal link with its own key. The link works for 30 days of downloading; the installed box keeps working forever after that.",
     "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<your key>/install.sh | sudo sh",
-    "ustanovka_dalee": "Then one command — rod start — and the head of the family opens their box.",
+    "ustanovka_dalee": "After installing, the head of the family starts the family with one command — rod start — and opens the ROD program from the computer's menu. Everything else happens in the window: add people, bring in the first photos, turn on what your family needs.",
     "chestno_eyebrow": "Honestly — before you decide",
     "chestno_title": "What isn't there yet",
     "chestno": [
@@ -208,7 +238,7 @@
     "beta_tema": "ROD — beta for a family",
     "razum_eyebrow": "Your own Mind",
     "razum_title": "The model is yours, and so are the rules",
-    "razum_p1": "ROD's helpers think on the model you choose. Put any local model on the same computer: open, free of someone else's filters, fine-tuned for your family. Connect a cloud model if you want to: that door to the outside stays closed until the owner opens it. Keep several models at once, and the Advisor will ask each of them and show the answers side by side.",
+    "razum_p1": "The box comes with a model of its own and installs it by itself, according to your computer's memory: the smaller one (about 5 GB, needs 8 GB of free memory) or the larger one (about 21 GB, needs 26 GB). Both are open, free of someone else's filters, and work without the internet. Without a graphics card a short answer takes seconds, and going through a document takes minutes. You can replace the model with any other local one, fine-tuned for your family, or connect a cloud model if you want to: that door to the outside stays closed until the owner opens it. Keep several models at once, and the Advisor will ask each of them and show the answers side by side.",
     "razum_p2": "The box doesn't impose anyone else's censorship. What is allowed is decided by your family's rules: which helper may do what, which child has access to what, which actions wait for an adult. Everything that makes one family different from another is a setting, not code: the owner changes it, extends it and shapes the box to suit.",
     "dom_eyebrow": "Building now · Home assistant",
     "dom_title": "A home that knows everyone by their voice",
@@ -226,7 +256,7 @@
     "motto": "Служить роду поколіннями і нікому, крім роду, не відповідає.",
     "idea_eyebrow": "Головна думка",
     "idea_title": "Це не застосунок. Це операційна система для родини",
-    "idea_p1": "Звичайний комп'ютер знає «користувачів» і «програми». РОД знає людей та їхніх помічників. У ньому є голова роду, берегиня, дорослі, підлітки, діти й гості, і кожен має свої права. Дитина в роді завжди під опікою дорослого. Голова і берегиня мають право останнього слова.",
+    "idea_p1": "Звичайний комп'ютер знає «користувачів» і «програми». РОД знає людей та їхніх помічників. У ньому є голова роду, берегиня, дорослі, підлітки, діти й гості, і кожен має свої права. Дитина в роді завжди під опікою дорослого. Голова і берегиня мають право останнього слова, і всі налаштування коробки — в їхніх руках: що ввімкнути, що вимкнути, які двері назовні відчинити.",
     "idea_p2": "Помічники нічого не роблять за спиною. Вони просять. Звичайне роблять одразу, про важливе повідомляють родині, а серйозне чекає рішення людини. Усе невідоме заборонене. Якщо щось зламалося, відповідь одна: «ні».",
     "compare_eyebrow": "Чим ми відрізняємося",
     "compare_title": "Як заведено на ринку — і як у РОДі",
@@ -241,7 +271,7 @@
       {
         "tema": "Хто ще на них дивиться",
         "rynok": "Сервіс аналізує ваші дані, вчить на них свої моделі, показує рекламу.",
-        "rod": "Стеження немає. Троє дверей назовні (модель, голос, Telegram) зачинені, доки ви самі їх не відчините. Кожну таку обіцянку перевіряє автоматичний тест."
+        "rod": "Стеження немає. Троє дверей назовні (хмарна модель, хмарний голос, Telegram) зачинені, доки ви самі їх не відчините. Кожну таку обіцянку перевіряє автоматичний тест."
       },
       {
         "tema": "Помічник зі ШІ",
@@ -296,14 +326,29 @@
         "num": "V",
         "title": "Літопис рішень",
         "desc": "Кожне рішення записується в журнал, і кожен запис пов'язаний з попереднім. Якщо запис тихо виправити заднім числом, це буде видно. Це те, що залишиться дітям: не лише фото, а й чому родина чинила саме так."
+      },
+      {
+        "num": "VI",
+        "title": "Читання фото і документів",
+        "desc": "Коробка читає текст на фотографіях, сканах і в PDF — українською, російською та англійською — і знаходить документ за будь-яким словом із нього. Літописець пропонує з прочитаного факти про людей роду; чи вони правильні, вирішує людина."
+      },
+      {
+        "num": "VII",
+        "title": "Обличчя на родинних фото",
+        "desc": "Коробка може впізнавати обличчя на фото роду. Типово це вимкнено: вмикають лише голова роду або берегиня, за згодою дорослих, а за дітей — їхні опікуни. Машина лише підказує «схоже на…», ім'я дає людина. Відбитки облич не залишають комп'ютер, і будь-хто може стерти своє обличчя однією кнопкою."
+      },
+      {
+        "num": "VIII",
+        "title": "Родинний кабінет — окрема програма",
+        "desc": "Програма «РОД» у меню комп'ютера: древо за поколіннями, картки людей з роками життя, архів із прев'ю та пошуком за словами з фото, справи родини, розмова з помічниками. Великий шрифт і темна тема — однією кнопкою. Дорослий входить за одноразовим кодом, який видає коробка."
       }
     ],
     "ustanovka_eyebrow": "Встановлення",
     "ustanovka_title": "Один рядок — і коробка в домі",
-    "ustanovka_p1": "РОД встановлюється на комп'ютер з Linux (Ubuntu та подібні системи) однією командою за кілька секунд. Перед встановленням він сам перевіряє, що завантажений пакет — той самий, без підміни.",
+    "ustanovka_p1": "РОД встановлюється на комп'ютер з Linux (Ubuntu та подібні системи) однією командою. Перед встановленням він сам перевіряє, що завантажений пакет — той самий, без підміни. Сама коробка стає за хвилину-дві; найдовше завантажується власна модель — 5 або 21 ГБ. Якщо зв'язок обірветься, запустіть той самий рядок ще раз: завантаження продовжиться з того місця, де зупинилося.",
     "ustanovka_p2": "Бета-родина отримує від нас особисте посилання зі своїм ключем. Завантажити за ним можна протягом 30 днів, а встановлена коробка після цього працює безстроково.",
     "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<ваш ключ>/install.sh | sudo sh",
-    "ustanovka_dalee": "Потім одна команда — rod start — і голова роду відкриває свою коробку.",
+    "ustanovka_dalee": "Після встановлення голова роду заводить свій рід однією командою — rod start — і відкриває програму «РОД» з меню комп'ютера. Далі все робиться у вікні: додати людей, прийняти перші фото, увімкнути те, що потрібно родині.",
     "chestno_eyebrow": "Чесно — до того, як ви вирішите",
     "chestno_title": "Чого поки немає",
     "chestno": [
@@ -317,7 +362,7 @@
     "beta_tema": "РОД — бета для родини",
     "razum_eyebrow": "Свій Розум",
     "razum_title": "Модель — ваша, правила — теж ваші",
-    "razum_p1": "Думають помічники РОДу на тій моделі, яку оберете ви. Можна поставити будь-яку локальну модель на цей самий комп'ютер: відкриту, без чужих фільтрів, донавчену під вашу родину. Можна підключити хмарну, якщо захочете: ці двері назовні зачинені, доки господар сам їх не відчинить. Можна тримати кілька моделей одразу, і Радник спитає кожну й покаже відповіді поруч.",
+    "razum_p1": "Коробка приходить зі своєю моделлю і ставить її сама, за пам'яттю вашого комп'ютера: меншу (близько 5 ГБ, потрібно 8 ГБ вільної пам'яті) або більшу (близько 21 ГБ, потрібно 26 ГБ). Обидві відкриті, без чужих фільтрів, і працюють без інтернету. Без відеокарти коротка відповідь приходить за секунди, розбір документа триває хвилини. Модель можна замінити будь-якою іншою локальною, донавченою під вашу родину, або підключити хмарну, якщо захочете: ці двері назовні зачинені, доки господар сам їх не відчинить. Можна тримати кілька моделей одразу, і Радник спитає кожну й покаже відповіді поруч.",
     "razum_p2": "Коробка не нав'язує чужої цензури. Що можна, а що ні, вирішують правила вашого роду: кому з помічників що дозволено, хто з дітей до чого допущений, які дії чекають рішення дорослого. Усе, чим одна родина відрізняється від іншої, — налаштування, а не код: господар змінює, доповнює і збирає коробку під себя.",
     "dom_eyebrow": "Будуємо зараз · Домашній помічник",
     "dom_title": "Дім, який впізнає кожного за голосом",

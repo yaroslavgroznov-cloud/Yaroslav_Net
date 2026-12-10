@@ -52,7 +52,7 @@ const pismo = `mailto:contact@groznov.net?subject=${encodeURIComponent(p.beta_te
       <h2 class="mt-4 font-serif text-3xl md:text-5xl reveal" data-reveal-delay="60">{p.vygoda_title}</h2>
       <div class="mt-12 divide-y divide-[color:var(--color-parchment-deep)]">
         {p.vygoda.map((s: any, i: number) => (
-          <article class="grid grid-cols-[auto_1fr] gap-6 md:gap-10 py-7 reveal reveal--left" data-reveal-delay={120 + i * 80}>
+          <article class="grid grid-cols-[3.5rem_1fr] md:grid-cols-[5rem_1fr] gap-4 md:gap-8 py-7 reveal reveal--left" data-reveal-delay={120 + i * 80}>
             <span class="font-serif text-3xl md:text-4xl text-[color:var(--color-gold-deep)] tabular-nums">{s.num}</span>
             <div>
               <h3 class="font-serif text-xl md:text-2xl text-[color:var(--color-burgundy)]">{s.title}</h3>
