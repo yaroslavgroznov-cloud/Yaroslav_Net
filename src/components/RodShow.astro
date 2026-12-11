@@ -14,7 +14,7 @@ const h = t.home.rod, p = (rod as any)[locale];
   <div class="wrap">
     <div class="rod-head">
       <p class="eyebrow">{p.kicker}</p>
-      <h2 class="display">{p.title.replace(/ (в?дома|home),/, "\u00a0$1,")}</h2>
+      <h2 class="display">{p.title.replace(/ (в?дома|home),/, "\u00a0$1,").replace(" у вас", " у\u00a0вас")}</h2>
       <p class="rod-lead">{h.lead}</p>
     </div>
 

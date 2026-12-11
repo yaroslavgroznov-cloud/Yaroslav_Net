@@ -13,6 +13,7 @@ const benefits = p.vygoda.map((v: any) => ({ ...v, parts: split(v.desc, v.num ==
 const [setupA, setupB] = split(p.ustanovka_p1, 1);
 const [nextA, nextB] = split(p.ustanovka_dalee, 1);
 const [modelA, modelB] = split(p.razum_p1, 2);
+const [ideaA, ideaB] = split(p.idea_p1, 3);
 const [rulesA, rulesB] = split(p.razum_p2, 2);
 const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
 ---
@@ -21,7 +22,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
   <section class="hero hall">
     <div class="wrap">
       <p class="eyebrow">{p.kicker}</p>
-      <h1>{p.title.replace(/ (в?дома|home),/, "\u00a0$1,")}</h1>
+      <h1>{p.title.replace(/ (в?дома|home),/, "\u00a0$1,").replace(" у вас", " у\u00a0вас")}</h1>
       <div class="under">
         <p class="hero-lead">{lead}</p>
         <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><span>{t.home.rod.beta}</span></p>
@@ -72,7 +73,10 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
   <section class="idea hall">
     <div class="wrap">
       <h2 class="display">{p.idea_title}</h2>
-      <div class="two"><p>{p.idea_p1}</p><p>{p.idea_p2}</p></div>
+      <div class="two">
+        <div><p>{ideaA}</p><details class="fold"><summary aria-label={`${p.more}: ${p.idea_title}`}>{p.more}</summary><p>{ideaB}</p></details></div>
+        <p>{p.idea_p2}</p>
+      </div>
     </div>
   </section>
 
