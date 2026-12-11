@@ -1,125 +1,131 @@
 ---
+import { getImage } from "astro:assets";
+import hallWide from "../assets/hall-wide.jpg";
+import hallTall from "../assets/hall-tall.jpg";
 import type { Locale } from "../layouts/BaseLayout.astro";
 
-interface Props {
-  locale: Locale;
-  t: any;
-}
+interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
+const crestAlt = locale === "en" ? "Coat of arms of the House of Groznov" : locale === "ru" ? "Герб Дома Грозновых" : "Герб Дому Грознових";
+
+// Два кадра под две формы экрана (art direction), каждый — avif с запасом в webp.
+const wide = [1280, 1920, 2560], tall = [480, 780, 1300];
+const set = (src: any, widths: number[], format: "avif" | "webp", quality: number) =>
+  getImage({ src, widths, format, quality });
+const [wA, wW, tA, tW] = await Promise.all([
+  set(hallWide, wide, "avif", 52), set(hallWide, wide, "webp", 74),
+  set(hallTall, tall, "avif", 52), set(hallTall, tall, "webp", 74),
+]);
+const landscape = "(min-width: 820px) and (min-aspect-ratio: 1/1)";
+// hall-wide обрезается по ширине, поэтому sizes считается от высоты кадра
+const wideSizes = "max(100vw, 220svh)";
 ---
 
-<section class="relative overflow-hidden">
-  <div class="max-w-6xl mx-auto px-6 pt-20 pb-24 md:pt-32 md:pb-32">
-    <div class="page-frame serif-corners p-8 md:p-16 bg-[color:var(--color-parchment-soft)] stagger-parent">
-      <p class="eyebrow text-center stagger-1">{t.hero.eyebrow}</p>
+<section class="hero hall">
+  <picture>
+    <source media={landscape} type="image/avif" srcset={wA.srcSet.attribute} sizes={wideSizes} />
+    <source media={landscape} type="image/webp" srcset={wW.srcSet.attribute} sizes={wideSizes} />
+    <source type="image/avif" srcset={tA.srcSet.attribute} sizes="min(100vw, 52svh)" />
+    <img class="hero-img" src={tW.src} srcset={tW.srcSet.attribute} sizes="min(100vw, 52svh)"
+         width="1300" height="1522" alt={crestAlt} fetchpriority="high" decoding="async" />
+  </picture>
+  <div class="hero-shade" aria-hidden="true"></div>
 
-      <div class="mt-6 flex justify-center stagger-2">
-        <a
-          href={`${prefix}/about`}
-          class="inline-block hero-crest-link"
-          aria-label={t.hero.crest_link_label}
-        >
-          <img
-            src="/crest-main.png"
-            alt={locale === "en" ? "Coat of arms of the House of Groznov" : "Герб Дома Грозновых"}
-            width="220"
-            height="180"
-            class="object-contain hero-crest"
-            loading="eager"
-          />
-        </a>
-      </div>
-
-      <h1 class="mt-8 text-center font-serif text-5xl md:text-7xl text-[color:var(--color-burgundy)] leading-[1.05] stagger-3">
-        {t.hero.title}
-      </h1>
-
-      <p class="mt-8 lead text-center max-w-2xl mx-auto stagger-4">{t.hero.lead}</p>
-
-      <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center font-sans text-sm stagger-5">
-        <a
-          href="https://adam.groznov.uk/"
-          class="cta-button no-underline inline-block px-6 py-3 bg-[color:var(--color-burgundy)] text-[color:var(--color-parchment-soft)] tracking-wide uppercase"
-        >
-          {t.hero.cta_primary} →
-        </a>
-        <a
-          href={`${prefix}/oracle`}
-          class="cta-button cta-button--ghost no-underline inline-block px-6 py-3 border border-[color:var(--color-gold)] text-[color:var(--color-gold-deep)] tracking-wide uppercase"
-        >
-          {t.hero.cta_secondary} →
-        </a>
-      </div>
+  <div class="hero-text">
+    <h1>{t.hero.title}</h1>
+    <p class="hero-lead">{t.home.hero.lead}</p>
+    <div class="hero-act">
+      <a class="btn-house cta-button" href={`${prefix}/rod`}>{t.home.hero.cta}</a>
+      <a class="hero-alt link" href="#adam">{t.home.hero.alt}</a>
     </div>
   </div>
 </section>
 
 <style>
-  /* Hero CTAs — sustained hover transition + tap feedback */
-  .cta-button {
-    transition:
-      background-color var(--dur-med) var(--ease-out),
-      color var(--dur-med) var(--ease-out),
-      transform var(--dur-tap) var(--ease-out);
+  .hero {
+    position: relative;
+    isolation: isolate;
+    background: var(--color-hall);
+    overflow: clip;
+    min-height: 100svh;
+    /* Ширина образа в портретной раскладке: на низких экранах и планшетах сжимается, чтобы кнопка осталась на первом экране */
+    --hw: min(100vw, 50svh - 2rem);
+    margin-top: calc(-1 * var(--header-h));
+    display: grid;
+    align-items: end;
   }
+  .hero-img {
+    position: absolute;
+    inset: 2.75rem 0 auto;
+    z-index: -2;
+    width: var(--hw);
+    height: auto;
+    margin-inline: auto;
+    mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+  }
+  .hero-shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, var(--color-hall) 2.75rem, transparent 6rem, transparent calc(2.75rem + .92 * var(--hw)), var(--color-hall) calc(2.75rem + 1.14 * var(--hw)));
+  }
+  .hero-text {
+    padding: calc(2.75rem + 1.07 * var(--hw)) max(1.5rem, env(safe-area-inset-right)) calc(2.5rem + env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left));
+  }
+  h1 {
+    font-size: var(--step-hero);
+    line-height: .95;
+    letter-spacing: -.025em;
+    color: #F8EBD3;
+  }
+  .hero-lead {
+    margin-top: clamp(1rem, 2.2vw, 1.9rem);
+    max-width: 34rem;
+    font-size: var(--step-1);
+    line-height: 1.5;
+    color: #E3D2B4;
+  }
+  .hero-act {
+    margin-top: clamp(1.5rem, 3vw, 2.5rem);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2rem;
+  }
+  .hero-alt {
+    color: #E3D2B4;
+    font-size: 1.125rem;
+    padding-block: .6rem;
+    text-decoration-color: var(--color-gold);
+  }
+  .hero-alt:hover { color: #FBF7EC; }
 
-  .cta-button:active { transform: scale(0.97); }
-
-  @media (hover: hover) and (pointer: fine) {
-    .cta-button:hover {
-      background-color: var(--color-burgundy-light);
+  @media (min-width: 820px) and (min-aspect-ratio: 1/1) {
+    .hero { align-items: center; min-height: min(100svh, 70vw); }
+    .hero-img { inset: 0; width: 100%; height: 100%; margin: 0; mask-image: none; object-fit: cover; object-position: 42% 50%; }
+    .hero-shade {
+      background:
+        linear-gradient(to bottom, rgb(20 13 8 / .6) 0, transparent 9rem),
+        linear-gradient(to top, var(--color-hall) 0, transparent 22%),
+        linear-gradient(to right, rgb(20 13 8 / .93) 8%, rgb(20 13 8 / .72) 36%, transparent 58%);
     }
-    .cta-button--ghost:hover {
-      background-color: var(--color-parchment-deep);
+    .hero-text {
+      width: min(100%, 90rem);
+      margin-inline: auto;
+      padding: calc(var(--header-h) + 2rem) clamp(1.5rem, 5vw, 5rem) 5rem;
+    }
+    h1 { max-width: min(46vw, 40rem); }
+    .hero-lead { max-width: min(42vw, 36rem); }
+  }
+  @media (max-height: 500px) and (min-width: 820px) { .hero-img { object-position: 58% 50%; } h1 { font-size: 3.25rem; } }
+  @media (min-aspect-ratio: 2/1) and (min-height: 501px) { .hero-img { object-position: 22% 50%; } }
+
+  /* Камера медленно отходит, пока читатель спускается из зала на пергамент */
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-img { animation: hall-away linear both; animation-timeline: scroll(); animation-range: 0 100svh; transform-origin: 62% 40%; }
     }
   }
-
-  /* Герб — живая графика.
-     Idle: едва заметное breathing (8s, как тур-герб). Подсветка золотом
-     постоянная, но мягкая (drop-shadow 12px gold @ 0.18).
-     Hover: scale 1.06 + усиление glow + brightness +5% + контр-rotation 0.6°.
-     Active: tap-feedback scale 0.97. */
-  .hero-crest-link {
-    display: inline-block;
-    border-radius: 4px;
-    transition:
-      transform var(--dur-med) var(--ease-emil),
-      filter   var(--dur-med) var(--ease-out);
-    will-change: transform, filter;
-    filter: drop-shadow(0 6px 18px rgba(201, 162, 39, 0.18));
-  }
-
-  .hero-crest {
-    animation: hero-crest-breathe 8s var(--ease-in-out) infinite;
-    transform-origin: center;
-  }
-
-  @keyframes hero-crest-breathe {
-    0%, 100% { transform: scale(1)     rotate(0deg); }
-    50%      { transform: scale(1.018) rotate(-0.4deg); }
-  }
-
-  @media (hover: hover) and (pointer: fine) {
-    .hero-crest-link:hover {
-      transform: scale(1.06) rotate(0.6deg);
-      filter:
-        drop-shadow(0 10px 28px rgba(201, 162, 39, 0.42))
-        drop-shadow(0 0 14px rgba(201, 162, 39, 0.18))
-        brightness(1.05);
-    }
-  }
-
-  .hero-crest-link:active {
-    transform: scale(0.985);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .cta-button:active,
-    .hero-crest-link:hover,
-    .hero-crest-link:active {
-      transform: none;
-    }
-    .hero-crest { animation: none; }
-  }
+  @keyframes hall-away { to { transform: scale(1.07) translateY(3%); } }
 </style>

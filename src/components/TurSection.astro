@@ -1,45 +1,40 @@
 ---
+// Знамёна и тур: образ во всю ширину, рядом — короткий рассказ Дома.
+import { Picture } from "astro:assets";
+import banners from "../assets/banners.jpg";
 interface Props { t: any; }
 const { t } = Astro.props;
 ---
 
-<section id="tur" class="scroll-mt-24">
-  <div class="max-w-5xl mx-auto px-6 py-20 md:py-28 grid md:grid-cols-[1fr_2fr] gap-12 items-center">
-    <div class="flex justify-center md:justify-start reveal reveal--left">
-      <img
-        src="/crest-totem.png"
-        alt="Герб Дома Грозновых · Aurochs of the House"
-        width="420"
-        height="420"
-        class="rounded-sm shadow-[0_12px_40px_-12px_rgba(42,31,21,0.45)] ring-1 ring-[color:var(--color-gold)]/25 tur-image"
-        loading="lazy"
-      />
-    </div>
-
-    <div>
-      <p class="eyebrow reveal" data-reveal-delay="120">{t.tur.eyebrow}</p>
-      <h2 class="mt-4 font-serif text-4xl md:text-5xl reveal" data-reveal-delay="180">{t.tur.title}</h2>
-      <p class="mt-6 lead reveal" data-reveal-delay="240">{t.tur.lead}</p>
-      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="300">{t.tur.p1}</p>
-      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="360">{t.tur.p2}</p>
+<section id="tur" class="tur hall scroll-mt-16">
+  <div class="band">
+    <Picture src={banners} formats={["avif", "webp"]} widths={[640, 1080, 1600, 2400]} quality={55}
+      sizes="(min-width: 820px) 100vw, 170vw" alt={t.home.band_alt} loading="lazy" class="band-img" />
+  </div>
+  <div class="wrap text">
+    <div><p class="eyebrow">{t.tur.eyebrow}</p><h2 class="display">{t.tur.title}</h2></div>
+    <div class="body">
+      <p class="first">{t.tur.p1}</p>
+      <p>{t.tur.lead}</p>
+      <p>{t.tur.p2}</p>
     </div>
   </div>
 </section>
 
 <style>
-  /* Лёгкое breathing на туре — едва заметно, чтобы не отвлекать,
-     но герб не выглядел «прибитым». 8s, очень медленно. */
-  .tur-image {
-    animation: tur-breathe 8s var(--ease-in-out) infinite;
-    transform-origin: center;
+  .tur { background: var(--color-hall); }
+  .band { position: relative; overflow: clip; height: clamp(17rem, 43vw, 42rem); }
+  .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--color-hall), transparent 30%); }
+  .band :global(.band-img) { width: 100%; height: 112%; object-fit: cover; object-position: 66% 30%; display: block; }
+  .text { display: grid; gap: 1.5rem 5rem; padding-top: 1rem; }
+  .body { font-size: 1.1875rem; line-height: 1.65; display: grid; gap: 1.1rem; max-width: 42rem; }
+  .first { font-size: var(--step-3); line-height: 1.2; color: var(--color-heading); }
+  @media (min-width: 900px) { .text { grid-template-columns: 1fr 1.7fr; } }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .band { view-timeline: --band; }
+      .band :global(.band-img) { animation: drift linear both; animation-timeline: --band; }
+    }
   }
-
-  @keyframes tur-breathe {
-    0%, 100% { transform: scale(1); }
-    50%      { transform: scale(1.012); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .tur-image { animation: none; }
-  }
+  @keyframes drift { from { transform: translateY(-10%); } to { transform: none; } }
 </style>

@@ -38,6 +38,8 @@ admission, not before.
 
 ## Other projects of the House
 
+- **ROD** (/rod) — a home system for the whole family: the family archive, the memory of
+  its people and its affairs, kept on the family's own computer. Beta, Linux only for now.
 - **Adam Groznov** (adam.groznov.uk) — the digital firstborn of the House. For family,
   friends, and those the House opens its threshold to.
 - **The IP Triad** (/triada) — heritage rights, notarised in Bitcoin via OpenTimestamps.

@@ -9,10 +9,10 @@ const locale = "en" as const;
 ---
 <BaseLayout locale={locale} pageTitle="Not found — House of Groznov" pageDescription="This page does not exist." path="/404">
   <Header locale={locale} t={t} />
-  <main class="max-w-3xl mx-auto px-6 py-24">
-    <h1 class="font-serif text-4xl text-[color:var(--color-burgundy)]">404</h1>
+  <main id="main" class="max-w-3xl mx-auto px-6 py-24">
+    <h1 class="font-serif text-4xl text-[color:var(--color-heading)]">404</h1>
     <p class="mt-6 text-lg">This page does not exist. · Такой страницы нет. · Такої сторінки немає.</p>
     <p class="mt-6"><a href="/">House of Groznov →</a></p>
   </main>
-  <Footer t={t} />
+  <Footer t={t} locale={locale} />
 </BaseLayout>

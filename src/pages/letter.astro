@@ -17,6 +17,8 @@ const pageDescription = t.letter.lede;
   path="/letter"
 >
   <Header locale={locale} t={t} path="/letter" />
-  <LetterPage t={t} locale={locale} />
-  <Footer t={t} />
+  <main id="main">
+    <LetterPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

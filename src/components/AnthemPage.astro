@@ -349,7 +349,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
     font-style: italic;
     font-size: clamp(28px, 4vw, 44px);
     letter-spacing: 0.02em;
-    color: var(--color-burgundy);
+    color: var(--color-heading);
   }
 
   .lead {
@@ -433,7 +433,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
 
   .anthem-tab--active {
     background: var(--color-burgundy);
-    color: var(--color-parchment);
+    color: var(--color-on-burgundy);
     border-color: var(--color-burgundy);
   }
 
@@ -448,8 +448,10 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
 
     /* По умолчанию — скрыт */
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%) translateY(6px);
+    /* Центр — полями, не translateX: анимация anthem-rise перетирала transform,
+       и гимн уезжал на полэкрана вправо (на телефоне — за край). */
+    inset-inline: 0;
+    transform: translateY(6px);
     opacity: 0;
     pointer-events: none;
     width: 100%;
@@ -469,7 +471,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
 
   .anthem-panel--active {
     position: relative;
-    transform: translateX(-50%) translateY(0);
+    transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
     filter: blur(0);
@@ -480,7 +482,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
     font-style: italic;
     font-size: 26px;
     text-align: center;
-    color: var(--color-burgundy);
+    color: var(--color-heading);
     margin-bottom: 28px;
     letter-spacing: 0.02em;
   }
@@ -510,7 +512,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
     font-family: var(--font-serif);
     font-style: italic;
     font-size: 13px;
-    color: var(--color-burgundy);
+    color: var(--color-heading);
     letter-spacing: 0.02em;
     margin-bottom: 10px;
     opacity: 0.85;
@@ -563,7 +565,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
 
   .anthem-audio-btn--active {
     background: var(--color-burgundy);
-    color: var(--color-parchment);
+    color: var(--color-on-burgundy);
     border-color: var(--color-burgundy);
   }
 
@@ -592,7 +594,7 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
   .anthem-num {
     font-style: italic;
     font-weight: 600;
-    color: var(--color-burgundy);
+    color: var(--color-heading);
     letter-spacing: 0.03em;
     margin-bottom: 8px !important;
   }
@@ -660,11 +662,11 @@ const defaultTab = locale === "uk" ? "uk" : locale === "en" ? "en" : "ru";
     }
     .anthem-panel {
       transition: opacity var(--anim-fast) var(--ease-out);
-      transform: translateX(-50%);
+      transform: none;
       filter: none;
     }
     .anthem-panel--active {
-      transform: translateX(-50%);
+      transform: none;
     }
   }
 </style>

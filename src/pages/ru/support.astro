@@ -17,6 +17,8 @@ const pageDescription = t.support_page.description;
   path="/support"
 >
   <Header locale={locale} t={t} path="/support" />
-  <SupportPage t={t} locale={locale} />
-  <Footer t={t} />
+  <main id="main">
+    <SupportPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

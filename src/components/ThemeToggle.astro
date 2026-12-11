@@ -20,7 +20,7 @@ const labels = {
   type="button"
   aria-label={labels.auto}
   title={labels.auto}
-  class="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-transparent hover:border-[color:var(--color-parchment-deep)] hover:bg-[color:var(--color-parchment-soft)] transition-colors font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)]"
+  class="theme"
 >
   <svg
     width="18"
@@ -36,7 +36,7 @@ const labels = {
     <circle cx="12" cy="12" r="4" />
     <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
   </svg>
-  <span data-theme-label class="hidden sm:inline">{labels.auto}</span>
+  
 </button>
 
 <script is:inline define:vars={{ labels }}>
@@ -93,3 +93,9 @@ const labels = {
     });
   })();
 </script>
+
+<style>
+  /* Подпись режима — в aria-label и title; в шапке остаётся один знак. */
+  .theme { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--color-umber); cursor: pointer; border-radius: 50%; }
+  .theme:hover { background: color-mix(in srgb, var(--color-gold) 18%, transparent); }
+</style>

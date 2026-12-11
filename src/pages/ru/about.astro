@@ -17,6 +17,8 @@ const pageDescription = t.about_page.description;
   path="/about"
 >
   <Header locale={locale} t={t} path="/about" />
-  <AboutPage t={t} locale={locale} />
-  <Footer t={t} />
+  <main id="main">
+    <AboutPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

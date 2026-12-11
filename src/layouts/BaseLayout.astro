@@ -1,5 +1,7 @@
 ---
 import "../styles/global.css";
+import latin from "../assets/fonts/eb-garamond-latin-wght-normal.woff2?url";
+import cyrillic from "../assets/fonts/eb-garamond-cyrillic-wght-normal.woff2?url";
 import uk from "../i18n/uk.json";
 import en from "../i18n/en.json";
 import ru from "../i18n/ru.json";
@@ -29,6 +31,8 @@ const canonical = `https://groznov.net${locale === "en" ? "" : "/" + locale}${ta
 const ogLocale =
   locale === "uk" ? "uk_UA" : locale === "ru" ? "ru_RU" : "en_US";
 
+const ogImage = `https://groznov.net/og-${locale}.jpg`;
+
 const altEn = `https://groznov.net${tail || "/"}`;
 const altRu = `https://groznov.net/ru${tail}`;
 const altUk = `https://groznov.net/uk${tail}`;
@@ -42,8 +46,8 @@ const jsonLd = {
       name: "Дом Грозновых",
       alternateName: ["House of Groznov", "Дім Грознових"],
       url: "https://groznov.net/",
-      logo: "https://groznov.net/tur-crest.png",
-      image: "https://groznov.net/og.jpg",
+      logo: "https://groznov.net/logo.png",
+      image: "https://groznov.net/og-en.jpg",
       description:
         "Дом Грозновых — пространство долгого разговора, родового эха и живых проектов: Адам Грознов, Oracle/Vector/Rupor, Триада IP.",
       sameAs: [
@@ -69,7 +73,7 @@ const jsonLd = {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#2A1F15" />
+    <meta name="theme-color" content="#160F0A" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     {/* Тема — определяем ДО первого рендера, чтобы не было flash светлой темы
@@ -111,41 +115,34 @@ const jsonLd = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content="https://groznov.net/og.jpg" />
-    <meta property="og:image:width" content="880" />
-    <meta property="og:image:height" content="480" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Дом Грозновых · House of Groznov" />
     <meta property="og:locale" content={ogLocale} />
-    <meta property="og:locale:alternate" content="uk_UA" />
-    <meta property="og:locale:alternate" content="en_US" />
-    <meta property="og:locale:alternate" content="ru_RU" />
+    {["uk_UA", "en_US", "ru_RU"].filter((l) => l !== ogLocale).map((l) => <meta property="og:locale:alternate" content={l} />)}
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content="https://groznov.net/og.jpg" />
+    <meta name="twitter:image" content={ogImage} />
 
     <meta name="author" content="Дом Грозновых · House of Groznov" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
 
-    <!-- EB Garamond -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
-      rel="stylesheet"
-    />
+    {/* Свои шрифты: предзагружаем прямое начертание языка страницы */}
+    <link rel="preload" as="font" type="font/woff2" href={locale === "en" ? latin : cyrillic} crossorigin />
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-
-    {/* Astro View Transitions — плавный переход между страницами одной локали */}
-    <meta name="view-transition" content="same-origin" />
 
     {/* Scroll-reveal: IntersectionObserver добавляет .is-visible к .reveal элементам.
         Inline script, чтобы избежать FOUC на CSS-only страницах. */}
     <script is:inline>
       (function () {
+        document.documentElement.classList.add("js");
+        // Скролл-анимации ведёт сам браузер — наблюдатель не нужен
+        if (window.CSS && CSS.supports("animation-timeline: view()")) return;
         if (typeof IntersectionObserver === "undefined") {
           // Старые браузеры — открыть всё сразу
           document.documentElement.classList.add("reveal-fallback");
@@ -172,8 +169,6 @@ const jsonLd = {
         } else {
           onReady();
         }
-        // Astro view-transition: re-observe после navigation
-        document.addEventListener("astro:page-load", onReady);
       })();
     </script>
 

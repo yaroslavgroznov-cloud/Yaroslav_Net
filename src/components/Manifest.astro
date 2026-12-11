@@ -4,17 +4,19 @@ const { t } = Astro.props;
 ---
 
 <section id="manifest" class="scroll-mt-24">
-  <div class="max-w-3xl mx-auto px-6 py-20 md:py-28">
-    <p class="eyebrow reveal">{t.manifest.eyebrow}</p>
-    <h2 class="mt-4 font-serif text-4xl md:text-5xl reveal" data-reveal-delay="60">{t.manifest.title}</h2>
-
-    <div class="mt-10 space-y-7 text-lg md:text-xl leading-relaxed text-[color:var(--color-umber)]">
-      <p class="reveal" data-reveal-delay="120">{t.manifest.p1}</p>
-      <p class="reveal" data-reveal-delay="180">{t.manifest.p2}</p>
-      <p class="reveal" data-reveal-delay="240">{t.manifest.p3}</p>
-      <p class="lead reveal" data-reveal-delay="300">{t.manifest.p4}</p>
+  <div class="wrap m">
+    <h2 class="sr-only">{t.manifest.title}</h2>
+    <p class="big">{t.manifest.p1}</p>
+    <div class="rest">
+      <p>{t.manifest.p2}</p>
+      <p>{t.manifest.p4}</p>
     </div>
-
-    <div class="divider mt-14 reveal" data-reveal-delay="400">✦</div>
   </div>
 </section>
+
+<style>
+  .m { display: grid; gap: clamp(2rem, 5vw, 4rem); }
+  .big { font-size: var(--step-5); line-height: 1.06; letter-spacing: -.02em; color: var(--color-heading); max-width: 18ch; text-wrap: balance; }
+  .rest { display: grid; gap: 1.25rem clamp(2rem, 5vw, 5rem); font-size: var(--step-1); line-height: 1.5; }
+  @media (min-width: 820px) { .rest { grid-template-columns: 1fr 1fr; margin-inline-start: auto; max-width: 60rem; } }
+</style>

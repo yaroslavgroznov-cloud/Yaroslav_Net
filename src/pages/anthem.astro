@@ -17,6 +17,8 @@ const pageDescription = t.anthem.lead;
   path="/anthem"
 >
   <Header locale={locale} t={t} path="/anthem" />
-  <AnthemPage t={t} locale={locale} />
-  <Footer t={t} />
+  <main id="main">
+    <AnthemPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

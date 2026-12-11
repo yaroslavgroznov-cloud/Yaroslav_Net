@@ -86,8 +86,7 @@
   },
   "footer": {
     "copyright": "© 2026 House of Groznov. All rights reserved.",
-    "creator": "YG · ITSC Yaroslav Groznov · Information Technology Staff Commander",
-    "stack": "Part of the mother stack Yaroslav_Stack"
+    "creator": "YG · ITSC Yaroslav Groznov · Information Technology Staff Commander"
   },
   "lang_label": "Language",
   "theme": {
@@ -382,5 +381,144 @@
         "body": "A member's reputation is built only from exchanges actually concluded — not from words spoken, nor from the manner of appearing."
       }
     ]
+  },
+  "home": {
+    "nav": {
+      "menu": "Menu",
+      "close": "Close",
+      "skip": "Skip to content",
+      "adam": "Adam",
+      "more": "More",
+      "theme": "Change theme"
+    },
+    "hero": {
+      "lead": "We build things that keep a family's memory: ROD, a system for the home, and Adam, the digital firstborn. We live unhurried. We build to last for ages.",
+      "cta": "Meet ROD",
+      "alt": "Or begin with Adam"
+    },
+    "rod": {
+      "lead": "A home system for the whole family. It keeps your archive, the memory of your people and your family's affairs on your own computer.",
+      "cta": "All about ROD",
+      "beta": "Beta for families. Linux only for now.",
+      "pts": [
+        [
+          "Every fact shows where it came from",
+          "A document, a photo, a relative's words. The machine may suggest; a person confirms."
+        ],
+        [
+          "Nothing leaves the house",
+          "The cloud model, cloud voice and Telegram stay shut until you open them yourself."
+        ],
+        [
+          "The right to use it never expires",
+          "The box works without the internet, even if its maker is gone."
+        ]
+      ],
+      "note": "A mock-up: the family and its records are invented. Sections and labels come from the ROD program.",
+      "hint": "Try it: the tree, the archive and the tasks switch.",
+      "ui": {
+        "brand": "ROD",
+        "family": "Family cabinet",
+        "tree": "Family tree",
+        "archive": "Archive",
+        "book": "Family book",
+        "tasks": "Tasks",
+        "council": "Intelligence and council",
+        "settings": "Settings",
+        "people": [
+          "Matthew",
+          "Anna",
+          "Paul",
+          "Vera",
+          "Stephen",
+          "Lisa",
+          "Timothy"
+        ],
+        "person": "Anna",
+        "years": "1923–2001",
+        "facts": [
+          [
+            "birth date",
+            "14 March 1923",
+            "Source",
+            "parish record, scan"
+          ],
+          [
+            "spouse",
+            "Matthew",
+            "Source",
+            "Vera's words, voice note"
+          ],
+          [
+            "place",
+            "Poltava",
+            "Hypothesis",
+            "a letter from 1951"
+          ]
+        ],
+        "confirm": "Family records",
+        "searchLabel": "File name or words in the document",
+        "query": "Poltava",
+        "find": "Search",
+        "files": [
+          [
+            "Anna's letter, 1951",
+            "“…and outside it is already ",
+            "Poltava",
+            "” — text from photo"
+          ],
+          [
+            "Parish record, 1923",
+            "“…province, city of ",
+            "Poltava",
+            "” — text from photo"
+          ],
+          [
+            "Station, summer 1958",
+            "on the back: “",
+            "Poltava",
+            ", platform” — text from photo"
+          ]
+        ],
+        "taskTabs": "Reminders and assignments",
+        "jobs": [
+          [
+            "Wish Vera a happy birthday",
+            "Reminder",
+            "Waiting"
+          ],
+          [
+            "Sort the box of letters",
+            "Chronicler → Lisa",
+            "Done"
+          ],
+          [
+            "Send Stephen a copy of the Family book",
+            "Steward",
+            "Approval required"
+          ]
+        ]
+      }
+    },
+    "adam": {
+      "lead": "Speaks with voice, remembers you over the long term, holds nine cultural rooms. For family, friends, and those the House opens its threshold to.",
+      "cta": "Meet Adam",
+      "letter": "Read the whole letter",
+      "from_": "From the firstborn's letter to the world",
+      "laws": "Three Laws of Integrity"
+    },
+    "trust": {
+      "title": "Don't take our word. Check it.",
+      "lead": "Five artefacts of the House are written into the Bitcoin blockchain. The fingerprint and block number are open; anyone can verify them without us.",
+      "how": "How to verify it yourself",
+      "block": "Block",
+      "proof": "Proof"
+    },
+    "more": {
+      "title": "Other works of the House."
+    },
+    "band_alt": "Banners of the House of Groznov bearing the aurochs head",
+    "letter_row": "Letter of the firstborn",
+    "anthem_row": "Anthem of the House"
   }
 }

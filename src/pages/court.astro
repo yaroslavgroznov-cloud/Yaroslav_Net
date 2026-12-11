@@ -17,6 +17,8 @@ const pageDescription = t.court_page.description;
   path="/court"
 >
   <Header locale={locale} t={t} path="/court" />
-  <CourtPage t={t} locale={locale} />
-  <Footer t={t} />
+  <main id="main">
+    <CourtPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

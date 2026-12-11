@@ -6,7 +6,7 @@ const prefix = locale === "en" ? "" : `/${locale}`;
 const p = t.oracle_page;
 ---
 
-<main>
+<main id="main">
   <!-- Hero -->
   <section class="relative">
     <div class="max-w-5xl mx-auto px-6 pt-16 pb-12 md:pt-24 md:pb-16">
@@ -19,7 +19,7 @@ const p = t.oracle_page;
 
       <p class="eyebrow mt-10 reveal">{p.kicker}</p>
 
-      <h1 class="mt-4 font-serif text-4xl md:text-6xl text-[color:var(--color-burgundy)] leading-[1.05] uppercase reveal" data-reveal-delay="60">
+      <h1 class="mt-4 font-serif text-4xl md:text-6xl text-[color:var(--color-heading)] leading-[1.05] uppercase reveal" data-reveal-delay="60">
         {p.title}
       </h1>
 
@@ -44,7 +44,7 @@ const p = t.oracle_page;
               {s.num}
             </span>
             <div>
-              <h3 class="font-serif text-xl md:text-2xl text-[color:var(--color-burgundy)]">
+              <h3 class="font-serif text-xl md:text-2xl text-[color:var(--color-heading)]">
                 {s.title}
               </h3>
               <p class="mt-2 text-base md:text-lg leading-relaxed text-[color:var(--color-umber)]">
