@@ -503,12 +503,27 @@ a.house-link-cta:active {
   line-height: 1.2;
   text-decoration: none;
   border: 1px solid color-mix(in srgb, var(--color-gold) 70%, transparent);
-  transition: background-color var(--dur-med) var(--ease-out), transform var(--dur-tap) var(--ease-out);
+  transition:
+    background-color var(--dur-med) var(--ease-out),
+    box-shadow var(--dur-med) var(--ease-out),
+    transform var(--dur-tap) var(--ease-out);
 }
-.btn-house:hover { background: var(--color-burgundy-light); color: var(--color-on-burgundy); }
-.hall .btn-house:hover { background: #A23540; }
 .btn-house--gold { background: var(--color-gold); color: #1F1611; }
-.hall .btn-house--gold:hover { background: #DDB83F; color: #1F1611; }
+.btn-house:active { box-shadow: inset 0 0 0 2px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn-house:hover { background: var(--color-burgundy-light); color: var(--color-on-burgundy); }
+  .hall .btn-house:hover { background: #A23540; }
+  .hall .btn-house--gold:hover { background: #DDB83F; color: #1F1611; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .btn-house:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px -9px color-mix(in srgb, var(--color-gold) 75%, #1F1611);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn-house:active { transform: scale(0.97); }
+}
 
 /* Preflight снимает подчёркивание; ссылке рядом с текстом одного цвета мало (WCAG 1.4.1) */
 .link {
