@@ -6,7 +6,7 @@ import Footer from "../components/Footer.astro";
 import t from "../i18n/en.json";
 
 const locale = "en" as const;
-const pageTitle = `${t.anthem.title} · ${t.meta.title}`;
+const pageTitle = `${t.anthem.title} · ${t.meta.title.split(" — ")[0]}`;
 const pageDescription = t.anthem.lead;
 ---
 
@@ -16,7 +16,7 @@ const pageDescription = t.anthem.lead;
   pageDescription={pageDescription}
   path="/anthem"
 >
-  <Header locale={locale} t={t} path="/anthem" />
+  <Header locale={locale} t={t} path="/anthem" hall />
   <main id="main">
     <AnthemPage t={t} locale={locale} />
   </main>

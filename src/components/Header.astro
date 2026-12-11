@@ -9,7 +9,7 @@ interface Props {
   locale: Locale;
   t: any;
   path?: string;
-  /** Шапка над тёмным залом главной: прозрачная, при прокрутке густеет. */
+  /** Шапка над тёмной сценой (зал): прозрачная, при прокрутке густеет. */
   hall?: boolean;
 }
 
@@ -25,7 +25,7 @@ const main = [
   [t.nav.projects, `${home}#projects`],
   [t.nav.heritage, `${home}#heritage`],
   [t.nav.contact, `${home}#contact`],
-].map(([n, anchor, page]) => [n, hall || !page ? anchor : page]);
+].map(([n, anchor, page]) => [n, path === "/" || !page ? anchor : page]);
 const more = [
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`], [t.about_page.title_short, `${prefix}/about`],
 ];

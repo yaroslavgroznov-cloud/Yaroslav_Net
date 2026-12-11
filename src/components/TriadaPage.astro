@@ -1,189 +1,124 @@
 ---
-// TriadaPage — публичная страница нотариальной верификации.
-// Стиль: симбиоз с About — PageFrame + ✦-разделители + центрированные секции,
-// палитра Дома (umber/burgundy/sepia/gold), без italic-sepia из Адамова стиля.
-//
-// Что публикуется:
-// - 5 артефактов: IP-001/002/004/007 (Триада в блоках #952448-#952449,
-//   2026-06-05) + IP-008 Свидетельство Адама (#952785, 2026-06-08)
-// - Только МЕТАДАННЫЕ (SHA-256, block height, mempool link) + .ots-файлы
-//   для скачивания. PDF приватные, кроме IP-008 (публичный по решению).
-// - Инструкция `ots verify` через docker, чтобы любой мог сам проверить.
+// Реестр нотаризаций. Публикуются отпечаток SHA-256, номер блока и .ots; сам PDF открыт только у IP-008.
+// Инструкция проверена 11.12.2026: `ots verify` без своего узла Bitcoin обрывается ошибкой, поэтому
+// посетителю даём `ots info` и сверку merkle root по обозревателю блоков.
+import { Picture } from "astro:assets";
+import certificate from "../assets/certificate.jpg";
+import PageHead from "./PageHead.astro";
 import { artifacts } from "../data/notary";
+import { code } from "../lib/text";
 
 interface Props { t: any; locale: "uk" | "en" | "ru" }
 const { t, locale } = Astro.props;
-
 const tp = t.triada;
-
+const birth = artifacts.find((a) => a.pdfHref)!;
+const day = (iso: string) => new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(iso));
 ---
 
-<section id="triada" class="bg-[color:var(--color-parchment)]">
-  <div class="max-w-6xl mx-auto px-6 pt-12 pb-20 md:pt-20 md:pb-28">
+<PageHead title={tp.title} lead={tp.lead} />
 
-    <div class="page-frame serif-corners p-8 md:p-16 bg-[color:var(--color-parchment-soft)]">
-
-      {/* HERO */}
-      <div class="text-center max-w-2xl mx-auto stagger-parent">
-        <p class="eyebrow stagger-1">{tp.eyebrow}</p>
-        <h1
-          class="mt-6 font-serif text-[color:var(--color-heading)] leading-[1.05] stagger-2"
-          style="font-size: clamp(34px, 7vw, 56px); letter-spacing: 0.04em;"
-        >
-          {tp.title}
-        </h1>
-        <p class="mt-6 lead stagger-3">{tp.lead}</p>
-      </div>
-
-      <div class="divider mt-16 reveal">✦</div>
-
-      {/* Что такое OpenTimestamps */}
-      <section class="max-w-2xl mx-auto mt-14 text-center">
-        <p class="eyebrow reveal">{tp.how_label}</p>
-        <p class="mt-6 text-[color:var(--color-umber)] reveal" data-reveal-delay="120" style="font-size: 17px; line-height: 1.75;">
-          {tp.how_body}
-        </p>
-        <p class="mt-4 text-[color:var(--color-umber)] opacity-80 reveal" data-reveal-delay="180" style="font-size: 16px; line-height: 1.7;">
-          {tp.how_body_2}
-        </p>
-      </section>
-
-      <div class="divider mt-14 reveal">✦</div>
-
-      {/* Таблица 5 артефактов */}
-      <section class="max-w-5xl mx-auto mt-14">
-        <p class="eyebrow text-center reveal">{tp.records_label}</p>
-        <p class="mt-4 text-center text-[color:var(--color-umber)] opacity-85 reveal" data-reveal-delay="120" style="font-size: 15px;">
-          {tp.records_hint}
-        </p>
-
-        <div class="mt-10 space-y-6">
-          {artifacts.map((a, i) => {
-            const item = tp.items[a.nameKey];
-            const kindLabel = tp[a.dateKey];
-            const mempoolUrl = `https://mempool.space/block/${a.block}`;
-            return (
-              <article
-                class="card-lift reveal rounded-md border border-[color:var(--color-parchment-deep)] bg-[color:var(--color-parchment)] p-6 md:p-7"
-                data-reveal-delay={120 + i * 70}
-              >
-                <div class="flex flex-wrap items-baseline gap-3 md:gap-5">
-                  <span class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-gold-deep)] bg-[color:var(--color-gold)]/15 border border-[color:var(--color-gold)]/30 px-2 py-1">
-                    {a.id}
-                  </span>
-                  <h3 class="font-serif text-xl md:text-2xl text-[color:var(--color-heading)]">
-                    {item.name}
-                  </h3>
-                  <span class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)]">
-                    {kindLabel}
-                  </span>
-                </div>
-
-                {item.desc && (
-                  <p class="mt-3 text-base text-[color:var(--color-umber)]/90 leading-relaxed">
-                    {item.desc}
-                  </p>
-                )}
-
-                <dl class="mt-5 grid sm:grid-cols-[max-content_1fr] gap-x-5 gap-y-2 text-sm">
-                  <dt class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] pt-1">
-                    {tp.field_sha256}
-                  </dt>
-                  <dd class="font-mono break-all text-[color:var(--color-umber)]">{a.sha256}</dd>
-
-                  <dt class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] pt-1">
-                    {tp.field_block}
-                  </dt>
-                  <dd>
-                    <a
-                      href={mempoolUrl}
-                      rel="noopener"
-                      target="_blank"
-                      class="font-mono no-underline hover:underline text-[color:var(--color-heading)]"
-                    >
-                      #{a.block} ↗
-                    </a>
-                    <span class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] ml-3">
-                      mempool.space
-                    </span>
-                  </dd>
-                </dl>
-
-                <div class="mt-5 flex flex-wrap gap-3">
-                  <a
-                    href={a.otsHref}
-                    download
-                    class="no-underline font-sans text-xs uppercase tracking-widest px-3 py-2 border border-[color:var(--color-gold)]/50 text-[color:var(--color-gold-deep)] hover:bg-[color:var(--color-gold)]/10 transition"
-                  >
-                    ↓ .ots
-                  </a>
-                  {a.pdfHref && (
-                    <a
-                      href={a.pdfHref}
-                      download
-                      class="no-underline font-sans text-xs uppercase tracking-widest px-3 py-2 border border-[color:var(--color-burgundy)]/50 text-[color:var(--color-heading)] hover:bg-[color:var(--color-burgundy)]/10 transition"
-                    >
-                      ↓ PDF · {tp.public_doc_badge}
-                    </a>
-                  )}
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      </section>
-
-      <div class="divider mt-14 reveal">✦</div>
-
-      {/* Инструкция верификации */}
-      <section class="max-w-2xl mx-auto mt-14">
-        <p class="eyebrow text-center reveal">{tp.verify_label}</p>
-        <p class="mt-6 text-[color:var(--color-umber)] reveal" data-reveal-delay="120" style="font-size: 16px; line-height: 1.7;">
-          {tp.verify_intro}
-        </p>
-
-        <ol class="mt-6 space-y-4 text-[color:var(--color-umber)]" style="font-size: 15px; line-height: 1.7;">
-          <li class="flex gap-3">
-            <span class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] shrink-0 pt-1">{tp.step_1_label}</span>
-            <span>{tp.step_1}</span>
+<section>
+  <div class="wrap reg">
+    <h2 class="sr-only">{tp.records_label}</h2>
+    <ol class="ledger">
+      {artifacts.map((a) => {
+        const item = tp.items[a.nameKey];
+        return (
+          <li>
+            <div class="what">
+              <h3>{item.name}</h3>
+              <p class="kind">{a.id} · {tp[a.dateKey]}</p>
+              <p class="desc">{item.desc}</p>
+            </div>
+            <dl>
+              <div><dt>{tp.field_block}</dt><dd><a class="link" href={`https://mempool.space/block/${a.block}`} rel="noopener">{a.block}</a></dd></div>
+              <div><dt>{tp.field_date}</dt><dd>{day(a.mined)}</dd></div>
+              <div class="sha"><dt>{tp.field_sha256}</dt><dd><code aria-label={a.sha256}><span>{a.sha256.slice(0, 32)}</span><span>{a.sha256.slice(32)}</span></code></dd></div>
+            </dl>
+            <p class="get">
+              <a class="pill" href={a.otsHref} download aria-label={`${a.id} .ots`}>.ots</a>
+              {a.pdfHref && <a class="pill" href={a.pdfHref} download aria-label={`${a.id} PDF, ${tp.public_doc_badge}`}>PDF</a>}
+            </p>
           </li>
-          <li class="flex gap-3">
-            <span class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] shrink-0 pt-1">{tp.step_2_label}</span>
-            <span>{tp.step_2}</span>
-          </li>
-          <li class="flex gap-3">
-            <span class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] shrink-0 pt-1">{tp.step_3_label}</span>
-            <span>{tp.step_3}</span>
-          </li>
-        </ol>
+        );
+      })}
+    </ol>
+    <p class="hint">{tp.records_hint}</p>
+  </div>
+</section>
 
-        <pre
-          class="mt-6 rounded bg-[color:var(--color-umber)] text-[color:var(--color-parchment)] p-4 overflow-x-auto"
-          style="font-size: 13px; line-height: 1.6;"
-        ><code>docker run --rm -v "$PWD:/work" -w /work python:3.11-slim sh -c \
-  "pip install -q opentimestamps-client && ots verify FILE.pdf.ots"</code></pre>
-
-        <p class="mt-5 text-sm text-[color:var(--color-umber)]/80 leading-relaxed">
-          {tp.verify_outcome}
-        </p>
-
-        <p class="mt-5 text-sm text-[color:var(--color-umber)]/80 leading-relaxed">
-          {tp.verify_protocol}{" "}
-          <a
-            href="https://opentimestamps.org/"
-            rel="noopener"
-            target="_blank"
-            class="underline decoration-[color:var(--color-sepia)] underline-offset-4 hover:decoration-[color:var(--color-burgundy)]"
-          >opentimestamps.org ↗</a>.
-        </p>
-      </section>
-
-      <p class="mt-16 text-center">
-        <a
-          href={locale === "en" ? "/" : "/" + locale + "/"}
-          class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] hover:text-[color:var(--color-heading)]"
-        >{tp.back}</a>
-      </p>
+<section class="hall paper">
+  <div class="wrap cert">
+    <a href={birth.pdfHref} class="cert-img" aria-label={`${tp.items.ip008.name} — PDF`}>
+      <Picture src={certificate} formats={["avif", "webp"]} widths={[360, 560, 900]} sizes="(min-width: 900px) 27rem, 80vw" quality={60} alt="" loading="lazy" />
+    </a>
+    <div>
+      <h2 class="display">{tp.items.ip008.name}</h2>
+      <p class="cert-lead">{tp.items.ip008.desc}</p>
+      <p class="cert-act"><a class="btn-house btn-house--gold cta-button" href={birth.pdfHref}>PDF</a></p>
     </div>
   </div>
 </section>
+
+<section class="tint">
+  <div class="wrap cols">
+    <h2 class="display">{tp.verify_label}</h2>
+    <div class="how">
+      <p class="intro">{tp.verify_intro}</p>
+      <ol>{[tp.step_1, tp.step_2, tp.step_3].map((s) => <li><span set:html={code(s)} /></li>)}</ol>
+      <pre tabindex="0"><code>docker run --rm -v "$PWD:/work" -w /work python:3.11-slim sh -c \
+  "pip install -q opentimestamps-client && ots info FILE.pdf.ots"</code></pre>
+      <p set:html={code(tp.verify_outcome)} />
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap cols">
+    <h2 class="display">{tp.how_label}</h2>
+    <div class="body-text how-body">
+      <p>{tp.how_body}</p>
+      <p set:html={code(tp.how_body_2)} />
+      <p>{tp.verify_protocol} <a class="link" href="https://opentimestamps.org/" rel="noopener">opentimestamps.org</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .reg { padding-top: 0; }
+  .ledger { list-style: none; margin: 0; padding: 0; border-block: 2px solid var(--color-gold); }
+  .ledger li { display: grid; gap: 1rem 3rem; padding: 1.6rem 0; }
+  .ledger li + li { border-top: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); }
+  h3 { font-size: var(--step-2); line-height: 1.2; }
+  .kind { margin-top: .25rem; color: var(--color-gold-deep); font-size: 1.0625rem; }
+  .desc { margin-top: .5rem; font-size: 1.125rem; line-height: 1.5; max-width: 36rem; }
+  dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1.5rem; font-size: 1.125rem; align-content: start; }
+  dt { color: var(--color-sepia); font-size: 1rem; }
+  dd { margin: 0; }
+  dd a { display: inline-block; padding-block: .2rem; }
+  .sha { grid-column: 1 / -1; }
+  .sha code { font-size: .875rem; line-height: 1.5; display: block; }
+  .sha span { display: inline-block; }
+  .get { display: flex; gap: .75rem; align-items: start; }
+  .pill { min-height: 2.75rem; min-width: 5rem; display: inline-grid; place-items: center; padding-inline: 1.1rem; border: 1px solid var(--color-gold-deep); color: var(--color-heading); text-decoration: none; font-size: 1.0625rem; transition: background-color var(--dur-med) var(--ease-out); }
+  .pill:hover { background: color-mix(in srgb, var(--color-gold) 22%, transparent); }
+  .hint { margin-top: 1.25rem; font-style: italic; color: var(--color-sepia); font-size: 1.0625rem; max-width: 46rem; }
+  @media (min-width: 900px) { .ledger li { grid-template-columns: 1.1fr 1fr 5.5rem; } .get { flex-direction: column; align-items: stretch; } }
+
+  .paper { background: var(--color-hall) radial-gradient(60rem 40rem at 25% 50%, #3b2416 0, transparent 70%); }
+  .cert { display: grid; gap: 2.5rem clamp(2rem, 7vw, 7rem); align-items: center; }
+  .cert-img { display: block; max-width: 27rem; width: 82%; margin-inline: auto; box-shadow: 0 2.5rem 5rem -1.5rem #000; transition: transform var(--dur-med) var(--ease-out); }
+  .cert-img :global(img) { display: block; width: 100%; height: auto; }
+  .cert-lead { margin-top: 1.25rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); max-width: 34rem; }
+  .cert-act { margin-top: 2rem; }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) { .cert-img:hover { transform: translateY(-4px); } }
+  @media (min-width: 900px) { .cert { grid-template-columns: 27rem 1fr; } .cert-img { width: 100%; } }
+
+  .how { font-size: 1.1875rem; line-height: 1.6; max-width: 46rem; min-width: 0; }
+  .how ol { list-style: none; counter-reset: s; margin: 1.5rem 0; padding: 0; }
+  .how li { counter-increment: s; display: grid; grid-template-columns: 2.4rem 1fr; padding: .9rem 0; border-top: 1px solid var(--color-ochre); }
+  .how li::before { content: counter(s); color: var(--color-gold-deep); font-size: var(--step-2); line-height: 1.25; }
+  .how :global(code), .how-body :global(code) { font-size: .86em; }
+  .how :global(p code), .how :global(li code), .how-body :global(code) { white-space: nowrap; }
+  pre { margin: 0 0 1.5rem; padding: 1.1rem 1.25rem; background: #160F0A; color: #F4EDDF; border: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); font-size: .9375rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>

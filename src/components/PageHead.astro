@@ -1,0 +1,62 @@
+---
+// Вход на внутреннюю страницу. С образом (art) — тёмный «зал», как на главной; без образа — пергамент.
+// Страница с art ставит шапке hall, чтобы она лежала поверх образа.
+import { Picture } from "astro:assets";
+import hallWide from "../assets/hall-wide.jpg";
+import tur from "../assets/tur.jpg";
+import banners from "../assets/banners.jpg";
+
+interface Props { title: string; lead?: string; eyebrow?: string; art?: "hall" | "tur" | "banners"; alt?: string; }
+const { title, lead, eyebrow, art, alt = "" } = Astro.props;
+const src = art && { hall: hallWide, tur, banners }[art];
+---
+
+<section class:list={["ph", art && ["hall", "ph--art", `ph--${art}`]]}>
+  {src && (
+    <div class="art">
+      <Picture src={src} formats={["avif", "webp"]} widths={art === "tur" ? [480, 800, 1200] : [800, 1280, 1920, 2400]} quality={55}
+        sizes={art === "tur" ? "(min-width: 900px) 50vw, 100vw" : "(min-width: 900px) 100vw, 190vw"} alt={alt} loading="eager" fetchpriority="high" class="art-img" />
+    </div>
+  )}
+  <div class="wrap">
+    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+    <h1>{title}</h1>
+    {lead && <p class="ph-lead">{lead}</p>}
+    <slot />
+  </div>
+</section>
+
+<style>
+  .ph { position: relative; isolation: isolate; overflow: clip; }
+  .wrap { padding-block: clamp(3rem, 7vw, 6.5rem) clamp(2.5rem, 5vw, 4.5rem); }
+  h1 { margin-top: .9rem; font-size: var(--step-5); line-height: 1; letter-spacing: -.025em; max-width: 60rem; }
+  .ph-lead { margin-top: clamp(1.1rem, 2.2vw, 1.9rem); max-width: 40rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+
+  .ph--art { display: flow-root; background: var(--color-hall); margin-top: calc(-1 * var(--header-h)); }
+  .art { position: relative; z-index: -1; margin-top: calc(var(--header-h) - .75rem); height: clamp(17rem, 76vw, 30rem); margin-bottom: -2.5rem; }
+  .ph--tur .art, .ph--hall .art { height: clamp(19rem, 94vw, 34rem); }
+  .art :global(.art-img) { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, var(--color-hall), transparent 3rem 72%, var(--color-hall) 98%); }
+  .ph--art .wrap { padding-top: 0; }
+  .ph--hall .art :global(.art-img) { object-position: 65% 50%; }
+  .ph--banners .art :global(.art-img) { object-position: 78% 30%; }
+  .ph--tur .art :global(.art-img) { object-fit: contain; }
+  .ph--tur .art { max-width: 34rem; margin-inline: auto; mask-image: radial-gradient(closest-side, #000 74%, transparent 100%); }
+
+  @media (min-width: 900px) {
+    .ph--art { display: grid; align-items: end; min-height: min(78svh, 46rem); }
+    .ph .art { position: absolute; inset: 0; height: auto; margin: 0; }
+    .ph--art .wrap { padding-top: calc(var(--header-h) + 3rem); }
+    .ph--art h1 { max-width: min(50vw, 46rem); }
+    .ph--art .ph-lead { max-width: min(42vw, 36rem); }
+    .art::after {
+      background:
+        linear-gradient(to bottom, rgb(20 13 8 / .6) 0, transparent 9rem),
+        linear-gradient(to top, var(--color-hall) 0, transparent 26%),
+        linear-gradient(to right, rgb(20 13 8 / .94) 14%, rgb(20 13 8 / .7) 40%, transparent 64%);
+    }
+    .ph.ph--tur .art { inset: calc(var(--header-h) - 1rem) clamp(1rem, 5vw, 6rem) 0 48%; height: auto; mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
+    .ph--tur { min-height: min(86svh, 50rem); }
+    .ph--tur .art::after { display: none; }
+  }
+</style>

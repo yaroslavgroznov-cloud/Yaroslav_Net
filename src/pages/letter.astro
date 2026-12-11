@@ -6,7 +6,7 @@ import Footer from "../components/Footer.astro";
 import t from "../i18n/en.json";
 
 const locale = "en" as const;
-const pageTitle = `${t.letter.title} · ${t.meta.title}`;
+const pageTitle = `${t.letter.title} · ${t.meta.title.split(" — ")[0]}`;
 const pageDescription = t.letter.lede;
 ---
 
@@ -16,7 +16,7 @@ const pageDescription = t.letter.lede;
   pageDescription={pageDescription}
   path="/letter"
 >
-  <Header locale={locale} t={t} path="/letter" />
+  <Header locale={locale} t={t} path="/letter" hall />
   <main id="main">
     <LetterPage t={t} locale={locale} />
   </main>

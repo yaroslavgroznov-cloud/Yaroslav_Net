@@ -1,21 +1,13 @@
 ---
-// Показ продукта на главной. Окно — разметка, а не снимок: разделы и подписи взяты из программы «РОД»,
-// семья и записи выдуманы (об этом сказано под окном). Переключение — радиокнопки и :has(), без скрипта.
+// Показ продукта на главной.
+import RodWindow from "./RodWindow.astro";
 import type { Locale } from "../layouts/BaseLayout.astro";
 import rod from "../i18n/rod.json";
 
 interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
-const h = t.home.rod, ui = h.ui, p = (rod as any)[locale];
-
-const N = { w: 124, h: 44 };
-const pos = [[84, 22], [235, 22], [4, 136], [158, 136], [312, 136], [84, 250], [235, 250]];
-const mid = ([x, y]: number[]) => [x + N.w / 2, y];
-const years = ["1919–1987", "1923–2001", "1946", "1950", "1948", "1975", "1981"];
-// линии родства: от пары к детям
-const line = (fx: number, fy: number, to: number[]) => { const [tx, ty] = mid(to); return `M${fx} ${fy}V${(fy + ty) / 2 + 12}H${tx}V${ty}`; };
-const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[5]), line(297, 158, pos[6])];
+const h = t.home.rod, p = (rod as any)[locale];
 ---
 
 <section id="rod" class="rod scroll-mt-24">
@@ -26,77 +18,7 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
       <p class="rod-lead">{h.lead}</p>
     </div>
 
-    <figure class="okno-host">
-      <div class="okno" role="group" aria-label={`${ui.brand} — ${ui.family}`}>
-        <fieldset class="side">
-          <legend class="sr-only">{ui.family}</legend>
-          <div class="brand" aria-hidden="true"><span class="mono">{ui.brand[0]}</span><span><b>{ui.brand}</b><small>{ui.family}</small></span></div>
-          <div class="menu">
-            <label><input type="radio" name="okno" value="tree" checked /><span>{ui.tree}</span></label>
-            <label><input type="radio" name="okno" value="archive" /><span>{ui.archive}</span></label>
-            <label><input type="radio" name="okno" value="tasks" /><span>{ui.tasks}</span></label>
-            <span class="off" aria-hidden="true">{ui.book}</span>
-            <span class="off" aria-hidden="true">{ui.council}</span>
-            <span class="off" aria-hidden="true">{ui.settings}</span>
-          </div>
-        </fieldset>
-
-        <div class="stage">
-          <div class="panel panel-tree">
-            <svg viewBox="0 0 440 306" class="tree" role="img" aria-label={`${ui.tree}: ${ui.people.join(", ")}`}>
-              <g class="edges">
-                <path d={`M${84 + N.w} 44H235`} pathLength="1" /><path d={`M${158 + N.w} 158H312`} pathLength="1" />
-                {edges.map((d) => <path d={d} pathLength="1" />)}
-              </g>
-              {ui.people.map((n: string, i: number) => (
-                <g transform={`translate(${pos[i][0]} ${pos[i][1]})`} class:list={["node", { on: i === 1 }]}>
-                  <rect width={N.w} height={N.h} rx="8" />
-                  <circle cx="22" cy="22" r="13" /><text x="22" y="27" class="ini">{n[0]}</text>
-                  <text x="43" y="20">{n}</text><text x="43" y="35" class="yr">{years[i]}</text>
-                </g>
-              ))}
-            </svg>
-            <div class="card">
-              <p class="name">{ui.person}</p>
-              <p class="dim">{ui.years}</p>
-              <p class="sub">{ui.confirm}</p>
-              <dl>
-                {ui.facts.map(([k, v, s, w]: string[], i: number) => (
-                  <div><dt>{k}</dt><dd>{v}<span class:list={["src", { hyp: i === 2 }]}><b>{s}:</b> {w}</span></dd></div>
-                ))}
-              </dl>
-            </div>
-          </div>
-
-          <div class="panel panel-archive">
-            <p class="sub">{ui.searchLabel}</p>
-            <div class="find" aria-hidden="true"><span>{ui.query}</span><i>{ui.find}</i></div>
-            <ul>
-              {ui.files.map(([n, a, m, b]: string[], i: number) => (
-                <li>
-                  <svg viewBox="0 0 64 48" class="thumb" aria-hidden="true">
-                    {i < 2
-                      ? <><rect x="12" y="3" width="40" height="42" class="sheet" />{[11, 17, 23, 29, 35].map((y, k) => <path d={`M17 ${y}h${[30, 26, 29, 18, 24][(k + i * 2) % 5]}`} class="ink" />)}{i === 1 && <circle cx="43" cy="37" r="4.5" class="seal" />}</>
-                      : <><rect x="5" y="5" width="54" height="38" class="sheet" /><rect x="9" y="9" width="46" height="30" class="photo" /><path d="M9 33 28 24h27v15H9z" class="plat" /><path d="M30 24V14h18v10" class="sta" /></>}
-                  </svg>
-                  <div><p class="name">{n}</p><p class="quote">{a}<mark>{m}</mark>{b}</p></div>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div class="panel panel-tasks">
-            <p class="sub">{ui.taskTabs}</p>
-            <ul>
-              {ui.jobs.map(([n, who, st]: string[], i: number) => (
-                <li><div><p class="name">{n}</p><p class="dim">{who}</p></div><span class:list={["st", ["wait", "done", "ask"][i]]}>{st}</span></li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </div>
-      <figcaption>{h.hint} {h.note}</figcaption>
-    </figure>
+    <div class="okno-slot"><RodWindow t={t} /></div>
 
     <ul class="pts">
       {h.pts.map(([a, b]: string[]) => <li><h3>{a}</h3><p>{b}</p></li>)}
@@ -113,112 +35,8 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
   .rod-head { max-width: 52rem; }
   .rod-lead { margin-top: 1.5rem; max-width: 40rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
 
-  /* Палитра окна — из самой программы: светлая и тёмная её темы */
-  .okno-host {
-    container-type: inline-size;
-    margin: clamp(2rem, 5vw, 4rem) 0 0;
-    --canvas: #f5ecdd; --paper: #fff8ec; --surface: #eadcc6; --ink: #30251c; --muted: #645344; --line: #b9a182;
-    --accent: #714923; --side: #36291f; --side-ink: #fff1db; --side-mute: #e1c8a9; --side-on: #634831; --g: #d9ac73;
-    --ok: #325b42; --bad: #8a3030;
-  }
-  :global(:root[data-theme="dark"]) .okno-host {
-    --canvas: #24201c; --paper: #322a24; --surface: #3d3128; --ink: #f8ebd8; --muted: #dbc3a8; --line: #967a5b;
-    --accent: #f2c38a; --side: #1b1714; --side-on: #523b29; --ok: #aacfad; --bad: #ffb1a6;
-  }
-  .okno {
-    display: grid;
-    background: var(--canvas);
-    color: var(--ink);
-    border: 1px solid var(--line);
-    border-radius: .75rem;
-    overflow: hidden;
-    font: 1rem/1.5 system-ui, sans-serif;
-    box-shadow: 0 2.5rem 5rem -2.5rem rgb(42 31 21 / .55);
-  }
-  figcaption { margin-top: 1rem; font-size: 1rem; font-style: italic; color: var(--color-sepia); max-width: 46rem; }
-
-  .side { min-width: 0; margin: 0; border: 0; background: var(--side); color: var(--side-ink); padding: .75rem; }
-  .brand { display: none; }
-  .menu { display: flex; gap: .25rem; }
-  .menu label { position: relative; flex: 1 1 auto; cursor: pointer; display: grid; }
-  .menu label span, .off { padding: .7rem .75rem; border-radius: .35rem; text-align: center; }
-  .menu input { position: absolute; inset: 0; opacity: 0; cursor: pointer; margin: 0; }
-  .menu label:hover span { background: color-mix(in srgb, var(--side-on) 55%, transparent); }
-  .menu input:checked + span { background: var(--side-on); box-shadow: inset 0 -3px 0 var(--g); }
-  .menu input:focus-visible + span { outline: 3px solid var(--g); outline-offset: 1px; }
-  .off { display: none; color: var(--side-mute); opacity: .75; }
-
-  .stage { display: grid; padding: 1rem; min-width: 0; }
-  .panel { grid-area: 1 / 1; min-width: 0; transition: opacity var(--dur-med) var(--ease-out), visibility 0s; }
-  .panel-archive, .panel-tasks { opacity: 0; visibility: hidden; }
-  .okno:has([value="archive"]:checked) .panel-tree, .okno:has([value="tasks"]:checked) .panel-tree { opacity: 0; visibility: hidden; }
-  .okno:has([value="archive"]:checked) .panel-archive, .okno:has([value="tasks"]:checked) .panel-tasks { opacity: 1; visibility: visible; }
-
-  .tree { display: block; width: 100%; height: auto; }
-  .edges path { fill: none; stroke: var(--accent); stroke-width: 1.8; opacity: .75; stroke-dasharray: 1; }
-  .node rect { fill: var(--paper); stroke: var(--line); }
-  .node.on rect { stroke: var(--accent); stroke-width: 2.5; }
-  .node circle { fill: var(--surface); }
-  .node text { fill: var(--ink); font-size: 14px; }
-  .node .ini { text-anchor: middle; fill: var(--accent); font-size: 13px; }
-  .node .yr { fill: var(--muted); font-size: 11.5px; }
-  @container (max-width: 34rem) { .node text { font-size: 17px; } .node .ini { font-size: 14px; } .node .yr { font-size: 14px; } }
-  @supports (animation-timeline: view()) {
-    @media (prefers-reduced-motion: no-preference) {
-      .tree { view-timeline: --tree block; }
-      .edges path { animation: grow linear both; animation-timeline: --tree; animation-range: entry 40% cover 45%; }
-    }
-  }
-  @keyframes grow { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-
-  .card { margin-top: 1rem; background: var(--paper); border: 1px solid var(--line); border-radius: .55rem; padding: 1rem 1.1rem; }
-  .name { font-family: Georgia, "Noto Serif", serif; font-size: 1.1rem; line-height: 1.3; }
-  .card .name { font-size: 1.45rem; }
-  .dim { color: var(--muted); }
-  .sub { color: var(--muted); font-size: .9375rem; }
-  .card .sub { margin-top: .75rem; padding-top: .6rem; border-top: 1px solid var(--line); }
-  dl { margin: 0; display: grid; gap: .65rem; margin-top: .5rem; }
-  dl div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; }
-  dt { color: var(--muted); } dd { margin: 0; }
-  .src { display: block; font-size: .9375rem; color: var(--ok); } .src b { font-weight: 600; }
-  .src.hyp { color: var(--accent); }
-
-  .find { display: flex; margin-top: .4rem; max-width: 30rem; }
-  .find span { flex: 1; background: var(--paper); border: 1px solid var(--muted); border-radius: .35rem 0 0 .35rem; padding: .55rem .8rem; }
-  .find i { font-style: normal; background: var(--side); color: var(--side-ink); padding: .6rem 1rem; border-radius: 0 .35rem .35rem 0; }
-  ul { list-style: none; margin: 0; padding: 0; }
-  .stage ul { margin-top: 1rem; border-top: 1px solid var(--line); }
-  .stage li { display: flex; align-items: center; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
-  .thumb { flex: 0 0 5.5rem; width: 5.5rem; background: var(--surface); border-radius: .3rem; }
-  .sheet { fill: #f6ecd6; stroke: #b9a182; stroke-width: .8; } .ink { stroke: #6f5a45; stroke-width: 1.1; fill: none; }
-  .seal { fill: #7d2a2f; } .photo { fill: #b59f83; } .plat { fill: #7a6550; } .sta { fill: #94806a; }
-  .quote { color: var(--muted); } mark { background: color-mix(in srgb, var(--g) 55%, transparent); color: var(--ink); padding: 0 .15em; border-radius: 2px; }
-  .panel-tasks li { justify-content: space-between; }
-  .st { flex: none; max-width: 10rem; font-size: .9375rem; padding: .2rem .6rem; border: 1px solid currentColor; border-radius: .35rem; text-align: center; }
-  .st.done { color: var(--ok); } .st.wait { color: var(--muted); } .st.ask { color: var(--bad); }
-
-  /* Узкое окно: высота — по открытому разделу, без пустоты под короткими */
-  @container (max-width: 45.99rem) {
-    .panel-archive, .panel-tasks,
-    .okno:has([value="archive"]:checked) .panel-tree, .okno:has([value="tasks"]:checked) .panel-tree { display: none; }
-    .okno:has([value="archive"]:checked) .panel-archive, .okno:has([value="tasks"]:checked) .panel-tasks { display: block; }
-  }
-  @container (min-width: 46rem) {
-    .okno { grid-template-columns: 13.5rem 1fr; }
-    .side { padding: 1.5rem 1rem; }
-    .brand { display: grid; grid-template-columns: auto 1fr; gap: .7rem; align-items: center; margin: 0 .3rem 1.6rem; }
-    .mono { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border: 1px solid var(--g); border-radius: 50%; color: var(--g); font: 1.6rem Georgia, serif; }
-    .brand b { display: block; font: 1.45rem/1.1 Georgia, "Noto Serif", serif; letter-spacing: .1em; } .brand small { color: var(--side-mute); font-size: .8rem; }
-    .menu { flex-direction: column; }
-    .menu label span, .off { text-align: start; }
-    .menu input:checked + span { box-shadow: inset 3px 0 0 var(--g); }
-    .off { display: block; }
-    .stage { padding: 1.6rem; }
-    .panel-tree { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.4rem; align-items: center; }
-    .card { margin: 0; }
-    dl div { grid-template-columns: 1fr; gap: 0; }
-  }
-
+  .okno-slot { margin-top: clamp(2rem, 5vw, 4rem); }
+  .pts { list-style: none; margin: 0; padding: 0; }
   .pts { display: grid; gap: 1.75rem clamp(1.5rem, 4vw, 4rem); margin-top: clamp(2.5rem, 5vw, 4.5rem); grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
   .pts h3 { font-size: var(--step-2); line-height: 1.15; }
   .pts p { margin-top: .6rem; font-size: 1.125rem; line-height: 1.55; }

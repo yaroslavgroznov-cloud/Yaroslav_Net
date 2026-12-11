@@ -518,3 +518,34 @@ a.house-link-cta:active {
   text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
 }
 .link:hover { text-decoration-color: currentColor; }
+
+/* ───────── Внутренние страницы: общие кирпичи (11.12.2026) ───────── */
+.tint { background: var(--color-parchment-soft); }
+.tint-deep { background: color-mix(in srgb, var(--color-parchment-deep) 40%, var(--color-parchment)); }
+.body-text { font-size: 1.1875rem; line-height: 1.65; max-width: 42rem; display: grid; gap: 1.1rem; }
+
+/* Заголовок слева, содержимое справа — та же сетка, что у «Наследия» и «Связи» на главной */
+.cols { display: grid; gap: 1.75rem 5rem; }
+@media (min-width: 900px) { .cols { grid-template-columns: 1fr 1.7fr; } }
+
+/* Раскрывающийся рассказ: нативный details, знак «плюс» рисуется рамками */
+.fold summary {
+  list-style: none; cursor: pointer; position: relative;
+  padding-block: .7rem; padding-inline-end: 2.25rem; width: fit-content;
+  font-size: 1.125rem; color: var(--color-gold-deep);
+}
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::before, .fold summary::after {
+  content: ""; position: absolute; inset-inline-end: .4rem; top: 50%; width: 1rem; height: 1.5px;
+  background: var(--color-gold-deep); transition: transform var(--dur-med) var(--ease-out);
+}
+.fold summary::after { transform: rotate(90deg); }
+.fold[open] > summary::after { transform: none; }
+.fold summary:hover { color: var(--color-heading); }
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fold { interpolate-size: allow-keywords; }
+    .fold::details-content { block-size: 0; overflow: clip; transition: block-size var(--dur-med) var(--ease-out), content-visibility var(--dur-med) allow-discrete; }
+    .fold[open]::details-content { block-size: auto; }
+  }
+}

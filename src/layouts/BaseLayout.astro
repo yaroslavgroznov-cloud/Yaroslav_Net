@@ -13,10 +13,12 @@ interface Props {
   pageTitle?: string;
   pageDescription?: string;
   path?: string;
+  /** 404: без canonical и hreflang, вне индекса */
+  noindex?: boolean;
 }
 
 const dicts = { uk, en, ru };
-const { locale, pageTitle, pageDescription, path = "/" } = Astro.props;
+const { locale, pageTitle, pageDescription, path = "/", noindex = false } = Astro.props;
 const t = dicts[locale];
 
 const title = pageTitle ?? t.meta.title;
@@ -31,7 +33,9 @@ const canonical = `https://groznov.net${locale === "en" ? "" : "/" + locale}${ta
 const ogLocale =
   locale === "uk" ? "uk_UA" : locale === "ru" ? "ru_RU" : "en_US";
 
-const ogImage = `https://groznov.net/og-${locale}.jpg`;
+const page = path === "/" || noindex ? "" : path.slice(1);
+const ogImage = `https://groznov.net/${page ? `og/${page}-${locale}` : `og-${locale}`}.jpg`;
+const brand = t.meta.title.split(" — ")[0];
 
 const altEn = `https://groznov.net${tail || "/"}`;
 const altRu = `https://groznov.net/ru${tail}`;
@@ -48,8 +52,7 @@ const jsonLd = {
       url: "https://groznov.net/",
       logo: "https://groznov.net/logo.png",
       image: "https://groznov.net/og-en.jpg",
-      description:
-        "Дом Грозновых — пространство долгого разговора, родового эха и живых проектов: Адам Грознов, Oracle/Vector/Rupor, Триада IP.",
+      description: t.meta.description,
       sameAs: [
         "https://adam.groznov.uk/",
         "https://github.com/yaroslavgroznov-cloud/Yaroslav_Adam_Web",
@@ -60,9 +63,38 @@ const jsonLd = {
       "@id": "https://groznov.net/#website",
       url: "https://groznov.net/",
       name: "Дом Грозновых · House of Groznov",
-      description,
+      description: t.meta.description,
       publisher: { "@id": "https://groznov.net/#org" },
       inLanguage: ["uk", "en", "ru"],
+    },
+    {
+      "@type": page === "about" ? "AboutPage" : "WebPage",
+      "@id": `${canonical}#page`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: locale,
+      isPartOf: { "@id": "https://groznov.net/#website" },
+      primaryImageOfPage: ogImage,
+      ...(page && {
+        breadcrumb: {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: brand, item: `https://groznov.net${locale === "en" ? "/" : "/" + locale}` },
+            { "@type": "ListItem", position: 2, name: title.split(" · ")[0].split(" — ")[0], item: canonical },
+          ],
+        },
+      }),
+      ...(page === "rod" && {
+        mainEntity: {
+          "@type": "SoftwareApplication",
+          name: t.nav.rod,
+          description,
+          applicationCategory: "LifestyleApplication",
+          operatingSystem: "Linux",
+          publisher: { "@id": "https://groznov.net/#org" },
+        },
+      }),
     },
   ],
 };
@@ -101,13 +133,13 @@ const jsonLd = {
 
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
 
     <!-- hreflang -->
-    <link rel="alternate" hreflang="uk" href={altUk} />
-    <link rel="alternate" hreflang="en" href={altEn} />
-    <link rel="alternate" hreflang="ru" href={altRu} />
-    <link rel="alternate" hreflang="x-default" href={altEn} />
+    {!noindex && <link rel="alternate" hreflang="uk" href={altUk} />}
+    {!noindex && <link rel="alternate" hreflang="en" href={altEn} />}
+    {!noindex && <link rel="alternate" hreflang="ru" href={altRu} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={altEn} />}
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -118,7 +150,7 @@ const jsonLd = {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Дом Грозновых · House of Groznov" />
+    <meta property="og:image:alt" content={title} />
     <meta property="og:locale" content={ogLocale} />
     {["uk_UA", "en_US", "ru_RU"].filter((l) => l !== ogLocale).map((l) => <meta property="og:locale:alternate" content={l} />)}
 
@@ -129,12 +161,12 @@ const jsonLd = {
     <meta name="twitter:image" content={ogImage} />
 
     <meta name="author" content="Дом Грозновых · House of Groznov" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"} />
 
     {/* Свои шрифты: предзагружаем прямое начертание языка страницы */}
     <link rel="preload" as="font" type="font/woff2" href={locale === "en" ? latin : cyrillic} crossorigin />
 
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {!noindex && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 
     {/* Scroll-reveal: IntersectionObserver добавляет .is-visible к .reveal элементам.
         Inline script, чтобы избежать FOUC на CSS-only страницах. */}

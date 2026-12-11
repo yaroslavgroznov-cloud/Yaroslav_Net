@@ -1,116 +1,219 @@
 ---
+// Страница РОДа. Порядок для телефона: что это → окно программы → что получает род → отличия → мысль →
+// модель → установка и «чего пока нет» → что строим → письмо. Длинное — в details; сами тексты не менялись.
+import RodWindow from "./RodWindow.astro";
+import { split } from "../lib/text";
 import type { Locale } from "../layouts/BaseLayout.astro";
-interface Props { p: any; locale: Locale; }
-const { p, locale } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
+interface Props { p: any; t: any; locale: Locale; }
+const { p, t, locale } = Astro.props;
 const pismo = `mailto:contact@groznov.net?subject=${encodeURIComponent(p.beta_tema)}`;
+const [lead, promise] = split(p.sub, 2);
+// Лица: «выключено по умолчанию» обязано быть видно сразу, а не под раскрытием
+const benefits = p.vygoda.map((v: any) => ({ ...v, parts: split(v.desc, v.num === "VII" ? 2 : 1) }));
+const [setupA, setupB] = split(p.ustanovka_p1, 1);
+const [nextA, nextB] = split(p.ustanovka_dalee, 1);
+const [modelA, modelB] = split(p.razum_p1, 2);
+const [rulesA, rulesB] = split(p.razum_p2, 2);
+const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
 ---
 
 <main id="main">
-  <section class="relative">
-    <div class="max-w-5xl mx-auto px-6 pt-16 pb-12 md:pt-24 md:pb-16">
-      <a href={`${prefix}/`} class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-gold-deep)] no-underline hover:underline">{p.back}</a>
-      <p class="eyebrow mt-10 reveal">{p.kicker}</p>
-      <h1 class="mt-4 font-serif text-4xl md:text-6xl text-[color:var(--color-heading)] leading-[1.05] reveal" data-reveal-delay="60">{p.title}</h1>
-      <p class="mt-8 lead max-w-3xl reveal" data-reveal-delay="180">{p.sub}</p>
-      <blockquote class="mt-10 border-l-4 border-[color:var(--color-burgundy)]/60 pl-6 italic font-serif text-xl md:text-2xl text-[color:var(--color-sepia)] max-w-3xl reveal" data-reveal-delay="240">«{p.motto}»</blockquote>
-      <a href={pismo} class="inline-block mt-10 font-sans text-sm uppercase tracking-widest px-6 py-3 border border-[color:var(--color-burgundy)] text-[color:var(--color-heading)] no-underline hover:bg-[color:var(--color-burgundy)] hover:text-[color:var(--color-on-burgundy)]">{p.beta_knopka}</a>
-    </div>
-  </section>
-
-  <section class="bg-[color:var(--color-parchment-soft)]">
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.idea_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.idea_title}</h2>
-      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.idea_p1}</p>
-      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="180">{p.idea_p2}</p>
-    </div>
-  </section>
-
-  <section class="bg-[color:var(--color-parchment-deep)]/40 border-y border-[color:var(--color-parchment-deep)]">
-    <div class="max-w-5xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.compare_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-5xl reveal" data-reveal-delay="60">{p.compare_title}</h2>
-      <div class="mt-10 hidden md:grid grid-cols-[1fr_1.2fr_1.4fr] gap-6 font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)]">
-        <span></span><span>{p.compare_col_rynok}</span><span class="text-[color:var(--color-heading)]">{p.compare_col_rod}</span>
+  <section class="hero hall">
+    <div class="wrap">
+      <p class="eyebrow">{p.kicker}</p>
+      <h1>{p.title.replace(/ (в?дома|home),/, "\u00a0$1,")}</h1>
+      <div class="under">
+        <p class="hero-lead">{lead}</p>
+        <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><span>{t.home.rod.beta}</span></p>
       </div>
-      <div class="mt-4 divide-y divide-[color:var(--color-parchment-deep)]">
-        {p.compare.map((r: any, i: number) => (
-          <article class="grid md:grid-cols-[1fr_1.2fr_1.4fr] gap-3 md:gap-6 py-6 reveal" data-reveal-delay={80 + i * 60}>
-            <h3 class="font-serif text-lg md:text-xl text-[color:var(--color-heading)]">{r.tema}</h3>
-            <p class="text-base leading-relaxed text-[color:var(--color-sepia)]"><span class="md:hidden font-sans text-xs uppercase tracking-widest mr-2">{p.compare_col_rynok}:</span>{r.rynok}</p>
-            <p class="text-base leading-relaxed text-[color:var(--color-umber)] font-medium"><span class="md:hidden font-sans text-xs uppercase tracking-widest mr-2 text-[color:var(--color-heading)]">{p.compare_col_rod}:</span>{r.rod}</p>
-          </article>
+      <div class="slot"><RodWindow t={t} /></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cols promise">
+      <p class="motto">«{p.motto}»</p>
+      <div class="body-text"><p>{promise}</p></div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2 class="display">{p.vygoda_title}</h2>
+      <ul class="gain">
+        {benefits.map((v: any) => (
+          <li>
+            {v.parts[1]
+              ? <details class="fold row"><summary><h3>{v.title}</h3><span>{v.parts[0]}</span></summary><p>{v.parts[1]}</p></details>
+              : <div class="row"><h3>{v.title}</h3><span>{v.parts[0]}</span></div>}
+          </li>
         ))}
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="max-w-5xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.vygoda_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-5xl reveal" data-reveal-delay="60">{p.vygoda_title}</h2>
-      <div class="mt-12 divide-y divide-[color:var(--color-parchment-deep)]">
-        {p.vygoda.map((s: any, i: number) => (
-          <article class="grid grid-cols-[3.5rem_1fr] md:grid-cols-[5rem_1fr] gap-4 md:gap-8 py-7 reveal reveal--left" data-reveal-delay={120 + i * 80}>
-            <span class="font-serif text-3xl md:text-4xl text-[color:var(--color-gold-deep)] tabular-nums">{s.num}</span>
-            <div>
-              <h3 class="font-serif text-xl md:text-2xl text-[color:var(--color-heading)]">{s.title}</h3>
-              <p class="mt-2 text-base md:text-lg leading-relaxed text-[color:var(--color-umber)]">{s.desc}</p>
-            </div>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="bg-[color:var(--color-parchment-deep)]/40 border-y border-[color:var(--color-parchment-deep)]">
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.razum_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.razum_title}</h2>
-      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.razum_p1}</p>
-      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="180">{p.razum_p2}</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.dom_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.dom_title}</h2>
-      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.dom_p1}</p>
-      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="180">{p.dom_p2}</p>
-      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="240">{p.dom_p3}</p>
-      <p class="mt-6 text-sm italic opacity-75 reveal" data-reveal-delay="300">{p.dom_note}</p>
-    </div>
-  </section>
-
-  <section class="bg-[color:var(--color-parchment-soft)]">
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.ustanovka_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.ustanovka_title}</h2>
-      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.ustanovka_p1}</p>
-      <p class="mt-4 text-lg leading-relaxed reveal" data-reveal-delay="160">{p.ustanovka_p2}</p>
-      <pre class="mt-8 overflow-x-auto p-5 font-mono text-sm bg-[color:var(--color-umber)] text-[color:var(--color-parchment)] rounded"><code>{p.ustanovka_stroka}</code></pre>
-      <p class="mt-4 text-base leading-relaxed text-[color:var(--color-sepia)]">{p.ustanovka_dalee}</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.chestno_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.chestno_title}</h2>
-      <ul class="mt-8 space-y-4 list-disc pl-6 text-lg leading-relaxed">
-        {p.chestno.map((s: string) => <li>{s}</li>)}
       </ul>
     </div>
   </section>
 
-  <section class="bg-[color:var(--color-parchment-deep)]/40 border-t border-[color:var(--color-parchment-deep)]">
-    <div class="max-w-3xl mx-auto px-6 py-16 md:py-24">
-      <p class="eyebrow reveal">{p.beta_eyebrow}</p>
-      <h2 class="mt-4 font-serif text-3xl md:text-4xl reveal" data-reveal-delay="60">{p.beta_title}</h2>
-      <p class="mt-6 text-lg leading-relaxed reveal" data-reveal-delay="120">{p.beta_p1}</p>
-      <a href={pismo} class="inline-block mt-8 font-sans text-sm uppercase tracking-widest px-6 py-3 border border-[color:var(--color-burgundy)] text-[color:var(--color-heading)] no-underline hover:bg-[color:var(--color-burgundy)] hover:text-[color:var(--color-on-burgundy)]">{p.beta_knopka}</a>
+  <section>
+    <div class="wrap">
+      <h2 class="display" id="cmp">{p.compare_title}</h2>
+      <div class="cmp">
+        <table aria-labelledby="cmp">
+          <thead><tr><td></td><th scope="col">{p.compare_col_rod}</th><th scope="col">{p.compare_col_rynok}</th></tr></thead>
+          <tbody>
+            {p.compare.map((r: any) => (
+              <tr><th scope="row">{r.tema}</th><td class="ours">{r.rod}</td><td class="theirs"><b>{p.compare_col_rynok}. </b>{r.rynok}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <label class="all"><input type="checkbox" /><span>{p.compare_more}</span></label>
+      </div>
+    </div>
+  </section>
+
+  <section class="idea hall">
+    <div class="wrap">
+      <h2 class="display">{p.idea_title}</h2>
+      <div class="two"><p>{p.idea_p1}</p><p>{p.idea_p2}</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cols">
+      <h2 class="display">{p.razum_title}</h2>
+      <div>
+        <table class="tiers">
+          <caption>{p.tiers_cap}</caption>
+          <thead><tr>{p.tiers_head.map((x: string) => <th scope="col">{x}</th>)}</tr></thead>
+          <tbody>{p.tiers.map(([a, b, c]: string[]) => <tr><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>)}</tbody>
+        </table>
+        <div class="body-text"><p>{modelOpen} {rulesA}</p></div>
+        <details class="fold"><summary aria-label={`${p.more}: ${p.razum_title}`}>{p.more}</summary><p>{split(p.razum_p1, 1)[0]} {modelB}</p><p>{rulesB}</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap setup">
+      <div>
+        <h2 class="display">{p.ustanovka_title}</h2>
+        <div class="body-text gap"><p>{setupA}</p><p>{p.ustanovka_p2}</p></div>
+        <pre tabindex="0"><code>{p.ustanovka_stroka}</code></pre>
+        <div class="body-text"><p>{nextA}</p></div>
+        <details class="fold"><summary aria-label={`${p.more}: ${p.ustanovka_title}`}>{p.more}</summary><p>{nextB}</p><p>{setupB}</p></details>
+      </div>
+      <aside class="not">
+        <h3>{p.chestno_title}</h3>
+        <ul>{p.chestno.map((s: string) => <li>{s}</li>)}</ul>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cols">
+      <div><p class="eyebrow">{p.dom_eyebrow}</p><h2 class="display">{p.dom_title}</h2></div>
+      <div>
+        <div class="body-text"><p>{p.dom_p1}</p><p class="honest">{p.dom_note}</p></div>
+        <details class="fold"><summary aria-label={`${p.more}: ${p.dom_title}`}>{p.more}</summary><p>{p.dom_p2}</p><p>{p.dom_p3}</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="beta hall">
+    <div class="wrap">
+      <h2 class="display">{p.beta_title}</h2>
+      <p class="hero-lead">{p.beta_p1}</p>
+      <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><a class="link mail" href="mailto:contact@groznov.net">contact@groznov.net</a></p>
     </div>
   </section>
 </main>
+
+<style>
+  @media (max-width: 599px) { .wrap { padding-block: 3.25rem; } }
+  .hero { background: var(--color-hall) radial-gradient(70rem 46rem at 70% 62%, #3b2416 0, transparent 70%); margin-top: calc(-1 * var(--header-h)); }
+  .hero .wrap { padding-top: calc(var(--header-h) + clamp(1.75rem, 4vw, 4rem)); padding-bottom: clamp(3rem, 6vw, 6rem); }
+  h1 { margin-top: .9rem; font-size: var(--step-5); line-height: 1.02; letter-spacing: -.025em; max-width: 62rem; }
+  .hero-lead { max-width: 40rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+  .under { margin-top: clamp(1.1rem, 2vw, 1.75rem); display: grid; gap: 1.5rem 4rem; }
+  .act { display: flex; flex-wrap: wrap; gap: .9rem 1.5rem; align-items: center; font-size: 1.125rem; color: var(--color-sepia); }
+  .slot { margin-top: clamp(2rem, 4vw, 3.5rem); }
+
+  .promise { align-items: start; }
+  .motto { font-style: italic; font-size: var(--step-3); line-height: 1.2; color: var(--color-heading); text-wrap: balance; }
+
+  .gain { list-style: none; margin: clamp(1.75rem, 4vw, 3.5rem) 0 0; padding: 0; display: grid; column-gap: clamp(2rem, 6vw, 6rem); }
+  .gain li { border-top: 1px solid var(--color-ochre); }
+  .row > summary, div.row { display: block; width: auto; padding-block: 1.15rem; }
+  .row > summary::before, .row > summary::after { top: 1.8rem; }
+  .gain h3 { font-size: var(--step-2); line-height: 1.15; }
+  .gain span { display: block; margin-top: .4rem; font-size: 1.125rem; line-height: 1.5; max-width: 34rem; color: var(--color-umber); }
+  .row > summary:hover h3 { color: var(--color-heading-hover); }
+  .fold > p { font-size: 1.125rem; line-height: 1.6; max-width: 42rem; margin: 0 0 .9rem; }
+
+  .cmp { margin-top: clamp(1.75rem, 4vw, 3.5rem); }
+  table { width: 100%; border-collapse: collapse; text-align: start; }
+  th, td { text-align: start; vertical-align: top; }
+  .cmp tr { border-top: 1px solid var(--color-ochre); }
+  .cmp th { font-weight: 500; color: var(--color-heading); }
+  .cmp tbody th { font-size: var(--step-2); line-height: 1.2; }
+  .ours { font-size: 1.125rem; line-height: 1.55; }
+  .theirs { font-size: 1.0625rem; line-height: 1.5; color: var(--color-sepia); }
+  .theirs b { font-weight: 600; }
+  .all { display: none; }
+
+  @media (max-width: 899px) {
+    .cmp thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .cmp table, .cmp tbody { display: block; }
+    .cmp tbody tr { display: grid; gap: .5rem; padding: 1.2rem 0; }
+    /* На телефоне видны три строки, остальные открывает один флажок */
+    @supports selector(:has(*)) {
+      .cmp:not(:has(.all input:checked)) tbody tr:nth-child(n + 4) { display: none; }
+      .all { display: block; position: relative; margin-top: .5rem; }
+      .all span { display: grid; place-items: center; min-height: 3.25rem; border: 1px solid var(--color-gold-deep); color: var(--color-heading); font-size: 1.1875rem; }
+      .all input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+      .all input:focus-visible + span { outline: 2px solid var(--color-gold-deep); outline-offset: 4px; }
+      .cmp:has(.all input:checked) .all { display: none; }
+    }
+  }
+  @media (min-width: 900px) {
+    .under { grid-template-columns: minmax(0, 40rem) auto; align-items: end; justify-content: space-between; }
+    .under .act { flex-direction: column; align-items: start; gap: .7rem; }
+    .gain { grid-template-columns: 1fr 1fr; }
+    .cmp th, .cmp td { padding: 1.4rem 2.5rem 1.4rem 0; }
+    .cmp thead th { font-size: 1.125rem; padding-block: 0 .9rem; }
+    .cmp thead tr { border: 0; }
+    .cmp tbody th { width: 24%; }
+    .cmp .ours, .cmp thead th:nth-child(2) { width: 42%; padding-inline: 1.75rem 2rem; background: var(--color-parchment-soft); }
+    .cmp .theirs, .cmp thead th:nth-child(3) { padding-inline: 2.25rem 0; }
+    .cmp thead th:nth-child(2) { padding-top: 1.1rem; }
+    .cmp thead th { vertical-align: bottom; }
+    .theirs b { display: none; }
+  }
+
+  .idea { background: var(--color-hall) radial-gradient(60rem 40rem at 20% 40%, #3b2416 0, transparent 70%); }
+  .idea .display { max-width: 46rem; }
+  .two { margin-top: 1.75rem; display: grid; gap: 1.1rem 5rem; font-size: 1.1875rem; line-height: 1.65; }
+  @media (min-width: 900px) { .two { grid-template-columns: 1fr 1fr; } }
+
+  .tiers { margin: 0 0 1.75rem; max-width: 42rem; font-size: 1.125rem; }
+  .tiers caption { text-align: start; padding-bottom: .6rem; color: var(--color-sepia); }
+  .tiers tr { border-top: 1px solid var(--color-ochre); }
+  .tiers th, .tiers td { padding: .7rem 1rem .7rem 0; font-weight: 400; }
+  .tiers thead th { color: var(--color-sepia); font-size: 1rem; }
+  .tiers tbody th { color: var(--color-heading); font-size: var(--step-2); line-height: 1.1; }
+  .tiers tbody td { font-size: var(--step-1); white-space: nowrap; }
+
+  .setup { display: grid; gap: 2.5rem 5rem; }
+  .gap { margin-top: 1.5rem; }
+  pre { margin: 1.5rem 0; padding: 1.1rem 1.25rem; max-width: 100%; background: #160F0A; color: #F4EDDF; border: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); font-size: .9375rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .setup > * { min-width: 0; }
+  .not { align-self: start; padding: clamp(1.5rem, 3vw, 2.25rem); background: var(--color-parchment); border: 1px solid var(--color-gold); outline: 1px solid var(--color-gold); outline-offset: 5px; }
+  .not h3 { font-size: var(--step-3); line-height: 1.1; }
+  .not ul { list-style: none; margin: 1rem 0 0; padding: 0; font-size: 1.1875rem; line-height: 1.5; }
+  .not li { padding: .8rem 0; border-top: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); }
+  @media (min-width: 900px) { .setup { grid-template-columns: 1.7fr 1fr; } }
+
+  .honest { font-style: italic; color: var(--color-sepia); }
+  .beta { background: var(--color-hall) radial-gradient(60rem 36rem at 80% 50%, #3b2416 0, transparent 70%); }
+  .beta .display { max-width: 46rem; }
+  .beta .hero-lead { margin: 1.5rem 0 2rem; }
+  .mail { color: var(--color-umber); padding-block: .5rem; }
+</style>

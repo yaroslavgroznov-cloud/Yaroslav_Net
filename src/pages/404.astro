@@ -1,18 +1,44 @@
 ---
 // 09.12.2026: без своей 404 Cloudflare Pages отдавал главную со статусом 200 на любой несуществующий адрес
 // (поисковик видит дубли). Со страницей 404 Pages отвечает честным 404.
+// Файл один на весь сайт, поэтому в нём три языка: скрипт выводит первым язык адреса, без скрипта видны все.
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import t from "../i18n/en.json";
-const locale = "en" as const;
+import en from "../i18n/en.json";
+import ru from "../i18n/ru.json";
+import uk from "../i18n/uk.json";
+const all = [["en", en, "/"], ["ru", ru, "/ru/"], ["uk", uk, "/uk/"]] as const;
 ---
-<BaseLayout locale={locale} pageTitle="Not found — House of Groznov" pageDescription="This page does not exist." path="/404">
-  <Header locale={locale} t={t} />
-  <main id="main" class="max-w-3xl mx-auto px-6 py-24">
-    <h1 class="font-serif text-4xl text-[color:var(--color-heading)]">404</h1>
-    <p class="mt-6 text-lg">This page does not exist. · Такой страницы нет. · Такої сторінки немає.</p>
-    <p class="mt-6"><a href="/">House of Groznov →</a></p>
+<BaseLayout locale="en" pageTitle="404 · House of Groznov" pageDescription={en.notfound.desc} path="/404" noindex>
+  <Header locale="en" t={en} hall />
+  <main id="main" class="hall nf">
+    <div class="wrap">
+      <p class="num">404</p>
+      {all.map(([l, t, home], i) => (
+        <div class="say" lang={l} data-l={l}>
+          <Fragment>{i === 0 ? <h1>{t.notfound.title}</h1> : <p class="h">{t.notfound.title}</p>}</Fragment>
+          <p class="lead-in">{t.notfound.lead}</p>
+          <p><a class="btn-house cta-button" href={home}>{t.notfound.home}</a></p>
+        </div>
+      ))}
+    </div>
   </main>
-  <Footer t={t} locale={locale} />
+  <script is:inline>
+    (function () {
+      var m = location.pathname.match(/^\/(ru|uk)(\/|$)/), l = m ? m[1] : "en";
+      document.documentElement.lang = l;
+      document.querySelectorAll(".say").forEach(function (x) { x.hidden = x.dataset.l !== l; });
+    })();
+  </script>
+  <Footer t={en} locale="en" />
 </BaseLayout>
+
+<style>
+  .nf { background: var(--color-hall) radial-gradient(60rem 40rem at 70% 45%, #3b2416 0, transparent 70%); margin-top: calc(-1 * var(--header-h)); min-height: 78svh; display: grid; align-items: center; }
+  .wrap { padding-top: calc(var(--header-h) + 3rem); }
+  .num { font-size: var(--step-3); color: var(--color-gold-deep); }
+  h1, .h { font-size: var(--step-5); line-height: 1; letter-spacing: -.025em; color: var(--color-heading); }
+  .say:not([hidden]) + .say:not([hidden]) { margin-top: 3rem; }
+  .lead-in { margin: 1.25rem 0 2rem; font-size: var(--step-1); color: var(--color-sepia); }
+</style>
