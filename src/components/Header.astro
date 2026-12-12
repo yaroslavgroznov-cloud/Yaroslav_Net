@@ -15,7 +15,7 @@ interface Props {
 
 const { locale, t, path = "/", hall = false } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
-const home = `${prefix}/`;
+const home = prefix || "/";
 const brand = locale === "en" ? "House of Groznov" : locale === "ru" ? "Дом Грозновых" : "Дім Грознових";
 
 // Пять дел в шапке; остальное — в меню телефона и в подвале.
@@ -34,8 +34,8 @@ const more = [
 <a class="skip" href="#main">{t.home.nav.skip}</a>
 <header class:list={["bar", { hall, "bar--hall": hall }]}>
   <div class="wrap row">
-    <a href={home} class="brand">
-      <Image src={crest} alt="" width={84} densities={[1, 2]} class="brand-crest" loading="eager" />
+    <a href={home} class="brand crest-home crest-glow-host">
+      <Image src={crest} alt="" width={84} densities={[1, 2]} class="brand-crest crest-glow" loading="eager" />
       <span>{brand}</span>
     </a>
     <nav class="main" aria-label={t.home.nav.menu}>
