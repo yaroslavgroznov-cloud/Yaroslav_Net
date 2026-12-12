@@ -1,0 +1,44 @@
+---
+// Показ продукта на главной.
+import RodWindow from "./RodWindow.astro";
+import type { Locale } from "../layouts/BaseLayout.astro";
+import rod from "../i18n/rod.json";
+
+interface Props { locale: Locale; t: any; }
+const { locale, t } = Astro.props;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const h = t.home.rod, p = (rod as any)[locale];
+---
+
+<section id="rod" class="rod scroll-mt-24">
+  <div class="wrap">
+    <div class="rod-head">
+      <p class="eyebrow">{p.kicker}</p>
+      <h2 class="display">{p.title.replace(/ (в?дома|home),/, "\u00a0$1,").replace(" у вас", " у\u00a0вас")}</h2>
+      <p class="rod-lead">{h.lead}</p>
+    </div>
+
+    <div class="okno-slot"><RodWindow t={t} /></div>
+
+    <ul class="pts">
+      {h.pts.map(([a, b]: string[]) => <li><h3>{a}</h3><p>{b}</p></li>)}
+    </ul>
+    <p class="rod-act">
+      <a class="btn-house cta-button" href={`${prefix}/rod`}>{h.cta}</a>
+      <span>{h.beta}</span>
+    </p>
+  </div>
+</section>
+
+<style>
+  .rod { background: var(--color-parchment-soft); }
+  .rod-head { max-width: 52rem; }
+  .rod-lead { margin-top: 1.5rem; max-width: 40rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+
+  .okno-slot { margin-top: clamp(2rem, 5vw, 4rem); }
+  .pts { list-style: none; margin: 0; padding: 0; }
+  .pts { display: grid; gap: 1.75rem clamp(1.5rem, 4vw, 4rem); margin-top: clamp(2.5rem, 5vw, 4.5rem); grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
+  .pts h3 { font-size: var(--step-2); line-height: 1.15; }
+  .pts p { margin-top: .6rem; font-size: 1.125rem; line-height: 1.55; }
+  .rod-act { margin-top: clamp(2rem, 4vw, 3.5rem); display: flex; flex-wrap: wrap; gap: 1rem 1.75rem; align-items: center; font-size: 1.125rem; color: var(--color-sepia); }
+</style>

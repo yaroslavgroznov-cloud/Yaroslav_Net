@@ -3,17 +3,21 @@ interface Props { t: any; }
 const { t } = Astro.props;
 ---
 
-<section id="heritage" class="scroll-mt-24 bg-[color:var(--color-parchment-soft)]">
-  <div class="max-w-3xl mx-auto px-6 py-20 md:py-28">
-    <p class="eyebrow reveal">{t.heritage.eyebrow}</p>
-    <h2 class="mt-4 font-serif text-4xl md:text-5xl reveal" data-reveal-delay="60">{t.heritage.title}</h2>
-
-    <div class="mt-10 space-y-7 text-lg md:text-xl leading-relaxed text-[color:var(--color-umber)]">
-      <p class="lead reveal" data-reveal-delay="120">{t.heritage.p1}</p>
-      <p class="reveal" data-reveal-delay="180">{t.heritage.p2}</p>
-      <p class="reveal" data-reveal-delay="240">{t.heritage.p3}</p>
+<section id="heritage" class="scroll-mt-24">
+  <div class="wrap h">
+    <div><p class="eyebrow">{t.heritage.eyebrow}</p><h2 class="display">{t.heritage.title}</h2></div>
+    <div class="body">
+      <p class="first">{t.heritage.p1}</p>
+      <p>{t.heritage.p2}</p>
+      <p>{t.heritage.p3}</p>
+      <p>{t.manifest.p3}</p>
     </div>
-
-    <div class="divider mt-14 reveal" data-reveal-delay="320">✦</div>
   </div>
 </section>
+
+<style>
+  .h { display: grid; gap: 1.5rem 5rem; }
+  .body { display: grid; gap: 1.25rem; font-size: 1.1875rem; line-height: 1.65; max-width: 42rem; }
+  .first { font-size: var(--step-2); line-height: 1.35; color: var(--color-sepia); font-style: italic; }
+  @media (min-width: 900px) { .h { grid-template-columns: 1fr 1.7fr; } }
+</style>

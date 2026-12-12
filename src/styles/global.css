@@ -1,5 +1,32 @@
 @import "tailwindcss";
 
+/* EB Garamond — свой, без стороннего сервера (OFL, src/assets/fonts/OFL.txt).
+   Переменный вес 400–800; кириллица и латиница — отдельными файлами по unicode-range. */
+@font-face {
+  font-family: "EB Garamond"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("../assets/fonts/eb-garamond-cyrillic-wght-normal.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "EB Garamond"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("../assets/fonts/eb-garamond-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond"; font-style: italic; font-weight: 400 800; font-display: swap;
+  src: url("../assets/fonts/eb-garamond-cyrillic-wght-italic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "EB Garamond"; font-style: italic; font-weight: 400 800; font-display: swap;
+  src: url("../assets/fonts/eb-garamond-latin-wght-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Переходы между страницами — нативные, без библиотеки. Прежний <meta name="view-transition">
+   в BaseLayout браузеры не читают: правило живёт в CSS. */
+@view-transition { navigation: auto; }
+
 @theme {
   /* House of Groznov — Brand Kit v1.3 */
   --color-parchment:        #F4EDDF;
@@ -21,15 +48,20 @@
   --color-burgundy:         #6B1C23;
   --color-burgundy-print:   #5A1820;
   --color-burgundy-light:   #8E2832;
+  /* Роли бордо разведены: заливка (burgundy) и текст (heading). Одним токеном тёмная тема не
+     решалась: заголовки #8E2832 на umber давали 1,9:1. */
+  --color-heading:          #6B1C23;
+  --color-heading-hover:    #8E2832;
+  --color-on-burgundy:      #FBF7EC;
 
   --color-gold:             #C9A227;
   --color-gold-soft:        #B89A3C;
-  --color-gold-deep:        #8B6F1F;
+  --color-gold-deep:        #7A6019;  /* было #8B6F1F: 3,9–4,5:1 на пергаменте; стало 4,8–5,6:1 */
 
   --color-sepia:            #5C4633;
   --color-sepia-light:      #C4A98B;
 
-  --color-muted-warm:       #8B7355;
+  --color-muted-warm:       #776045;  /* было #8B7355: 4,2:1 на светлом */
   --color-text-muted:       #5A4530;
 
   --font-serif: "EB Garamond", "Cormorant Garamond", Georgia, serif;
@@ -87,22 +119,28 @@ body {
   font-weight: 600;
 }
 
-/* Заголовки */
-h1, h2, h3 {
-  color: var(--color-burgundy);
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-
-/* Ссылки на пергаменте */
-a {
-  color: var(--color-gold-deep);
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1px;
-  transition: color 150ms ease;
-}
-a:hover {
-  color: var(--color-burgundy);
+/* Элементы — в слое base: вне слоя `a { color }` перебивал утилиты Tailwind, и подпись кнопки
+   «Встретиться с Адамом» выходила золотом по бордо (2,4:1). */
+@layer base {
+  h1, h2, h3 {
+    color: var(--color-heading);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  a {
+    color: var(--color-gold-deep);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    transition: color 150ms ease;
+  }
+  a:hover { color: var(--color-heading); }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-deep);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
 }
 
 /* Декоративный разделитель */
@@ -157,7 +195,8 @@ a:hover {
      для контраста ≥ 4.5:1 WCAG AA на umber-deep фоне.
    - Акценты (burgundy-light, gold, terracotta) остаются — они уже яркие.
 */
-:root[data-theme="dark"] {
+:root[data-theme="dark"],
+.hall {  /* .hall — «зал»: всегда тёмная сцена (герой, Адам, подвал) в обеих темах */
   /* Поверхности */
   --color-parchment:        #1F1611;  /* было #F4EDDF — стало umber-deep */
   --color-parchment-soft:   #2A1F15;  /* было #FBF7EC — стало umber */
@@ -174,7 +213,10 @@ a:hover {
   --color-muted-warm:       #C4A98B;
 
   /* Акценты — повышаем читаемость на тёмном */
-  --color-burgundy:         #8E2832;  /* было #6B1C23 — стало burgundy-light, контраст ≥ 4.5:1 */
+  --color-burgundy:         #8E2832;  /* только заливка: текст на ней — on-burgundy, 7,9:1 */
+  --color-heading:          #EED9B6;  /* заголовки — тёплый пергамент, 11:1 на umber */
+  --color-heading-hover:    #FBF7EC;
+  --color-ochre-dark:       #C9AE82;
   --color-gold-deep:        #C9A227;  /* было #8B6F1F — стало gold, eyebrow и ссылки яркими */
 
   color-scheme: dark;
@@ -198,6 +240,17 @@ a:hover {
   --ease-drawer:   cubic-bezier(0.32, 0.72, 0, 1);     /* iOS-like */
   --ease-emil:     cubic-bezier(0.16, 1, 0.3, 1);      /* очень мягкий settle */
 
+  --header-h: calc(4.25rem + env(safe-area-inset-top, 0px));
+  --color-hall: #160F0A;
+
+  /* Плавная типографика: от 390 до 1600 px без точек излома */
+  --step-1: clamp(1.1875rem, 1.1rem + .4vw, 1.4375rem);
+  --step-2: clamp(1.3125rem, 1.2rem + .5vw, 1.625rem);
+  --step-3: clamp(1.625rem, 1.4rem + 1vw, 2.375rem);
+  --step-4: clamp(2.125rem, 1.6rem + 2.2vw, 3.75rem);
+  --step-5: clamp(2.5rem, 1.6rem + 3.7vw, 5.25rem);
+  --step-hero: clamp(3.25rem, 1.9rem + 5.4vw, 7.5rem);
+
   /* Durations */
   --dur-tap:    140ms;  /* button :active */
   --dur-fast:   180ms;  /* tooltips, small UI */
@@ -206,39 +259,46 @@ a:hover {
   --dur-reveal: 900ms;  /* scroll reveal */
 }
 
-/* Утилиты scroll-reveal — добавляются JS'ом класс .is-visible
-   когда элемент попадает в viewport. До этого — скрыт. */
-.reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition:
-    opacity var(--dur-reveal) var(--ease-out),
-    transform var(--dur-reveal) var(--ease-out);
-  will-change: opacity, transform;
+/* Scroll-reveal. Три ступени:
+   1) браузер умеет animation-timeline: view() — анимацию ведёт сам скролл, без JS;
+   2) не умеет — IntersectionObserver из BaseLayout ставит .is-visible;
+   3) скрипта нет — всё видно сразу (скрытие только под html.js). */
+.reveal, .section-fade { --rx: 0; --ry: 18px; --rs: 1; }
+.reveal--left  { --rx: -24px; --ry: 0; }
+.reveal--right { --rx: 24px;  --ry: 0; }
+.reveal--scale { --ry: 0; --rs: 0.96; }
+
+@keyframes reveal-in {
+  from { opacity: 0; transform: translate(var(--rx), var(--ry)) scale(var(--rs)); }
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal, .section-fade {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry min(100%, 220px);
+    }
+  }
 }
 
-/* Варианты — направление и stagger через data-reveal-delay */
-.reveal--left  { transform: translateX(-24px); }
-.reveal--left.is-visible  { transform: translateX(0); }
-
-.reveal--right { transform: translateX(24px); }
-.reveal--right.is-visible { transform: translateX(0); }
-
-.reveal--scale { transform: scale(0.96); }
-.reveal--scale.is-visible { transform: scale(1); }
-
-.reveal[data-reveal-delay="60"]  { transition-delay:  60ms; }
-.reveal[data-reveal-delay="120"] { transition-delay: 120ms; }
-.reveal[data-reveal-delay="180"] { transition-delay: 180ms; }
-.reveal[data-reveal-delay="240"] { transition-delay: 240ms; }
-.reveal[data-reveal-delay="300"] { transition-delay: 300ms; }
-.reveal[data-reveal-delay="400"] { transition-delay: 400ms; }
-.reveal[data-reveal-delay="500"] { transition-delay: 500ms; }
+@supports not (animation-timeline: view()) {
+  .js .reveal, .js .section-fade {
+    opacity: 0;
+    transform: translate(var(--rx), var(--ry)) scale(var(--rs));
+    transition:
+      opacity var(--dur-reveal) var(--ease-out),
+      transform var(--dur-reveal) var(--ease-out);
+  }
+  .js .reveal.is-visible, .js .section-fade.is-visible { opacity: 1; transform: none; }
+  .reveal[data-reveal-delay="60"]  { transition-delay:  60ms; }
+  .reveal[data-reveal-delay="120"] { transition-delay: 120ms; }
+  .reveal[data-reveal-delay="180"] { transition-delay: 180ms; }
+  .reveal[data-reveal-delay="240"] { transition-delay: 240ms; }
+  .reveal[data-reveal-delay="300"] { transition-delay: 300ms; }
+  .reveal[data-reveal-delay="400"] { transition-delay: 400ms; }
+  .reveal[data-reveal-delay="500"] { transition-delay: 500ms; }
+}
 
 /* :active feedback на любую кликабельную кнопку/линк (House style).
    Subtle — 0.97 не больно, не дёргает. */
@@ -341,15 +401,14 @@ a.house-link-cta:active {
 
 /* Декоративный divider — линии «прорастают» от центра наружу при reveal.
    Применять к .divider, обёрнутому в .reveal. */
-.reveal .divider::before,
-.reveal .divider::after {
-  transform: scaleX(0);
-  transform-origin: center;
-  transition: transform var(--dur-slow) var(--ease-emil);
-}
-.reveal.is-visible .divider::before,
-.reveal.is-visible .divider::after {
-  transform: scaleX(1);
+@supports not (animation-timeline: view()) {
+  .js .reveal .divider::before,
+  .js .reveal .divider::after {
+    transform: scaleX(0);
+    transition: transform var(--dur-slow) var(--ease-emil);
+  }
+  .js .reveal.is-visible .divider::before,
+  .js .reveal.is-visible .divider::after { transform: scaleX(1); }
 }
 
 /* Plate-glow — общий помощник для логотипов/гербов. Применяй классом
@@ -376,18 +435,7 @@ a.house-link-cta:active {
    получив .section-fade, появляется лёгкой вуалью при скролле в неё.
    Использует тот же IntersectionObserver, что .reveal — рамка-флаг
    .is-visible общая. Это даёт «дыхание» странице, не нарушая макет. */
-.section-fade {
-  opacity: 0;
-  transform: translateY(8px);
-  transition:
-    opacity var(--dur-reveal) var(--ease-out),
-    transform var(--dur-reveal) var(--ease-out);
-  will-change: opacity, transform;
-}
-.section-fade.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
+/* .section-fade — см. ступени scroll-reveal выше. */
 
 /* Reduced-motion respect — отключаем motion, оставляем opacity */
 @media (prefers-reduced-motion: reduce) {
@@ -423,5 +471,96 @@ a.house-link-cta:active {
   button.house-btn:active,
   a.house-link-cta:active {
     transform: none;
+  }
+}
+
+/* ───────── Главная: общие кирпичи (11.12.2026) ───────── */
+.hall { color: var(--color-umber); color-scheme: dark; }
+
+.wrap {
+  width: min(100%, 90rem);
+  margin-inline: auto;
+  padding-block: clamp(4rem, 9vw, 8.5rem);
+  padding-inline: max(clamp(1.5rem, 5vw, 5rem), env(safe-area-inset-left)) max(clamp(1.5rem, 5vw, 5rem), env(safe-area-inset-right));
+}
+
+.display {
+  margin-top: .9rem;
+  font-size: var(--step-4);
+  line-height: 1.06;
+  letter-spacing: -.02em;
+}
+
+/* Главное действие. Одна форма на весь сайт: бордо, подпись — on-burgundy (10,8:1). */
+.btn-house {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3.25rem;
+  padding: .65rem 1.75rem;
+  background: var(--color-burgundy);
+  color: var(--color-on-burgundy);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  text-decoration: none;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 70%, transparent);
+  transition:
+    background-color var(--dur-med) var(--ease-out),
+    box-shadow var(--dur-med) var(--ease-out),
+    transform var(--dur-tap) var(--ease-out);
+}
+.btn-house--gold { background: var(--color-gold); color: #1F1611; }
+.btn-house:active { box-shadow: inset 0 0 0 2px currentColor; }
+@media (hover: hover) and (pointer: fine) {
+  .btn-house:hover { background: var(--color-burgundy-light); color: var(--color-on-burgundy); }
+  .hall .btn-house:hover { background: #A23540; }
+  .hall .btn-house--gold:hover { background: #DDB83F; color: #1F1611; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .btn-house:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px -9px color-mix(in srgb, var(--color-gold) 75%, #1F1611);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn-house:active { transform: scale(0.97); }
+}
+
+/* Preflight снимает подчёркивание; ссылке рядом с текстом одного цвета мало (WCAG 1.4.1) */
+.link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+}
+.link:hover { text-decoration-color: currentColor; }
+
+/* ───────── Внутренние страницы: общие кирпичи (11.12.2026) ───────── */
+.tint { background: var(--color-parchment-soft); }
+.tint-deep { background: color-mix(in srgb, var(--color-parchment-deep) 40%, var(--color-parchment)); }
+.body-text { font-size: 1.1875rem; line-height: 1.65; max-width: 42rem; display: grid; gap: 1.1rem; }
+
+/* Заголовок слева, содержимое справа — та же сетка, что у «Наследия» и «Связи» на главной */
+.cols { display: grid; gap: 1.75rem 5rem; }
+@media (min-width: 900px) { .cols { grid-template-columns: 1fr 1.7fr; } }
+
+/* Раскрывающийся рассказ: нативный details, знак «плюс» рисуется рамками */
+.fold summary {
+  list-style: none; cursor: pointer; position: relative;
+  padding-block: .7rem; padding-inline-end: 2.25rem; width: fit-content;
+  font-size: 1.125rem; color: var(--color-gold-deep);
+}
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::before, .fold summary::after {
+  content: ""; position: absolute; inset-inline-end: .4rem; top: 50%; width: 1rem; height: 1.5px;
+  background: var(--color-gold-deep); transition: transform var(--dur-med) var(--ease-out);
+}
+.fold summary::after { transform: rotate(90deg); }
+.fold[open] > summary::after { transform: none; }
+.fold summary:hover { color: var(--color-heading); }
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    .fold { interpolate-size: allow-keywords; }
+    .fold::details-content { block-size: 0; overflow: clip; transition: block-size var(--dur-med) var(--ease-out), content-visibility var(--dur-med) allow-discrete; }
+    .fold[open]::details-content { block-size: auto; }
   }
 }

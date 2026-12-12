@@ -1,16 +1,30 @@
 ---
-interface Props { t: any; }
-const { t } = Astro.props;
+// Подвал — всегда «зал» (тёмный) в обеих темах; здесь вся карта сайта, чтобы шапка оставалась короткой.
+interface Props { t: any; locale?: "uk" | "en" | "ru"; }
+const { t, locale = (Astro.currentLocale as any) ?? "en" } = Astro.props;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const links = [
+  [t.nav.rod, `${prefix}/rod`], [t.home.nav.adam, "https://adam.groznov.uk/"], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
+  [t.triada_page.title_short, `${prefix}/triada`], [t.projects.items.court.name, `${prefix}/court`],
+  [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`],
+  [t.about_page.title_short, `${prefix}/about`], [t.support_page.title_short, `${prefix}/support`],
+];
 ---
 
-<footer class="border-t border-[color:var(--color-parchment-deep)] bg-[color:var(--color-umber)] text-[color:var(--color-parchment)]">
-  <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6 reveal">
-    <div class="font-sans text-xs uppercase tracking-widest">
-      <div>{t.footer.copyright}</div>
-      <div class="mt-1 text-[color:var(--color-parchment)]/60">{t.footer.creator}</div>
-    </div>
-    <div class="font-sans text-[10px] uppercase tracking-widest text-[color:var(--color-parchment)]/50">
-      {t.footer.stack}
-    </div>
+<footer class="foot hall">
+  <div class="wrap">
+    <nav aria-label={t.home.nav.more}>
+      <ul>{links.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
+    </nav>
+    <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
   </div>
 </footer>
+
+<style>
+  .foot { background: var(--color-hall); }
+  .wrap { padding-block: 3rem calc(2.5rem + env(safe-area-inset-bottom)); }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 2rem; font-size: 1.125rem; }
+  a { display: inline-block; padding-block: .5rem; color: var(--color-umber); text-decoration: none; }
+  a:hover { color: var(--color-gold-deep); text-decoration: underline; }
+  .sign { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--color-parchment-deep); color: var(--color-sepia); font-size: 1rem; line-height: 1.6; }
+</style>

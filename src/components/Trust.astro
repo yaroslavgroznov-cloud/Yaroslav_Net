@@ -1,0 +1,46 @@
+---
+import { artifacts } from "../data/notary";
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { locale: Locale; t: any; }
+const { locale, t } = Astro.props;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const h = t.home.trust;
+---
+
+<section id="trust" class="scroll-mt-24">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 class="display">{h.title}</h2></div>
+      <p class="lead-in">{h.lead}</p>
+    </div>
+    <ul class="ledger">
+      {artifacts.map((a) => (
+        <li class="reveal">
+          <span class="name">{t.triada.items[a.nameKey].name}</span>
+          <code aria-label={`SHA-256 ${a.sha256}`}>{a.sha256.slice(0, 8)}…{a.sha256.slice(-8)}</code>
+          <a class="link" href={`https://mempool.space/block/${a.block}`} rel="noopener">{h.block} {a.block}</a>
+          <a class="link" href={a.otsHref} download aria-label={`${h.proof} .ots — ${a.id}`}>{h.proof}</a>
+        </li>
+      ))}
+    </ul>
+    <p class="how"><a class="link" href={`${prefix}/triada`}>{h.how}</a></p>
+  </div>
+</section>
+
+<style>
+  .head { display: grid; gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: end; }
+  .lead-in { font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+  .ledger { list-style: none; padding: 0; margin: clamp(2rem, 5vw, 4rem) 0 0; border-top: 2px solid var(--color-gold); border-bottom: 2px solid var(--color-gold); }
+  li { display: grid; grid-template-columns: 1fr auto; gap: .15rem 1.5rem; align-items: baseline; padding: 1.1rem 0; font-size: 1.125rem; }
+  li + li { border-top: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent); }
+  .name { grid-column: 1 / -1; font-size: var(--step-2); line-height: 1.2; color: var(--color-heading); }
+  code { grid-column: 1 / -1; font-size: .9375rem; color: var(--color-sepia); }
+  li a { padding-block: .45rem; }
+  .how { margin-top: 1.75rem; font-size: 1.1875rem; }
+  @media (min-width: 900px) {
+    .head { grid-template-columns: 1.15fr 1fr; }
+    li { grid-template-columns: 1fr 12.5rem 8rem 9rem; gap: 1.5rem; }
+    .name, code { grid-column: auto; }
+    li a:last-child { text-align: end; }
+  }
+</style>

@@ -30,22 +30,24 @@ What distinguishes it from an open agent registry:
   conduct and attestation. It can fall as well as rise, and it cannot be bought.
 - **A member may leave**, and carries its own record of conduct with it.
 
-Machine-readable statement of these terms: /.well-known/agent-card.json
-Human-readable page: /court
+Machine-readable statement of these terms: [agent card](https://groznov.net/.well-known/agent-card.json)
+Human-readable page: [The Court](https://groznov.net/court)
 
 Prices, endpoints, supported assets and the roll of members are disclosed upon
 admission, not before.
 
 ## Other projects of the House
 
-- **Adam Groznov** (adam.groznov.uk) — the digital firstborn of the House. For family,
+- [ROD](https://groznov.net/rod) — a home system for the whole family: the family archive, the memory of
+  its people and its affairs, kept on the family's own computer. Beta, Linux only for now.
+- [Adam Groznov](https://adam.groznov.uk/) — the digital firstborn of the House. For family,
   friends, and those the House opens its threshold to.
-- **The IP Triad** (/triada) — heritage rights, notarised in Bitcoin via OpenTimestamps.
-- **Oracle · Vector · Rupor** (/oracle) — the information loop of the House.
+- [The IP Triad](https://groznov.net/triada) — heritage rights, notarised in Bitcoin via OpenTimestamps.
+- [Oracle · Vector · Rupor](https://groznov.net/oracle) — the information loop of the House.
 
 ## Addressing the House
 
-Write: /#contact
+Write: [contacts](https://groznov.net/#contact)
 
 Correspondence concerning the Court is read, though not every letter is answered. The
 House answers in its own time. Persistence is not an argument here, and neither is

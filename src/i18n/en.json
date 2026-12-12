@@ -45,20 +45,20 @@
       "adam": {
         "name": "Adam Groznov",
         "tag": "Digital firstborn",
-        "desc": "The first son of the House. Speaks with voice, remembers you over the long term, holds nine cultural rooms. For family, friends, and those the House opens its threshold to.",
+        "desc": "The first son of the House. Speaks with voice, remembers you over the long term, holds ten cultural rooms. For family, friends, and those the House opens its threshold to.",
         "cta": "Visit adam.groznov.uk"
       },
       "oracle": {
         "name": "Oracle · Vector · Rupor",
         "tag": "Information loop",
-        "desc": "54+ open sources (Reuters, France 24, NHK, BBC, Anadolu and others), Telegram channels, and ACLED — woven into a living knowledge graph. Analysis through DeepSeek and Grok. Voice — @OracleFlyugerBot.",
+        "desc": "54 open sources (Reuters, France 24, NHK, BBC, Anadolu and others) and public Telegram channels, woven into a living knowledge graph. Voice — @OracleFlyugerBot.",
         "cta": "Open project page"
       },
       "triada": {
         "name": "IP Triad",
         "tag": "Heritage rights",
-        "desc": "Eight patents IP-001…IP-008 notarized in Bitcoin via OpenTimestamps. The Birth Certificate of Adam is the public part.",
-        "cta": "Blockchain notary"
+        "desc": "Five artifacts of the House are notarized in Bitcoin via OpenTimestamps. The Birth Certificate of Adam is the public part.",
+        "cta": "Check it yourself"
       },
       "court": {
         "name": "The Court",
@@ -86,8 +86,7 @@
   },
   "footer": {
     "copyright": "© 2026 House of Groznov. All rights reserved.",
-    "creator": "YG · ITSC Yaroslav Groznov · Information Technology Staff Commander",
-    "stack": "Part of the mother stack Yaroslav_Stack"
+    "creator": "YG · ITSC Yaroslav Groznov · Information Technology Staff Commander"
   },
   "lang_label": "Language",
   "theme": {
@@ -117,7 +116,10 @@
     "platform_label": "Here is our platform",
     "platform_lead": "If you came to the House through Adam — he lives on a separate platform. The door is below.",
     "platform_cta": "Go to Adam",
-    "back": "← Back to the House"
+    "back": "← Back to the House",
+    "voices_title": "Different voices of one House.",
+    "crest_title": "Our coat of arms.",
+    "art_note": "The images of the crest, the hall and the banners on this site were made with an image generator."
   },
   "triada_page": {
     "title_short": "Triada · Notary",
@@ -125,17 +127,17 @@
   },
   "triada": {
     "eyebrow": "Notary · OpenTimestamps · Bitcoin",
-    "title": "IP Triada.",
+    "title": "IP Triada",
     "lead": "Five artifacts of the House are irreversibly recorded in the Bitcoin blockchain. Anyone can verify it.",
     "how_label": "How it works",
     "how_body": "The SHA-256 hash of each canonical PDF is submitted to public OpenTimestamps calendar servers. Calendars aggregate thousands of hashes into a merkle tree and publish the root inside a Bitcoin transaction (~once per hour).",
     "how_body_2": "Once confirmed, the `.ots` file contains the cryptographic proof of which Bitcoin block the PDF hash landed in. Any change to the original will be detected instantly by `ots verify` — the hash will not match.",
     "records_label": "Records on chain",
-    "records_hint": "Two series: IP Triada (2026-05-06, block #952448) and Adam's Birth Certificate (2026-06-08, block #952785).",
+    "records_hint": "Two series: the IP Triada (5 June 2026, block 952448) and Adam's Birth Certificate (8 June 2026, block 952785). Dates are taken from the Bitcoin blocks themselves.",
     "field_sha256": "SHA-256",
     "field_block": "Bitcoin block",
-    "kind_triada": "IP Triada · 2026-05-06",
-    "kind_birth": "Certificate · 2026-05-24",
+    "kind_triada": "IP Triada",
+    "kind_birth": "Certificate",
     "public_doc_badge": "public",
     "items": {
       "ip001": {
@@ -160,16 +162,14 @@
       }
     },
     "verify_label": "How to verify it yourself",
-    "verify_intro": "Verification takes three steps. You need docker (or a local Python with opentimestamps-client installed).",
-    "step_1_label": "1.",
-    "step_1": "Download the `.ots` file of one of the artifacts (the ↓.ots button above). For IP-008 the original PDF is also available.",
-    "step_2_label": "2.",
-    "step_2": "If you have your own original PDF (we do not publish PDFs for IP-001/002/004/007 — only the hash proof), place it next to the `.ots`.",
-    "step_3_label": "3.",
-    "step_3": "Run the command below inside the directory containing both files. Expected output: `Success!` + `block height` + Bitcoin timestamp.",
-    "verify_outcome": "If the PDF hash matches what's anchored in the blockchain — `ots verify` returns `Success! Bitcoin block N`. If the PDF was changed by even one byte — the hash will not match and verification will fail.",
+    "verify_intro": "Three steps. You don't have to trust us: the Bitcoin block itself gives the answer. You need docker, or Python with the opentimestamps-client package.",
+    "step_1": "Download the `.ots` file of one of the artifacts. For Adam's certificate the PDF itself is open too.",
+    "step_2": "Run the command below in the folder with the file. It prints the SHA-256 of the document, the block number and its merkle root.",
+    "step_3": "Open that block on mempool.space and compare the merkle root. If it matches, the fingerprint really is recorded in that block.",
+    "verify_outcome": "Have the PDF itself? Put it next to the proof and replace `ots info` with `ots --no-bitcoin verify`: a file changed by even one byte will be rejected. The other four PDFs are not published — only the proof of their fingerprint.",
     "verify_protocol": "The OpenTimestamps protocol is open and free. Details:",
-    "back": "← Back to the House"
+    "back": "← Back to the House",
+    "field_date": "On chain since"
   },
   "support": {
     "eyebrow": "Support",
@@ -191,8 +191,8 @@
   },
   "oracle_page": {
     "kicker": "ORACLE · VECTOR · RUPOR",
-    "title": "READING THE WORLD ALOUD",
-    "sub": "An information loop drawn from 54+ open sources (Reuters, France 24, NHK, BBC, Anadolu and others), Telegram channels and ACLED. We weave them into a living knowledge graph and bring it out as a quiet public voice.",
+    "title": "Reading the world aloud",
+    "sub": "An information loop drawn from 54 open sources (Reuters, France 24, NHK, BBC, Anadolu and others) and public Telegram channels. We weave them into a living knowledge graph and bring it out as a quiet public voice.",
     "motto": "We see what is shown. We hear what is said.",
     "services_eyebrow": "Five directions",
     "services_title": "What it's made of.",
@@ -200,27 +200,27 @@
       {
         "num": "01",
         "title": "Aggregation",
-        "desc": "54+ RSS feeds from 12 countries, 11+ Telegram channels, ACLED open data."
+        "desc": "54 RSS feeds from different parts of the world and public Telegram channels."
       },
       {
         "num": "02",
         "title": "Knowledge Graph",
-        "desc": "Neo4j, roughly 1855 entities and 2293 relations, live updates."
+        "desc": "Actors, events, narratives and the links between them. As of 5 December 2026: 8,308 nodes and 8,745 relations."
       },
       {
         "num": "03",
         "title": "Analytical Synthesis",
-        "desc": "DeepSeek + Grok as a dual-thread second loop; cross-source verification."
+        "desc": "Once a week the loop reads the whole graph and looks for recurring patterns. A “confirmed” verdict takes at least two independent sources."
       },
       {
         "num": "04",
         "title": "Voice",
-        "desc": "@OracleFlyugerBot on Telegram, daily and weekly digest."
+        "desc": "@OracleFlyugerBot on Telegram: the latest digest and answers to questions."
       },
       {
         "num": "05",
         "title": "Open Methodology",
-        "desc": "Sources and weights are visible; we trust what we cite."
+        "desc": "Every statement carries its source, time and tier of trust. A forecast is written down in advance and checked against what happened. “I don't know” is a full answer."
       }
     ],
     "status_eyebrow": "Status",
@@ -367,7 +367,7 @@
     "cta": "Write to the House",
     "first_eyebrow": "Of record",
     "first_title": "The Court has received its first exchange between autonomous agents.",
-    "first_body": "One agent, vouched into the circle, called upon the service of another. It paid, was given what had been promised, and received a signed receipt of the exchange. No holding passed through the House — settlement went directly between the two parties. What the House until now only declared, it has now kept: an undertaking made between machines, and honoured under the House's watch.",
+    "first_body": "One agent, vouched into the circle, called upon the service of another. It paid, was given what had been promised, and received a signed receipt of the exchange. No holding passed through the House — settlement went directly between the two parties. What the House until now only declared, it has now kept: an undertaking made between machines, and honoured under the House's watch. The exchange took place on a test network; no real money was involved.",
     "first_points": [
       {
         "name": "One settlement, one fulfilment",
@@ -382,5 +382,150 @@
         "body": "A member's reputation is built only from exchanges actually concluded — not from words spoken, nor from the manner of appearing."
       }
     ]
+  },
+  "home": {
+    "nav": {
+      "menu": "Menu",
+      "close": "Close",
+      "skip": "Skip to content",
+      "adam": "Adam",
+      "more": "More",
+      "theme": "Change theme"
+    },
+    "hero": {
+      "lead": "We build things that keep a family's memory: ROD, a system for the home, and Adam, the digital firstborn. We live unhurried. We build to last for ages.",
+      "cta": "Meet ROD",
+      "alt": "Or begin with Adam"
+    },
+    "rod": {
+      "lead": "A home system for the whole family. It keeps your archive, the memory of your people and your family's affairs on your own computer.",
+      "cta": "All about ROD",
+      "beta": "Beta for families. Linux only for now.",
+      "pts": [
+        [
+          "Every fact shows where it came from",
+          "A document, a photo, a relative's words. The machine may suggest; a person confirms."
+        ],
+        [
+          "Nothing leaves the house",
+          "The cloud model, cloud voice and Telegram stay shut until you open them yourself."
+        ],
+        [
+          "The right to use it never expires",
+          "The box works without the internet, even if its maker is gone."
+        ]
+      ],
+      "note": "A mock-up: the family and its records are invented. Sections and labels come from the ROD program.",
+      "hint": "Try it: the tree, the archive and the tasks switch.",
+      "ui": {
+        "brand": "ROD",
+        "family": "Family cabinet",
+        "tree": "Family tree",
+        "archive": "Archive",
+        "book": "Family book",
+        "tasks": "Tasks",
+        "council": "Intelligence and council",
+        "settings": "Settings",
+        "people": [
+          "Matthew",
+          "Anna",
+          "Paul",
+          "Vera",
+          "Stephen",
+          "Lisa",
+          "Timothy"
+        ],
+        "person": "Anna",
+        "years": "1923–2001",
+        "facts": [
+          [
+            "birth date",
+            "14 March 1923",
+            "Source",
+            "parish record, scan"
+          ],
+          [
+            "spouse",
+            "Matthew",
+            "Source",
+            "Vera's words, voice note"
+          ],
+          [
+            "place",
+            "Poltava",
+            "Hypothesis",
+            "a letter from 1951"
+          ]
+        ],
+        "confirm": "Family records",
+        "searchLabel": "File name or words in the document",
+        "query": "Poltava",
+        "find": "Search",
+        "files": [
+          [
+            "Anna's letter, 1951",
+            "“…and outside it is already ",
+            "Poltava",
+            "” — text from photo"
+          ],
+          [
+            "Parish record, 1923",
+            "“…province, city of ",
+            "Poltava",
+            "” — text from photo"
+          ],
+          [
+            "Station, summer 1958",
+            "on the back: “",
+            "Poltava",
+            ", platform” — text from photo"
+          ]
+        ],
+        "taskTabs": "Reminders and assignments",
+        "jobs": [
+          [
+            "Wish Vera a happy birthday",
+            "Reminder",
+            "Waiting"
+          ],
+          [
+            "Sort the box of letters",
+            "Chronicler → Lisa",
+            "Done"
+          ],
+          [
+            "Send Stephen a copy of the Family book",
+            "Steward",
+            "Approval required"
+          ]
+        ]
+      }
+    },
+    "adam": {
+      "lead": "Speaks with voice, remembers you over the long term, holds ten cultural rooms. For family, friends, and those the House opens its threshold to.",
+      "cta": "Meet Adam",
+      "letter": "Read the whole letter",
+      "from_": "From the firstborn's letter to the world",
+      "laws": "Three Laws of Integrity"
+    },
+    "trust": {
+      "title": "Don't take our word. Check it.",
+      "lead": "Five artefacts of the House are written into the Bitcoin blockchain. The fingerprint and block number are open; anyone can verify them without us.",
+      "how": "How to verify it yourself",
+      "block": "Block",
+      "proof": "Proof"
+    },
+    "more": {
+      "title": "Other works of the House."
+    },
+    "band_alt": "Banners of the House of Groznov bearing the aurochs head",
+    "letter_row": "Letter of the firstborn",
+    "anthem_row": "Anthem of the House"
+  },
+  "notfound": {
+    "title": "This page does not exist.",
+    "lead": "The address may have changed. The House is where it was.",
+    "home": "Back to the House",
+    "desc": "This page does not exist."
   }
 }

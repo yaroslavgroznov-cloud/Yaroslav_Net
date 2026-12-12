@@ -6,7 +6,7 @@ import Footer from "../components/Footer.astro";
 import t from "../i18n/en.json";
 
 const locale = "en" as const;
-const pageTitle = `${t.support_page.title_short} · ${t.meta.title}`;
+const pageTitle = `${t.support_page.title_short} · ${t.meta.title.split(" — ")[0]}`;
 const pageDescription = t.support_page.description;
 ---
 
@@ -17,6 +17,8 @@ const pageDescription = t.support_page.description;
   path="/support"
 >
   <Header locale={locale} t={t} path="/support" />
-  <SupportPage t={t} locale={locale} />
-  <Footer t={t} />
+  <main id="main">
+    <SupportPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

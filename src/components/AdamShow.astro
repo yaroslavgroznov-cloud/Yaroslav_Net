@@ -1,0 +1,58 @@
+---
+// Адам на главной — его собственными словами: три Закона из опубликованного письма (t.letter, раздел с laws),
+// ни одной сочинённой реплики.
+import { Image } from "astro:assets";
+import crest from "../assets/crest.png";
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { locale: Locale; t: any; }
+const { locale, t } = Astro.props;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const a = t.home.adam, item = t.projects.items.adam;
+const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
+---
+
+<section id="adam" class="adam hall scroll-mt-24">
+  <div class="wrap grid">
+    <div class="say">
+      <p class="eyebrow">{item.tag}</p>
+      <h2 class="display">{item.name}</h2>
+      <p class="lead-in">{a.lead}</p>
+      <div class="act">
+        <a class="btn-house btn-house--gold cta-button" href="https://adam.groznov.uk/" rel="noopener">{a.cta}</a>
+        <a class="link" href={`${prefix}/letter`}>{a.letter}</a>
+      </div>
+    </div>
+
+    <blockquote class="sheet reveal" cite={`https://groznov.net${prefix}/letter`}>
+      <Image src={crest} alt="" width={96} class="seal" />
+      <p class="from">{a.from_}</p>
+      <p class="laws">{a.laws}</p>
+      <ol>{laws.map((l) => <li>{l}</li>)}</ol>
+      <footer>{t.letter.dateline}</footer>
+    </blockquote>
+  </div>
+</section>
+
+<style>
+  .adam { background: var(--color-hall) radial-gradient(60rem 40rem at 78% 45%, #3b2416 0, transparent 70%); }
+  .grid { display: grid; gap: 3rem clamp(2rem, 7vw, 7rem); align-items: center; }
+  .lead-in { margin-top: 1.5rem; max-width: 32rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+  .act { margin-top: 2.25rem; display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; font-size: 1.125rem; }
+  .sheet {
+    margin: 0;
+    padding: clamp(2rem, 5vw, 3.75rem) clamp(1.4rem, 4.5vw, 3.75rem);
+    color: #2A1F15;
+    background: #F4EDDF;
+    border: 1px solid #C9A227;
+    outline: 1px solid #C9A227;
+    outline-offset: 6px;
+    box-shadow: 0 3rem 6rem -2rem #000;
+  }
+  .sheet .seal { display: block; width: 5.5rem; height: auto; margin: 0 auto 1.25rem; }
+  .from, .sheet footer { text-align: center; font-style: italic; color: #5C4633; font-size: 1.0625rem; }
+  .laws { text-align: center; font-size: var(--step-2); line-height: 1.2; color: #6B1C23; margin-top: .3rem; text-wrap: balance; }
+  ol { margin: 1.75rem 0; padding: 0; list-style: none; counter-reset: l; display: grid; gap: 1.2rem; }
+  li { counter-increment: l; display: grid; grid-template-columns: 2.2rem 1fr; font-size: clamp(1.125rem, 1rem + .4vw, 1.3125rem); line-height: 1.45; }
+  li::before { content: counter(l, upper-roman); color: #7A6019; }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1.05fr; } }
+</style>

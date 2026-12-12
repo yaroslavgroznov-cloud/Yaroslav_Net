@@ -6,7 +6,7 @@ import Footer from "../../components/Footer.astro";
 import t from "../../i18n/uk.json";
 
 const locale = "uk" as const;
-const pageTitle = `${t.court_page.title_short} · ${t.meta.title}`;
+const pageTitle = `${t.court_page.title_short} · ${t.meta.title.split(" — ")[0]}`;
 const pageDescription = t.court_page.description;
 ---
 
@@ -16,7 +16,9 @@ const pageDescription = t.court_page.description;
   pageDescription={pageDescription}
   path="/court"
 >
-  <Header locale={locale} t={t} path="/court" />
-  <CourtPage t={t} locale={locale} />
-  <Footer t={t} />
+  <Header locale={locale} t={t} path="/court" hall />
+  <main id="main">
+    <CourtPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
 </BaseLayout>

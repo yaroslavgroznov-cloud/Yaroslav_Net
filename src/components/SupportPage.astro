@@ -1,15 +1,15 @@
 ---
 import QRCode from "qrcode";
+import PageHead from "./PageHead.astro";
 
 interface Props { t: any; locale: "uk" | "en" | "ru" }
-const { t, locale } = Astro.props;
+const { t } = Astro.props;
 
 // USDT TRC20 — единый кошелёк Дома. Не локализуется.
 const WALLET_USDT_TRC20 = "TXnkWUeYCreKS6K8NV1JNFzV4u9ZHNANud";
 
-// SVG QR генерируется в момент `astro build` (раз на сборку, без запросов
-// к внешним сервисам, без third-party fetch — приватность сохраняется).
-// margin=2 даёт «тихую зону» по краю; color пергамент/умбра — попадание в палитру Дома.
+// QR рисуется при сборке: ни запросов к чужим сервисам, ни скрипта. Всегда тёмный на светлом, чтобы
+// камера читала его и в ночной теме.
 const qrSvg = await QRCode.toString(WALLET_USDT_TRC20, {
   type: "svg",
   margin: 2,
@@ -20,96 +20,63 @@ const qrSvg = await QRCode.toString(WALLET_USDT_TRC20, {
 const sup = t.support;
 ---
 
-<section id="support" class="scroll-mt-24 bg-[color:var(--color-parchment)]">
-  <div class="max-w-3xl mx-auto px-6 py-20 md:py-28">
-    <p class="eyebrow reveal">{sup.eyebrow}</p>
-    <h1 class="mt-4 font-serif text-4xl md:text-5xl reveal" data-reveal-delay="60">{sup.title}</h1>
+<PageHead title={sup.title} lead={sup.lead} />
 
-    <div class="mt-10 space-y-7 text-lg md:text-xl leading-relaxed text-[color:var(--color-umber)]">
-      <p class="lead reveal" data-reveal-delay="120">{sup.lead}</p>
-      <p class="reveal" data-reveal-delay="180">{sup.p1}</p>
-      <p class="reveal" data-reveal-delay="240">{sup.p2}</p>
-    </div>
-
-    <h2 class="mt-16 font-serif text-2xl md:text-3xl reveal">{sup.how_title}</h2>
-    <p class="mt-4 text-base md:text-lg leading-relaxed text-[color:var(--color-umber)] reveal" data-reveal-delay="120">
-      {sup.how_lead}
-    </p>
-
-    {/* Реквизиты — карточка с QR и адресом. Один кошелёк USDT TRC20. */}
-    <div
-      class="mt-10 rounded-md border border-[color:var(--color-parchment-deep)] bg-[color:var(--color-parchment-soft)] p-6 md:p-10 reveal reveal--scale"
-      data-reveal-delay="180"
-    >
-      <div class="flex flex-col md:flex-row md:items-start gap-8 md:gap-10">
-        {/* QR — slot фиксированной ширины, чтобы не плыл на мобиле */}
-        <div class="shrink-0 mx-auto md:mx-0">
-          <div
-            class="w-[200px] h-[200px] md:w-[220px] md:h-[220px] rounded-md overflow-hidden border border-[color:var(--color-parchment-deep)] bg-[color:var(--color-parchment)] p-2"
-            aria-label={sup.qr_alt}
-            set:html={qrSvg}
-          />
-        </div>
-
-        {/* Адрес + copy button + метка сети */}
-        <div class="flex-1 min-w-0">
-          <p class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)]">
-            {sup.network_label}
-          </p>
-          <p class="mt-1 font-serif text-lg">USDT · TRC20</p>
-
-          <p class="mt-6 font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)]">
-            {sup.address_label}
-          </p>
-          <code
-            id="wallet-address"
-            class="mt-2 block break-all rounded bg-[color:var(--color-parchment)] border border-[color:var(--color-parchment-deep)] px-3 py-2 font-mono text-sm md:text-base text-[color:var(--color-umber)]"
-          >
-            {WALLET_USDT_TRC20}
-          </code>
-
-          <button
-            id="copy-wallet-btn"
-            type="button"
-            data-default-label={sup.copy_btn}
-            data-copied-label={sup.copy_btn_copied}
-            class="cta-button btn mt-4 inline-flex items-center gap-2 rounded-md border border-[color:var(--color-burgundy)] bg-[color:var(--color-burgundy)] text-[color:var(--color-parchment)] px-5 py-2.5 text-sm font-sans font-medium uppercase tracking-widest hover:bg-[color:var(--color-burgundy-light)] hover:border-[color:var(--color-burgundy-light)] transition-colors"
-          >
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-            </svg>
-            <span data-copy-label>{sup.copy_btn}</span>
-          </button>
-
-          <p class="mt-6 text-sm md:text-base text-[color:var(--color-umber)]/80 leading-relaxed">
-            {sup.warning}
-          </p>
-        </div>
-      </div>
-    </div>
-
-    {/* Контактный email для вопросов о поддержке */}
-    <p class="mt-12 text-base md:text-lg leading-relaxed text-[color:var(--color-umber)]">
-      {sup.questions_prefix}
-      <a
-        href="mailto:house@groznov.net"
-        class="underline decoration-[color:var(--color-sepia)] underline-offset-4 hover:decoration-[color:var(--color-burgundy)]"
-      >house@groznov.net</a>.
-    </p>
-
-    <p class="mt-10 italic text-[color:var(--color-sepia)] text-lg">
-      {sup.thanks}
-    </p>
-
-    <p class="mt-16">
-      <a
-        href={locale === "uk" ? "/" : "/" + locale + "/"}
-        class="font-sans text-xs uppercase tracking-widest text-[color:var(--color-sepia)] hover:text-[color:var(--color-burgundy)]"
-      >{sup.back}</a>
-    </p>
+<section>
+  <div class="wrap top">
+    <div class="body-text"><p>{sup.p1}</p><p>{sup.p2}</p></div>
   </div>
 </section>
+
+<section class="hall how">
+  <div class="wrap grid">
+    <div>
+      <h2 class="display">{sup.how_title}</h2>
+      <p class="lead-in">{sup.how_lead}</p>
+    </div>
+    <div class="card">
+      <div class="qr" role="img" aria-label={sup.qr_alt} set:html={qrSvg} />
+      <dl>
+        <div><dt>{sup.network_label}</dt><dd>USDT · TRC20</dd></div>
+        <div><dt>{sup.address_label}</dt><dd><code id="wallet-address">{WALLET_USDT_TRC20}</code></dd></div>
+      </dl>
+      <button id="copy-wallet-btn" type="button" class="btn-house cta-button" data-default-label={sup.copy_btn} data-copied-label={sup.copy_btn_copied}><span data-copy-label aria-live="polite">{sup.copy_btn}</span></button>
+      <p class="warn">{sup.warning}</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap end">
+    <p class="thanks">{sup.thanks}</p>
+    <p>{sup.questions_prefix}<a class="link" href="mailto:house@groznov.net">house@groznov.net</a>.</p>
+  </div>
+</section>
+
+<style>
+  .top { padding-top: 0; }
+  .how { overflow: clip; background: var(--color-hall) radial-gradient(60rem 40rem at 78% 45%, #3b2416 0, transparent 70%); }
+  .grid { display: grid; gap: 2.5rem clamp(2rem, 7vw, 7rem); align-items: center; }
+  .lead-in { margin-top: 1.25rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); max-width: 34rem; }
+  .card { color: #2A1F15; background: #F4EDDF; border: 1px solid #C9A227; outline: 1px solid #C9A227; outline-offset: 6px; padding: clamp(1.5rem, 4vw, 3rem); display: grid; gap: 1.5rem 2.25rem; justify-items: start; box-shadow: 0 3rem 6rem -2rem #000; }
+  .qr { width: min(100%, 13.5rem); justify-self: center; }
+  .qr :global(svg) { display: block; width: 100%; height: auto; }
+  dl { margin: 0; display: grid; gap: 1rem; min-width: 0; width: 100%; }
+  dt { color: #5C4633; font-size: 1.0625rem; }
+  dd { margin: .1rem 0 0; font-size: 1.3125rem; }
+  code { font-size: 1.0625rem; line-height: 1.5; overflow-wrap: anywhere; }
+  .card .btn-house { background: #6B1C23; cursor: pointer; font-family: inherit; }
+  .card .btn-house:hover { background: #8E2832; }
+  .warn { font-size: 1.125rem; line-height: 1.5; }
+  .end { font-size: 1.1875rem; display: grid; gap: .75rem; }
+  .thanks { font-size: var(--step-3); line-height: 1.2; font-style: italic; color: var(--color-heading); }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1.1fr; } }
+  @media (min-width: 1200px) {
+    .card { grid-template-columns: 13.5rem 1fr; }
+    .qr { grid-row: span 2; }
+    .warn { grid-column: 1 / -1; padding-top: 1.25rem; border-top: 1px solid rgb(201 162 39 / .5); }
+  }
+</style>
 
 <script is:inline>
   (function () {

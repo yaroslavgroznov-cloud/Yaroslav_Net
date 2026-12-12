@@ -10,8 +10,8 @@ const locale = "en" as const;
 const p = rod[locale];
 ---
 
-<BaseLayout locale={locale} pageTitle={p.title_tag} pageDescription={p.sub} path="/rod">
-  <Header locale={locale} t={t} path="/rod" />
-  <RodPage p={p} locale={locale} />
-  <Footer t={t} />
+<BaseLayout locale={locale} pageTitle={p.title_tag} pageDescription={p.desc} path="/rod">
+  <Header locale={locale} t={t} path="/rod" hall />
+  <RodPage p={p} t={t} locale={locale} />
+  <Footer t={t} locale={locale} />
 </BaseLayout>

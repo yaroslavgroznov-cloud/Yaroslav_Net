@@ -1,42 +1,26 @@
 ---
 import type { Locale } from "../layouts/BaseLayout.astro";
 
-interface Props {
-  current: Locale;
-  path?: string;
-}
-
+interface Props { current: Locale; path?: string; }
 const { current, path = "/" } = Astro.props;
 const tail = path === "/" ? "" : path;
 
-const links: Array<{ code: Locale; label: string; href: string }> = [
-  { code: "en", label: "EN", href: `/${tail.replace(/^\//, "")}` },
-  { code: "ru", label: "RU", href: `/ru${tail}` },
-  { code: "uk", label: "UA", href: `/uk${tail}` },
+const links: Array<{ code: Locale; label: string; name: string; href: string }> = [
+  { code: "en", label: "EN", name: "English", href: `/${tail.replace(/^\//, "")}` },
+  { code: "ru", label: "RU", name: "Русский", href: `/ru${tail}` },
+  { code: "uk", label: "UA", name: "Українська", href: `/uk${tail}` },
 ];
 ---
 
-<nav
-  aria-label="Language"
-  class="flex items-center gap-3 font-sans text-xs uppercase tracking-widest"
->
-  {
-    links.map((l, i) => (
-      <>
-        {i > 0 && <span class="text-[color:var(--color-gold-deep)]/40">·</span>}
-        {l.code === current ? (
-          <span
-            class="text-[color:var(--color-burgundy)] font-semibold"
-            aria-current="true"
-          >
-            {l.label}
-          </span>
-        ) : (
-          <a class="no-underline hover:underline" href={l.href}>
-            {l.label}
-          </a>
-        )}
-      </>
-    ))
-  }
+<nav aria-label="Language" class="lang">
+  {links.map((l) => (
+    <a href={l.href} hreflang={l.code} lang={l.code} title={l.name} aria-current={l.code === current ? "true" : undefined}>{l.label}</a>
+  ))}
 </nav>
+
+<style>
+  .lang { display: flex; gap: .15rem; font-size: 1rem; }
+  a { display: grid; place-items: center; min-width: 2.4rem; min-height: 2.75rem; text-decoration: none; color: var(--color-umber); }
+  a:hover { text-decoration: underline; }
+  a[aria-current] { color: var(--color-gold-deep); font-weight: 600; }
+</style>
