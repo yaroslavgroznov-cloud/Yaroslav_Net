@@ -417,19 +417,24 @@ a.house-link-cta:active {
   transition:
     transform var(--dur-med) var(--ease-emil),
     filter    var(--dur-med) var(--ease-out);
-  will-change: transform, filter;
   filter: drop-shadow(0 4px 12px rgba(201, 162, 39, 0.14));
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .crest-glow-host:hover .crest-glow {
-    transform: scale(1.04);
+  .crest-glow-host:is(:hover, :focus-visible) .crest-glow {
+    transform: scale(1.12);
     filter:
       drop-shadow(0 8px 22px rgba(201, 162, 39, 0.35))
       drop-shadow(0 0 10px rgba(201, 162, 39, 0.20))
       brightness(1.05);
   }
 }
+
+.crest-home:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 6px;
+}
+.crest-home:active .crest-glow { transform: scale(.97); }
 
 /* SECTION transition — мягкий переход между блоками: каждая <section>,
    получив .section-fade, появляется лёгкой вуалью при скролле в неё.
@@ -453,9 +458,12 @@ a.house-link-cta:active {
   }
 
   .card-lift:hover,
-  .crest-glow-host:hover .crest-glow {
+  .crest-glow-host:is(:hover, :focus-visible) .crest-glow,
+  .crest-home:active .crest-glow {
     transform: none;
   }
+
+  .crest-glow { transition: none; }
 
   .live-pulse {
     animation: none;
