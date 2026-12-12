@@ -1,0 +1,35 @@
+---
+import { HOUSE_RESOURCES } from '../lib/house-resources';
+interface Props { t: any; compact?: boolean; }
+const { t, compact = false } = Astro.props;
+const p = t.house_resources;
+const resources = [
+  { ...p.vector, href: HOUSE_RESOURCES.vector, domain: 'oracle-vector.com' },
+  { ...p.rupor, href: HOUSE_RESOURCES.rupor, domain: 'rupor.media' },
+];
+---
+<nav class:list={['resources', { compact }]} aria-label={p.title}>
+  {resources.map((r) => <a href={r.href} class="resource-link">
+    <span class="resource-name">{r.name}<span aria-hidden="true"> ↗</span></span>
+    {!compact && <><span class="resource-description">{r.desc}</span><span class="resource-domain">{r.domain}</span></>}
+  </a>)}
+</nav>
+<style>
+  .resources { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
+  .resource-link { display: flex; flex: 1 1 16rem; min-width: 0; flex-direction: column; gap: .7rem;
+    padding: 1.5rem; border: 1px solid var(--color-ochre); color: var(--color-umber); text-decoration: none; }
+  .resource-name { font-size: var(--step-2); color: var(--color-gold-deep); }
+  .resource-description { line-height: 1.5; font-size: 1.125rem; }
+  .resource-domain { font-size: 1rem; color: var(--color-sepia); overflow-wrap: anywhere; }
+  .resource-link:hover { background: color-mix(in srgb, var(--color-gold) 8%, transparent); border-color: var(--color-gold-deep); }
+  .resource-link:focus-visible { outline: 2px solid var(--color-gold-deep); outline-offset: 4px; }
+  .compact { position: relative; z-index: 2; margin-top: 1rem; gap: .5rem 1.5rem; }
+  .compact .resource-link { flex: none; display: inline-flex; padding: .5rem 0; border: 0; }
+  .compact .resource-name { font-size: 1.125rem; text-decoration: underline; text-underline-offset: 4px; }
+  .compact .resource-link:hover { background: transparent; }
+  @media (prefers-reduced-motion: no-preference) {
+    .resource-link { transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease; }
+    .resource-link:hover { transform: translateY(-2px); }
+    .resource-link:active { transform: translateY(0); }
+  }
+</style>
