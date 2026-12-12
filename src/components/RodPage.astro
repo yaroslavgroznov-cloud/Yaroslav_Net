@@ -3,6 +3,7 @@
 // модель → установка и «чего пока нет» → что строим → письмо. Длинное — в details; сами тексты не менялись.
 import RodWindow from "./RodWindow.astro";
 import { split } from "../lib/text";
+import { ROD_FAMILY_ENTRY } from "../lib/rod";
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { p: any; t: any; locale: Locale; }
 const { p, t, locale } = Astro.props;
@@ -26,6 +27,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
       <div class="under">
         <p class="hero-lead">{lead}</p>
         <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><span>{t.home.rod.beta}</span></p>
+        <div class="family-access"><a class="link" href={ROD_FAMILY_ENTRY}>{t.home.rod.entry_label}</a><p>{t.home.rod.entry_note}</p></div>
       </div>
       <div class="slot"><RodWindow t={t} /></div>
     </div>
@@ -138,6 +140,8 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
   .hero-lead { max-width: 40rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
   .under { margin-top: clamp(1.1rem, 2vw, 1.75rem); display: grid; gap: 1.5rem 4rem; }
   .act { display: flex; flex-wrap: wrap; gap: .9rem 1.5rem; align-items: center; font-size: 1.125rem; color: var(--color-sepia); }
+  .family-access { border-top: 1px solid var(--color-ochre); padding-top: 1rem; font-size: 1.125rem; }
+  .family-access p { margin-top: .35rem; max-width: 35rem; color: var(--color-sepia); font-size: 1rem; line-height: 1.5; }
   .slot { margin-top: clamp(2rem, 4vw, 3.5rem); }
 
   .promise { align-items: start; }

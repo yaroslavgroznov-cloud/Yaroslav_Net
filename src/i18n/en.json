@@ -389,6 +389,7 @@
       "close": "Close",
       "skip": "Skip to content",
       "adam": "Adam",
+      "rod_entry": "Sign in to ROD",
       "more": "More",
       "theme": "Change theme"
     },
@@ -400,6 +401,8 @@
     "rod": {
       "lead": "A home system for the whole family. It keeps your archive, the memory of your people and your family's affairs on your own computer.",
       "cta": "All about ROD",
+      "entry_label": "Open the family ROD",
+      "entry_note": "For House of Groznov family members. Sign in with your verified email.",
       "beta": "Beta for families. Linux only for now.",
       "pts": [
         [
