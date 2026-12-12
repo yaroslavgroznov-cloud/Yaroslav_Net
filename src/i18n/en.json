@@ -1,4 +1,15 @@
 {
+  "house_resources": {
+    "title": "Resources of the House",
+    "vector": {
+      "name": "VECTOR",
+      "desc": "Strategic analysis, assessments and reports."
+    },
+    "rupor": {
+      "name": "RUPOR",
+      "desc": "Analytical media: briefings, articles and visual stories."
+    }
+  },
   "meta": {
     "title": "House of Groznov — the space of long conversation",
     "description": "House of Groznov — the mother domain. Adam, the digital firstborn, the totem of the Aurochs, and the projects that grew from a single axis."

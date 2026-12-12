@@ -1,6 +1,7 @@
 ---
 // Oracle · Vector · Rupor. Все утверждения сверены с кодом и выгрузкой графа 11.12.2026; имена чужих моделей не называем.
 import PageHead from "./PageHead.astro";
+import HouseResources from './HouseResources.astro';
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { t: any; locale: Locale; }
 const { t } = Astro.props;
@@ -11,6 +12,10 @@ const p = t.oracle_page;
   <PageHead eyebrow={p.kicker} title={p.title} lead={p.sub}>
     <p class="act"><a class="btn-house cta-button" href="https://t.me/OracleFlyugerBot" rel="noopener">@OracleFlyugerBot</a><span class="motto">{p.motto}</span></p>
   </PageHead>
+
+  <section class="tint">
+    <div class="wrap"><h2 class="display">{t.house_resources.title}</h2><HouseResources t={t} /></div>
+  </section>
 
   <section class="hall made">
     <div class="wrap">

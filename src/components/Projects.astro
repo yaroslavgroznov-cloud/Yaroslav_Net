@@ -1,6 +1,7 @@
 ---
 // Второй ряд: всё, кроме героев-продуктов РОД и Адам (у них свои сцены выше).
 import type { Locale } from "../layouts/BaseLayout.astro";
+import HouseResources from './HouseResources.astro';
 interface Props { t: any; locale: Locale; }
 const { t, locale } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
@@ -14,10 +15,10 @@ const rows = [
   <div class="wrap">
     <h2 class="display">{t.home.more.title}</h2>
     <ul>
-      {rows.map((r) => (
+      {rows.map((r, index) => (
         <li class="reveal">
           <div><h3><a href={r.href}>{r.name}</a></h3><p class="tag">{r.tag}</p></div>
-          <p class="desc">{r.desc}</p>
+          <div class="desc"><p>{r.desc}</p>{index === 0 && <HouseResources t={t} compact />}</div>
           <span class="go" aria-hidden="true">{r.cta}</span>
         </li>
       ))}

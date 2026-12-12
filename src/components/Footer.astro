@@ -1,10 +1,12 @@
 ---
 // Подвал — всегда «зал» (тёмный) в обеих темах; здесь вся карта сайта, чтобы шапка оставалась короткой.
 interface Props { t: any; locale?: "uk" | "en" | "ru"; }
+import { HOUSE_RESOURCES } from '../lib/house-resources';
 const { t, locale = (Astro.currentLocale as any) ?? "en" } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
 const links = [
   [t.nav.rod, `${prefix}/rod`], [t.home.nav.adam, "https://adam.groznov.uk/"], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
+  [t.house_resources.vector.name, HOUSE_RESOURCES.vector], [t.house_resources.rupor.name, HOUSE_RESOURCES.rupor],
   [t.triada_page.title_short, `${prefix}/triada`], [t.projects.items.court.name, `${prefix}/court`],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`],
   [t.about_page.title_short, `${prefix}/about`], [t.support_page.title_short, `${prefix}/support`],
