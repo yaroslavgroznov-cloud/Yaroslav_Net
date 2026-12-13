@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
 import ThemeToggle from "./ThemeToggle.astro";
+import { ROD_FAMILY_ENTRY } from "../lib/rod";
 import type { Locale } from "../layouts/BaseLayout.astro";
 
 interface Props {
@@ -27,6 +28,7 @@ const main = [
   [t.nav.contact, `${home}#contact`],
 ].map(([n, anchor, page]) => [n, path === "/" || !page ? anchor : page]);
 const more = [
+  [t.home.nav.rod_entry, ROD_FAMILY_ENTRY],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`], [t.about_page.title_short, `${prefix}/about`],
 ];
 ---
@@ -42,6 +44,7 @@ const more = [
       {main.map(([n, h]) => <a href={h}>{n}</a>)}
     </nav>
     <div class="tools">
+      <a class="family-entry" href={ROD_FAMILY_ENTRY}>{t.home.nav.rod_entry}</a>
       <ThemeToggle t={t} />
       <div class="langs"><LangSwitcher current={locale} path={path} /></div>
       <button class="burger" type="button" popovertarget="menu" aria-label={t.home.nav.menu}>
@@ -94,6 +97,8 @@ const more = [
   .main a { color: var(--color-umber); text-decoration: none; font-size: 1.125rem; padding: .6rem 0; background: linear-gradient(var(--color-gold), var(--color-gold)) 0 80% / 0 1px no-repeat; transition: background-size var(--dur-med) var(--ease-out); }
   .main a:hover { background-size: 100% 1px; }
   .tools { margin-inline-start: auto; display: flex; align-items: center; gap: .5rem; }
+  .family-entry { display: none; align-items: center; min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid var(--color-gold-deep); color: var(--color-heading); text-decoration: none; font-size: 1rem; white-space: nowrap; transition: background-color var(--dur-med) var(--ease-out); }
+  .family-entry:hover { background-color: var(--color-parchment-deep); }
   .langs { display: none; }
   .burger, .close { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: none; border: 0; color: var(--color-umber); cursor: pointer; }
 
@@ -113,11 +118,12 @@ const more = [
   .small { margin-top: 1.5rem !important; padding-top: 1.25rem !important; border-top: 1px solid var(--color-parchment-deep); }
   .small a { display: block; padding: .55rem 0; font-size: 1.25rem; }
 
-  @media (min-width: 1000px) {
+  @media (min-width: 600px) { .family-entry { display: inline-flex; } }
+  @media (min-width: 1200px) {
     .main { display: flex; gap: clamp(1.25rem, 2.6vw, 2.5rem); margin-inline: auto; }
     .tools { margin: 0; gap: 1rem; }
     .langs { display: block; }
     .burger { display: none; }
   }
-  @media (prefers-reduced-motion: reduce) { .menu, .main a { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .menu, .main a, .family-entry { transition: none; } }
 </style>
