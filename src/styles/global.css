@@ -242,6 +242,8 @@ body {
 
   --header-h: calc(4.25rem + env(safe-area-inset-top, 0px));
   --color-hall: #160F0A;
+  --color-hero-heading: #F8EBD3;
+  --color-hero-lead: #E3D2B4;
 
   /* Плавная типографика: от 390 до 1600 px без точек излома */
   --step-1: clamp(1.1875rem, 1.1rem + .4vw, 1.4375rem);

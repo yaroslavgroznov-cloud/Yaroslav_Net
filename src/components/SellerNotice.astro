@@ -1,0 +1,18 @@
+---
+import prodavec from "../legal/prodavec.json";
+
+interface Props { text: string; }
+const { text } = Astro.props;
+const emails = [prodavec.support_email, prodavec.billing_email];
+const parts = text.split(new RegExp("(" + emails.map((email) => email.replaceAll(".", "\\.")).join("|") + ")", "g"));
+---
+
+<span class="seller-notice">{parts.map((part) =>
+  emails.includes(part) ? <a href={"mailto:" + part}>{part}</a> : part
+)}</span>
+
+<style>
+  a { color: var(--color-gold-deep); text-decoration: underline; text-underline-offset: .18em; overflow-wrap: anywhere; }
+  a:hover { color: var(--color-heading-hover); }
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 2px; }
+</style>

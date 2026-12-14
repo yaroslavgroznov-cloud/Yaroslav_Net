@@ -8,7 +8,7 @@ export const PLANS: Plan[] = [
   { id: "family", kind: "hosted", month: 24.99, year: 249 },
   { id: "dynasty", kind: "hosted", month: 59, year: 590 },
   { id: "home", kind: "box", once: 4900, month: 49, year: 490 },
-  { id: "twin", kind: "box", once: 7400, month: 79 },
+  { id: "twin", kind: "box", once: 8700, month: 79 },
   { id: "own", kind: "box", once: 890, month: 19 },
 ];
 

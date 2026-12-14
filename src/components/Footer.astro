@@ -3,6 +3,7 @@
 interface Props { t: any; locale?: "uk" | "en" | "ru"; }
 import { HOUSE_RESOURCES } from '../lib/house-resources';
 import prodavec from '../legal/prodavec.json';
+import SellerNotice from './SellerNotice.astro';
 const { t, locale = (Astro.currentLocale as any) ?? "en" } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
 const pricing = { en: "ROD plans and prices", ru: "РОД: планы и цены", uk: "РІД: плани і ціни" }[locale];
@@ -24,7 +25,7 @@ const links = [
       <ul>{links.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
     </nav>
     <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
-    <p class="seller">{seller}</p>
+    <p class="seller"><SellerNotice text={seller} /></p>
   </div>
 </footer>
 

@@ -3,6 +3,7 @@
 // Бета: кнопки «Заявка» — письмо, как у кнопки беты на странице РОДа; купить здесь пока нельзя, и страница это говорит.
 import { PLANS, usd, offers } from "../lib/rod-pricing";
 import prodavec from "../legal/prodavec.json";
+import SellerNotice from "./SellerNotice.astro";
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { p: any; locale: Locale; }
 const { p, locale } = Astro.props;
@@ -26,7 +27,7 @@ const footer = (prodavec.footer as Record<string, string>)[locale];
 ---
 
 <main id="main">
-  <section class="hero">
+  <section class="hero hall">
     <div class="wrap">
       <p class="eyebrow">{p.kicker}</p>
       <h1>{p.title}</h1>
@@ -66,7 +67,7 @@ const footer = (prodavec.footer as Record<string, string>)[locale];
           <li class="plan">
             <h3>{p.plans[x.id].name}</h3>
             <p class="price"><span class="nw">{usd(x.once!, locale)}</span> <small>{p.once}</small></p>
-            <p class="alt">{p.plus} {p.plans[x.id].extra} <span class="nw">{usd(x.month, locale)}</span> {p.per_month}{x.year && <> {p.or} <span class="nw">{usd(x.year, locale)}</span> {p.per_year}</>}</p>
+            <p class="alt">{p.plus} {p.plans[x.id].extra} <span class="nw">{usd(x.month, locale)}</span> {p.per_month}{x.year && <>{' '}{p.or}{' '}<span class="nw">{usd(x.year, locale)}</span>{' '}{p.per_year}</>}</p>
             <ul class="feat">{p.plans[x.id].features.map((f: string) => <li>{f}</li>)}</ul>
             {p.plans[x.id].note && <p class="note">{p.plans[x.id].note}</p>}
             <a class="btn-house cta-button" href={mail(p.plans[x.id].name)} aria-label={`${p.request}: ${p.plans[x.id].name}`}>{p.request}</a>
@@ -90,7 +91,7 @@ const footer = (prodavec.footer as Record<string, string>)[locale];
   <section class="beta hall">
     <div class="wrap legal">
       <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b}</p>
-      <p class="seller">{footer}</p>
+      <p class="seller"><SellerNotice text={footer} /></p>
       <p><a class="link" href={back}>{p.back}</a></p>
     </div>
   </section>
@@ -101,8 +102,8 @@ const footer = (prodavec.footer as Record<string, string>)[locale];
 <style>
   .hero { background: var(--color-hall) radial-gradient(70rem 46rem at 70% 62%, #3b2416 0, transparent 70%); margin-top: calc(-1 * var(--header-h)); }
   .hero .wrap { padding-top: calc(var(--header-h) + clamp(1.75rem, 4vw, 4rem)); padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
-  h1 { margin-top: .9rem; font-size: var(--step-5); line-height: 1.02; letter-spacing: -.025em; max-width: 62rem; }
-  .hero-lead { margin-top: clamp(1rem, 2vw, 1.6rem); max-width: 42rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+  h1 { margin-top: .9rem; font-size: var(--step-5); line-height: 1.02; letter-spacing: -.025em; max-width: 62rem; color: var(--color-hero-heading); }
+  .hero-lead { margin-top: clamp(1rem, 2vw, 1.6rem); max-width: 42rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-hero-lead); }
   .status { margin-top: clamp(1.5rem, 3vw, 2.5rem); max-width: 42rem; padding: 1.1rem 1.4rem; border: 1px solid var(--color-gold); outline: 1px solid var(--color-gold); outline-offset: 5px; }
   .status h2 { font-size: var(--step-2); line-height: 1.15; }
   .status p { margin-top: .4rem; font-size: 1.125rem; line-height: 1.55; }
@@ -128,6 +129,7 @@ const footer = (prodavec.footer as Record<string, string>)[locale];
   .hw p { margin-top: .5rem; font-size: 1.125rem; line-height: 1.55; }
 
   .way .sect-lead { font-size: var(--step-1); }
+  .beta { background: var(--color-hall); }
   .legal { display: grid; gap: 1rem; }
   .prices { font-size: 1.1875rem; line-height: 1.55; }
   .seller { max-width: 46rem; font-size: .9375rem; line-height: 1.55; color: var(--color-sepia); }
