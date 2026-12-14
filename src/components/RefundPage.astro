@@ -1,0 +1,27 @@
+---
+// Политика возврата и отмены — из канона продавца (src/legal/prodavec.json, копия _control/prodavec; руками не править).
+import PageHead from "./PageHead.astro";
+import prodavec from "../legal/prodavec.json";
+interface Props { locale: "uk" | "en" | "ru" }
+const { locale } = Astro.props;
+const doc = (prodavec.refund as Record<string, any>)[locale];
+---
+
+<PageHead title={doc.title} lead={doc.updated} />
+
+<section>
+  <div class="wrap">
+    {doc.sections.map((s: any) => (
+      <div class="block">
+        <h2>{s.h}</h2>
+        <div class="body-text">{s.ps.map((x: string) => <p>{x}</p>)}</div>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .wrap { padding-block: 1rem clamp(3rem, 6vw, 5rem); }
+  .block { padding-block: 1.5rem; border-top: 1px solid var(--color-ochre); }
+  h2 { margin-bottom: .8rem; font-size: var(--step-2); line-height: 1.15; }
+</style>

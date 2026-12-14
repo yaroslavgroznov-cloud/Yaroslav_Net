@@ -18,7 +18,7 @@
       {
         "tema": "Где живут ваши фото и память",
         "rynok": "В облаке компании. Доступ есть, пока вы платите и пока компания жива.",
-        "rod": "На вашем компьютере дома. Облака нет, учётной записи у нас тоже нет."
+        "rod": "На вашем компьютере дома — или, если выберете облачный план, на собственном изолированном узле вашей семьи у Дома, который в любой момент переезжает домой. Без рекламы и без обучения моделей на ваших данных."
       },
       {
         "tema": "Кто ещё на них смотрит",
@@ -142,7 +142,10 @@
         "около 21 ГБ",
         "26 ГБ"
       ]
-    ]
+    ],
+    "ceny_title": "Цены и планы",
+    "ceny_p": "Облачный узел семьи от $9,99 в месяц или коробка у вас дома от $4 900. Бета, по заявке.",
+    "ceny_link": "Цены и планы"
   },
   "en": {
     "title_tag": "ROD — your family's memory and life, kept at home",
@@ -163,7 +166,7 @@
       {
         "tema": "Where your photos and memories live",
         "rynok": "In a company's cloud. You keep access while you pay and while the company exists.",
-        "rod": "On your computer at home. There is no cloud, and no account with us."
+        "rod": "On your computer at home — or, if you choose a cloud plan, on your family's own isolated node kept by the House, which can move home at any moment. No ads, and no training of models on your data."
       },
       {
         "tema": "Who else looks at them",
@@ -287,7 +290,10 @@
         "about 21 GB",
         "26 GB"
       ]
-    ]
+    ],
+    "ceny_title": "Plans and prices",
+    "ceny_p": "A hosted node for your family from $9.99 a month, or a box in your home from $4,900. Beta, by request.",
+    "ceny_link": "Plans and prices"
   },
   "uk": {
     "title_tag": "РІД — пам'ять і справи родини у вас вдома",
@@ -308,7 +314,7 @@
       {
         "tema": "Де живуть ваші фото і пам'ять",
         "rynok": "У хмарі компанії. Доступ є, поки ви платите і поки компанія жива.",
-        "rod": "На вашому комп'ютері вдома. Хмари немає, облікового запису в нас теж немає."
+        "rod": "На вашому комп'ютері вдома — або, якщо оберете хмарний план, на власному ізольованому вузлі вашої родини в Дому, який у будь-який момент переїжджає додому. Без реклами і без навчання моделей на ваших даних."
       },
       {
         "tema": "Хто ще на них дивиться",
@@ -432,6 +438,9 @@
         "близько 21 ГБ",
         "26 ГБ"
       ]
-    ]
+    ],
+    "ceny_title": "Ціни і плани",
+    "ceny_p": "Хмарний вузол родини від $9,99 на місяць або коробка у вас вдома від $4 900. Бета, за заявкою.",
+    "ceny_link": "Ціни і плани"
   }
 }

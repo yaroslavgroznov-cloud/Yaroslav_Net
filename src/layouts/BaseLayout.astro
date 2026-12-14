@@ -15,10 +15,12 @@ interface Props {
   path?: string;
   /** 404: без canonical и hreflang, вне индекса */
   noindex?: boolean;
+  /** Картинка OG берётся у другой страницы (когда у страницы своей нет): имя без языка, напр. "rod" */
+  ogPage?: string;
 }
 
 const dicts = { uk, en, ru };
-const { locale, pageTitle, pageDescription, path = "/", noindex = false } = Astro.props;
+const { locale, pageTitle, pageDescription, path = "/", noindex = false, ogPage } = Astro.props;
 const t = dicts[locale];
 
 const title = pageTitle ?? t.meta.title;
@@ -34,7 +36,7 @@ const ogLocale =
   locale === "uk" ? "uk_UA" : locale === "ru" ? "ru_RU" : "en_US";
 
 const page = path === "/" || noindex ? "" : path.slice(1);
-const ogImage = `https://groznov.net/${page ? `og/${page}-${locale}` : `og-${locale}`}.jpg`;
+const ogImage = `https://groznov.net/${ogPage ?? page ? `og/${ogPage ?? page}-${locale}` : `og-${locale}`}.jpg`;
 const brand = t.meta.title.split(" — ")[0];
 
 const altEn = `https://groznov.net${tail || "/"}`;

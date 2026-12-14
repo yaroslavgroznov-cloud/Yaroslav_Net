@@ -2,14 +2,19 @@
 // Подвал — всегда «зал» (тёмный) в обеих темах; здесь вся карта сайта, чтобы шапка оставалась короткой.
 interface Props { t: any; locale?: "uk" | "en" | "ru"; }
 import { HOUSE_RESOURCES } from '../lib/house-resources';
+import prodavec from '../legal/prodavec.json';
 const { t, locale = (Astro.currentLocale as any) ?? "en" } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
+const pricing = { en: "ROD plans and prices", ru: "РОД: планы и цены", uk: "РІД: плани і ціни" }[locale];
+const refund = { en: "Refund Policy", ru: "Политика возврата", uk: "Політика повернення" }[locale];
+const seller = (prodavec.footer as Record<string, string>)[locale];
 const links = [
-  [t.nav.rod, `${prefix}/rod`], [t.home.nav.adam, "https://adam.groznov.uk/"], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
+  [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, "https://adam.groznov.uk/"], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
   [t.house_resources.vector.name, HOUSE_RESOURCES.vector], [t.house_resources.rupor.name, HOUSE_RESOURCES.rupor],
   [t.triada_page.title_short, `${prefix}/triada`], [t.projects.items.court.name, `${prefix}/court`],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`],
   [t.about_page.title_short, `${prefix}/about`], [t.support_page.title_short, `${prefix}/support`],
+  [refund, `${prefix}/refund`],
 ];
 ---
 
@@ -19,6 +24,7 @@ const links = [
       <ul>{links.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
     </nav>
     <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
+    <p class="seller">{seller}</p>
   </div>
 </footer>
 
@@ -29,4 +35,5 @@ const links = [
   a { display: inline-block; padding-block: .5rem; color: var(--color-umber); text-decoration: none; }
   a:hover { color: var(--color-gold-deep); text-decoration: underline; }
   .sign { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--color-parchment-deep); color: var(--color-sepia); font-size: 1rem; line-height: 1.6; }
+  .seller { margin-top: 1rem; max-width: 52rem; color: var(--color-sepia); font-size: .8125rem; line-height: 1.55; }
 </style>

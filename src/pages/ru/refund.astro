@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import RefundPage from "../../components/RefundPage.astro";
+import Footer from "../../components/Footer.astro";
+import t from "../../i18n/ru.json";
+import prodavec from "../../legal/prodavec.json";
+
+const locale = "ru" as const;
+const doc = prodavec.refund[locale];
+---
+
+<BaseLayout locale={locale} pageTitle={`${doc.title} · ${t.meta.title.split(" — ")[0]}`} pageDescription={doc.updated} path="/refund" ogPage="about">
+  <Header locale={locale} t={t} path="/refund" />
+  <main id="main">
+    <RefundPage locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>
