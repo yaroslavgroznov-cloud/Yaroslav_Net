@@ -8,6 +8,8 @@ const { t, locale = (Astro.currentLocale as any) ?? "en" } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
 const pricing = { en: "ROD plans and prices", ru: "РОД: планы и цены", uk: "РІД: плани і ціни" }[locale];
 const refund = { en: "Refund Policy", ru: "Политика возврата", uk: "Політика повернення" }[locale];
+const terms = { en: "ROD Terms of Service", ru: "РОД: условия использования", uk: "РІД: умови користування" }[locale];
+const privacy = { en: "ROD Privacy Policy", ru: "РОД: конфиденциальность", uk: "РІД: конфіденційність" }[locale];
 const seller = (prodavec.footer as Record<string, string>)[locale];
 const links = [
   [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, "https://adam.groznov.uk/"], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
@@ -15,7 +17,7 @@ const links = [
   [t.triada_page.title_short, `${prefix}/triada`], [t.projects.items.court.name, `${prefix}/court`],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`],
   [t.about_page.title_short, `${prefix}/about`], [t.support_page.title_short, `${prefix}/support`],
-  [refund, `${prefix}/refund`],
+  [refund, `${prefix}/refund`], [terms, `${prefix}/rod/terms`], [privacy, `${prefix}/rod/privacy`],
 ];
 ---
 

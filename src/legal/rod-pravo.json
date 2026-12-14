@@ -1,0 +1,434 @@
+{
+ "_opisanie": "Условия использования и политика конфиденциальности РОДа — канон (одна полка). Слово Творца 14.12.2026: «Делай по принятым международным правилам и соглашениям, которые гарантированно требует и пропустит Paddle». Продавец, страна, адреса — из prodavec.json (канон _control/prodavec). Правка — здесь, страницы /rod/terms и /rod/privacy (+ /ru, /uk) собираются из этого файла.",
+ "versiya": "2026-12-14",
+ "terms": {
+  "en": {
+   "title": "ROD — Terms of Service",
+   "updated": "Effective as of 14 December 2026.",
+   "sections": [
+    {"h": "1. Who we are", "ps": [
+     "These Terms govern your use of ROD, home software for families, published under the House of Groznov brand by Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Ukraine (“we”, “us”).",
+     "Support: support@groznov.net. Billing and refunds: billing@groznov.net. By ordering or using ROD you agree to these Terms. If you do not agree, please do not use ROD."
+    ]},
+    {"h": "2. What ROD is and how you can use it", "ps": [
+     "ROD keeps a family’s archive (photos, documents, audio, interviews), the memory of its people, a family timeline and family tasks, with AI assistants that work for that family only. ROD is currently in beta: families are admitted by request.",
+     "Hosted plans (Hearth, Family, Dynasty) — a dedicated, isolated family node that we operate for you on rented servers. Home Node and Twin Node — a computer in your home with ROD installed, with the optional “Care” service (updates, encrypted off-site backup, support). Own Hardware licence — the right to install ROD on your own computer, with optional paid updates.",
+     "The features of each plan are listed on the pricing page at groznov.net/rod/pricing. We describe in the product what each feature does and what it does not yet do."
+    ]},
+    {"h": "3. Your family account", "ps": [
+     "The person who sets up the family (the head of the family) is responsible for the account, for the people invited into it and for keeping passwords and keys safe.",
+     "Adults join on their own behalf. Children may be added only by a parent or legal guardian, who stays responsible for the child’s use. ROD is not offered to children for independent purchase.",
+     "On a home node or your own hardware the encryption keys are held by your family only. If they are lost, we cannot recover encrypted data — please keep the recovery copy we help you create."
+    ]},
+    {"h": "4. Orders, prices and payment", "ps": [
+     "Our order process for card payments is conducted by our online reseller Paddle.com. Paddle.com Market Limited is the Merchant of Record for these orders: it processes the payment, issues the invoice, handles sales tax and VAT, and handles returns. Paddle’s Buyer Terms apply to the payment.",
+     "Prices are shown in US dollars. Taxes may be added at checkout depending on your country.",
+     "Cryptocurrency payments (USDT on TRON, TON and other coins via NOWPayments) are made directly to the seller, not through Paddle. The computer included in a Home Node or Twin Node is invoiced by the seller directly (bank transfer or cryptocurrency); the software licence and services can be paid by card through Paddle."
+    ]},
+    {"h": "5. Subscriptions, renewal and cancellation", "ps": [
+     "Subscriptions (hosted plans, Care, updates) renew automatically for the same period — monthly or yearly — until cancelled.",
+     "You can cancel at any time in Settings → Billing or via the link in your Paddle receipt. Access continues until the end of the paid period; no further charges are made.",
+     "If we change the price of your subscription, we will tell you at least 30 days before the change takes effect, and you can cancel before it applies."
+    ]},
+    {"h": "6. Refunds", "ps": [
+     "Refunds follow our Refund Policy at groznov.net/refund: within 14 days of your first payment we refund everything you have not used yet; a session that has already started is not refundable. Your statutory consumer rights are not affected."
+    ]},
+    {"h": "7. Licence to the software", "ps": [
+     "We grant you a non-exclusive, non-transferable licence to use ROD for your family. On a home node or your own hardware, the right to use the version you have installed is perpetual: it keeps working without internet and without a subscription. New versions and updates are provided while your updates or Care subscription is active.",
+     "You may not resell ROD, remove its licence checks, or use it to provide a service to third parties without our written consent. Open-source components included in ROD remain under their own licences, which take precedence for those components."
+    ]},
+    {"h": "8. Your content belongs to you", "ps": [
+     "Everything your family puts into ROD — photos, documents, recordings, facts, notes — remains yours. We claim no rights to it. We do not show advertising and do not use your content to train AI models.",
+     "On a hosted node we process your content only to provide the service: to store it, back it up, and run your family’s assistants. You can export everything at any time.",
+     "You are responsible for having the right to upload what you upload, and for the consent of the people shown in it where the law requires consent — in particular before turning on face recognition."
+    ]},
+    {"h": "9. Where your data lives", "ps": [
+     "Home Node, Twin Node and Own Hardware licence: your family’s data stays on your own computer. Nothing leaves it unless you yourself open a door to the outside (a cloud model, a cloud voice, Telegram); every such door is closed by default.",
+     "Hosted plans: your family’s data is kept on servers of our hosting provider, in your family’s own isolated and encrypted node, under our care. We are responsible to you for how it is kept. Your family can move the whole node home at any time."
+    ]},
+    {"h": "10. AI features", "ps": [
+     "ROD’s assistants are AI. They can be wrong. They suggest; a person confirms. Facts proposed by the assistants are marked as proposals until a member of the family confirms them.",
+     "ROD does not provide legal, medical, financial or certified genealogical advice. Important decisions should be checked with a qualified professional."
+    ]},
+    {"h": "11. Acceptable use", "ps": [
+     "Do not use ROD to store or share unlawful content, content that sexually exploits children, or content that infringes the rights of others; to watch or track people without their consent; or to attack, overload or gain unauthorised access to our systems or other families’ nodes. We may suspend a hosted node that is used this way, after notice where the law allows."
+    ]},
+    {"h": "12. Hardware", "ps": [
+     "The computer of a Home Node or Twin Node is sold under a separate invoice from the seller. Ownership passes to you on full payment. The manufacturer’s warranty and your statutory rights for goods apply. Delivery terms and the delivery date are agreed with you before payment."
+    ]},
+    {"h": "13. Availability and beta", "ps": [
+     "ROD is in beta. We work to keep hosted nodes available and backed up, but we do not promise uninterrupted service unless agreed in writing. A home node works without our servers.",
+     "ROD checks itself and reports one of three states: “in order”, “failure” or “could not check”. We tell you about known problems on the status pages of the product."
+    ]},
+    {"h": "14. End of service", "ps": [
+     "You may stop using ROD at any time. When a hosted plan ends, you keep access to export your data or move the node home for at least 30 days. After that, the hosted node is deleted, and its backups are deleted within 90 days.",
+     "We may end a hosted plan for a serious breach of these Terms after giving notice and a reasonable chance to fix it, unless the law requires immediate action. A home node or licensed installation keeps working with the version you have."
+    ]},
+    {"h": "15. Liability", "ps": [
+     "To the extent the law allows, our total liability for any claim relating to ROD is limited to the amount you paid us in the 12 months before the claim. We are not liable for indirect or consequential losses.",
+     "Nothing in these Terms limits liability for death or personal injury caused by negligence, for fraud, or any other liability that cannot be limited by law, and nothing affects your statutory consumer rights."
+    ]},
+    {"h": "16. Changes to these Terms", "ps": [
+     "We may update these Terms. For material changes we will tell you at least 30 days in advance by email or in the product. If you do not agree with the change, you can cancel before it takes effect."
+    ]},
+    {"h": "17. Governing law and disputes", "ps": [
+     "These Terms are governed by the law of Ukraine. If you are a consumer, you also keep the protection of the mandatory laws of the country where you live, and you may bring a claim in the courts of that country.",
+     "Please write to support@groznov.net first: most questions are resolved faster directly."
+    ]},
+    {"h": "18. Contact", "ps": [
+     "Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Ukraine. Support: support@groznov.net. Billing: billing@groznov.net."
+    ]}
+   ]
+  },
+  "uk": {
+   "title": "РІД — Умови користування",
+   "updated": "Чинна редакція від 14 грудня 2026 р.",
+   "sections": [
+    {"h": "1. Хто ми", "ps": [
+     "Ці Умови регулюють користування РОДом — домашньою системою для родин, яку під брендом Дому Грознових випускає ФОП Колмикова Юлія Валеріївна, Україна («ми»).",
+     "Підтримка: support@groznov.net. Оплата і повернення: billing@groznov.net. Замовляючи або використовуючи РІД, ви погоджуєтеся з цими Умовами. Якщо не погоджуєтеся — будь ласка, не користуйтеся РОДом."
+    ]},
+    {"h": "2. Що таке РІД і як ним користуватися", "ps": [
+     "РІД зберігає архів родини (фото, документи, аудіо, інтерв’ю), пам’ять про людей роду, хроніку і справи родини, а помічники зі штучним інтелектом працюють лише на цю родину. Зараз РІД у беті: родини приймаємо за заявкою.",
+     "Хмарні плани (Вогнище, Рід, Династія) — власний ізольований вузол родини, який ми ведемо для вас на орендованих серверах. Вузол Роду і Подвійний вузол — комп’ютер у вашому домі зі встановленим РОДом і необов’язковою послугою «Опіка» (оновлення, зашифрована резервна копія поза домом, підтримка). Ліцензія на власне залізо — право встановити РІД на власний комп’ютер з необов’язковими платними оновленнями.",
+     "Можливості кожного плану наведено на сторінці цін groznov.net/uk/rod/pricing. У самому продукті ми описуємо, що вміє кожна функція і чого вона ще не вміє."
+    ]},
+    {"h": "3. Обліковий запис родини", "ps": [
+     "Людина, яка заводить родину (голова роду), відповідає за обліковий запис, за запрошених до нього людей і за збереження паролів та ключів.",
+     "Дорослі приєднуються від свого імені. Дітей може додати лише батько, мати або законний опікун, який і далі відповідає за користування дитини. РІД не продається дітям для самостійної покупки.",
+     "На домашньому вузлі чи на власному залізі ключі шифрування є лише у вашої родини. Якщо їх втрачено, ми не зможемо відновити зашифровані дані — зберігайте резервну копію ключа, яку ми допомагаємо створити."
+    ]},
+    {"h": "4. Замовлення, ціни та оплата", "ps": [
+     "Оплату карткою проводить наш онлайн-реселер Paddle.com. Paddle.com Market Limited є Merchant of Record для цих замовлень: обробляє платіж, виставляє рахунок, сплачує податки з продажу та ПДВ і опрацьовує повернення. До платежу застосовуються умови Paddle для покупців (Buyer Terms).",
+     "Ціни вказано в доларах США. Залежно від вашої країни під час оплати можуть додаватися податки.",
+     "Оплата криптовалютою (USDT у мережі TRON, TON та інші монети через NOWPayments) іде напряму продавцю, не через Paddle. Комп’ютер у складі Вузла Роду чи Подвійного вузла продавець виставляє рахунком напряму (банківський переказ або криптовалюта); ліцензію та послуги можна оплатити карткою через Paddle."
+    ]},
+    {"h": "5. Підписки, продовження і скасування", "ps": [
+     "Підписки (хмарні плани, «Опіка», оновлення) автоматично продовжуються на той самий строк — місяць або рік — доки ви їх не скасуєте.",
+     "Скасувати можна будь-коли в Налаштуваннях → Оплата або за посиланням у квитанції Paddle. Доступ зберігається до кінця оплаченого періоду, нових списань не буде.",
+     "Якщо ми змінюємо ціну вашої підписки, повідомимо щонайменше за 30 днів до зміни, і ви зможете скасувати підписку до того, як нова ціна почне діяти."
+    ]},
+    {"h": "6. Повернення", "ps": [
+     "Повернення — за нашою Політикою повернень на groznov.net/uk/refund: протягом 14 днів від першого платежу повертаємо все, чим ви ще не скористалися; сесія, що вже розпочалася, не повертається. Ваші права споживача за законом не обмежуються."
+    ]},
+    {"h": "7. Ліцензія на програму", "ps": [
+     "Ми надаємо вам невиключну ліцензію без права передачі на використання РОДу для вашої родини. На домашньому вузлі чи на власному залізі право користуватися встановленою версією безстрокове: вона працює без інтернету і без підписки. Нові версії та оновлення надаються, поки діє підписка на оновлення або «Опіку».",
+     "Не можна перепродавати РІД, знімати перевірку ліцензії чи надавати на ньому послуги третім особам без нашої письмової згоди. Компоненти з відкритим кодом у складі РОДу підпадають під власні ліцензії, і для цих компонентів вони мають перевагу."
+    ]},
+    {"h": "8. Ваші дані належать вам", "ps": [
+     "Усе, що родина вносить у РІД, — фото, документи, записи, факти, нотатки — залишається вашим. Ми не претендуємо на жодні права на це. Ми не показуємо рекламу і не навчаємо моделі ШІ на ваших даних.",
+     "На хмарному вузлі ми обробляємо ваші дані лише для надання послуги: щоб зберігати їх, робити резервні копії і запускати помічників вашої родини. Вивантажити все можна будь-коли.",
+     "Ви відповідаєте за те, що маєте право завантажувати те, що завантажуєте, і за згоду людей на зображеннях там, де її вимагає закон, — зокрема перед увімкненням розпізнавання облич."
+    ]},
+    {"h": "9. Де зберігаються ваші дані", "ps": [
+     "Вузол Роду, Подвійний вузол і ліцензія на власне залізо: дані родини лишаються на вашому власному комп’ютері. Назовні нічого не йде, доки ви самі не відчините двері назовні (хмарна модель, хмарний голос, Telegram); кожні такі двері за замовчуванням зачинені.",
+     "Хмарні плани: дані родини зберігаються на серверах нашого хостинг-провайдера, у власному ізольованому і зашифрованому вузлі вашої родини, під нашою опікою. За те, як їх зберігають, перед вами відповідаємо ми. Родина будь-коли може перевезти весь вузол додому."
+    ]},
+    {"h": "10. Функції штучного інтелекту", "ps": [
+     "Помічники РОДу — це ШІ. Вони можуть помилятися. Вони пропонують, а підтверджує людина. Факти, які запропонували помічники, позначені як пропозиції, доки їх не підтвердить хтось із родини.",
+     "РІД не надає юридичних, медичних, фінансових чи засвідчених генеалогічних консультацій. Важливі рішення перевіряйте з кваліфікованим фахівцем."
+    ]},
+    {"h": "11. Допустиме використання", "ps": [
+     "Не використовуйте РІД, щоб зберігати чи поширювати незаконний вміст, матеріали сексуальної експлуатації дітей або вміст, що порушує права інших; щоб стежити за людьми без їхньої згоди; щоб атакувати, перевантажувати наші системи чи вузли інших родин або отримувати до них несанкціонований доступ. Хмарний вузол, який так використовують, ми можемо призупинити — з попередженням, якщо закон це дозволяє."
+    ]},
+    {"h": "12. Обладнання", "ps": [
+     "Комп’ютер Вузла Роду чи Подвійного вузла продається за окремим рахунком продавця. Право власності переходить до вас після повної оплати. Діють гарантія виробника і ваші права щодо товарів за законом. Умови і дату доставки погоджуємо з вами до оплати."
+    ]},
+    {"h": "13. Доступність і бета", "ps": [
+     "РІД у беті. Ми дбаємо, щоб хмарні вузли були доступні і мали резервні копії, але не обіцяємо безперервної роботи, якщо інше не погоджено письмово. Домашній вузол працює без наших серверів.",
+     "РІД сам себе перевіряє і показує один з трьох станів: «порядок», «відмова» або «не зміг перевірити». Про відомі проблеми ми повідомляємо на сторінках стану в продукті."
+    ]},
+    {"h": "14. Завершення послуги", "ps": [
+     "Ви можете припинити користування РОДом будь-коли. Коли хмарний план завершується, щонайменше 30 днів у вас зберігається доступ, щоб вивантажити дані або перевезти вузол додому. Після цього хмарний вузол видаляється, а його резервні копії — протягом 90 днів.",
+     "Ми можемо завершити хмарний план через серйозне порушення цих Умов, попередивши вас і давши розумну можливість виправити порушення, якщо закон не вимагає діяти негайно. Домашній вузол чи ліцензована установка і далі працюють з наявною версією."
+    ]},
+    {"h": "15. Відповідальність", "ps": [
+     "Наскільки це дозволяє закон, наша загальна відповідальність за будь-якою вимогою щодо РОДу обмежена сумою, яку ви сплатили нам за 12 місяців до вимоги. Ми не відповідаємо за непрямі збитки.",
+     "Ніщо в цих Умовах не обмежує відповідальності за смерть чи шкоду здоров’ю через недбалість, за шахрайство чи будь-якої іншої відповідальності, яку закон не дозволяє обмежувати, і не зачіпає ваших прав споживача."
+    ]},
+    {"h": "16. Зміни Умов", "ps": [
+     "Ми можемо оновлювати ці Умови. Про суттєві зміни повідомимо щонайменше за 30 днів — листом або в продукті. Якщо ви не згодні зі зміною, можете скасувати підписку до того, як вона почне діяти."
+    ]},
+    {"h": "17. Право і спори", "ps": [
+     "Ці Умови регулюються правом України. Якщо ви споживач, за вами також зберігається захист імперативних норм країни, де ви живете, і ви можете звернутися до суду цієї країни.",
+     "Спершу напишіть, будь ласка, на support@groznov.net: більшість питань напряму вирішується швидше."
+    ]},
+    {"h": "18. Контакти", "ps": [
+     "ФОП Колмикова Юлія Валеріївна, Україна. Підтримка: support@groznov.net. Оплата: billing@groznov.net."
+    ]}
+   ]
+  },
+  "ru": {
+   "title": "РОД — Условия использования",
+   "updated": "Действующая редакция от 14 декабря 2026 г.",
+   "sections": [
+    {"h": "1. Кто мы", "ps": [
+     "Эти Условия регулируют использование РОДа — домашней системы для семей, которую под брендом Дома Грозновых выпускает ФОП Колмикова Юлия Валериевна, Украина («мы»).",
+     "Поддержка: support@groznov.net. Оплата и возвраты: billing@groznov.net. Заказывая или используя РОД, вы соглашаетесь с этими Условиями. Если вы не согласны — пожалуйста, не пользуйтесь РОДом."
+    ]},
+    {"h": "2. Что такое РОД и как им пользоваться", "ps": [
+     "РОД хранит архив семьи (фото, документы, аудио, интервью), память о людях рода, хронику и дела семьи, а помощники с искусственным интеллектом работают только на эту семью. Сейчас РОД в бете: семьи принимаются по заявке.",
+     "Облачные планы (Очаг, Род, Династия) — собственный изолированный узел семьи, который мы ведём для вас на арендованных серверах. Узел Рода и Двойной узел — компьютер у вас дома с установленным РОДом и необязательным сервисом «Опека» (обновления, зашифрованная резервная копия вне дома, поддержка). Лицензия на своё железо — право установить РОД на собственный компьютер с необязательными платными обновлениями.",
+     "Возможности каждого плана перечислены на странице цен groznov.net/ru/rod/pricing. В самом продукте мы описываем, что умеет каждая функция и чего она пока не умеет."
+    ]},
+    {"h": "3. Учётная запись семьи", "ps": [
+     "Человек, который заводит семью (глава рода), отвечает за учётную запись, за приглашённых в неё людей и за сохранность паролей и ключей.",
+     "Взрослые присоединяются от своего имени. Детей может добавить только родитель или законный опекун, который и дальше отвечает за пользование ребёнка. РОД не продаётся детям для самостоятельной покупки.",
+     "На домашнем узле или на своём железе ключи шифрования есть только у вашей семьи. Если они утеряны, мы не сможем восстановить зашифрованные данные — храните резервную копию ключа, которую мы помогаем создать."
+    ]},
+    {"h": "4. Заказ, цены и оплата", "ps": [
+     "Оплату картой проводит наш онлайн-реселлер Paddle.com. Paddle.com Market Limited является Merchant of Record для этих заказов: обрабатывает платёж, выставляет счёт, уплачивает налоги с продаж и НДС и обрабатывает возвраты. К платежу применяются условия Paddle для покупателей (Buyer Terms).",
+     "Цены указаны в долларах США. В зависимости от вашей страны при оплате могут добавляться налоги.",
+     "Оплата криптовалютой (USDT в сети TRON, TON и другие монеты через NOWPayments) идёт напрямую продавцу, не через Paddle. Компьютер в составе Узла Рода или Двойного узла продавец выставляет счётом напрямую (банковский перевод или криптовалюта); лицензию и сервис можно оплатить картой через Paddle."
+    ]},
+    {"h": "5. Подписки, продление и отмена", "ps": [
+     "Подписки (облачные планы, «Опека», обновления) автоматически продлеваются на тот же срок — месяц или год — пока вы их не отмените.",
+     "Отменить можно в любой момент в Настройках → Оплата или по ссылке в квитанции Paddle. Доступ сохраняется до конца оплаченного периода, новых списаний не будет.",
+     "Если мы меняем цену вашей подписки, мы сообщим не менее чем за 30 дней до изменения, и вы сможете отменить подписку до того, как новая цена начнёт действовать."
+    ]},
+    {"h": "6. Возвраты", "ps": [
+     "Возвраты — по нашей Политике возвратов на groznov.net/ru/refund: в течение 14 дней с первого платежа возвращаем всё, чем вы ещё не воспользовались; начатая сессия не возвращается. Ваши права потребителя по закону не ограничиваются."
+    ]},
+    {"h": "7. Лицензия на программу", "ps": [
+     "Мы предоставляем вам неисключительную лицензию без права передачи на использование РОДа для вашей семьи. На домашнем узле или своём железе право пользоваться установленной версией бессрочное: она работает без интернета и без подписки. Новые версии и обновления предоставляются, пока действует подписка на обновления или «Опеку».",
+     "Нельзя перепродавать РОД, снимать проверку лицензии или оказывать на нём услуги третьим лицам без нашего письменного согласия. Компоненты с открытым кодом в составе РОДа подчиняются своим лицензиям, и для этих компонентов они имеют приоритет."
+    ]},
+    {"h": "8. Ваши данные принадлежат вам", "ps": [
+     "Всё, что семья вносит в РОД, — фото, документы, записи, факты, заметки — остаётся вашим. Мы не претендуем ни на какие права на это. Мы не показываем рекламу и не обучаем модели ИИ на ваших данных.",
+     "На облачном узле мы обрабатываем ваши данные только для оказания услуги: чтобы хранить их, делать резервные копии и запускать помощников вашей семьи. Выгрузить всё можно в любой момент.",
+     "Вы отвечаете за то, что вправе загружать то, что загружаете, и за согласие людей на изображениях там, где его требует закон, — в частности перед включением распознавания лиц."
+    ]},
+    {"h": "9. Где хранятся ваши данные", "ps": [
+     "Узел Рода, Двойной узел и лицензия на своё железо: данные семьи остаются на вашем собственном компьютере. Наружу ничего не уходит, пока вы сами не откроете дверь наружу (облачная модель, облачный голос, Telegram); каждая такая дверь по умолчанию закрыта.",
+     "Облачные планы: данные семьи хранятся на серверах нашего хостинг-провайдера, в собственном изолированном и зашифрованном узле вашей семьи, под нашей опекой. За то, как они хранятся, перед вами отвечаем мы. Семья в любой момент может перевезти весь узел домой."
+    ]},
+    {"h": "10. Функции искусственного интеллекта", "ps": [
+     "Помощники РОДа — это ИИ. Они могут ошибаться. Они предлагают, а подтверждает человек. Факты, предложенные помощниками, отмечены как предложения, пока их не подтвердит кто-то из семьи.",
+     "РОД не даёт юридических, медицинских, финансовых или заверенных генеалогических консультаций. Важные решения проверяйте у квалифицированного специалиста."
+    ]},
+    {"h": "11. Допустимое использование", "ps": [
+     "Не используйте РОД, чтобы хранить или распространять незаконные материалы, материалы сексуальной эксплуатации детей или материалы, нарушающие права других; чтобы следить за людьми без их согласия; чтобы атаковать, перегружать наши системы или узлы других семей либо получать к ним несанкционированный доступ. Облачный узел, который так используют, мы можем приостановить — с предупреждением, если закон это позволяет."
+    ]},
+    {"h": "12. Оборудование", "ps": [
+     "Компьютер Узла Рода или Двойного узла продаётся по отдельному счёту продавца. Право собственности переходит к вам после полной оплаты. Действуют гарантия производителя и ваши права на товар по закону. Условия и дату доставки согласуем с вами до оплаты."
+    ]},
+    {"h": "13. Доступность и бета", "ps": [
+     "РОД в бете. Мы заботимся о том, чтобы облачные узлы были доступны и имели резервные копии, но не обещаем бесперебойной работы, если иное не согласовано письменно. Домашний узел работает без наших серверов.",
+     "РОД сам себя проверяет и показывает одно из трёх состояний: «порядок», «отказ» или «не смог проверить». Об известных проблемах мы сообщаем на страницах состояния в продукте."
+    ]},
+    {"h": "14. Завершение услуги", "ps": [
+     "Вы можете прекратить пользоваться РОДом в любой момент. Когда облачный план заканчивается, не менее 30 дней у вас сохраняется доступ, чтобы выгрузить данные или перевезти узел домой. После этого облачный узел удаляется, а его резервные копии — в течение 90 дней.",
+     "Мы можем завершить облачный план из-за серьёзного нарушения этих Условий, предупредив вас и дав разумную возможность исправить нарушение, если закон не требует действовать немедленно. Домашний узел или лицензированная установка продолжают работать с имеющейся версией."
+    ]},
+    {"h": "15. Ответственность", "ps": [
+     "Насколько это допускает закон, наша общая ответственность по любому требованию, связанному с РОДом, ограничена суммой, которую вы заплатили нам за 12 месяцев до требования. Мы не отвечаем за косвенные убытки.",
+     "Ничто в этих Условиях не ограничивает ответственность за смерть или вред здоровью по неосторожности, за мошенничество или иную ответственность, которую закон не позволяет ограничивать, и не затрагивает ваших прав потребителя."
+    ]},
+    {"h": "16. Изменение Условий", "ps": [
+     "Мы можем обновлять эти Условия. О существенных изменениях мы сообщим не менее чем за 30 дней — письмом или в продукте. Если вы не согласны с изменением, вы можете отменить подписку до того, как оно вступит в силу."
+    ]},
+    {"h": "17. Право и споры", "ps": [
+     "Эти Условия регулируются правом Украины. Если вы потребитель, за вами также сохраняется защита императивных норм страны, где вы живёте, и вы можете обратиться в суд этой страны.",
+     "Сначала напишите, пожалуйста, на support@groznov.net: большинство вопросов напрямую решается быстрее."
+    ]},
+    {"h": "18. Контакты", "ps": [
+     "ФОП Колмикова Юлия Валериевна, Украина. Поддержка: support@groznov.net. Оплата: billing@groznov.net."
+    ]}
+   ]
+  }
+ },
+ "privacy": {
+  "en": {
+   "title": "ROD — Privacy Policy",
+   "updated": "Effective as of 14 December 2026.",
+   "sections": [
+    {"h": "1. Who is responsible", "ps": [
+     "Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Ukraine, is responsible for the personal data described in this Policy, under the EU and UK General Data Protection Regulation (GDPR) where they apply and the Law of Ukraine “On Personal Data Protection”.",
+     "Privacy questions and requests: support@groznov.net (subject “Privacy”). We have no establishment in the EU or the UK; residents there can contact us directly at the same address."
+    ]},
+    {"h": "2. Where your family’s data lives", "ps": [
+     "Home Node, Twin Node and Own Hardware licence. Your family’s data is kept on your own computer. We do not receive it, and nothing leaves the computer unless you yourself open a door to the outside: a cloud model, a cloud voice or Telegram. Each door is closed by default, and the product shows who will receive the data before you open it. If you order Care, the off-site backup is encrypted on your computer with your family’s key before it leaves; we store it but cannot read it.",
+     "Hosted plans. Your family’s data is kept on servers of our hosting provider, in your family’s own isolated node, encrypted at rest, under our care. For this content we act on your family’s instructions: we store it, back it up and run your family’s assistants — nothing else. Your family can export everything or move the node home at any time."
+    ]},
+    {"h": "3. What we collect about our customers", "ps": [
+     "Contact and account data: name, email, the family name you choose, the roles of family members you invite.",
+     "Order and billing data: plan, amounts, invoices and payment status. Card payments are handled by Paddle — we never see your full card number. For cryptocurrency payments: the transaction hash, network and the address you give us for a refund.",
+     "Correspondence with support. Technical data: IP address, time and type of request in the logs of our website, download server and hosted nodes — used for security and to fix errors.",
+     "Our website groznov.net sets no tracking or advertising cookies. It stores only your light/dark theme choice in your own browser."
+    ]},
+    {"h": "4. Family content on hosted nodes", "ps": [
+     "What your family puts into ROD may include personal data of living and deceased relatives, including children: photos, documents, audio, interviews, dates and places of life, family facts. Children appear in ROD only when added by a parent or guardian.",
+     "Face recognition is off by default. It is turned on only by the head of the family or the keeper of the hearth, with the consent of the adults concerned and, for children, of their guardians. Face prints are kept only in your family’s node and are never sent to us or to third parties; anyone can erase their face prints with one button.",
+     "Your family decides what is stored and who sees it. Members can ask the head of the family, or us, to correct or remove data about themselves."
+    ]},
+    {"h": "5. Why we process data and on what legal basis", "ps": [
+     "To provide ROD and the hosted node you ordered, support and updates — performance of the contract.",
+     "Accounting, tax and the law — legal obligation. Security, preventing abuse and fixing errors — our legitimate interest. Face recognition, cloud doors and other optional features — your consent, which you can withdraw at any time."
+    ]},
+    {"h": "6. What we never do", "ps": [
+     "We do not sell or rent personal data. We do not show advertising. We do not use your family’s content to train AI models. We do not build marketing profiles. We do not take decisions with legal effect about you by automated means alone."
+    ]},
+    {"h": "7. Who receives data", "ps": [
+     "Paddle.com Market Limited (United Kingdom) — Merchant of Record for card payments: payment, invoicing, tax and refunds; Paddle processes your payment data under its own privacy notice.",
+     "NOWPayments (Netherlands) — only if you pay in cryptocurrency through it.",
+     "Cloudflare (USA) — delivery and protection of our website, DNS, forwarding of our support email, distribution of ROD installation packages.",
+     "Our hosting provider — servers for hosted family nodes. We name the provider and the country of its data centre in the product and on this page before your family’s node is created.",
+     "Providers of cloud models, cloud voice or Telegram — only if your family opens that door, and only what is sent through it. The product names the provider before you open the door.",
+     "Authorities — only when the law requires it, and we tell you unless the law forbids it."
+    ]},
+    {"h": "8. International transfers", "ps": [
+     "Some of these providers are outside your country. Where data leaves the EEA or the UK, we rely on adequacy decisions or the European Commission’s Standard Contractual Clauses offered by these providers."
+    ]},
+    {"h": "9. How long we keep data", "ps": [
+     "Account and support data — while you are a customer and up to 3 years after, to answer questions and claims. Invoices and payment records — as long as tax and accounting law requires (in Ukraine generally 3 years, longer where another law applies). Technical logs — up to 90 days.",
+     "Hosted node content — while the plan is active; after it ends you have at least 30 days to export or move home, then the node is deleted, and its backups within 90 days."
+    ]},
+    {"h": "10. How we protect data", "ps": [
+     "Each family’s node is isolated from others and encrypted at rest. Connections are encrypted (TLS). Access by our staff to a hosted node is limited to what is needed to keep it running, and every access is logged. ROD keeps a journal of decisions in which each entry is linked to the previous one, so a silent change is visible.",
+     "If a personal data breach happens that is likely to put you at risk, we will inform you and the competent authority without undue delay, as the law requires."
+    ]},
+    {"h": "11. Your rights", "ps": [
+     "You have the right to access your data, correct it, delete it, restrict or object to its processing, receive it in a portable format, and withdraw consent at any time. California residents also have the right to know and delete, and we do not sell or share personal information.",
+     "Write to support@groznov.net. We answer within 30 days. We may ask you to confirm who you are before acting on a request."
+    ]},
+    {"h": "12. Children", "ps": [
+     "ROD is not offered to children for independent purchase or sign-up. Children’s data is entered only by parents or guardians, who can see, correct and delete it at any time. A child in ROD is always under the care of an adult."
+    ]},
+    {"h": "13. Complaints", "ps": [
+     "If you believe we have mishandled your data, please write to us first. You can also complain to the Ukrainian Parliament Commissioner for Human Rights (ombudsman.gov.ua), to the data protection authority of your EU country (edpb.europa.eu), or in the UK to the Information Commissioner’s Office (ico.org.uk)."
+    ]},
+    {"h": "14. Changes to this Policy", "ps": [
+     "We will publish changes on this page. For material changes we will tell you at least 30 days in advance by email or in the product."
+    ]}
+   ]
+  },
+  "uk": {
+   "title": "РІД — Політика конфіденційності",
+   "updated": "Чинна редакція від 14 грудня 2026 р.",
+   "sections": [
+    {"h": "1. Хто відповідає", "ps": [
+     "За персональні дані, описані в цій Політиці, відповідає ФОП Колмикова Юлія Валеріївна, Україна, — згідно із Законом України «Про захист персональних даних» та Загальним регламентом ЄС і Великої Британії про захист даних (GDPR) там, де вони застосовуються.",
+     "Питання і запити щодо даних: support@groznov.net (тема «Конфіденційність»). Представництва в ЄС чи Великій Британії в нас немає; мешканці цих країн можуть писати нам напряму на ту саму адресу."
+    ]},
+    {"h": "2. Де живуть дані вашої родини", "ps": [
+     "Вузол Роду, Подвійний вузол і ліцензія на власне залізо. Дані родини зберігаються на вашому власному комп’ютері. Ми їх не отримуємо, і нічого не виходить з комп’ютера, доки ви самі не відчините двері назовні: хмарну модель, хмарний голос чи Telegram. Кожні двері за замовчуванням зачинені, і продукт показує, хто отримає дані, перш ніж ви їх відчините. Якщо ви замовили «Опіку», резервна копія поза домом шифрується ключем вашої родини ще на вашому комп’ютері; ми її зберігаємо, але прочитати не можемо.",
+     "Хмарні плани. Дані родини зберігаються на серверах нашого хостинг-провайдера, у власному ізольованому вузлі родини, зашифровані, під нашою опікою. Із цими даними ми діємо за вказівками вашої родини: зберігаємо їх, робимо резервні копії і запускаємо помічників родини — і нічого більше. Родина будь-коли може вивантажити все або перевезти вузол додому."
+    ]},
+    {"h": "3. Що ми збираємо про клієнтів", "ps": [
+     "Контактні дані й дані облікового запису: ім’я, email, обрана назва родини, ролі запрошених членів родини.",
+     "Дані замовлень і оплати: план, суми, рахунки і стан оплати. Оплату карткою обробляє Paddle — повного номера картки ми не бачимо ніколи. Для оплати криптовалютою: хеш транзакції, мережа і адреса, яку ви вкажете для повернення.",
+     "Листування з підтримкою. Технічні дані: IP-адреса, час і тип запиту в журналах нашого сайту, сервера завантажень і хмарних вузлів — для безпеки і виправлення помилок.",
+     "Наш сайт groznov.net не ставить кукі для стеження чи реклами. Він зберігає лише ваш вибір світлої чи темної теми — у вашому ж браузері."
+    ]},
+    {"h": "4. Дані родини на хмарних вузлах", "ps": [
+     "Те, що родина вносить у РІД, може містити персональні дані живих і померлих родичів, зокрема дітей: фото, документи, аудіо, інтерв’ю, дати й місця життя, родинні факти. Діти з’являються в РОДі лише тоді, коли їх додав батько, мати чи опікун.",
+     "Розпізнавання облич за замовчуванням вимкнене. Його вмикає лише голова роду або берегиня, за згодою дорослих, яких це стосується, а щодо дітей — їхніх опікунів. Відбитки облич зберігаються лише у вузлі вашої родини і ніколи не надсилаються нам чи третім особам; будь-хто може стерти відбитки свого обличчя однією кнопкою.",
+     "Що зберігати і хто це бачить, вирішує ваша родина. Член родини може попросити голову роду або нас виправити чи видалити дані про себе."
+    ]},
+    {"h": "5. Навіщо ми обробляємо дані і на якій підставі", "ps": [
+     "Щоб надати РІД і замовлений хмарний вузол, підтримку й оновлення, — виконання договору.",
+     "Облік, податки і вимоги закону — юридичний обов’язок. Безпека, запобігання зловживанням і виправлення помилок — наш законний інтерес. Розпізнавання облич, двері назовні та інші необов’язкові функції — ваша згода, яку можна відкликати будь-коли."
+    ]},
+    {"h": "6. Чого ми не робимо ніколи", "ps": [
+     "Ми не продаємо і не здаємо в оренду персональні дані. Не показуємо рекламу. Не навчаємо моделі ШІ на даних вашої родини. Не складаємо маркетингових профілів. Не ухвалюємо щодо вас рішень з юридичними наслідками виключно автоматично."
+    ]},
+    {"h": "7. Хто отримує дані", "ps": [
+     "Paddle.com Market Limited (Велика Британія) — Merchant of Record для оплати карткою: платіж, рахунки, податки і повернення; свої дані про платіж Paddle обробляє згідно з власним повідомленням про конфіденційність.",
+     "NOWPayments (Нідерланди) — лише якщо ви платите криптовалютою через цей сервіс.",
+     "Cloudflare (США) — доставка і захист нашого сайту, DNS, пересилання листів підтримки, роздача інсталяційних пакетів РОДу.",
+     "Наш хостинг-провайдер — сервери для хмарних вузлів родин. Назву провайдера і країну його дата-центру ми вказуємо в продукті й на цій сторінці до того, як буде створено вузол вашої родини.",
+     "Постачальники хмарних моделей, хмарного голосу чи Telegram — лише якщо ваша родина відчинила ці двері, і лише те, що через них надіслано. Продукт називає постачальника, перш ніж ви відчините двері.",
+     "Державні органи — лише коли цього вимагає закон, і ми повідомимо вас, якщо закон цього не забороняє."
+    ]},
+    {"h": "8. Передача за кордон", "ps": [
+     "Частина цих постачальників перебуває за межами вашої країни. Коли дані залишають ЄЕЗ чи Велику Британію, ми спираємося на рішення про адекватність захисту або на Стандартні договірні умови Європейської комісії, які пропонують ці постачальники."
+    ]},
+    {"h": "9. Скільки ми зберігаємо дані", "ps": [
+     "Дані облікового запису і листування з підтримкою — поки ви клієнт і до 3 років після, щоб відповідати на питання і претензії. Рахунки й записи про оплату — стільки, скільки вимагає податкове і бухгалтерське законодавство (в Україні зазвичай 3 роки, довше — якщо цього вимагає інший закон). Технічні журнали — до 90 днів.",
+     "Дані хмарного вузла — поки діє план; після його завершення щонайменше 30 днів у вас є, щоб вивантажити дані чи перевезти вузол додому, потім вузол видаляється, а його резервні копії — протягом 90 днів."
+    ]},
+    {"h": "10. Як ми захищаємо дані", "ps": [
+     "Вузол кожної родини ізольований від інших і зашифрований. З’єднання шифруються (TLS). Доступ наших людей до хмарного вузла обмежений тим, що потрібно для його роботи, і кожен такий доступ записується. РІД веде журнал рішень, де кожен запис пов’язаний з попереднім, тож тиха зміна буде помітна.",
+     "Якщо станеться витік персональних даних, що може загрожувати вам, ми без зайвої затримки повідомимо вас і компетентний орган, як того вимагає закон."
+    ]},
+    {"h": "11. Ваші права", "ps": [
+     "Ви маєте право на доступ до своїх даних, їх виправлення, видалення, обмеження обробки чи заперечення проти неї, отримання даних у переносному форматі та відкликання згоди будь-коли. Мешканці Каліфорнії мають також право знати і видаляти дані; ми не продаємо і не передаємо персональну інформацію.",
+     "Пишіть на support@groznov.net. Відповідаємо протягом 30 днів. Перш ніж виконати запит, можемо попросити підтвердити, що це ви."
+    ]},
+    {"h": "12. Діти", "ps": [
+     "РІД не продається дітям і не реєструє їх самостійно. Дані дітей вносять лише батьки чи опікуни, які будь-коли можуть їх переглянути, виправити і видалити. Дитина в РОДі завжди під опікою дорослого."
+    ]},
+    {"h": "13. Скарги", "ps": [
+     "Якщо ви вважаєте, що ми неналежно поводимося з вашими даними, напишіть спершу нам. Ви також можете звернутися до Уповноваженого Верховної Ради України з прав людини (ombudsman.gov.ua), до органу захисту даних своєї країни ЄС (edpb.europa.eu) або у Великій Британії — до Information Commissioner’s Office (ico.org.uk)."
+    ]},
+    {"h": "14. Зміни Політики", "ps": [
+     "Зміни ми публікуємо на цій сторінці. Про суттєві зміни повідомимо щонайменше за 30 днів — листом або в продукті."
+    ]}
+   ]
+  },
+  "ru": {
+   "title": "РОД — Политика конфиденциальности",
+   "updated": "Действующая редакция от 14 декабря 2026 г.",
+   "sections": [
+    {"h": "1. Кто отвечает", "ps": [
+     "За персональные данные, описанные в этой Политике, отвечает ФОП Колмикова Юлия Валериевна, Украина, — в соответствии с Законом Украины «О защите персональных данных» и Общим регламентом ЕС и Великобритании о защите данных (GDPR) там, где они применяются.",
+     "Вопросы и запросы о данных: support@groznov.net (тема «Конфиденциальность»). Представительства в ЕС или Великобритании у нас нет; жители этих стран могут писать нам напрямую на тот же адрес."
+    ]},
+    {"h": "2. Где живут данные вашей семьи", "ps": [
+     "Узел Рода, Двойной узел и лицензия на своё железо. Данные семьи хранятся на вашем собственном компьютере. Мы их не получаем, и ничего не покидает компьютер, пока вы сами не откроете дверь наружу: облачную модель, облачный голос или Telegram. Каждая дверь по умолчанию закрыта, и продукт показывает, кто получит данные, прежде чем вы её откроете. Если вы заказали «Опеку», резервная копия вне дома шифруется ключом вашей семьи ещё на вашем компьютере; мы её храним, но прочитать не можем.",
+     "Облачные планы. Данные семьи хранятся на серверах нашего хостинг-провайдера, в собственном изолированном узле семьи, в зашифрованном виде, под нашей опекой. С этими данными мы действуем по указаниям вашей семьи: храним их, делаем резервные копии и запускаем помощников семьи — и ничего больше. Семья в любой момент может выгрузить всё или перевезти узел домой."
+    ]},
+    {"h": "3. Что мы собираем о клиентах", "ps": [
+     "Контактные данные и данные учётной записи: имя, email, выбранное название семьи, роли приглашённых членов семьи.",
+     "Данные заказов и оплаты: план, суммы, счета и статус оплаты. Оплату картой обрабатывает Paddle — полного номера карты мы не видим никогда. Для оплаты криптовалютой: хеш транзакции, сеть и адрес, который вы укажете для возврата.",
+     "Переписка с поддержкой. Технические данные: IP-адрес, время и тип запроса в журналах нашего сайта, сервера загрузок и облачных узлов — для безопасности и исправления ошибок.",
+     "Наш сайт groznov.net не ставит cookie для слежки или рекламы. Он хранит только ваш выбор светлой или тёмной темы — в вашем же браузере."
+    ]},
+    {"h": "4. Данные семьи на облачных узлах", "ps": [
+     "То, что семья вносит в РОД, может содержать персональные данные живых и умерших родственников, в том числе детей: фото, документы, аудио, интервью, даты и места жизни, семейные факты. Дети появляются в РОДе только тогда, когда их добавил родитель или опекун.",
+     "Распознавание лиц по умолчанию выключено. Его включает только глава рода или хранитель очага, с согласия взрослых, которых это касается, а за детей — их опекунов. Отпечатки лиц хранятся только в узле вашей семьи и никогда не отправляются нам или третьим лицам; любой может стереть отпечатки своего лица одной кнопкой.",
+     "Что хранить и кто это видит, решает ваша семья. Член семьи может попросить главу рода или нас исправить или удалить данные о себе."
+    ]},
+    {"h": "5. Зачем мы обрабатываем данные и на каком основании", "ps": [
+     "Чтобы предоставить РОД и заказанный облачный узел, поддержку и обновления, — исполнение договора.",
+     "Учёт, налоги и требования закона — юридическая обязанность. Безопасность, предотвращение злоупотреблений и исправление ошибок — наш законный интерес. Распознавание лиц, двери наружу и другие необязательные функции — ваше согласие, которое можно отозвать в любой момент."
+    ]},
+    {"h": "6. Чего мы не делаем никогда", "ps": [
+     "Мы не продаём и не сдаём в аренду персональные данные. Не показываем рекламу. Не обучаем модели ИИ на данных вашей семьи. Не составляем маркетинговых профилей. Не принимаем в отношении вас решений с юридическими последствиями исключительно автоматически."
+    ]},
+    {"h": "7. Кто получает данные", "ps": [
+     "Paddle.com Market Limited (Великобритания) — Merchant of Record для оплаты картой: платёж, счета, налоги и возвраты; свои данные о платеже Paddle обрабатывает по собственному уведомлению о конфиденциальности.",
+     "NOWPayments (Нидерланды) — только если вы платите криптовалютой через этот сервис.",
+     "Cloudflare (США) — доставка и защита нашего сайта, DNS, пересылка писем поддержки, раздача установочных пакетов РОДа.",
+     "Наш хостинг-провайдер — серверы для облачных узлов семей. Название провайдера и страну его дата-центра мы указываем в продукте и на этой странице до того, как будет создан узел вашей семьи.",
+     "Поставщики облачных моделей, облачного голоса или Telegram — только если ваша семья открыла эту дверь, и только то, что через неё отправлено. Продукт называет поставщика, прежде чем вы откроете дверь.",
+     "Государственные органы — только когда этого требует закон, и мы сообщим вам, если закон этого не запрещает."
+    ]},
+    {"h": "8. Передача за рубеж", "ps": [
+     "Часть этих поставщиков находится за пределами вашей страны. Когда данные покидают ЕЭЗ или Великобританию, мы опираемся на решения об адекватности защиты или на Стандартные договорные условия Европейской комиссии, которые предлагают эти поставщики."
+    ]},
+    {"h": "9. Сколько мы храним данные", "ps": [
+     "Данные учётной записи и переписка с поддержкой — пока вы клиент и до 3 лет после, чтобы отвечать на вопросы и претензии. Счета и записи об оплате — столько, сколько требует налоговое и бухгалтерское законодательство (в Украине обычно 3 года, дольше — если этого требует другой закон). Технические журналы — до 90 дней.",
+     "Данные облачного узла — пока действует план; после его окончания не менее 30 дней у вас есть, чтобы выгрузить данные или перевезти узел домой, затем узел удаляется, а его резервные копии — в течение 90 дней."
+    ]},
+    {"h": "10. Как мы защищаем данные", "ps": [
+     "Узел каждой семьи изолирован от других и зашифрован. Соединения шифруются (TLS). Доступ наших людей к облачному узлу ограничен тем, что нужно для его работы, и каждый такой доступ записывается. РОД ведёт журнал решений, где каждая запись связана с предыдущей, так что тихое изменение будет заметно.",
+     "Если произойдёт утечка персональных данных, которая может угрожать вам, мы без лишней задержки сообщим вам и компетентному органу, как того требует закон."
+    ]},
+    {"h": "11. Ваши права", "ps": [
+     "Вы вправе получить доступ к своим данным, исправить их, удалить, ограничить их обработку или возразить против неё, получить данные в переносимом формате и отозвать согласие в любой момент. Жители Калифорнии также имеют право знать и удалять данные; мы не продаём и не передаём персональную информацию.",
+     "Пишите на support@groznov.net. Отвечаем в течение 30 дней. Прежде чем выполнить запрос, можем попросить подтвердить, что это вы."
+    ]},
+    {"h": "12. Дети", "ps": [
+     "РОД не продаётся детям и не регистрирует их самостоятельно. Данные детей вносят только родители или опекуны, которые в любой момент могут их просмотреть, исправить и удалить. Ребёнок в РОДе всегда под опекой взрослого."
+    ]},
+    {"h": "13. Жалобы", "ps": [
+     "Если вы считаете, что мы ненадлежаще обращаемся с вашими данными, напишите сначала нам. Вы также можете обратиться к Уполномоченному Верховной Рады Украины по правам человека (ombudsman.gov.ua), в орган защиты данных своей страны ЕС (edpb.europa.eu) или в Великобритании — в Information Commissioner’s Office (ico.org.uk)."
+    ]},
+    {"h": "14. Изменения Политики", "ps": [
+     "Изменения мы публикуем на этой странице. О существенных изменениях сообщим не менее чем за 30 дней — письмом или в продукте."
+    ]}
+   ]
+  }
+ }
+}

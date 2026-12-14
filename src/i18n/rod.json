@@ -4,7 +4,7 @@
     "back": "← К Дому",
     "kicker": "РОД · бета для семей",
     "title": "Память семьи — у вас дома, а не в чужом облаке",
-    "sub": "РОД — домашняя система для всей семьи. Она хранит ваш семейный архив, память о людях рода и семейные дела на вашем собственном компьютере. Помощники РОДа работают только на вашу семью и спрашивают разрешения у людей. Наружу ничего не уходит, и всё продолжает работать, даже если нас когда-нибудь не станет.",
+    "sub": "РОД — домашняя система для всей семьи. Она хранит ваш семейный архив, память о людях рода и семейные дела. Помощники РОДа работают только на вашу семью и спрашивают разрешения у людей. Если РОД стоит у вас дома — на нашей коробке или на вашем собственном компьютере, — наружу ничего не уходит, и всё продолжает работать, даже если нас когда-нибудь не станет.",
     "motto": "Служит роду поколениями и никому, кроме рода, не отвечает.",
     "idea_eyebrow": "Главная мысль",
     "idea_title": "Это не приложение. Это операционная система для семьи",
@@ -18,17 +18,17 @@
       {
         "tema": "Где живут ваши фото и память",
         "rynok": "В облаке компании. Доступ есть, пока вы платите и пока компания жива.",
-        "rod": "На вашем компьютере дома — или, если выберете облачный план, на собственном изолированном узле вашей семьи у Дома, который в любой момент переезжает домой. Без рекламы и без обучения моделей на ваших данных."
+        "rod": "Коробка у вас дома или лицензия на ваш компьютер — всё хранится у вас, а не в чужом облаке. Облачный план — на собственном изолированном узле вашей семьи: он стоит на серверах нашего хостинг-провайдера, под опекой Дома, и в любой момент переезжает домой. В обоих случаях — без рекламы и без обучения моделей на ваших данных."
       },
       {
         "tema": "Кто ещё на них смотрит",
         "rynok": "Сервис анализирует ваши данные, учит на них свои модели, показывает рекламу.",
-        "rod": "Слежки нет. Три двери наружу (облачная модель, облачный голос, Telegram) закрыты, пока вы сами их не откроете. Каждое такое обещание проверяется автоматическим тестом."
+        "rod": "Слежки нет. Три двери наружу (облачная модель, облачный голос, Telegram) закрыты, пока вы сами их не откроете. Каждое такое обещание проверяется автоматическим тестом. На облачном узле доступ наших людей ограничен обслуживанием и записывается в журнал."
       },
       {
         "tema": "Помощник с ИИ",
         "rynok": "Один помощник на всех, а то, что он о вас помнит, хранится у чужих людей.",
-        "rod": "Шесть помощников вашего рода: Секретарь, Летописец, Управляющий, Наставник, Советник, Смотритель. У каждого своё дело и свои границы. Думают они на вашей машине."
+        "rod": "Шесть помощников вашего рода: Секретарь, Летописец, Управляющий, Наставник, Советник, Смотритель. У каждого своё дело и свои границы. Думают они на машине вашей семьи — дома или на её облачном узле."
       },
       {
         "tema": "Семья",
@@ -124,7 +124,7 @@
     "dom_note": "Пишем честно: память рода, напоминания и дела уже есть; разговор голосом коробка ведёт, если на этом же компьютере стоит сервер распознавания речи. Узнавание каждого по голосу и управление устройствами — в постройке. Каждую способность добавим на эту страницу в день, когда она проверена.",
     "more": "Подробнее",
     "compare_more": "Показать все отличия",
-    "desc": "Домашняя система для всей семьи: архив, память о людях рода и семейные дела — на вашем собственном компьютере, без чужого облака. Бета для семей.",
+    "desc": "Домашняя система для всей семьи: архив, память о людях рода и семейные дела — на вашем собственном компьютере, без чужого облака, или на изолированном облачном узле семьи под опекой Дома. Бета для семей.",
     "tiers_cap": "Какая модель подойдёт вашему компьютеру",
     "tiers_head": [
       "Модель",
@@ -152,7 +152,7 @@
     "back": "← To the House",
     "kicker": "ROD · beta for families",
     "title": "Your family's memory lives at home, not in someone else's cloud",
-    "sub": "ROD is a home system for the whole family. It keeps your family archive, the memory of your people and your family's affairs on your own computer. ROD's helpers work only for your family and ask people for permission. Nothing leaves the house, and everything keeps working even if one day we are gone.",
+    "sub": "ROD is a home system for the whole family. It keeps your family archive, the memory of your people and your family's affairs. ROD's helpers work only for your family and ask people for permission. When ROD lives in your home — on our box or on your own computer — nothing leaves the house, and everything keeps working even if one day we are gone.",
     "motto": "Serves the family for generations and answers to no one else.",
     "idea_eyebrow": "The core idea",
     "idea_title": "Not an app. An operating system for a family",
@@ -166,17 +166,17 @@
       {
         "tema": "Where your photos and memories live",
         "rynok": "In a company's cloud. You keep access while you pay and while the company exists.",
-        "rod": "On your computer at home — or, if you choose a cloud plan, on your family's own isolated node kept by the House, which can move home at any moment. No ads, and no training of models on your data."
+        "rod": "A box in your home or a licence for your own computer — everything stays with you, not in someone else's cloud. A hosted plan — your family's own isolated node, running on our hosting provider's servers in the House's care, which can move home at any moment. Either way: no ads, and no training of models on your data."
       },
       {
         "tema": "Who else looks at them",
         "rynok": "The service analyses your data, trains its models on it and shows you ads.",
-        "rod": "No tracking. Three doors to the outside (a cloud model, a cloud voice, Telegram) stay closed until you open them yourself. Every one of these promises is checked by an automated test."
+        "rod": "No tracking. Three doors to the outside (a cloud model, a cloud voice, Telegram) stay closed until you open them yourself. Every one of these promises is checked by an automated test. On a hosted node our staff's access is limited to maintenance and every access is logged."
       },
       {
         "tema": "The AI helper",
         "rynok": "One helper for everyone, and what it remembers about you is stored by strangers.",
-        "rod": "Six helpers of your family: Secretary, Chronicler, Steward, Mentor, Advisor, Warden. Each has its own job and its own limits. They think on your machine."
+        "rod": "Six helpers of your family: Secretary, Chronicler, Steward, Mentor, Advisor, Warden. Each has its own job and its own limits. They think on your family's machine — at home or on its hosted node."
       },
       {
         "tema": "Family",
@@ -272,7 +272,7 @@
     "dom_note": "Plainly: family memory, reminders and chores are already there; the box holds a voice conversation if a speech-recognition server runs on the same computer. Recognising each person by voice and controlling devices are being built. We'll add each capability to this page on the day it's proven.",
     "more": "Read more",
     "compare_more": "Show all the differences",
-    "desc": "A home system for the whole family: the archive, the memory of your people and family affairs on your own computer, with no one else's cloud. Beta for families.",
+    "desc": "A home system for the whole family: the archive, the memory of your people and family affairs — on your own computer with no one else's cloud, or on your family's isolated hosted node in the House's care. Beta for families.",
     "tiers_cap": "Which model suits your computer",
     "tiers_head": [
       "Model",
@@ -300,7 +300,7 @@
     "back": "← До Дому",
     "kicker": "РІД · бета для родин",
     "title": "Пам'ять родини — у вас вдома, а не в чужій хмарі",
-    "sub": "РІД — домашня система для всієї родини. Вона зберігає ваш родинний архів, пам'ять про людей роду і родинні справи на вашому власному комп'ютері. Помічники РОДу працюють лише на вашу родину і питають дозволу в людей. Назовні нічого не йде, і все продовжує працювати, навіть якщо колись нас не стане.",
+    "sub": "РІД — домашня система для всієї родини. Вона зберігає ваш родинний архів, пам'ять про людей роду і родинні справи. Помічники РОДу працюють лише на вашу родину і питають дозволу в людей. Якщо РІД стоїть у вас удома — на нашій коробці чи на вашому власному комп'ютері, — назовні нічого не йде, і все продовжує працювати, навіть якщо колись нас не стане.",
     "motto": "Служить роду поколіннями і нікому, крім роду, не відповідає.",
     "idea_eyebrow": "Головна думка",
     "idea_title": "Це не застосунок. Це операційна система для родини",
@@ -314,17 +314,17 @@
       {
         "tema": "Де живуть ваші фото і пам'ять",
         "rynok": "У хмарі компанії. Доступ є, поки ви платите і поки компанія жива.",
-        "rod": "На вашому комп'ютері вдома — або, якщо оберете хмарний план, на власному ізольованому вузлі вашої родини в Дому, який у будь-який момент переїжджає додому. Без реклами і без навчання моделей на ваших даних."
+        "rod": "Коробка у вас удома чи ліцензія на ваш комп'ютер — усе зберігається у вас, а не в чужій хмарі. Хмарний план — на власному ізольованому вузлі вашої родини: він стоїть на серверах нашого хостинг-провайдера, під опікою Дому, і будь-коли переїжджає додому. В обох випадках — без реклами і без навчання моделей на ваших даних."
       },
       {
         "tema": "Хто ще на них дивиться",
         "rynok": "Сервіс аналізує ваші дані, вчить на них свої моделі, показує рекламу.",
-        "rod": "Стеження немає. Троє дверей назовні (хмарна модель, хмарний голос, Telegram) зачинені, доки ви самі їх не відчините. Кожну таку обіцянку перевіряє автоматичний тест."
+        "rod": "Стеження немає. Троє дверей назовні (хмарна модель, хмарний голос, Telegram) зачинені, доки ви самі їх не відчините. Кожну таку обіцянку перевіряє автоматичний тест. На хмарному вузлі доступ наших людей обмежений обслуговуванням і записується в журнал."
       },
       {
         "tema": "Помічник зі ШІ",
         "rynok": "Один помічник на всіх, а те, що він про вас пам'ятає, зберігається в чужих людей.",
-        "rod": "Шість помічників вашого роду: Секретар, Літописець, Управитель, Наставник, Радник, Доглядач. У кожного своя справа і свої межі. Думають вони на вашій машині."
+        "rod": "Шість помічників вашого роду: Секретар, Літописець, Управитель, Наставник, Радник, Доглядач. У кожного своя справа і свої межі. Думають вони на машині вашої родини — вдома чи на її хмарному вузлі."
       },
       {
         "tema": "Родина",
@@ -420,7 +420,7 @@
     "dom_note": "Пишемо чесно: пам'ять роду, нагадування і справи вже є; розмову голосом коробка веде, якщо на цьому ж комп'ютері стоїть сервер розпізнавання мовлення. Впізнавання кожного за голосом і керування пристроями — у будівництві. Кожну здатність додамо на цю сторінку в день, коли її перевірено.",
     "more": "Докладніше",
     "compare_more": "Показати всі відмінності",
-    "desc": "Домашня система для всієї родини: архів, пам'ять про людей роду і родинні справи — на вашому власному комп'ютері, без чужої хмари. Бета для родин.",
+    "desc": "Домашня система для всієї родини: архів, пам'ять про людей роду і родинні справи — на вашому власному комп'ютері, без чужої хмари, або на ізольованому хмарному вузлі родини під опікою Дому. Бета для родин.",
     "tiers_cap": "Яка модель підійде вашому комп'ютеру",
     "tiers_head": [
       "Модель",
