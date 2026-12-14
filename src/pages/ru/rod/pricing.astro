@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Header from "../../../components/Header.astro";
+import PricingPage from "../../../components/PricingPage.astro";
+import Footer from "../../../components/Footer.astro";
+import t from "../../../i18n/ru.json";
+import pricing from "../../../i18n/rod-pricing.json";
+
+const locale = "ru" as const;
+const p = pricing[locale];
+---
+
+<BaseLayout locale={locale} pageTitle={p.title_tag} pageDescription={p.desc} path="/rod/pricing" ogPage="rod">
+  <Header locale={locale} t={t} path="/rod/pricing" hall />
+  <PricingPage p={p} locale={locale} />
+  <Footer t={t} locale={locale} />
+</BaseLayout>

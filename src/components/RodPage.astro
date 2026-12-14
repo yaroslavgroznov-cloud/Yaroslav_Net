@@ -7,6 +7,7 @@ import { ROD_FAMILY_ENTRY } from "../lib/rod";
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { p: any; t: any; locale: Locale; }
 const { p, t, locale } = Astro.props;
+const ceny = `${locale === "en" ? "" : "/" + locale}/rod/pricing`;
 const pismo = `mailto:contact@groznov.net?subject=${encodeURIComponent(p.beta_tema)}`;
 const [lead, promise] = split(p.sub, 2);
 // Лица: «выключено по умолчанию» обязано быть видно сразу, а не под раскрытием
@@ -26,7 +27,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
       <h1>{p.title.replace(/ (в?дома|home),/, "\u00a0$1,").replace(" у вас", " у\u00a0вас")}</h1>
       <div class="under">
         <p class="hero-lead">{lead}</p>
-        <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><span>{t.home.rod.beta}</span></p>
+        <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><span>{t.home.rod.beta}</span><a class="link" href={ceny}>{p.ceny_link}</a></p>
         <div class="family-access"><a class="link" href={ROD_FAMILY_ENTRY}>{t.home.rod.entry_label}</a><p>{t.home.rod.entry_note}</p></div>
       </div>
       <div class="slot"><RodWindow t={t} /></div>
@@ -120,6 +121,14 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
         <div class="body-text"><p>{p.dom_p1}</p><p class="honest">{p.dom_note}</p></div>
         <details class="fold"><summary aria-label={`${p.more}: ${p.dom_title}`}>{p.more}</summary><p>{p.dom_p2}</p><p>{p.dom_p3}</p></details>
       </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap ceny">
+      <h2 class="display">{p.ceny_title}</h2>
+      <p>{p.ceny_p}</p>
+      <a class="btn-house cta-button" href={ceny}>{p.ceny_link}</a>
     </div>
   </section>
 
@@ -223,5 +232,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
   .beta { background: var(--color-hall) radial-gradient(60rem 36rem at 80% 50%, #3b2416 0, transparent 70%); }
   .beta .display { max-width: 46rem; }
   .beta .hero-lead { margin: 1.5rem 0 2rem; }
+  .ceny { display: grid; gap: 1rem; justify-items: start; }
+  .ceny p { max-width: 38rem; font-size: 1.1875rem; line-height: 1.55; color: var(--color-sepia); }
   .mail { color: var(--color-umber); padding-block: .5rem; }
 </style>

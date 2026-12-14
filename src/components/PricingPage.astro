@@ -1,0 +1,134 @@
+---
+// Цены РОДа (утверждены 14.12.2026): облачный узел семьи и узел дома. Числа — lib/rod-pricing.ts, тексты — i18n/rod-pricing.json.
+// Бета: кнопки «Заявка» — письмо, как у кнопки беты на странице РОДа; купить здесь пока нельзя, и страница это говорит.
+import { PLANS, usd, offers } from "../lib/rod-pricing";
+import prodavec from "../legal/prodavec.json";
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { p: any; locale: Locale; }
+const { p, locale } = Astro.props;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const back = `${prefix}/rod`;
+const mail = (name: string) => `mailto:contact@groznov.net?subject=${encodeURIComponent(`${p.subject}: ${name}`)}`;
+const hosted = PLANS.filter((x) => x.kind === "hosted");
+const boxes = PLANS.filter((x) => x.kind === "box");
+const names = Object.fromEntries(PLANS.map((x) => [x.id, p.plans[x.id].name]));
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: p.jsonld_name,
+  applicationCategory: "LifestyleApplication",
+  operatingSystem: "Linux",
+  inLanguage: locale,
+  publisher: { "@id": "https://groznov.net/#org" },
+  offers: offers(names, p.jsonld_desc, `https://groznov.net${prefix}/rod/pricing`),
+};
+const footer = (prodavec.footer as Record<string, string>)[locale];
+---
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">{p.kicker}</p>
+      <h1>{p.title}</h1>
+      <p class="hero-lead">{p.lead}</p>
+      <aside class="status">
+        <h2>{p.status_title}</h2>
+        <p>{p.status}</p>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="display">{p.hosted_title}</h2>
+      <p class="sect-lead">{p.hosted_lead}</p>
+      <ul class="plans three">
+        {hosted.map((x) => (
+          <li class="plan">
+            <h3>{p.plans[x.id].name}</h3>
+            <p class="price"><span class="nw">{usd(x.month, locale)}</span> <small>{p.per_month}</small></p>
+            <p class="alt">{p.or} <span class="nw">{usd(x.year!, locale)}</span> {p.per_year}</p>
+            <ul class="feat">{p.plans[x.id].features.map((f: string) => <li>{f}</li>)}</ul>
+            <a class="btn-house cta-button" href={mail(p.plans[x.id].name)} aria-label={`${p.request}: ${p.plans[x.id].name}`}>{p.request}</a>
+          </li>
+        ))}
+      </ul>
+      <p class="fine">{p.annual_note}</p>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2 class="display">{p.box_title}</h2>
+      <p class="sect-lead">{p.box_lead}</p>
+      <ul class="plans three">
+        {boxes.map((x) => (
+          <li class="plan">
+            <h3>{p.plans[x.id].name}</h3>
+            <p class="price"><span class="nw">{usd(x.once!, locale)}</span> <small>{p.once}</small></p>
+            <p class="alt">{p.plus} {p.plans[x.id].extra} <span class="nw">{usd(x.month, locale)}</span> {p.per_month}{x.year && <> {p.or} <span class="nw">{usd(x.year, locale)}</span> {p.per_year}</>}</p>
+            <ul class="feat">{p.plans[x.id].features.map((f: string) => <li>{f}</li>)}</ul>
+            {p.plans[x.id].note && <p class="note">{p.plans[x.id].note}</p>}
+            <a class="btn-house cta-button" href={mail(p.plans[x.id].name)} aria-label={`${p.request}: ${p.plans[x.id].name}`}>{p.request}</a>
+          </li>
+        ))}
+      </ul>
+      <aside class="hw">
+        <h3>{p.hardware_title}</h3>
+        <p>{p.hardware}</p>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap way">
+      <h2 class="display">{p.wayhome_title}</h2>
+      <p class="sect-lead">{p.wayhome}</p>
+    </div>
+  </section>
+
+  <section class="beta hall">
+    <div class="wrap legal">
+      <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b}</p>
+      <p class="seller">{footer}</p>
+      <p><a class="link" href={back}>{p.back}</a></p>
+    </div>
+  </section>
+</main>
+
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+
+<style>
+  .hero { background: var(--color-hall) radial-gradient(70rem 46rem at 70% 62%, #3b2416 0, transparent 70%); margin-top: calc(-1 * var(--header-h)); }
+  .hero .wrap { padding-top: calc(var(--header-h) + clamp(1.75rem, 4vw, 4rem)); padding-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+  h1 { margin-top: .9rem; font-size: var(--step-5); line-height: 1.02; letter-spacing: -.025em; max-width: 62rem; }
+  .hero-lead { margin-top: clamp(1rem, 2vw, 1.6rem); max-width: 42rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
+  .status { margin-top: clamp(1.5rem, 3vw, 2.5rem); max-width: 42rem; padding: 1.1rem 1.4rem; border: 1px solid var(--color-gold); outline: 1px solid var(--color-gold); outline-offset: 5px; }
+  .status h2 { font-size: var(--step-2); line-height: 1.15; }
+  .status p { margin-top: .4rem; font-size: 1.125rem; line-height: 1.55; }
+
+  .sect-lead { margin-top: 1rem; max-width: 42rem; font-size: 1.1875rem; line-height: 1.6; color: var(--color-sepia); }
+  .plans { list-style: none; margin: clamp(1.75rem, 4vw, 3rem) 0 0; padding: 0; display: grid; gap: 1.5rem; }
+  .plan { display: flex; flex-direction: column; gap: .6rem; padding: clamp(1.25rem, 2.5vw, 1.9rem); background: var(--color-parchment-soft); border: 1px solid var(--color-parchment-deep); }
+  .tint .plan { background: var(--color-parchment); }
+  .plan h3 { font-size: var(--step-3); line-height: 1.1; }
+  .price { font-size: var(--step-4); line-height: 1.05; color: var(--color-heading); }
+  .price small { font-size: 1.0625rem; color: var(--color-sepia); }
+  .alt { font-size: 1.0625rem; line-height: 1.45; color: var(--color-sepia); }
+  .nw { white-space: nowrap; }
+  .feat { list-style: none; margin: .6rem 0 .4rem; padding: 0; flex: 1; font-size: 1.125rem; line-height: 1.45; }
+  .feat li { padding: .55rem 0; border-top: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); }
+  .note { font-style: italic; font-size: 1.0625rem; line-height: 1.5; color: var(--color-sepia); margin-bottom: .4rem; }
+  .plan .btn-house { align-self: start; margin-top: .4rem; }
+  .fine { margin-top: 1.25rem; font-size: 1.0625rem; color: var(--color-sepia); }
+  @media (min-width: 900px) { .plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .hw { margin-top: clamp(1.75rem, 4vw, 3rem); max-width: 46rem; padding: clamp(1.25rem, 2.5vw, 1.9rem); border: 1px solid var(--color-gold); outline: 1px solid var(--color-gold); outline-offset: 5px; }
+  .hw h3 { font-size: var(--step-2); line-height: 1.15; }
+  .hw p { margin-top: .5rem; font-size: 1.125rem; line-height: 1.55; }
+
+  .way .sect-lead { font-size: var(--step-1); }
+  .legal { display: grid; gap: 1rem; }
+  .prices { font-size: 1.1875rem; line-height: 1.55; }
+  .seller { max-width: 46rem; font-size: .9375rem; line-height: 1.55; color: var(--color-sepia); }
+</style>
