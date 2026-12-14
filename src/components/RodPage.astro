@@ -8,7 +8,7 @@ import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { p: any; t: any; locale: Locale; }
 const { p, t, locale } = Astro.props;
 const ceny = `${locale === "en" ? "" : "/" + locale}/rod/pricing`;
-const pismo = `mailto:contact@groznov.net?subject=${encodeURIComponent(p.beta_tema)}`;
+const pismo = `mailto:support@groznov.net?subject=${encodeURIComponent(p.beta_tema)}`;
 const [lead, promise] = split(p.sub, 2);
 // Лица: «выключено по умолчанию» обязано быть видно сразу, а не под раскрытием
 const benefits = p.vygoda.map((v: any) => ({ ...v, parts: split(v.desc, v.num === "VII" ? 2 : 1) }));
@@ -136,7 +136,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
     <div class="wrap">
       <h2 class="display">{p.beta_title}</h2>
       <p class="hero-lead">{p.beta_p1}</p>
-      <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><a class="link mail" href="mailto:contact@groznov.net">contact@groznov.net</a></p>
+      <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><a class="link mail" href="mailto:support@groznov.net">support@groznov.net</a></p>
     </div>
   </section>
 </main>

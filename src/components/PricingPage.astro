@@ -9,7 +9,7 @@ interface Props { p: any; locale: Locale; }
 const { p, locale } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
 const back = `${prefix}/rod`;
-const mail = (name: string) => `mailto:contact@groznov.net?subject=${encodeURIComponent(`${p.subject}: ${name}`)}`;
+const mail = (name: string) => `mailto:support@groznov.net?subject=${encodeURIComponent(`${p.subject}: ${name}`)}`;
 const hosted = PLANS.filter((x) => x.kind === "hosted");
 const boxes = PLANS.filter((x) => x.kind === "box");
 const names = Object.fromEntries(PLANS.map((x) => [x.id, p.plans[x.id].name]));
@@ -90,7 +90,7 @@ const footer = (prodavec.footer as Record<string, string>)[locale];
 
   <section class="beta hall">
     <div class="wrap legal">
-      <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b}</p>
+      <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b} <a class="link" href={`${prefix}/rod/terms`}>{p.terms_link}</a> · <a class="link" href={`${prefix}/rod/privacy`}>{p.privacy_link}</a></p>
       <p class="seller"><SellerNotice text={footer} /></p>
       <p><a class="link" href={back}>{p.back}</a></p>
     </div>

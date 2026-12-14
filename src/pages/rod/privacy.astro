@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import RodLegalPage from "../../components/RodLegalPage.astro";
+import Footer from "../../components/Footer.astro";
+import t from "../../i18n/en.json";
+import pravo from "../../legal/rod-pravo.json";
+
+const locale = "en" as const;
+const doc = pravo.privacy[locale];
+---
+
+<BaseLayout locale={locale} pageTitle={`${doc.title} · ${t.meta.title.split(" — ")[0]}`} pageDescription={doc.updated} path="/rod/privacy" ogPage="rod">
+  <Header locale={locale} t={t} path="/rod/privacy" />
+  <main id="main">
+    <RodLegalPage locale={locale} kind="privacy" />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>
