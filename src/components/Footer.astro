@@ -11,6 +11,12 @@ const refund = { en: "Refund Policy", ru: "Политика возврата", u
 const terms = { en: "ROD Terms of Service", ru: "РОД: условия использования", uk: "РІД: умови користування" }[locale];
 const privacy = { en: "ROD Privacy Policy", ru: "РОД: конфиденциальность", uk: "РІД: конфіденційність" }[locale];
 const seller = (prodavec.footer as Record<string, string>)[locale];
+// Охват Paddle (слово Творца 16.12): через Paddle продаётся только РОД. Строка местная, не канон продавца.
+const paddleScope = {
+  en: "Only ROD is sold through Paddle: its cloud plans, licences and service. Other House projects shown on this site are not sold through Paddle.",
+  ru: "Через Paddle продаётся только РОД: его облачные планы, лицензии и сервис. Другие проекты Дома на этом сайте через Paddle не продаются.",
+  uk: "Через Paddle продається лише РІД: його хмарні плани, ліцензії та сервіс. Інші проєкти Дому на цьому сайті через Paddle не продаються.",
+}[locale];
 const links = [
   [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, "https://adam.groznov.uk/"], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
   [t.house_resources.vector.name, HOUSE_RESOURCES.vector], [t.house_resources.rupor.name, HOUSE_RESOURCES.rupor],
@@ -28,6 +34,7 @@ const links = [
     </nav>
     <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
     <p class="seller"><SellerNotice text={seller} /></p>
+    <p class="seller">{paddleScope}</p>
   </div>
 </footer>
 
