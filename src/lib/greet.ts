@@ -1,11 +1,6 @@
 // Loop only while visible. Keep the original image for reduced motion,
 // data saving, unsupported codecs or denied autoplay.
 export function greet(video: HTMLVideoElement) {
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
-  const device = navigator as Navigator & {connection?: {saveData?: boolean}}
-  if (device.connection?.saveData || !('IntersectionObserver' in window)) return
-  let visible = false
-  let stopped = false
   const control = video.parentElement!.querySelector<HTMLButtonElement>('.portrait-toggle')!
   const labels: Record<string,string[]> = {
     ru: ['Остановить анимацию портрета', 'Оживить портрет'],
@@ -14,6 +9,15 @@ export function greet(video: HTMLVideoElement) {
     de: ['Porträtanimation pausieren', 'Porträtanimation fortsetzen'],
     pl: ['Wstrzymaj animację portretu', 'Wznów animację portretu'],
   }
+  return animateArtwork(video, control, labels)
+}
+
+export function animateArtwork(video: HTMLVideoElement, control: HTMLButtonElement, labels: Record<string,string[]>) {
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
+  const device = navigator as Navigator & {connection?: {saveData?: boolean}}
+  if (device.connection?.saveData || !('IntersectionObserver' in window)) return
+  let visible = false
+  let stopped = false
   const update = () => {
     const names = labels[document.documentElement.lang.split('-')[0]] ?? labels.en
     control.textContent = stopped ? '▶' : 'Ⅱ'

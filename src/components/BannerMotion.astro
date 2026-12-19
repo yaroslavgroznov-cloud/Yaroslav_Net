@@ -1,0 +1,30 @@
+<video class="banner-motion" data-clip="/film/banners.mp4" muted playsinline loop
+  preload="none" aria-hidden="true" disablepictureinpicture></video>
+<button class="banner-toggle" hidden type="button"></button>
+
+<script>
+  import { animateArtwork } from "../lib/greet";
+  document.querySelectorAll<HTMLVideoElement>('video.banner-motion').forEach(video => {
+    const button = video.parentElement!.querySelector<HTMLButtonElement>('.banner-toggle')!;
+    animateArtwork(video, button, {
+      ru:['Остановить движение знамён', 'Возобновить движение знамён'],
+      uk:['Зупинити рух знамен', 'Відновити рух знамен'],
+      en:['Pause banners', 'Resume banners'],
+    });
+  });
+</script>
+
+<style>
+  .banner-motion { position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    object-position:66% 30%; opacity:0; pointer-events:none; transition:opacity .5s; }
+  :global(.ph--banners) .banner-motion { object-position:78% 30%; }
+  .banner-toggle { position:absolute; z-index:2; top:1rem; right:1rem; width:2.6rem; height:2.6rem;
+    border-radius:50%; background:#1a0e08bd; color:#ffe9bc; border:1px solid #cfa761;
+    font:16px/1 system-ui; cursor:pointer; padding:0; }
+  .banner-toggle[hidden] { display:none; }
+  :global(.ph--banners) .banner-toggle { top:2rem; }
+  @media(min-width:900px) {
+    :global(.ph--banners) .banner-toggle { top:calc(var(--header-h) + 1rem); }
+  }
+  @media(prefers-reduced-motion:reduce) { .banner-motion { transition:none; } }
+</style>

@@ -5,6 +5,7 @@ import { Picture } from "astro:assets";
 import hallWide from "../assets/hall-wide.jpg";
 import tur from "../assets/tur.jpg";
 import banners from "../assets/banners.jpg";
+import BannerMotion from "./BannerMotion.astro";
 
 interface Props { title: string; lead?: string; eyebrow?: string; art?: "hall" | "tur" | "banners"; alt?: string; }
 const { title, lead, eyebrow, art, alt = "" } = Astro.props;
@@ -16,6 +17,7 @@ const src = art && { hall: hallWide, tur, banners }[art];
     <div class="art">
       <Picture src={src} formats={["avif", "webp"]} widths={art === "tur" ? [480, 800, 1200] : [800, 1280, 1920, 2400]} quality={55}
         sizes={art === "tur" ? "(min-width: 900px) 50vw, 100vw" : "(min-width: 900px) 100vw, 190vw"} alt={alt} loading="eager" fetchpriority="high" class="art-img" />
+      {art === "banners" && <BannerMotion />}
     </div>
   )}
   <div class="wrap">
@@ -40,6 +42,9 @@ const src = art && { hall: hallWide, tur, banners }[art];
   .ph--art .wrap { padding-top: 0; }
   .ph--hall .art :global(.art-img) { object-position: 65% 50%; }
   .ph--banners .art :global(.art-img) { object-position: 78% 30%; }
+  .ph--banners .art { z-index:0; }
+  .ph--banners .wrap { position:relative; pointer-events:none; }
+  .ph--banners .wrap > * { pointer-events:auto; }
   .ph--tur .art :global(.art-img) { object-fit: contain; }
   .ph--tur .art { max-width: 34rem; margin-inline: auto; mask-image: radial-gradient(closest-side, #000 74%, transparent 100%); }
 
