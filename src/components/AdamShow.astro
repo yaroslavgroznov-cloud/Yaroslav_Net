@@ -16,7 +16,8 @@ const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
     <div class="say">
       <figure class="portrait">
         <img src="/adam-portrait.webp" alt={item.name} width="480" height="600" loading="lazy" />
-        <video data-clip="/adam-greeting-v1.mp4" muted playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>
+        <video data-clip="/adam-living-v2.mp4" muted playsinline loop preload="none" aria-hidden="true" disablepictureinpicture></video>
+        <button type="button" class="portrait-toggle" hidden></button>
         <figcaption>{locale === 'ru' ? 'Образ создан ИИ' : locale === 'uk' ? 'Образ створено ШІ' : 'AI-generated portrait'}</figcaption>
       </figure>
       <p class="eyebrow">{item.tag}</p>
@@ -48,6 +49,11 @@ const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
     outline:1px solid #ad884c; outline-offset:5px; background:#211408; }
   .portrait img,.portrait video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 18%; }
   .portrait video { opacity:0; pointer-events:none; transition:opacity .13s; }
+  .portrait-toggle { position:absolute; z-index:1; bottom:.6rem; left:.6rem; width:2.5rem; height:2.5rem;
+    cursor:pointer; border-radius:50%; border:1px solid #ba965a; background:#1c100bce; color:#ffe9bc;
+    padding:0; text-align:center; font:16px/1 system-ui; }
+  .portrait-toggle[hidden] { display:none; }
+  .portrait-toggle:focus-visible { outline:2px solid #ffedba; outline-offset:3px; }
   .portrait figcaption { position:absolute; bottom:0; right:0; padding:.2rem .65rem; font-size:.9rem; background:#160c06dc; color:#f1dfc0; }
   .adam { background: var(--color-hall) radial-gradient(60rem 40rem at 78% 45%, #3b2416 0, transparent 70%); }
   .grid { display: grid; gap: 3rem clamp(2rem, 7vw, 7rem); align-items: center; }
