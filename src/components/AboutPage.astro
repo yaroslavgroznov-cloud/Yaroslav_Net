@@ -2,9 +2,10 @@
 // О Доме — визитка для тех, кто пришёл из соцсетей: кто мы, герб, почта, дверь к Адаму.
 import PageHead from "./PageHead.astro";
 import Contacts from "./Contacts.astro";
+import { houseProjects } from "../lib/house-projects";
 interface Props { t: any; locale: "uk" | "en" | "ru" }
 const { t, locale } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
+const projects = houseProjects(t, locale);
 const ab = t.about;
 ---
 
@@ -15,10 +16,7 @@ const ab = t.about;
     <h2 class="display">{ab.voices_title}</h2>
     <div>
       <ul class="voices">
-        <li><a href={`${prefix}/rod`}>{t.nav.rod}</a><span>{t.home.rod.lead}</span></li>
-        <li><a href="https://adam.groznov.uk/" rel="noopener">{t.projects.items.adam.name}</a><span>{t.home.adam.lead}</span></li>
-        <li><a href={`${prefix}/oracle`}>{t.projects.items.oracle.name}</a><span>{t.projects.items.oracle.desc}</span></li>
-        <li><a href={`${prefix}/triada`}>{t.projects.items.triada.name}</a><span>{t.projects.items.triada.desc}</span></li>
+        {projects.map((project) => <li><a href={project.href}>{project.name}</a><span>{project.desc}</span></li>)}
       </ul>
     </div>
   </div>
