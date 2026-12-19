@@ -2,6 +2,7 @@
 // Знамёна и тур: образ во всю ширину, рядом — короткий рассказ Дома.
 import { Picture } from "astro:assets";
 import banners from "../assets/banners.jpg";
+import BannerMotion from "./BannerMotion.astro";
 interface Props { t: any; }
 const { t } = Astro.props;
 ---
@@ -10,6 +11,7 @@ const { t } = Astro.props;
   <div class="band">
     <Picture src={banners} formats={["avif", "webp"]} widths={[640, 1080, 1600, 2400]} quality={55}
       sizes="(min-width: 820px) 100vw, 170vw" alt={t.home.band_alt} loading="lazy" class="band-img" />
+    <BannerMotion />
   </div>
   <div class="wrap text">
     <div><p class="eyebrow">{t.tur.eyebrow}</p><h2 class="display">{t.tur.title}</h2></div>
@@ -25,16 +27,9 @@ const { t } = Astro.props;
   .tur { background: var(--color-hall); }
   .band { position: relative; overflow: clip; height: clamp(17rem, 43vw, 42rem); }
   .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--color-hall), transparent 30%); }
-  .band :global(.band-img) { width: 100%; height: 112%; object-fit: cover; object-position: 66% 30%; display: block; }
+  .band :global(.band-img) { width: 100%; height: 100%; object-fit: cover; object-position: 66% 30%; display: block; }
   .text { display: grid; gap: 1.5rem 5rem; padding-top: 1rem; }
   .body { font-size: 1.1875rem; line-height: 1.65; display: grid; gap: 1.1rem; max-width: 42rem; }
   .first { font-size: var(--step-3); line-height: 1.2; color: var(--color-heading); }
   @media (min-width: 900px) { .text { grid-template-columns: 1fr 1.7fr; } }
-  @supports (animation-timeline: view()) {
-    @media (prefers-reduced-motion: no-preference) {
-      .band { view-timeline: --band; }
-      .band :global(.band-img) { animation: drift linear both; animation-timeline: --band; }
-    }
-  }
-  @keyframes drift { from { transform: translateY(-10%); } to { transform: none; } }
 </style>

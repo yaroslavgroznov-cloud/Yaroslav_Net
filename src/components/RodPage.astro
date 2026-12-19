@@ -30,7 +30,15 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
         <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><span>{t.home.rod.beta}</span><a class="link" href={ceny}>{p.ceny_link}</a></p>
         <div class="family-access"><a class="link" href={ROD_FAMILY_ENTRY}>{t.home.rod.entry_label}</a><p>{t.home.rod.entry_note}</p></div>
       </div>
-      <div class="slot"><RodWindow t={t} /></div>
+      <div class="slot">
+        <RodWindow t={t} />
+        <details class="source-note">
+          <summary>{({ru:"Проверить источник",uk:"Перевірити джерело",en:"Check the source"})[locale]}</summary>
+          <p>{t.home.rod.ui.facts[0][0]} · {t.home.rod.ui.facts[0][1]} — {t.home.rod.ui.facts[0][3]}</p>
+          <p>{t.home.rod.ui.facts[2][2]} · {t.home.rod.ui.facts[2][1]} — {t.home.rod.ui.facts[2][3]}</p>
+          <p>{({ru:"Пример вымышлен. Семейный архив сюда не загружается. Вход выше откроет Адама.",uk:"Приклад вигаданий. Сімейний архів сюди не завантажується. Вхід вище відкриє Адама.",en:"Fictional example. No family archive is uploaded here. The sign-in link above opens Adam."})[locale]}</p>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -142,6 +150,8 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
 </main>
 
 <style>
+  .source-note { text-align:left; padding:1rem; border-inline-start:3px solid var(--color-gold-deep); line-height:1.55; }
+  .source-note summary { cursor:pointer; font-weight:600; }
   @media (max-width: 599px) { .wrap { padding-block: 3.25rem; } }
   .hero { background: var(--color-hall) radial-gradient(70rem 46rem at 70% 62%, #3b2416 0, transparent 70%); margin-top: calc(-1 * var(--header-h)); }
   .hero .wrap { padding-top: calc(var(--header-h) + clamp(1.75rem, 4vw, 4rem)); padding-bottom: clamp(3rem, 6vw, 6rem); }

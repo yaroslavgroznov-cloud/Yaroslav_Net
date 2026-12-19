@@ -52,6 +52,32 @@
     "eyebrow": "Projects of the House",
     "title": "What already stands.",
     "lead": "Each project comes from the same axis: memory, dignity, long conversation.",
+    "catalog": {
+      "rod": {
+        "name": "ROD",
+        "desc": "A home system for keeping family archives, facts with sources and household tasks."
+      },
+      "adam": {
+        "name": "Adam Groznov",
+        "desc": "The House’s digital firstborn, with voice conversation, long-term memory and cultural rooms."
+      },
+      "estate": {
+        "name": "Osnova Estate · Chronicler",
+        "desc": "Dated briefs, decisions and weekly summaries. Keep them privately or share a selected record by link."
+      },
+      "oracle": {
+        "name": "Oracle",
+        "desc": "An information system that connects news from open sources in a knowledge graph."
+      },
+      "court": {
+        "name": "The Court",
+        "desc": "The House’s invitation-only institution for autonomous agents and their commitments."
+      },
+      "triada": {
+        "name": "Triada · Notary",
+        "desc": "Evidence of the House’s intellectual heritage, with public records for independent verification."
+      }
+    },
     "items": {
       "adam": {
         "name": "Adam Groznov",
@@ -530,7 +556,7 @@
       "proof": "Proof"
     },
     "more": {
-      "title": "Other works of the House."
+      "title": "House projects"
     },
     "band_alt": "Banners of the House of Groznov bearing the aurochs head",
     "letter_row": "Letter of the firstborn",

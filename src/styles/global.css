@@ -574,3 +574,10 @@ a.house-link-cta:active {
     .fold[open]::details-content { block-size: auto; }
   }
 }
+/* House 1.0 */
+:root { --house-focus: #957039; --house-line: #b99b65; }
+@media (prefers-reduced-motion:no-preference) {
+  img.seal { transition:filter 1s ease; }
+  img.seal:hover { filter:drop-shadow(0 3px 8px #96521d66) brightness(1.12); }
+}
+:focus-visible { outline: 3px solid var(--house-focus); outline-offset: 4px; }

@@ -1,0 +1,57 @@
+---
+const lang = Astro.currentLocale ?? Astro.url.pathname.split('/')[1];
+const labels = lang === 'ru' ? ['Остановить движение света','Оживить свет'] :
+  lang === 'uk' ? ['Зупинити рух світла','Оживити світло'] : ['Pause the light','Resume the light'];
+---
+<div class="sunbeam" aria-hidden="true">
+  {Array.from({length:30}, (_,i) => (
+    <i style={`left:${(i*37+8)%97}%;top:${(i*53+6)%96}%;--size:${1+(i*7%5)*.46}px;animation-duration:${9+i*11%14}s;animation-delay:-${i*13%18}s`}></i>
+  ))}
+</div>
+<button type="button" class="light-switch" data-off={labels[0]} data-on={labels[1]} hidden aria-label={labels[0]}>Ⅱ</button>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.light-switch').forEach(button => {
+    const scene = button.previousElementSibling as HTMLElement;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let on = true, shown = false;
+    function update() {
+      button.hidden = reduce.matches;
+      button.textContent = on ? 'Ⅱ' : '▶';
+      button.title = (on ? button.dataset.off : button.dataset.on)!;
+      button.setAttribute('aria-label', button.title);
+      scene.classList.toggle('lit', on && shown && !document.hidden && !reduce.matches);
+    }
+    button.addEventListener('click', () => { on = !on; update(); });
+    const observer = new IntersectionObserver(([e]) => { shown=e.isIntersecting; update(); });
+    observer.observe(scene);
+    document.addEventListener('visibilitychange', update);
+    reduce.addEventListener('change', update);
+  });
+</script>
+<style>
+  .sunbeam { position:absolute; inset:0; overflow:hidden; pointer-events:none; contain:paint; }
+  :global(.hero) .sunbeam { z-index:-1; }
+  .sunbeam::before { content:""; position:absolute; inset:0;
+    background:linear-gradient(120deg,transparent 44%,#ffe2ac0b 55%,#ffd59028 64%,transparent 78%),
+      radial-gradient(ellipse at 91% 28%,#ffbd6044,transparent 35%);
+    animation:daylight 17s ease-in-out infinite alternate;
+  }
+  .sunbeam i { position:absolute; display:block; border-radius:50%; background:#ffdf99;
+    box-shadow:0 0 6px 1px #ffc06370; width:var(--size); height:var(--size); animation:float-dust linear infinite; }
+  .sunbeam:not(.lit)::before,.sunbeam:not(.lit) i {animation-play-state:paused;}
+  @keyframes daylight { from {opacity:.22;transform:translateX(3%)} to {opacity:.87;transform:translateX(-4%)} }
+  @keyframes float-dust {
+    0% { opacity:0; transform:translate(0,55px) }
+    18% { opacity:.4 } 49% {opacity:.17;transform:translate(-17px,-6px)}
+    71% { opacity:.6 } 100% {opacity:0;transform:translate(8px,-75px)}
+  }
+  .light-switch { position:absolute; z-index:3; top:calc(var(--header-h) + 1rem); right:1rem;
+    border-radius:50%; width:2.5rem; height:2.5rem; padding:0; cursor:pointer;
+    border:1px solid #c09a57a1; background:#190f07ab; color:#ffdf9c; font:16px/1 system-ui; }
+  .light-switch[hidden] {display:none}
+  @media (width < 820px), (aspect-ratio < 1/1) {
+    :global(.hero) .sunbeam { bottom:auto; height:calc(2.75rem + var(--hw)*1.12); }
+    :global(.ph) .light-switch {top:2rem}
+  }
+  @media (prefers-reduced-motion:reduce) { .sunbeam,.light-switch {display:none} }
+</style>

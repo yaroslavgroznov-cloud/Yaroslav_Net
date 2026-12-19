@@ -1,6 +1,7 @@
 ---
 import { getImage } from "astro:assets";
 import hallWide from "../assets/hall-wide.jpg";
+import HallLight from "./HallLight.astro";
 import hallTall from "../assets/hall-tall.jpg";
 import type { Locale } from "../layouts/BaseLayout.astro";
 
@@ -20,6 +21,11 @@ const [wA, wW, tA, tW] = await Promise.all([
 const landscape = "(min-width: 820px) and (min-aspect-ratio: 1/1)";
 // hall-wide обрезается по ширине, поэтому sizes считается от высоты кадра
 const wideSizes = "max(100vw, 220svh)";
+const [title, skip, welcome] = {
+  ru:["Фильм о Доме","Пропустить","Здесь рады каждому, кто постучится. Мы рядом, чтобы выслушать и помочь."],
+  uk:["Фільм про Дім","Пропустити","Тут раді кожному, хто постукає. Ми поруч, щоб вислухати й допомогти."],
+  en:["Our House","Skip","Everyone who knocks is welcome here. We are here to listen and help."]
+}[locale];
 ---
 
 <section class="hero hall">
@@ -30,7 +36,16 @@ const wideSizes = "max(100vw, 220svh)";
     <img class="hero-img" src={tW.src} srcset={tW.srcSet.attribute} sizes="min(100vw, 52svh)"
          width="1300" height="1522" alt={crestAlt} fetchpriority="high" decoding="async" />
   </picture>
+  <HallLight />
   <div class="hero-shade" aria-hidden="true"></div>
+  <div class="cinema">
+    <button class="watch" aria-haspopup="dialog" aria-controls="film"><span aria-hidden="true">▶</span> {title} · 0:26</button>
+  </div>
+  <dialog id="film" aria-label={title}>
+    <form method="dialog"><button>{skip} ×</button></form>
+    <video controls playsinline preload="none" data-src={`/film/house-${locale}.mp4`} aria-label={title}></video>
+    <p>{welcome}</p>
+  </dialog>
 
   <div class="hero-text">
     <h1>{t.hero.title}</h1>
@@ -38,11 +53,63 @@ const wideSizes = "max(100vw, 220svh)";
     <div class="hero-act">
       <a class="btn-house cta-button" href={`${prefix}/rod`}>{t.home.hero.cta}</a>
       <a class="hero-alt link" href="#adam">{t.home.hero.alt}</a>
+      <a class="hero-alt link" href="#projects">{locale === "ru" ? "Все проекты" : locale === "uk" ? "Усі проєкти" : "All projects"}</a>
     </div>
   </div>
 </section>
 
+<script>
+  const film = document.querySelector<HTMLDialogElement>('#film')!;
+  const player = film.querySelector('video')!;
+  document.querySelector('.watch')!.addEventListener('click', () => {
+    film.showModal();
+    player.src = player.dataset.src!;
+    player.play().catch(() => { /* Native controls remain available. */ });
+  });
+  player.addEventListener('ended', () => film.close());
+  film.addEventListener('close', () => {
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+  });
+</script>
 <style>
+  .watch, #film button {
+    padding:.7rem 1rem; background:#24170df2; border:1px solid #debb7b; border-radius:2rem;
+    color:#ffebc3; font:inherit; cursor:pointer; white-space:nowrap;
+  }
+  .cinema { position:absolute; inset:0; container-type:size; z-index:2; pointer-events:none; }
+  .watch { position:absolute; pointer-events:auto; left:50%; transform:translateX(-50%); }
+  .watch::before { content:""; position:absolute; inset:calc(-.98 * var(--hw)) -8% 100%; }
+  @media (width < 820px), (aspect-ratio < 1/1) {
+    .hero.hall { grid-template-rows:1fr auto; }
+    .hero .cinema {
+      position:relative; container-type:normal; align-self:stretch;
+      display:grid; place-items:center;
+      padding-block:calc(2.75rem + 1.04 * var(--hw) + 1rem) 1.25rem;
+    }
+    .cinema .watch { position:relative; left:auto; transform:none; }
+    .hero .hero-text { padding-top:0; }
+  }
+  .watch:hover, #film button:hover { background:#56251c; box-shadow:0 0 30px #ffca7566; }
+  @media (min-width:820px) and (min-aspect-ratio:1/1) {
+    .watch { left:clamp(59%,42% + max(19%,45cqh),80%); top:min(90%,100% - 3.8rem); }
+    .watch::before { top:-72cqh; left:-16%; right:-16%; }
+    .hero-act { max-width:48vw; }
+  }
+  @media (min-aspect-ratio:2/1) and (min-height:501px) and (min-width:820px) {
+    .watch { left:calc(22% + max(39%,92cqh)); }
+  }
+  @media (max-height:500px) and (min-width:820px) { .watch { left:64%; } }
+  @media (prefers-reduced-motion:no-preference) {
+    .watch { animation:invite 4s ease; }
+    @keyframes invite { 50% { box-shadow:0 0 38px #efbb7677; } }
+  }
+  #film { margin:auto; width:min(96vw, 68rem); padding:.75rem; background:#190f08; color:#fff3d8; border:1px solid #987444; }
+  #film::backdrop { background:#100905eb; }
+  #film form { text-align:right; }
+  #film video { display:block; width:100%; aspect-ratio:16/9; max-height:65dvh; margin:.6rem auto; background:black; }
+  #film p { text-align:center; }
   .hero {
     position: relative;
     isolation: isolate;
