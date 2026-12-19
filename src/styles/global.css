@@ -574,3 +574,8 @@ a.house-link-cta:active {
     .fold[open]::details-content { block-size: auto; }
   }
 }
+/* House 1.0 */
+:root { --house-focus: #957039; --house-line: #b99b65; }
+.hall .btn-house:not(.btn-house--gold) { background:#305752; color:#fff9ec; }
+.hall .btn-house:not(.btn-house--gold):hover { background:#21403d; }
+:focus-visible { outline: 3px solid var(--house-focus); outline-offset: 4px; }

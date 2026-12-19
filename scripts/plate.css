@@ -1,0 +1,9 @@
+/* Composition B, proof only. */
+.hero.hall, .hero {background:#192d32!important;color:#fff4df!important}
+.hero .hero-img, .hero-portrait, .hero__crest {filter:grayscale(1) sepia(.4);opacity:.65}
+.hero h1, .hero h1 span,.hero .hero-lead,.hero .support,.hero .meta,.hero .link,.hero .hero-note,.hero .eyebrow {color:#fff4df!important}
+.hero h1 {font-weight:500!important;letter-spacing:-.035em;line-height:1.04!important}
+.hero-text, .hero__copy, .hero .under {border-inline-start:2px solid #c2ae85;padding-inline-start:clamp(12px,3vw,55px)}
+.hero .hero-shade {background:linear-gradient(0deg,#13282c 3%,transparent 95%)!important}
+.hero figure figcaption,.hero .hero-portrait p,.hero .hero-portrait small,.hero .hero-text a:not(.btn) {color:#fff4df!important}
+.hero .hero-portrait { opacity:1; }

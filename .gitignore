@@ -1,5 +1,7 @@
 node_modules/
 dist/
+releases/
+.stage-*/
 .astro/
 .env
 .env.local
