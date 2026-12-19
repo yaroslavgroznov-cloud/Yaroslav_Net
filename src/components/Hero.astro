@@ -1,6 +1,7 @@
 ---
 import { getImage } from "astro:assets";
 import hallWide from "../assets/hall-wide.jpg";
+import HallLight from "./HallLight.astro";
 import hallTall from "../assets/hall-tall.jpg";
 import type { Locale } from "../layouts/BaseLayout.astro";
 
@@ -35,6 +36,7 @@ const [title, skip, welcome] = {
     <img class="hero-img" src={tW.src} srcset={tW.srcSet.attribute} sizes="min(100vw, 52svh)"
          width="1300" height="1522" alt={crestAlt} fetchpriority="high" decoding="async" />
   </picture>
+  <HallLight />
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="cinema">
     <button class="watch" aria-haspopup="dialog" aria-controls="film"><span aria-hidden="true">▶</span> {title} · 0:26</button>

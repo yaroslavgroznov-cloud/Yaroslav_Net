@@ -28,7 +28,7 @@ const langs = [["ru", "Русский"], ["uk", "Українська"], ["en", 
               <p class="lbl" id={`lbl-${c}`}>{a.audio_section_label}</p>
               {[["", a.audio_btn_tts], ["_music", a.audio_btn_music]].map(([suf, name]) => (
                 <div class="track">
-                  <p>{name}</p>
+                  <p>{name}<span class="sound" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p>
                   <audio controls preload="none" src={`/anthems/${c}${suf}.mp3`} aria-label={`${name} — ${x.title}`}>
                     {a.audio_unsupported} <a href={`/anthems/${c}${suf}.mp3`} download>{c}{suf}.mp3</a>
                   </audio>
@@ -81,6 +81,17 @@ const langs = [["ru", "Русский"], ["uk", "Українська"], ["en", 
   .track { margin-top: .9rem; }
   .track p { font-size: 1.125rem; margin-bottom: .35rem; }
   audio { display: block; width: 100%; max-width: 26rem; }
+  .sound { display:none; }
+  @media (prefers-reduced-motion:no-preference) {
+    .track:has(audio:playing) .sound { display:inline-flex; gap:3px; align-items:center;
+      height:1em; vertical-align:middle; margin-inline-start:.6em; }
+    .sound i { width:2px; height:85%; border-radius:2px; background:var(--color-ochre);
+      animation:resonance .72s ease-in-out alternate infinite; }
+    .sound i:nth-child(2n) { animation-duration:.49s; }
+    .sound i:nth-child(3n) { animation-delay:-.34s; animation-duration:.56s; }
+    .sound i:last-child { animation-delay:-.62s; }
+    @keyframes resonance { from { transform:scaleY(.2); } to { transform:scaleY(1); } }
+  }
   .text { font-size: clamp(1.0625rem, .82rem + 1vw, 1.625rem); line-height: 1.5; }
   .part + .part, .part + .mark, .mark + .part { margin-top: clamp(2rem, 4vw, 3rem); }
   .num { color: var(--color-gold-deep); font-size: var(--step-1); margin-bottom: .6rem; }

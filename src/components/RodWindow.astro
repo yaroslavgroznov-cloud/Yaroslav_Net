@@ -37,6 +37,9 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
             <path d={`M${84 + N.w} 44H235`} pathLength="1" /><path d={`M${158 + N.w} 158H312`} pathLength="1" />
             {edges.map((d) => <path d={d} pathLength="1" />)}
           </g>
+          <g class="kin-light" aria-hidden="true">
+            {edges.map((d) => <path d={d} pathLength="1" />)}
+          </g>
           {ui.people.map((n: string, i: number) => (
             <g transform={`translate(${pos[i][0]} ${pos[i][1]})`} class:list={["node", { on: i === 1 }]}>
               <rect width={N.w} height={N.h} rx="8" />
@@ -145,6 +148,21 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
     }
   }
   @keyframes grow { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  .kin-light { fill:none; stroke:none; }
+  @media (prefers-reduced-motion:no-preference) {
+    .kin-light path { stroke:#d19935; stroke-width:3; stroke-linecap:round;
+      opacity:0; stroke-dasharray:.11 1; animation:kinship 1.6s ease-in-out .9s; }
+    .kin-light path:nth-child(n+3) { animation-delay:2.3s; }
+    .tree:hover .kin-light path { animation-name:kin-return; }
+    @keyframes kinship { from {stroke-dashoffset:.11} 24%,78% {opacity:1} to {stroke-dashoffset:-1} }
+    @keyframes kin-return { from {stroke-dashoffset:-1} 24%,78% {opacity:1} to {stroke-dashoffset:.11} }
+    .panel-archive .ink { animation:write-line .9s ease-out both; }
+    .panel-archive .ink:nth-child(3) { animation-delay:.16s; }
+    .panel-archive .ink:nth-child(4) { animation-delay:.32s; }
+    .panel-archive .ink:nth-child(5) { animation-delay:.48s; }
+    .panel-archive .ink:nth-child(6) { animation-delay:.64s; }
+    @keyframes write-line { from { stroke-dasharray:0 40 } to { stroke-dasharray:40 0 } }
+  }
 
   .card { margin-top: 1rem; background: var(--paper); border: 1px solid var(--line); border-radius: .55rem; padding: 1rem 1.1rem; }
   .name { font-family: Georgia, "Noto Serif", serif; font-size: 1.1rem; line-height: 1.3; }

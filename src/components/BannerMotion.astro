@@ -1,4 +1,4 @@
-<video class="banner-motion" data-clip="/film/banners.mp4" muted playsinline loop
+<video class="banner-motion" data-clip="/film/banners.mp4?v=fire1" muted playsinline loop
   preload="none" aria-hidden="true" disablepictureinpicture></video>
 <button class="banner-toggle" hidden type="button"></button>
 
@@ -7,9 +7,9 @@
   document.querySelectorAll<HTMLVideoElement>('video.banner-motion').forEach(video => {
     const button = video.parentElement!.querySelector<HTMLButtonElement>('.banner-toggle')!;
     animateArtwork(video, button, {
-      ru:['Остановить движение знамён', 'Возобновить движение знамён'],
-      uk:['Зупинити рух знамен', 'Відновити рух знамен'],
-      en:['Pause banners', 'Resume banners'],
+      ru:['Остановить движение знамён и огня', 'Оживить знамёна и огонь'],
+      uk:['Зупинити рух знамен і вогню', 'Оживити знамена й вогонь'],
+      en:['Pause banners and flames', 'Resume banners and flames'],
     });
   });
 </script>

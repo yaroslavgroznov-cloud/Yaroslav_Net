@@ -96,11 +96,14 @@ void draw(int k,double t){
         triangle(a,b,c);triangle(c,b,d);
     }
 }
+#include "fire.hpp"
 int main(){
     if(fread(image,1,sizeof image,stdin)!=sizeof image)return 1;
+    prepareFire();
     for(int f=0;f<480;f++){
         memcpy(out,image,sizeof image);
         for(int k=0;k<3;k++)draw(k,tau*f/480);
+        for(int k=0;k<3;k++)fire(k,tau*f/480);
         if(fwrite(out,1,sizeof out,stdout)!=sizeof out)return 2;
     }
 }
