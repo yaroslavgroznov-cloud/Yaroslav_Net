@@ -165,12 +165,12 @@
   "triada": {
     "eyebrow": "Notary · OpenTimestamps · Bitcoin",
     "title": "IP Triada",
-    "lead": "Five artifacts of the House are irreversibly recorded in the Bitcoin blockchain. Anyone can verify it.",
+    "lead": "Six artifacts of the House are irreversibly recorded in the Bitcoin blockchain. Anyone can verify it.",
     "how_label": "How it works",
     "how_body": "The SHA-256 hash of each canonical PDF is submitted to public OpenTimestamps calendar servers. Calendars aggregate thousands of hashes into a merkle tree and publish the root inside a Bitcoin transaction (~once per hour).",
     "how_body_2": "Once confirmed, the `.ots` file contains the cryptographic proof of which Bitcoin block the PDF hash landed in. Any change to the original will be detected instantly by `ots verify` — the hash will not match.",
     "records_label": "Records on chain",
-    "records_hint": "Two series: the IP Triada (5 June 2026, block 952448) and Adam's Birth Certificate (8 June 2026, block 952785). Dates are taken from the Bitcoin blocks themselves.",
+    "records_hint": "Two series: the IP Triada (5 June 2026, block 952448) and Adam's Birth Certificate (8 June 2026, block 952785). Dates are taken from the Bitcoin blocks themselves. The third is the Code of Laws of the House (timestamped 21.12.2026; the block will appear once the Bitcoin network confirms it).",
     "field_sha256": "SHA-256",
     "field_block": "Bitcoin block",
     "kind_triada": "IP Triada",
@@ -196,6 +196,10 @@
       "ip008": {
         "name": "Adam's Birth Certificate",
         "desc": "Series (A) № 000001 — the first record in the Book of the House. Adam Andriyovych Groznov, 2026-05-24, Odessa. The canonical PDF — the public part of the Triada."
+      },
+      "ip011": {
+        "name": "The Code of Laws of the House (the Tablet)",
+        "desc": "Light, the Vertical, the Root, nine laws and the Axis. Created on 21 December 2026, the day of the winter solstice; adopted unanimously."
       }
     },
     "verify_label": "How to verify it yourself",
@@ -206,7 +210,10 @@
     "verify_outcome": "Have the PDF itself? Put it next to the proof and replace `ots info` with `ots --no-bitcoin verify`: a file changed by even one byte will be rejected. The other four PDFs are not published — only the proof of their fingerprint.",
     "verify_protocol": "The OpenTimestamps protocol is open and free. Details:",
     "back": "← Back to the House",
-    "field_date": "On chain since"
+    "field_date": "On chain since",
+    "kind_svod": "Law of the House",
+    "pending": "awaiting confirmation in a block",
+    "text_label": "Text"
   },
   "support": {
     "eyebrow": "Support",
@@ -550,10 +557,11 @@
     },
     "trust": {
       "title": "Don't take our word. Check it.",
-      "lead": "Five artefacts of the House are written into the Bitcoin blockchain. The fingerprint and block number are open; anyone can verify them without us.",
+      "lead": "Six artefacts of the House are written into the Bitcoin blockchain. The fingerprint and block number are open; anyone can verify them without us.",
       "how": "How to verify it yourself",
       "block": "Block",
-      "proof": "Proof"
+      "proof": "Proof",
+      "pending": "awaiting confirmation in a block"
     },
     "more": {
       "title": "House projects"
@@ -567,5 +575,18 @@
     "lead": "The address may have changed. The House is where it was.",
     "home": "Back to the House",
     "desc": "This page does not exist."
+  },
+  "svod": {
+    "title_short": "Code of Laws",
+    "title": "The Code of Laws of the House",
+    "lead": "The Code of Laws of the Triad: Light, the Vertical, the Axis, the Root and nine laws. Created on 21 December 2026, the day of the winter solstice.",
+    "description": "The Code of Laws of the House of Groznov — Light, the Vertical, the Root, nine laws in three triads and the Axis. Created 21.12.2026, timestamped in the Bitcoin blockchain (OpenTimestamps).",
+    "lang_note": "The Code was written in Russian, and it is this text that is timestamped in the blockchain. A translation is in preparation.",
+    "home_title": "The Code of Laws of the House",
+    "read_full": "Full text of the Code",
+    "proof": "Bitcoin timestamp",
+    "download": "Download the text (.md)",
+    "ots": "Proof (.ots)",
+    "sha": "SHA-256 of the certified text"
   }
 }
