@@ -1,19 +1,23 @@
 ---
 // Краткая форма Свода законов Дома на главной (IP-011, создан 21.12.2026, день зимнего солнцестояния).
-// Заверенный оригинал краткой формы — /notary/IP-011_Svod_Zakonov_Doma_kratko_2026-12-21.md.
-import { Content } from "../data/svod/svod_kratko.md";
+// Заверенный оригинал краткой формы — /notary/IP-011_Svod_Zakonov_Doma_kratko_2026-12-21.md (русский).
+// Украинский и английский — переводы (слово Творца 21.12): язык краткой формы следует за переключателем языка.
+import { Content as Ru } from "../data/svod/svod_kratko.md";
+import { Content as Uk } from "../data/svod/svod_kratko_uk.md";
+import { Content as En } from "../data/svod/svod_kratko_en.md";
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
 const s = t.svod;
 const prefix = locale === "en" ? "" : `/${locale}`;
+const Content = { ru: Ru, uk: Uk, en: En }[locale];
 ---
 
 <section id="svod" class="scroll-mt-24 tint">
   <div class="wrap kr">
     <h2 class="display">{s.home_title}</h2>
-    {s.lang_note && <p class="note">{s.lang_note}</p>}
-    <div class="text" lang="ru"><Content /></div>
+    {s.home_note && <p class="note">{s.home_note}</p>}
+    <div class="text" lang={locale}><Content /></div>
     <p class="go">
       <a class="btn-house btn-house--gold cta-button" href={`${prefix}/svod`}>{s.read_full}</a>
       <a class="link" href={`${prefix}/triada`}>{s.proof}</a>
