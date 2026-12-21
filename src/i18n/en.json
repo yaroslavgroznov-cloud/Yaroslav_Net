@@ -587,6 +587,7 @@
     "proof": "Bitcoin timestamp",
     "download": "Download the text (.md)",
     "ots": "Proof (.ots)",
-    "sha": "SHA-256 of the certified text"
+    "sha": "SHA-256 of the certified text",
+    "home_note": "Translation. The certified original of the Code is in Russian."
   }
 }
