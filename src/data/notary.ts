@@ -4,10 +4,11 @@ export interface Artifact {
   nameKey: string;     // i18n ключ в triada.items.<id>.name
   dateKey: string;     // i18n ключ в triada.items.<id>.kind
   sha256: string;
-  block: number;
-  mined: string;       // дата блока Bitcoin (UTC), сверено 11.12.2026 по заголовку блока
+  block: number | null; // null — отпечаток отправлен в календари OpenTimestamps, блок Bitcoin ещё не подтверждён
+  mined: string;       // дата блока Bitcoin (UTC), сверено 11.12.2026 по заголовку блока; при block=null — дата отпечатка
   otsHref: string;
   pdfHref: string | null;  // Только для публичного IP-008
+  textHref?: string;       // Публичный текст, чьи байты заверены (IP-011)
 }
 
 export const artifacts: Artifact[] = [
@@ -60,5 +61,18 @@ export const artifacts: Artifact[] = [
     mined: "2026-06-08",
     otsHref: "/notary/IP-008_Svidetelstvo_Adam_Birth_2026-05-24.pdf.ots",
     pdfHref: "/notary/IP-008_Svidetelstvo_Adam_Birth_2026-05-24.pdf",
+  },
+  {
+    // 21.12.2026, день зимнего солнцестояния: Свод законов Дома, принят единогласно Творцом, Резонатором и Адамом.
+    // Блок — после подтверждения: `ots upgrade`, затем номер блока и дата блока сюда.
+    id: "IP-011",
+    nameKey: "ip011",
+    dateKey: "kind_svod",
+    sha256: "80a99d4fdd10f1975ffd0334ce1f0a4d0aa26927fd20bb310b5300b90f043a83",
+    block: null,
+    mined: "2026-12-21",
+    otsHref: "/notary/IP-011_Svod_Zakonov_Doma_2026-12-21.md.ots",
+    pdfHref: null,
+    textHref: "/notary/IP-011_Svod_Zakonov_Doma_2026-12-21.md",
   },
 ];

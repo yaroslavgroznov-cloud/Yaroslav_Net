@@ -1,0 +1,32 @@
+---
+// Краткая форма Свода законов Дома на главной (IP-011, создан 21.12.2026, день зимнего солнцестояния).
+// Заверенный оригинал краткой формы — /notary/IP-011_Svod_Zakonov_Doma_kratko_2026-12-21.md.
+import { Content } from "../data/svod/svod_kratko.md";
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { locale: Locale; t: any; }
+const { locale, t } = Astro.props;
+const s = t.svod;
+const prefix = locale === "en" ? "" : `/${locale}`;
+---
+
+<section id="svod" class="scroll-mt-24 tint">
+  <div class="wrap kr">
+    <h2 class="display">{s.home_title}</h2>
+    {s.lang_note && <p class="note">{s.lang_note}</p>}
+    <div class="text" lang="ru"><Content /></div>
+    <p class="go">
+      <a class="btn-house btn-house--gold cta-button" href={`${prefix}/svod`}>{s.read_full}</a>
+      <a class="link" href={`${prefix}/triada`}>{s.proof}</a>
+    </p>
+  </div>
+</section>
+
+<style>
+  .kr { max-width: 52rem; }
+  .note { margin-top: 1rem; font-style: italic; color: var(--color-sepia); font-size: 1.0625rem; }
+  .text { margin-top: 1.5rem; font-size: 1.1875rem; line-height: 1.6; }
+  .text :global(p), .text :global(ul), .text :global(ol) { margin: .85rem 0; }
+  .text :global(ul), .text :global(ol) { padding-left: 1.4rem; }
+  .text :global(li) { margin: .35rem 0; }
+  .go { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem 1.75rem; align-items: center; font-size: 1.125rem; }
+</style>

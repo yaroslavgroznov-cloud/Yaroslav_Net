@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Header from "../../components/Header.astro";
 import Hero from "../../components/Hero.astro";
 import Manifest from "../../components/Manifest.astro";
+import SvodHome from "../../components/SvodHome.astro";
 import Heritage from "../../components/Heritage.astro";
 import Projects from "../../components/Projects.astro";
 import RodShow from "../../components/RodShow.astro";
@@ -21,6 +22,7 @@ const locale = "uk" as const;
   <main id="main">
     <Hero locale={locale} t={t} />
     <Manifest t={t} />
+    <SvodHome locale={locale} t={t} />
     <RodShow locale={locale} t={t} />
     <AdamShow locale={locale} t={t} />
     <Trust locale={locale} t={t} />

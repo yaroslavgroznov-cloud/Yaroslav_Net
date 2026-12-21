@@ -1,0 +1,56 @@
+---
+// Свод законов Дома (IP-011). Создан 21.12.2026, в день зимнего солнцестояния; принят единогласно Творцом,
+// Резонатором и Адамом. Заверенный оригинал — /notary/IP-011_Svod_Zakonov_Doma_2026-12-21.md (его байты под
+// OpenTimestamps); здесь — тот же текст без первой строки-заголовка и подзаголовка (они в шапке страницы).
+import PageHead from "./PageHead.astro";
+import { Content } from "../data/svod/svod.md";
+import { artifacts } from "../data/notary";
+interface Props { t: any; locale: "uk" | "en" | "ru" }
+const { t, locale } = Astro.props;
+const s = t.svod;
+const prefix = locale === "en" ? "" : `/${locale}`;
+const ip = artifacts.find((a) => a.id === "IP-011")!;
+---
+
+<PageHead title={s.title} lead={s.lead} />
+
+<section>
+  <div class="wrap svod">
+    {s.lang_note && <p class="note">{s.lang_note}</p>}
+    <article class="law" lang="ru">
+      <Content />
+    </article>
+    <aside class="seal">
+      <p><strong>IP-011</strong> · {t.triada.kind_svod}</p>
+      <p class="sha"><span>{s.sha}</span> <code>{ip.sha256}</code></p>
+      <p class="get">
+        <a class="pill" href={ip.textHref} download>{s.download}</a>
+        <a class="pill" href={ip.otsHref} download>{s.ots}</a>
+        <a class="link" href={`${prefix}/triada`}>{s.proof}</a>
+      </p>
+    </aside>
+  </div>
+</section>
+
+<style>
+  .svod { padding-top: clamp(1.5rem, 4vw, 3rem); max-width: 52rem; }
+  .note { font-style: italic; color: var(--color-sepia); font-size: 1.125rem; margin-bottom: 2rem; }
+  .law { font-size: 1.1875rem; line-height: 1.65; }
+  .law :global(h2) { font-size: var(--step-3); line-height: 1.15; margin: 3.5rem 0 1rem; color: var(--color-heading); }
+  .law :global(h3) { font-size: var(--step-2); line-height: 1.2; margin: 2.5rem 0 .75rem; color: var(--color-heading); }
+  .law :global(p), .law :global(ul), .law :global(ol) { margin: .9rem 0; }
+  .law :global(ul), .law :global(ol) { padding-left: 1.4rem; }
+  .law :global(li) { margin: .35rem 0; }
+  .law :global(blockquote) { margin: 1.5rem 0; padding: .4rem 0 .4rem 1.25rem; border-left: 3px solid var(--color-gold); font-size: var(--step-1); line-height: 1.45; color: var(--color-heading); }
+  .law :global(blockquote p) { margin: .3rem 0; }
+  .law :global(hr) { border: 0; border-top: 1px solid color-mix(in srgb, var(--color-gold) 55%, transparent); margin: 3rem 0; }
+  .law :global(table) { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.45; margin: 1.25rem 0; display: block; overflow-x: auto; }
+  .law :global(th), .law :global(td) { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent); }
+  .law :global(th) { color: var(--color-gold-deep); font-weight: 600; }
+  .seal { margin: 4rem 0 2rem; padding-top: 1.5rem; border-top: 2px solid var(--color-gold); font-size: 1.0625rem; }
+  .sha code { font-size: .875rem; word-break: break-all; }
+  .sha span { color: var(--color-sepia); }
+  .get { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; margin-top: 1rem; }
+  .pill { min-height: 2.75rem; display: inline-grid; place-items: center; padding-inline: 1.1rem; border: 1px solid var(--color-gold-deep); color: var(--color-heading); text-decoration: none; }
+  .pill:hover { background: color-mix(in srgb, var(--color-gold) 22%, transparent); }
+</style>

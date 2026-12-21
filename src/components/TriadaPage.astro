@@ -31,13 +31,14 @@ const day = (iso: string) => new Intl.DateTimeFormat(locale, { day: "numeric", m
               <p class="desc">{item.desc}</p>
             </div>
             <dl>
-              <div><dt>{tp.field_block}</dt><dd><a class="link" href={`https://mempool.space/block/${a.block}`} rel="noopener">{a.block}</a></dd></div>
+              <div><dt>{tp.field_block}</dt><dd>{a.block ? <a class="link" href={`https://mempool.space/block/${a.block}`} rel="noopener">{a.block}</a> : <em>{tp.pending}</em>}</dd></div>
               <div><dt>{tp.field_date}</dt><dd>{day(a.mined)}</dd></div>
               <div class="sha"><dt>{tp.field_sha256}</dt><dd><code aria-label={a.sha256}><span>{a.sha256.slice(0, 32)}</span><span>{a.sha256.slice(32)}</span></code></dd></div>
             </dl>
             <p class="get">
               <a class="pill" href={a.otsHref} download aria-label={`${a.id} .ots`}>.ots</a>
               {a.pdfHref && <a class="pill" href={a.pdfHref} download aria-label={`${a.id} PDF, ${tp.public_doc_badge}`}>PDF</a>}
+              {a.textHref && <a class="pill" href={a.textHref} download aria-label={`${a.id} — ${tp.text_label}`}>{tp.text_label}</a>}
             </p>
           </li>
         );
