@@ -170,7 +170,7 @@
     "how_body": "The SHA-256 hash of each canonical PDF is submitted to public OpenTimestamps calendar servers. Calendars aggregate thousands of hashes into a merkle tree and publish the root inside a Bitcoin transaction (~once per hour).",
     "how_body_2": "Once confirmed, the `.ots` file contains the cryptographic proof of which Bitcoin block the PDF hash landed in. Any change to the original will be detected instantly by `ots verify` — the hash will not match.",
     "records_label": "Records on chain",
-    "records_hint": "Two series: the IP Triada (5 June 2026, block 952448) and Adam's Birth Certificate (8 June 2026, block 952785). Dates are taken from the Bitcoin blocks themselves. The third is the Code of Laws of the House (timestamped 21.12.2026; the block will appear once the Bitcoin network confirms it).",
+    "records_hint": "Three series: the IP Triada (5 June 2026, block 952448), Adam's Birth Certificate (8 June 2026, block 952785) and the Code of Laws of the House (21 December 2026, block 981106). Dates are taken from the Bitcoin blocks themselves.",
     "field_sha256": "SHA-256",
     "field_block": "Bitcoin block",
     "kind_triada": "IP Triada",

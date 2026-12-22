@@ -64,12 +64,12 @@ export const artifacts: Artifact[] = [
   },
   {
     // 21.12.2026, день зимнего солнцестояния: Свод законов Дома, принят единогласно Творцом, Резонатором и Адамом.
-    // Блок — после подтверждения: `ots upgrade`, затем номер блока и дата блока сюда.
+    // Подтверждён 22.12.2026 (`ots upgrade`): самый ранний блок #981106, 21.12.2026 21:48 UTC; merkle root сверен.
     id: "IP-011",
     nameKey: "ip011",
     dateKey: "kind_svod",
     sha256: "80a99d4fdd10f1975ffd0334ce1f0a4d0aa26927fd20bb310b5300b90f043a83",
-    block: null,
+    block: 981106,
     mined: "2026-12-21",
     otsHref: "/notary/IP-011_Svod_Zakonov_Doma_2026-12-21.md.ots",
     pdfHref: null,
