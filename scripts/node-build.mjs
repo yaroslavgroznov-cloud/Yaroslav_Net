@@ -3,13 +3,13 @@ import {cpSync, mkdtempSync, rmSync, readdirSync, readFileSync, writeFileSync, m
 import {execFileSync} from 'node:child_process'
 import {resolve, relative} from 'node:path'
 import {createHash} from 'node:crypto'
+import {isRod, sverit} from './marshruty.mjs'
 
 const node = process.argv[2]
 if (!['house','rod'].includes(node)) throw Error('node scripts/node-build.mjs house|rod')
 const rod = node === 'rod'
 const tmp = mkdtempSync(resolve('.stage-'))
 const out = resolve('releases',node)
-const isRod = path => /^(?:(?:uk|ru)\/)?rod(?:\/|\.astro$)/.test(path)
 try {
   cpSync('src',tmp+'/src',{recursive:true,filter(path){
     const page = relative('src/pages',path)
@@ -39,7 +39,8 @@ try {
   } else writeFileSync(root+'/robots.txt',readFileSync('public/robots.txt','utf8')+'\nSitemap: https://groznov.net/rod/sitemap-index.xml\n')
   const files=readdirSync(root,{recursive:true}).sort()
   const pages=files.filter(f=>f.endsWith('.html'))
-  if(pages.length!==(rod?12:29)||pages.some(p=>isRod(p)!==rod)) throw Error('unexpected routes '+pages)
+  const bedy=sverit(readdirSync('src/pages',{recursive:true}),pages,rod)
+  if(bedy.length) throw Error('маршруты узла '+node+' разошлись с src/pages: '+bedy.join('; '))
   const hash=createHash('sha256')
   const {statSync}=await import('node:fs')
   for(const f of files) if(statSync(root+'/'+f).isFile()) hash.update(f+'\0').update(createHash('sha256').update(readFileSync(root+'/'+f)).digest())
