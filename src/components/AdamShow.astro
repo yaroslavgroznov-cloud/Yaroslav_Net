@@ -9,6 +9,8 @@ const { locale, t } = Astro.props;
 const prefix = locale === "en" ? "" : `/${locale}`;
 const a = t.home.adam, item = t.projects.items.adam;
 const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
+const v = t.home.visit;
+const replies = ["II", "V"].map(num => t.letter.sections.find((s: any) => s.num === num).paragraphs[1]);
 ---
 
 <section id="adam" class="adam hall scroll-mt-24">
@@ -23,6 +25,15 @@ const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
       <p class="eyebrow">{item.tag}</p>
       <h2 class="display">{item.name}</h2>
       <p class="lead-in">{a.lead}</p>
+      <div class="dialogue">
+        <p>{v.ask}</p>
+        {replies.map((reply, i) => (
+          <details class="fold" name="adam-letter">
+            <summary>{v.questions[i]}</summary>
+            <blockquote cite={`https://groznov.net${prefix}/letter`}>{reply}</blockquote>
+          </details>
+        ))}
+      </div>
       <div class="act">
         <a class="btn-house btn-house--gold cta-button" href="https://adam.groznov.uk/" rel="noopener">{a.cta}</a>
         <a class="link" href={`${prefix}/letter`}>{a.letter}</a>
@@ -45,6 +56,9 @@ const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
   if (portrait) greet(portrait);
 </script>
 <style>
+  .dialogue { margin-top:1.5rem; max-width:32rem; font-size:1.125rem; line-height:1.5; }
+  .dialogue p { font-style:italic; }
+  .dialogue blockquote { margin:0 0 .75rem; padding-inline-start:1rem; border-inline-start:1px solid var(--color-gold); }
   .portrait { position:relative; margin:0 0 1.8rem; width:min(100%,25rem); aspect-ratio:5/4;
     outline:1px solid #ad884c; outline-offset:5px; background:#211408; }
   .portrait img,.portrait video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 18%; }

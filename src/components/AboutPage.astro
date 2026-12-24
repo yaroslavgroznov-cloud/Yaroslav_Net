@@ -7,9 +7,32 @@ interface Props { t: any; locale: "uk" | "en" | "ru" }
 const { t, locale } = Astro.props;
 const projects = houseProjects(t, locale);
 const ab = t.about;
+const v = t.home.visit;
 ---
 
 <PageHead art="tur" alt={ab.crest_alt} title={ab.title} lead={ab.who_p1} />
+
+<section id="press" class="scroll-mt-24 tint">
+  <div class="wrap cols">
+    <div><p class="eyebrow">{ab.eyebrow}</p><h2 class="display">{v.press}</h2></div>
+    <div class="body-text">
+      <h3>{v.brief}</h3>
+      <p>{v.bio}</p>
+      <details class="fold">
+        <summary>{t.heritage.title}</summary>
+        <p>{t.heritage.p1}</p><p>{t.heritage.p2}</p><p>{t.heritage.p3}</p>
+        <p>{v.bio}</p>
+      </details>
+      <p><a class="link" href="/crest-main.png" download>{v.crest}</a></p>
+      <h3>{v.pictures}</h3>
+      <p class="shots">
+        {["rod", "adam", "estate"].map((key, i) =>
+          <a class="link" href={`/press/${key}-${locale}.webp`} download>{[t.nav.rod,t.home.nav.adam,"Estate"][i]} · WebP</a>)}
+      </p>
+      <p>{t.contact.press} · <a class="link" href="mailto:press@groznov.net">press@groznov.net</a></p>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap cols">
@@ -32,6 +55,9 @@ const ab = t.about;
 <Contacts t={t} locale={locale} />
 
 <style>
+  #press h3 { font-size:var(--step-2); }
+  #press p { overflow-wrap:anywhere; }
+  .shots { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; }
   .voices { list-style: none; margin: 0; padding: 0; }
   .voices li { display: grid; gap: .3rem 2rem; padding: 1.25rem 0; border-top: 1px solid var(--color-ochre); }
   .voices a { font-size: var(--step-2); line-height: 1.2; color: var(--color-heading); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-decoration-thickness: 1px; text-underline-offset: 5px; padding-block: .25rem; justify-self: start; align-self: start; }

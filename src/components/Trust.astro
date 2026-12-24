@@ -1,5 +1,6 @@
 ---
 import { artifacts } from "../data/notary";
+import Capsule from "./Capsule.astro";
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
@@ -7,6 +8,7 @@ const prefix = locale === "en" ? "" : `/${locale}`;
 const h = t.home.trust;
 ---
 
+<Capsule {locale} {t} />
 <section id="trust" class="scroll-mt-24">
   <div class="wrap">
     <div class="head">
@@ -28,6 +30,7 @@ const h = t.home.trust;
 </section>
 
 <style>
+  #trust .wrap { padding-top:0; }
   .head { display: grid; gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: end; }
   .lead-in { font-size: var(--step-1); line-height: 1.5; color: var(--color-sepia); }
   .ledger { list-style: none; padding: 0; margin: clamp(2rem, 5vw, 4rem) 0 0; border-top: 2px solid var(--color-gold); border-bottom: 2px solid var(--color-gold); }
