@@ -4,6 +4,7 @@ import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
+import { HOUSE_RESOURCES } from "../lib/house-resources";
 import type { Locale } from "../layouts/BaseLayout.astro";
 
 interface Props {
@@ -19,10 +20,11 @@ const prefix = locale === "en" ? "" : `/${locale}`;
 const home = prefix || "/";
 const brand = locale === "en" ? "House of Groznov" : locale === "ru" ? "Дом Грозновых" : "Дім Грознових";
 
-// Пять дел в шапке; остальное — в меню телефона и в подвале.
+// Шесть дел в шапке (Estate — слово Творца 24.12.2026); остальное — в меню телефона и в подвале.
 const main = [
   [t.nav.rod, `${home}#rod`, `${prefix}/rod`],
   [t.home.nav.adam, `${home}#adam`],
+  ["Estate", HOUSE_RESOURCES.estate + prefix.slice(1)],
   [t.nav.projects, `${home}#projects`],
   [t.nav.heritage, `${home}#heritage`],
   [t.nav.contact, `${home}#contact`],
