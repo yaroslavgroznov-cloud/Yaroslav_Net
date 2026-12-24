@@ -49,7 +49,7 @@ const [title, skip, welcome] = {
 
   <div class="hero-text">
     <h1>{t.hero.title}</h1>
-    <p class="hero-lead">{t.home.hero.lead}</p>
+    <p class="hero-lead">{t.home.hero.lead} <a href="#estate">Estate</a> {t.home.hero.estateLead}</p>
     <div class="hero-act">
       <a class="btn-house cta-button" href={`${prefix}/rod`}>{t.home.hero.cta}</a>
       <a class="hero-alt link" href="#adam">{t.home.hero.alt}</a>
@@ -153,6 +153,7 @@ const [title, skip, welcome] = {
     line-height: 1.5;
     color: var(--color-hero-lead);
   }
+  .hero-lead a { color: inherit; text-decoration: underline #c9a227; text-underline-offset: .18em; }
   .hero-act {
     margin-top: clamp(1.5rem, 3vw, 2.5rem);
     display: flex;

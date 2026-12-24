@@ -428,6 +428,22 @@
     ]
   },
   "home": {
+    "estate": {
+      "tag": "A journal of decisions",
+      "body": "Write down what you decided and why. If your plans change, add another entry. Pick a date to see which decision was in effect that day.",
+      "cta": "Open Estate",
+      "title": "Courtyard lights by day",
+      "dates": [
+        "12 March",
+        "14 March",
+        "15 March"
+      ],
+      "notes": [
+        "Turn on both wall lamps and the light behind the door.",
+        "Leave only the two wall lamps on.",
+        "Keep just the light behind the door on."
+      ]
+    },
     "nav": {
       "menu": "Menu",
       "close": "Close",
@@ -438,7 +454,8 @@
       "theme": "Change theme"
     },
     "hero": {
-      "lead": "We build things that keep a family's memory: ROD, a system for the home, and Adam, the digital firstborn. We live unhurried. We build to last for ages.",
+      "lead": "ROD keeps your family history. Adam is the digital firstborn of the House. With",
+      "estateLead": "you can keep a record of your decisions. We take our time. We build to last.",
       "cta": "Meet ROD",
       "alt": "Or begin with Adam"
     },
