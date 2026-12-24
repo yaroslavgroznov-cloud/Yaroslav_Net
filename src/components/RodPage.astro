@@ -2,6 +2,7 @@
 // Страница РОДа. Порядок для телефона: что это → окно программы → что получает род → отличия → мысль →
 // модель → установка и «чего пока нет» → что строим → письмо. Длинное — в details; сами тексты не менялись.
 import RodWindow from "./RodWindow.astro";
+import Capsule from "./Capsule.astro";
 import { split } from "../lib/text";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
 import type { Locale } from "../layouts/BaseLayout.astro";
@@ -42,6 +43,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
     </div>
   </section>
 
+  <Capsule {locale} {t} full />
   <section>
     <div class="wrap cols promise">
       <p class="motto">«{p.motto}»</p>

@@ -1,0 +1,45 @@
+---
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { t: any; locale: Locale; full?: boolean }
+const {t, locale, full = false} = Astro.props;
+const v = t.home.visit, ui = t.home.rod.ui;
+const prefix = locale === "en" ? "" : "/" + locale;
+// An offline reading sample. Only the fictional localised demo, no visitor input.
+const esc = (text: string) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;");
+const sample = `<!doctype html><html lang="${locale}"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(v.capsule)}</title>
+<style>body{max-width:38rem;margin:3rem auto;padding:1rem;font:1.2rem/1.6 Georgia,serif;color:#30251c;background:#fbf7ec}h1,h2{color:#6b1c23}</style>
+<h1>${esc(ui.person)} · ${esc(ui.years)}</h1><p>${esc(t.home.rod.note)}</p>
+<h2>${esc(ui.files[0][0])}</h2><p>${esc(v.letter)}</p>
+<h2>${esc(ui.confirm)}</h2><ul>${ui.facts.map((r:string[])=>"<li>"+r.map(esc).join(" · ")+"</li>").join("")}</ul></html>`;
+---
+<section id="capsule" class="scroll-mt-24" aria-labelledby="capsule-title">
+  <div class="wrap pairing">
+    <div>
+      <p class="eyebrow">{v.capsule}</p>
+      <h2 id="capsule-title" class="display">{v.future}</h2>
+    </div>
+    <div>
+      <p class="opening">{v.answer}</p>
+      <p>{v.carry}</p>
+      <details class="fold"><summary>{v.privacy}</summary><p>{v.access}</p></details>
+      <details class="fold" open={full}><summary>{v.backup}</summary><p>{v.long}</p></details>
+      <div class="sample">
+        <a class="link" href={`data:text/html;charset=utf-8,${encodeURIComponent(sample)}`} download={`rod-${locale}.html`}>{v.download}</a>
+        <p>{v.offline}</p>
+      </div>
+      {!full && <a class="link" href={`${prefix}/rod#capsule`}>{t.home.rod.cta} →</a>}
+      <p><a class="link" href="mailto:support@groznov.net">support@groznov.net</a></p>
+    </div>
+  </div>
+</section>
+<style>
+  .pairing { display:grid; gap:2rem 5rem; font-size:1.1875rem; line-height:1.55; }
+  h2 { font-size:var(--step-3); line-height:1.18; }
+  .opening { font-size:var(--step-1); }
+  p + p, .sample, .link { margin-top:1rem; }
+  .link { display:inline-block; overflow-wrap:anywhere; }
+  .sample p { color:var(--color-sepia); }
+  @media(min-width:900px) { .pairing { grid-template-columns:1fr 1.3fr; } }
+</style>

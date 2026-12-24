@@ -5,6 +5,7 @@
 interface Props { t: any; }
 const { t } = Astro.props;
 const h = t.home.rod, ui = h.ui;
+const v = t.home.visit;
 
 const N = { w: 124, h: 44 };
 const pos = [[84, 22], [235, 22], [4, 136], [158, 136], [312, 136], [84, 250], [235, 250]];
@@ -57,21 +58,33 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
               <div><dt>{k}</dt><dd>{v}<span class:list={["src", { hyp: i === 2 }]}><b>{s}:</b> {w}</span></dd></div>
             ))}
           </dl>
+          <details class="fold">
+            <summary>{v.story}</summary>
+            <p>{ui.files[0][0]}</p>
+            <p>{v.letter}</p>
+          </details>
         </div>
       </div>
 
       <div class="panel panel-archive">
-        <p class="sub">{ui.searchLabel}</p>
-        <div class="find" aria-hidden="true"><span>{ui.query}</span><i>{ui.find}</i></div>
+        <label class="sub" for="archive-query">{ui.searchLabel}</label>
+        <form class="find">
+          <input type="search" id="archive-query" value={ui.query} autocomplete="off" />
+          <button type="submit">{ui.find}</button>
+        </form>
+        <p role="status" hidden>{v.empty}</p>
         <ul>
           {ui.files.map(([n, a, m, b]: string[], i: number) => (
-            <li>
+            <li data-search={i === 0 ? v.letter : ""}>
               <svg viewBox="0 0 64 48" class="thumb" aria-hidden="true">
                 {i < 2
                   ? <><rect x="12" y="3" width="40" height="42" class="sheet" />{[11, 17, 23, 29, 35].map((y, k) => <path d={`M17 ${y}h${[30, 26, 29, 18, 24][(k + i * 2) % 5]}`} class="ink" />)}{i === 1 && <circle cx="43" cy="37" r="4.5" class="seal" />}</>
                   : <><rect x="5" y="5" width="54" height="38" class="sheet" /><rect x="9" y="9" width="46" height="30" class="photo" /><path d="M9 33 28 24h27v15H9z" class="plat" /><path d="M30 24V14h18v10" class="sta" /></>}
               </svg>
-              <div><p class="name">{n}</p><p class="quote">{a}<mark>{m}</mark>{b}</p></div>
+              <div>
+                <p class="name">{n}</p><p class="quote">{a}<mark>{m}</mark>{b}</p>
+                {i === 0 && <details class="fold"><summary>{v.story}</summary><p>{v.letter}</p></details>}
+              </div>
             </li>
           ))}
         </ul>
@@ -87,8 +100,27 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
       </div>
     </div>
   </div>
-  <figcaption>{h.hint} {h.note}</figcaption>
+  <figcaption>{v.try}. {h.hint} {h.note}</figcaption>
 </figure>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.panel-archive .find');
+  if (form) {
+    const input = form.querySelector('input')!;
+    const rows = [...form.parentElement!.querySelectorAll('li')];
+    const empty = form.parentElement!.querySelector<HTMLElement>('[role=status]')!;
+    function search() {
+      const query = input.value.trim().toLowerCase();
+      for (const row of rows) {
+        row.hidden = !(row.textContent + ' ' + row.dataset.search).toLowerCase().includes(query);
+        row.querySelector('mark')!.classList.toggle('plain', query !== input.defaultValue.toLowerCase());
+      }
+      empty.hidden = rows.some(row => !row.hidden);
+    }
+    form.addEventListener('submit', event => { event.preventDefault(); search(); });
+    input.addEventListener('input', search);
+  }
+</script>
 
 <style>
   /* Палитра окна — из самой программы: светлая и тёмная её темы */
@@ -177,8 +209,12 @@ const edges = [line(220, 44, pos[2]), line(220, 44, pos[3]), line(297, 158, pos[
   .src.hyp { color: var(--accent); }
 
   .find { display: flex; margin-top: .4rem; max-width: 30rem; }
-  .find span { flex: 1; background: var(--paper); border: 1px solid var(--muted); border-radius: .35rem 0 0 .35rem; padding: .55rem .8rem; }
-  .find i { font-style: normal; background: var(--side); color: var(--side-ink); padding: .6rem 1rem; border-radius: 0 .35rem .35rem 0; }
+  .stage .fold summary { color:var(--accent); }
+  .card .fold p { margin-top:.5rem; }
+  .find input { min-width:0; flex:1; background:var(--paper); border:1px solid var(--muted); border-radius:.35rem 0 0 .35rem; padding:.55rem .8rem; }
+  .find button { cursor:pointer; background:var(--side); color:var(--side-ink); padding:.6rem 1rem; border-radius:0 .35rem .35rem 0; }
+  .stage li[hidden] { display:none; }
+  mark.plain { background:none; padding:0; color:inherit; }
   ul { list-style: none; margin: 0; padding: 0; }
   .stage ul { margin-top: 1rem; border-top: 1px solid var(--line); }
   .stage li { display: flex; align-items: center; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }

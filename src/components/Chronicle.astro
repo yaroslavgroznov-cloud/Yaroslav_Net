@@ -1,0 +1,65 @@
+---
+import type { Locale } from "../layouts/BaseLayout.astro";
+import { HOUSE_RESOURCES, estateUrl } from "../lib/house-resources";
+interface Props { t: any; locale: Locale }
+const {t, locale} = Astro.props;
+const v = t.home.visit;
+const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
+---
+<section id="chronicle" aria-labelledby="chronicle-title"
+  data-source={HOUSE_RESOURCES.estate + "api/house/chronicle/" + locale}>
+  <div class="wrap columns">
+    <div>
+      <p class="eyebrow">Estate</p>
+      <h2 class="display" id="chronicle-title">{v.chronicle}</h2>
+    </div>
+    <div>
+      <ul hidden>{[0,1,2].map(() => <li hidden><time></time><a class="link"></a></li>)}</ul>
+      <p role="status" hidden>{v.failed}</p>
+      <a class="link feed" href={feed}>{v.feed} →</a>
+    </div>
+  </div>
+</section>
+<script>
+  const root = document.querySelector<HTMLElement>('#chronicle')!;
+  const feed = root.querySelector<HTMLAnchorElement>('.feed')!;
+  async function loadChronicle() {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6000);
+    try {
+      const response = await fetch(root.dataset.source!, {
+        credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal
+      });
+      if (!response.ok) throw Error(String(response.status));
+      const posts = await response.json();
+      if (!Array.isArray(posts) || !posts.length) throw Error('Empty chronicle');
+      const date = new Intl.DateTimeFormat(document.documentElement.lang, {dateStyle:'long', timeZone:'UTC'});
+      const rows = root.querySelectorAll('li');
+      posts.slice(0, rows.length).forEach(({slug, as_of, title}, i) => {
+        if (!/^house_[a-z0-9_]+$/.test(slug) || !/^\d{4}-\d{2}-\d{2}$/.test(as_of)
+            || typeof title !== 'string' || !title.trim()) throw Error('Invalid entry');
+        const link = rows[i].querySelector('a')!;
+        const stamp = rows[i].querySelector('time')!;
+        link.href = feed.href + '/' + slug;
+        link.textContent = title;
+        stamp.dateTime = as_of;
+        stamp.textContent = date.format(new Date(as_of));
+        rows[i].hidden = false;
+      });
+      root.querySelector('ul')!.hidden = false;
+    } catch {
+      root.querySelector('p[role=status]')!.removeAttribute('hidden');
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  loadChronicle();
+</script>
+<style>
+  .columns { display:grid; gap:2rem 5rem; }
+  ul { margin:0; padding:0; list-style:none; }
+  li { padding:1.25rem 0; border-top:1px solid var(--color-ochre); font-size:var(--step-2); line-height:1.25; }
+  time { display:block; color:var(--color-sepia); font-size:1.125rem; margin-bottom:.45rem; }
+  .feed { display:inline-block; margin-top:1rem; font-size:1.1875rem; }
+  @media(min-width:900px) { .columns { grid-template-columns:1fr 1.7fr; } }
+</style>

@@ -1,4 +1,4 @@
-import { HOUSE_RESOURCES } from "./house-resources";
+import { HOUSE_RESOURCES, estateUrl } from "./house-resources";
 
 type ProjectCopy = { name: string; desc: string };
 type CatalogCopy = {
@@ -14,7 +14,7 @@ export function houseProjects(copy: CatalogCopy, locale: "en" | "ru" | "uk") {
   return [
     { ...catalog.rod, href: `${prefix}/rod` },
     { ...catalog.adam, href: "https://adam.groznov.uk/" },
-    { ...catalog.estate, href: HOUSE_RESOURCES.estate },
+    { ...catalog.estate, href: estateUrl(locale) },
     { ...catalog.oracle, href: `${prefix}/oracle` },
     { ...copy.house_resources.vector, href: HOUSE_RESOURCES.vector },
     { ...copy.house_resources.rupor, href: HOUSE_RESOURCES.rupor },

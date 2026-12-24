@@ -4,7 +4,7 @@ import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
-import { HOUSE_RESOURCES } from "../lib/house-resources";
+import { estateUrl } from "../lib/house-resources";
 import type { Locale } from "../layouts/BaseLayout.astro";
 
 interface Props {
@@ -24,7 +24,7 @@ const brand = locale === "en" ? "House of Groznov" : locale === "ru" ? "Дом �
 const main = [
   [t.nav.rod, `${home}#rod`, `${prefix}/rod`],
   [t.home.nav.adam, `${home}#adam`],
-  ["Estate", HOUSE_RESOURCES.estate + prefix.slice(1)],
+  ["Estate", estateUrl(locale)],
   [t.nav.projects, `${home}#projects`],
   [t.nav.heritage, `${home}#heritage`],
   [t.nav.contact, `${home}#contact`],

@@ -15,7 +15,11 @@ const items = [
 
 <section id="contact" class="contact scroll-mt-24">
   <div class="wrap c">
-    <div><h2 class="display">{t.contact.title}</h2></div>
+    <div>
+      <h2 class="display">{t.contact.title}</h2>
+      {Astro.url.pathname.endsWith("about") || Astro.url.pathname.endsWith("about/") ? null :
+        <p class="press"><a class="link" href={localePrefix + "/about#press"}>{t.home.visit.kit} →</a></p>}
+    </div>
     <ul>
       {items.map((it) => (
         <li><span>{it.label}</span><a class="link" href={it.href}>{it.value}</a></li>
@@ -25,6 +29,7 @@ const items = [
 </section>
 
 <style>
+  .press { margin-top:1.5rem; font-size:1.1875rem; }
   .contact { background: var(--color-parchment-soft); }
   .c { display: grid; gap: 2rem 5rem; }
   ul { list-style: none; margin: 0; padding: 0; }

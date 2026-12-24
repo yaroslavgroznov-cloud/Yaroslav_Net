@@ -6,8 +6,10 @@ import Manifest from "../components/Manifest.astro";
 import SvodHome from "../components/SvodHome.astro";
 import Heritage from "../components/Heritage.astro";
 import Projects from "../components/Projects.astro";
+import Chronicle from "../components/Chronicle.astro";
 import RodShow from "../components/RodShow.astro";
 import AdamShow from "../components/AdamShow.astro";
+import EstateShow from "../components/EstateShow.astro";
 import Trust from "../components/Trust.astro";
 import TurSection from "../components/TurSection.astro";
 import Contacts from "../components/Contacts.astro";
@@ -22,11 +24,13 @@ const locale = "en" as const;
   <main id="main">
     <Hero locale={locale} t={t} />
     <Manifest t={t} />
-    <SvodHome locale={locale} t={t} />
     <RodShow locale={locale} t={t} />
     <AdamShow locale={locale} t={t} />
+    <EstateShow locale={locale} t={t} />
     <Trust locale={locale} t={t} />
     <Projects t={t} locale={locale} />
+    <Chronicle locale={locale} t={t} />
+    <SvodHome locale={locale} t={t} />
     <TurSection t={t} />
     <Heritage t={t} />
     <Contacts t={t} locale={locale} />

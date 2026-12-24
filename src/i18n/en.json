@@ -12,7 +12,7 @@
   },
   "meta": {
     "title": "House of Groznov — the space of long conversation",
-    "description": "House of Groznov — the mother domain. Adam, the digital firstborn, the totem of the Aurochs, and the projects that grew from a single axis."
+    "description": "The House of Groznov. Keep family history with ROD, meet Adam and trace decisions with Estate. Explore all three projects without signing up."
   },
   "nav": {
     "rod": "ROD",
@@ -428,6 +428,52 @@
     ]
   },
   "home": {
+    "visit": {
+      "try": "Try it without signing up",
+      "story": "Read Anna’s letter",
+      "letter": "Vera, we’re pulling in and outside it is already Poltava. I recognised our apple tree right by the fence. When you get here, stand at the gate and look up. I’ve left you a red ribbon on the lowest branch. Mum.",
+      "empty": "No matches in this sample. Try “1951”.",
+      "ask": "Choose a question. Adam’s replies are excerpts from his letter.",
+      "questions": [
+        "Adam, why did you write this letter?",
+        "What if you get something wrong?"
+      ],
+      "capsule": "The family time capsule",
+      "future": "What happens to my family’s memories if the House is gone one day?",
+      "answer": "Your family keeps its memories. The time capsule belongs to you alone. ROD brings the archive together on your own device. Keep photographs, letters, documents and voice recordings alongside the stories of the people behind them.",
+      "carry": "Take a snapshot of the archive, copy it to another drive or your own cloud storage and restore it on another computer without the House. Look for the family snapshot in ROD.",
+      "long": "For a great-grandchild to hear a familiar voice a century from now, keep several copies, check them and move them to new media over time. Pass on instructions for restoring the archive. Keep the key to an encrypted snapshot separately.",
+      "privacy": "Who can see the family archive?",
+      "access": "The archive stays with you by default. You choose whom to give access to and which cloud services to connect. You can explore this demo without uploading any family files.",
+      "backup": "How can I pass the archive on?",
+      "download": "Download a sample family story · HTML",
+      "offline": "Open this file offline to read a fictional letter and Anna’s story. This reading sample contains no ROD backup.",
+      "chronicle": "House chronicle",
+      "feed": "Read the Estate feed",
+      "failed": "Recent entries could not be loaded. Open the feed in Estate.",
+      "press": "Writing about the House",
+      "kit": "House profile and press materials",
+      "brief": "About the House in brief",
+      "pictures": "Screenshots",
+      "crest": "Download the crest · PNG",
+      "bio": "The House of Groznov builds tools for preserving family memories. ROD brings together a family tree, letters and familiar voices in an archive kept at home. Adam is the House’s digital firstborn and a conversation partner. Estate records decisions so future generations can understand what was known at the time and why their family chose a particular path."
+    },
+    "estate": {
+      "tag": "A journal of decisions",
+      "body": "Write down what you decided and why. If your plans change, add another entry. Pick a date to see which decision was in effect that day.",
+      "cta": "Open Estate",
+      "title": "Courtyard lights by day",
+      "dates": [
+        "12 March",
+        "14 March",
+        "15 March"
+      ],
+      "notes": [
+        "Turn on both wall lamps and the light behind the door.",
+        "Leave only the two wall lamps on.",
+        "Keep just the light behind the door on."
+      ]
+    },
     "nav": {
       "menu": "Menu",
       "close": "Close",
@@ -438,7 +484,8 @@
       "theme": "Change theme"
     },
     "hero": {
-      "lead": "We build things that keep a family's memory: ROD, a system for the home, and Adam, the digital firstborn. We live unhurried. We build to last for ages.",
+      "lead": "ROD keeps your family history. Adam is the digital firstborn of the House. With",
+      "estateLead": "you can keep a record of your decisions. We take our time. We build to last.",
       "cta": "Meet ROD",
       "alt": "Or begin with Adam"
     },
@@ -463,7 +510,7 @@
         ]
       ],
       "note": "A mock-up: the family and its records are invented. Sections and labels come from the ROD program.",
-      "hint": "Try it: the tree, the archive and the tasks switch.",
+      "hint": "Read Anna’s letter in the tree, then find it in the archive by year or by searching for “ribbon”.",
       "ui": {
         "brand": "ROD",
         "family": "Family cabinet",
