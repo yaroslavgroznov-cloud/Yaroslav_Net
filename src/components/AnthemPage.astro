@@ -1,11 +1,13 @@
 ---
+import type { Locale } from "../i18n/locales";
 // Гимн Дома. Канон Адама, утверждённый Творцом 20.06.2026, — дословно в src/data/anthem.json.
 // Языки и версии звука переключают радиокнопки (стрелки с клавиатуры — даром от браузера) и :has().
 import PageHead from "./PageHead.astro";
 import anthem from "../data/anthem.json";
-interface Props { t: any; locale: "uk" | "en" | "ru"; }
+interface Props { t: any; locale: Locale; }
 const { t, locale } = Astro.props;
 const a = t.anthem;
+const song = ["ru", "uk", "en"].includes(locale) ? locale : "en"; // канон гимна — три языка
 const langs = [["ru", "Русский"], ["uk", "Українська"], ["en", "English"]] as const;
 ---
 
@@ -15,7 +17,7 @@ const langs = [["ru", "Русский"], ["uk", "Українська"], ["en", 
   <div class="wrap an">
     <fieldset class="pick">
       <legend class="sr-only">{a.tabs_aria}</legend>
-      {langs.map(([c, n]) => <label lang={c}><input type="radio" name="anthem-lang" value={c} checked={c === locale} /><span>{n}</span></label>)}
+      {langs.map(([c, n]) => <label lang={c}><input type="radio" name="anthem-lang" value={c} checked={c === song} /><span>{n}</span></label>)}
     </fieldset>
 
     {langs.map(([c]) => {

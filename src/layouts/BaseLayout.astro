@@ -2,11 +2,8 @@
 import "../styles/global.css";
 import latin from "../assets/fonts/eb-garamond-latin-wght-normal.woff2?url";
 import cyrillic from "../assets/fonts/eb-garamond-cyrillic-wght-normal.woff2?url";
-import uk from "../i18n/uk.json";
-import en from "../i18n/en.json";
-import ru from "../i18n/ru.json";
-
-export type Locale = "uk" | "en" | "ru";
+import { dict } from "../i18n";
+import { info, LOCALES, localesFor, prefixOf, type Locale } from "../i18n/locales";
 
 interface Props {
   locale: Locale;
@@ -19,9 +16,8 @@ interface Props {
   ogPage?: string;
 }
 
-const dicts = { uk, en, ru };
 const { locale, pageTitle, pageDescription, path = "/", noindex = false, ogPage } = Astro.props;
-const t = dicts[locale];
+const t = dict(locale);
 
 const title = pageTitle ?? t.meta.title;
 const description = pageDescription ?? t.meta.description;
@@ -31,17 +27,14 @@ const description = pageDescription ?? t.meta.description;
 // canonical для EN указывал на несуществующий /en/…, hreflang="uk" — на страницу
 // EN, а x-default вёл туда же. Приводим к фактическим адресам.
 const tail = path === "/" ? "" : path;
-const canonical = `https://groznov.net${locale === "en" ? "" : "/" + locale}${tail}`;
-const ogLocale =
-  locale === "uk" ? "uk_UA" : locale === "ru" ? "ru_RU" : "en_US";
+const canonical = `https://groznov.net${prefixOf(locale)}${tail || (locale === "en" ? "/" : "")}`;
+const { tag, dir, og: ogLocale } = info(locale);
 
 const page = path === "/" || noindex ? "" : path.slice(1);
 const ogImage = `https://groznov.net/${ogPage ?? page ? `og/${ogPage ?? page}-${locale}` : `og-${locale}`}.jpg`;
 const brand = t.meta.title.split(" — ")[0];
 
-const altEn = `https://groznov.net${tail || "/"}`;
-const altRu = `https://groznov.net/ru${tail}`;
-const altUk = `https://groznov.net/uk${tail}`;
+const alternates = localesFor(path).map((l) => ({ ...l, href: `https://groznov.net${prefixOf(l.code)}${tail || (l.code === "en" ? "/" : "")}` }));
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -67,7 +60,7 @@ const jsonLd = {
       name: "Дом Грозновых · House of Groznov",
       description: t.meta.description,
       publisher: { "@id": "https://groznov.net/#org" },
-      inLanguage: ["uk", "en", "ru"],
+      inLanguage: LOCALES.map((l) => l.tag),
     },
     {
       "@type": page === "about" ? "AboutPage" : "WebPage",
@@ -75,14 +68,14 @@ const jsonLd = {
       url: canonical,
       name: title,
       description,
-      inLanguage: locale,
+      inLanguage: tag,
       isPartOf: { "@id": "https://groznov.net/#website" },
       primaryImageOfPage: ogImage,
       ...(page && {
         breadcrumb: {
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: brand, item: `https://groznov.net${locale === "en" ? "/" : "/" + locale}` },
+            { "@type": "ListItem", position: 1, name: brand, item: `https://groznov.net${prefixOf(locale) || "/"}` },
             { "@type": "ListItem", position: 2, name: title.split(" · ")[0].split(" — ")[0], item: canonical },
           ],
         },
@@ -103,7 +96,7 @@ const jsonLd = {
 ---
 
 <!doctype html>
-<html lang={locale}>
+<html lang={tag} dir={dir}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -138,10 +131,8 @@ const jsonLd = {
     {!noindex && <link rel="canonical" href={canonical} />}
 
     <!-- hreflang -->
-    {!noindex && <link rel="alternate" hreflang="uk" href={altUk} />}
-    {!noindex && <link rel="alternate" hreflang="en" href={altEn} />}
-    {!noindex && <link rel="alternate" hreflang="ru" href={altRu} />}
-    {!noindex && <link rel="alternate" hreflang="x-default" href={altEn} />}
+    {!noindex && alternates.map((l) => <link rel="alternate" hreflang={l.tag} href={l.href} />)}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={alternates[0].href} />}
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -154,7 +145,7 @@ const jsonLd = {
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={title} />
     <meta property="og:locale" content={ogLocale} />
-    {["uk_UA", "en_US", "ru_RU"].filter((l) => l !== ogLocale).map((l) => <meta property="og:locale:alternate" content={l} />)}
+    {alternates.filter((l) => l.og !== ogLocale).map((l) => <meta property="og:locale:alternate" content={l.og} />)}
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -166,7 +157,7 @@ const jsonLd = {
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"} />
 
     {/* Свои шрифты: предзагружаем прямое начертание языка страницы */}
-    <link rel="preload" as="font" type="font/woff2" href={locale === "en" ? latin : cyrillic} crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href={["ru", "uk", "be"].includes(locale) ? cyrillic : latin} crossorigin />
 
     {!noindex && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 

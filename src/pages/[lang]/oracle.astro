@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import OraclePage from "../../components/OraclePage.astro";
+import Footer from "../../components/Footer.astro";
+import { dict } from "../../i18n";
+import { MIR } from "../../i18n/locales";
+
+export const getStaticPaths = () => MIR.map((lang) => ({ params: { lang }, props: { locale: lang } }));
+const { locale } = Astro.props;
+const t = dict(locale);
+const pageTitle = `Oracle · Vector · Rupor · ${t.meta.title.split(" — ")[0]}`;
+const pageDescription = t.oracle_page.sub;
+---
+
+<BaseLayout
+  locale={locale}
+  pageTitle={pageTitle}
+  pageDescription={pageDescription}
+  path="/oracle"
+>
+  <Header locale={locale} t={t} path="/oracle" />
+  <OraclePage t={t} locale={locale} />
+  <Footer t={t} locale={locale} />
+</BaseLayout>

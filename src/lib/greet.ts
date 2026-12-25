@@ -2,24 +2,17 @@
 // data saving, unsupported codecs or denied autoplay.
 export function greet(video: HTMLVideoElement) {
   const control = video.parentElement!.querySelector<HTMLButtonElement>('.portrait-toggle')!
-  const labels: Record<string,string[]> = {
-    ru: ['Остановить анимацию портрета', 'Оживить портрет'],
-    uk: ['Зупинити анімацію портрета', 'Оживити портрет'],
-    en: ['Pause portrait animation', 'Resume portrait animation'],
-    de: ['Porträtanimation pausieren', 'Porträtanimation fortsetzen'],
-    pl: ['Wstrzymaj animację portretu', 'Wznów animację portretu'],
-  }
-  return animateArtwork(video, control, labels)
+  return animateArtwork(video, control)
 }
 
-export function animateArtwork(video: HTMLVideoElement, control: HTMLButtonElement, labels: Record<string,string[]>) {
+export function animateArtwork(video: HTMLVideoElement, control: HTMLButtonElement) {
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
   const device = navigator as Navigator & {connection?: {saveData?: boolean}}
   if (device.connection?.saveData || !('IntersectionObserver' in window)) return
   let visible = false
   let stopped = false
   const update = () => {
-    const names = labels[document.documentElement.lang.split('-')[0]] ?? labels.en
+    const names = [control.dataset.off!, control.dataset.on!]
     control.textContent = stopped ? '▶' : 'Ⅱ'
     control.title = names[Number(stopped)]
     control.setAttribute('aria-label', control.title)

@@ -1,26 +1,43 @@
 ---
-import type { Locale } from "../layouts/BaseLayout.astro";
+// Одиннадцать языков не помещаются в строку: видна кнопка с текущим, остальные — в списке (details, без скрипта).
+import { info, localesFor, prefixOf, type Locale } from "../i18n/locales";
 
-interface Props { current: Locale; path?: string; }
-const { current, path = "/" } = Astro.props;
+interface Props { current: Locale; path?: string; label?: string }
+const { current, path = "/", label = "Language" } = Astro.props;
 const tail = path === "/" ? "" : path;
-
-const links: Array<{ code: Locale; label: string; name: string; href: string }> = [
-  { code: "en", label: "EN", name: "English", href: `/${tail.replace(/^\//, "")}` },
-  { code: "ru", label: "RU", name: "Русский", href: `/ru${tail}` },
-  { code: "uk", label: "UA", name: "Українська", href: `/uk${tail}` },
-];
 ---
 
-<nav aria-label="Language" class="lang">
-  {links.map((l) => (
-    <a href={l.href} hreflang={l.code} lang={l.code} title={l.name} aria-current={l.code === current ? "true" : undefined}>{l.label}</a>
-  ))}
-</nav>
+<details class="lang">
+  <summary aria-label={`${label}: ${info(current).name}`}>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3 3.6 6 3.6 9S15 18 12 21c-3-3-3.6-6-3.6-9S9 6 12 3Z" /></g></svg>
+    <span>{info(current).label}</span>
+  </summary>
+  <nav aria-label={label}>
+    {localesFor(path).map((l) => (
+      <a href={prefixOf(l.code) + tail || "/"} hreflang={l.tag} lang={l.tag} dir={l.dir} aria-current={l.code === current ? "true" : undefined}>{l.name}</a>
+    ))}
+  </nav>
+</details>
+
+<script is:inline>
+  document.addEventListener("click", function (e) {
+    document.querySelectorAll("details.lang[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    document.querySelectorAll("details.lang[open]").forEach(function (d) { d.open = false; d.querySelector("summary").focus(); });
+  });
+</script>
 
 <style>
-  .lang { display: flex; gap: .15rem; font-size: 1rem; }
-  a { display: grid; place-items: center; min-width: 2.4rem; min-height: 2.75rem; text-decoration: none; color: var(--color-umber); }
-  a:hover { text-decoration: underline; }
+  .lang { position: relative; font-size: 1rem; }
+  summary { display: flex; align-items: center; gap: .4rem; min-width: 2.75rem; min-height: 2.75rem; padding-inline: .35rem; cursor: pointer; list-style: none; color: var(--color-umber); }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover, [open] summary { color: var(--color-gold-deep); }
+  nav { position: absolute; z-index: 25; inset-inline-end: 0; top: 100%; min-width: 12rem; padding: .5rem; display: grid; background: var(--color-parchment-soft); border: 1px solid var(--color-gold-deep); box-shadow: 0 12px 32px rgb(0 0 0 / .28); }
+  a { display: flex; align-items: center; min-height: 2.75rem; padding-inline: .8rem; text-decoration: none; color: var(--color-umber); font-size: 1.125rem; }
+  a:hover { background: var(--color-parchment-deep); }
   a[aria-current] { color: var(--color-gold-deep); font-weight: 600; }
+  /* В меню телефона список раскрывается вверх и в две колонки */
+  :global(.menu) nav { inset-inline: 0 auto; top: auto; bottom: 100%; grid-template-columns: 1fr 1fr; width: min(100%, 24rem); min-width: 18rem; }
 </style>

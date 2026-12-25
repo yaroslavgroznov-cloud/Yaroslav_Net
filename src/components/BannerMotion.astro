@@ -1,16 +1,17 @@
+---
+import { pick } from "../i18n";
+import { localeFrom } from "../i18n/locales";
+const [off, on] = pick({ ru: ["Остановить движение знамён и огня", "Оживить знамёна и огонь"], uk: ["Зупинити рух знамен і вогню", "Оживити знамена й вогонь"], en: ["Pause banners and flames", "Resume banners and flames"] }, localeFrom(Astro.url));
+---
 <video class="banner-motion" data-clip="/film/banners.mp4?v=fire1" muted playsinline loop
   preload="none" aria-hidden="true" disablepictureinpicture></video>
-<button class="banner-toggle" hidden type="button"></button>
+<button class="banner-toggle" data-off={off} data-on={on} hidden type="button"></button>
 
 <script>
   import { animateArtwork } from "../lib/greet";
   document.querySelectorAll<HTMLVideoElement>('video.banner-motion').forEach(video => {
     const button = video.parentElement!.querySelector<HTMLButtonElement>('.banner-toggle')!;
-    animateArtwork(video, button, {
-      ru:['Остановить движение знамён и огня', 'Оживить знамёна и огонь'],
-      uk:['Зупинити рух знамен і вогню', 'Оживити знамена й вогонь'],
-      en:['Pause banners and flames', 'Resume banners and flames'],
-    });
+    animateArtwork(video, button);
   });
 </script>
 

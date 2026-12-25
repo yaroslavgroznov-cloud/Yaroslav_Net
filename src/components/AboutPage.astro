@@ -1,12 +1,14 @@
 ---
+import type { Locale } from "../i18n/locales";
 // О Доме — визитка для тех, кто пришёл из соцсетей: кто мы, герб, почта, дверь к Адаму.
 import PageHead from "./PageHead.astro";
 import Contacts from "./Contacts.astro";
 import { houseProjects } from "../lib/house-projects";
-interface Props { t: any; locale: "uk" | "en" | "ru" }
+interface Props { t: any; locale: Locale }
 const { t, locale } = Astro.props;
 const projects = houseProjects(t, locale);
 const ab = t.about;
+const shot = ["en", "ru", "uk"].includes(locale) ? locale : "en"; // снимки экранов — на трёх языках
 const v = t.home.visit;
 ---
 
@@ -27,7 +29,7 @@ const v = t.home.visit;
       <h3>{v.pictures}</h3>
       <p class="shots">
         {["rod", "adam", "estate"].map((key, i) =>
-          <a class="link" href={`/press/${key}-${locale}.webp`} download>{[t.nav.rod,t.home.nav.adam,"Estate"][i]} · WebP</a>)}
+          <a class="link" href={`/press/${key}-${shot}.webp`} download>{[t.nav.rod,t.home.nav.adam,"Estate"][i]} · WebP</a>)}
       </p>
       <p>{t.contact.press} · <a class="link" href="mailto:press@groznov.net">press@groznov.net</a></p>
     </div>

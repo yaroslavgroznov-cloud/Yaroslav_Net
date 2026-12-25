@@ -1,0 +1,103 @@
+{
+  "title_tag": "ROD: planes y precios — Casa Groznov",
+  "desc": "Planes y precios de ROD en USD: un nodo alojado para su familia desde $9.99 al mes, o un equipo en su casa desde $4,900. En fase beta, por solicitud.",
+  "back": "← Sobre ROD",
+  "kicker": "ROD · planes y precios",
+  "title": "Planes y precios",
+  "lead": "ROD puede habitar en dos lugares. En un equipo en su propia casa o con una licencia para su computadora: así todo permanece con usted, fuera de nubes ajenas, y nada sale de su hogar. O bien en el nodo de su familia alojado por la Casa: en ese caso, su información se guarda en los servidores de nuestro proveedor de alojamiento, bajo nuestro cuidado. De cualquier modo, ROD pertenece a su familia, y usted siempre puede mudarlo a casa.",
+  "status_title": "Con franqueza, sobre el estado actual",
+  "status": "ROD está en fase beta. Recibimos a las familias por orden de llegada, previa solicitud. No prometemos fechas: escríbanos y le responderá una persona.",
+  "request": "Solicitar",
+  "subject": "ROD — solicitud",
+  "hosted_title": "El nodo de su familia, alojado por la Casa",
+  "hosted_lead": "Un nodo aislado exclusivo para su familia, administrado por la Casa en los servidores de nuestro proveedor: con su propia clave de cifrado y sin compartir nada con otras familias. Su información reside en manos del titular de esos servidores, bajo nuestro cuidado, y nosotros respondemos por ella ante usted. Sin publicidad y sin entrenar modelos con sus datos. En cualquier momento, el nodo puede mudarse a su casa.",
+  "box_title": "Un nodo en su casa",
+  "box_lead": "Un equipo instalado en su casa con ROD, o bien una licencia para su propia computadora. El archivo permanece con usted, no en una nube ajena, y nada sale de casa a menos que usted mismo abra la puerta. La copia de respaldo de «Cuidado» solo sale de su hogar cifrada con su clave: ni siquiera nosotros podemos leerla.",
+  "per_month": "/ mes",
+  "per_year": "/ año",
+  "or": "o",
+  "annual_note": "Pago anual ≈ 2 meses sin costo.",
+  "once": "pago único",
+  "plus": "más",
+  "plans": {
+    "hearth": {
+      "name": "Hogar",
+      "features": [
+        "Hasta 6 personas",
+        "100 GB",
+        "Archivo, cronología y árbol genealógico",
+        "Archivero de IA (texto)",
+        "Grabación de entrevistas con transcripción, sin límite",
+        "Exportación en cualquier momento"
+      ]
+    },
+    "family": {
+      "name": "Familia",
+      "features": [
+        "Hasta 15 personas",
+        "500 GB",
+        "Todo lo incluido en Hogar",
+        "Entrevistador de IA por voz, 30 min al mes",
+        "El «Libro de la Familia» en PDF",
+        "«Heredero de confianza»",
+        "Mesa familiar"
+      ]
+    },
+    "dynasty": {
+      "name": "Dinastía",
+      "features": [
+        "Hasta 40 personas, varias ramas",
+        "1 TB",
+        "Entrevistador de IA por voz, 90 min al mes",
+        "Sellos de tiempo OpenTimestamps en documentos clave (10 al mes)",
+        "Soporte prioritario"
+      ]
+    },
+    "home": {
+      "name": "Nodo en Casa",
+      "extra": "«Cuidado»",
+      "features": [
+        "Equipo de clase AMD Strix Halo, 128 GB",
+        "Sistema operativo instalado",
+        "Traslado del archivo y configuración",
+        "«Cuidado»: actualizaciones, copia de respaldo cifrada fuera de casa de 1 TB, soporte"
+      ],
+      "note": "Sin «Cuidado», el nodo funciona de forma local y los datos permanecen con la familia."
+    },
+    "twin": {
+      "name": "Nodo Doble",
+      "extra": "«Cuidado»",
+      "features": [
+        "Dos nodos en dos hogares de la familia, con replicación mutua",
+        "Todo lo incluido en Nodo en Casa"
+      ]
+    },
+    "own": {
+      "name": "Equipo Propio",
+      "extra": "actualizaciones",
+      "features": [
+        "Licencia para su propio equipo, desde 64 GB de memoria unificada",
+        "Instalación con guía o de forma remota"
+      ]
+    }
+  },
+  "wayhome_title": "El camino a casa",
+  "wayhome": "Una familia en la nube puede mudarse por completo a un equipo en casa en cualquier momento. Seis meses de suscripción pagada se acreditan al precio del equipo.",
+  "hardware_title": "Cómo se paga el equipo",
+  "hardware": "El precio del equipo incluye el hardware. El proveedor factura la máquina directamente (mediante transferencia bancaria o criptomonedas); la licencia y el servicio se pagan con tarjeta a través de Paddle.",
+  "prices_a": "Precios en USD. Pueden aplicarse impuestos al momento del pago. Reembolsos — ",
+  "refund_link": "Política de reembolsos",
+  "prices_b": ".",
+  "refund_href": "/refund",
+  "terms_link": "Condiciones del servicio",
+  "privacy_link": "Política de privacidad",
+  "jsonld_name": "ROD — un sistema doméstico para la familia",
+  "jsonld_desc": {
+    "hearth": "Nodo alojado, hasta 6 personas, 100 GB",
+    "family": "Nodo alojado, hasta 15 personas, 500 GB",
+    "dynasty": "Nodo alojado, hasta 40 personas, 1 TB",
+    "home": "Nodo en Casa: pago único con el equipo incluido; servicio «Cuidado» $49 al mes o $490 al año",
+    "twin": "Nodo Doble: dos nodos con replicación; servicio «Cuidado» $79 al mes",
+    "own": "Licencia para su propio equipo; actualizaciones $19 al mes"
+  }
+}

@@ -1,5 +1,8 @@
 // Each row has the same meaning in the three editions.
-const lang = ['ru','uk','en'].indexOf(document.documentElement.lang)
+// Языки мира лежат в mir/<код>.js (пишет scripts/perevesti.py) и грузятся по одному.
+const code = document.documentElement.dataset.code
+const lang = ['ru','uk','en'].indexOf(code)
+const mir = lang < 0 ? (await import(`./mir/${code}.js`)).default : null
 export const t = Object.fromEntries(Object.entries({
 title:['Сад на сто лет','Сад на сто років','The Hundred-Year Orchard'],
 home:['Дом Грозновых','Дім Грознових','House of Groznov'],
@@ -56,4 +59,4 @@ unsaved:['Скачайте партию, автосохранение недос
 offline:['Можно играть без сети','Можна грати без мережі','Ready offline'],
 online:['Нужна сеть для повторной загрузки','Потрібна мережа для повторного завантаження','Reconnect to reload'],
 year:['Год','Рік','Year'],
-}).map(([key,values])=>[key,values[lang].includes('|')?values[lang].split('|'):values[lang]]))
+}).map(([key,values])=>{const v=mir?mir[key]:values[lang];return [key,v.includes('|')?v.split('|'):v]}))

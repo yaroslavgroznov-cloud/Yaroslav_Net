@@ -1,13 +1,14 @@
 ---
+import { info, prefixOf } from "../i18n/locales";
 import Heirloom from "./Heirloom.astro";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 interface Props { t: any; locale: Locale; full?: boolean }
 const {t, locale, full = false} = Astro.props;
 const v = t.home.visit, ui = t.home.rod.ui;
-const prefix = locale === "en" ? "" : "/" + locale;
+const prefix = prefixOf(locale);
 // An offline reading sample. Only the fictional localised demo, no visitor input.
 const esc = (text: string) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;");
-const sample = `<!doctype html><html lang="${locale}"><meta charset="utf-8">
+const sample = `<!doctype html><html lang="${info(locale).tag}" dir="${info(locale).dir}"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(v.capsule)}</title>
 <style>body{max-width:38rem;margin:3rem auto;padding:1rem;font:1.2rem/1.6 Georgia,serif;color:#30251c;background:#fbf7ec}h1,h2{color:#6b1c23}</style>

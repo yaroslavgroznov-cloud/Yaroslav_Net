@@ -583,3 +583,16 @@ a.house-link-cta:active {
   img.seal:hover { filter:drop-shadow(0 3px 8px #96521d66) brightness(1.12); }
 }
 :focus-visible { outline: 3px solid var(--house-focus); outline-offset: 4px; }
+
+/* Языки мира (25.12.2026). EB Garamond не знает этих письменностей: берём книжный шрифт системы, без загрузки. */
+:lang(yi) { --font-serif: "EB Garamond", "Frank Ruhl Libre", "Noto Serif Hebrew", "Times New Roman", serif; }
+:lang(ar) { --font-serif: "EB Garamond", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Times New Roman", serif; }
+:lang(hi) { --font-serif: "EB Garamond", "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", serif; }
+:lang(zh) { --font-serif: "EB Garamond", "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", SimSun, serif; }
+/* Огласовки и надстрочные знаки выше латинских букв; разрядка рвёт арабскую вязь и деванагари */
+:is(:lang(yi), :lang(ar), :lang(hi), :lang(zh)) :is(h1, h2, h3, .display, .eyebrow) { letter-spacing: 0; line-height: 1.3; }
+:is(:lang(ar), :lang(hi), :lang(yi), :lang(zh)) :is(em, i, .note, .motto) { font-style: normal; }
+[dir="rtl"] :is(code, .sha) { direction: ltr; unicode-bidi: isolate; }
+
+/* Буквица рвёт слитное письмо и огласовки: где буквы соединяются, её нет */
+:is(:lang(ar), :lang(hi), :lang(yi)) p::first-letter { all: unset !important; }

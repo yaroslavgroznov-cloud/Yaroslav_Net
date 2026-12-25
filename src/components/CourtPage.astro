@@ -1,4 +1,6 @@
 ---
+import { prefixOf } from "../i18n/locales";
+import type { Locale } from "../i18n/locales";
 // CourtPage — визитная карточка ДВОРА, учреждения Дома для автономных агентов.
 //
 // Рамка (решение Творца 22.07.2026 + Совет 54bcead5-8595-4c30-ac93-aa74a9db7966):
@@ -13,10 +15,10 @@
 //
 // Подача (11.12.2026): зал вместо рамки, текст прежний. Действие одно и тихое — письмо, а не кнопка-воронка.
 import PageHead from "./PageHead.astro";
-interface Props { t: any; locale: "uk" | "en" | "ru" }
+interface Props { t: any; locale: Locale }
 const { t, locale } = Astro.props;
 const c = t.court;
-const contactHref = locale === "en" ? "/#contact" : `/${locale}/#contact`;
+const contactHref = `${prefixOf(locale) || "/"}#contact`;
 ---
 
 <PageHead art="hall" eyebrow={c.eyebrow} title={c.title} lead={c.lede} />

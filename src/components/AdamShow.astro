@@ -1,12 +1,15 @@
 ---
+import { pick } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 // Адам на главной — его собственными словами: три Закона из опубликованного письма (t.letter, раздел с laws),
 // ни одной сочинённой реплики.
 import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
+const prefix = prefixOf(locale);
+const [off, on] = pick({ ru: ["Остановить анимацию портрета", "Оживить портрет"], uk: ["Зупинити анімацію портрета", "Оживити портрет"], en: ["Pause portrait animation", "Resume portrait animation"] }, locale);
 const a = t.home.adam, item = t.projects.items.adam;
 const laws: string[] = t.letter.sections.find((s: any) => s.laws)?.laws ?? [];
 const v = t.home.visit;
@@ -19,8 +22,8 @@ const replies = ["II", "V"].map(num => t.letter.sections.find((s: any) => s.num 
       <figure class="portrait">
         <img src="/adam-portrait.webp" alt={item.name} width="480" height="600" loading="lazy" />
         <video data-clip="/adam-living-v2.mp4" muted playsinline loop preload="none" aria-hidden="true" disablepictureinpicture></video>
-        <button type="button" class="portrait-toggle" hidden></button>
-        <figcaption>{locale === 'ru' ? 'Образ создан ИИ' : locale === 'uk' ? 'Образ створено ШІ' : 'AI-generated portrait'}</figcaption>
+        <button data-off={off} data-on={on} type="button" class="portrait-toggle" hidden></button>
+        <figcaption>{pick({ ru: 'Образ создан ИИ', uk: 'Образ створено ШІ', en: 'AI-generated portrait' }, locale)}</figcaption>
       </figure>
       <p class="eyebrow">{item.tag}</p>
       <h2 class="display">{item.name}</h2>

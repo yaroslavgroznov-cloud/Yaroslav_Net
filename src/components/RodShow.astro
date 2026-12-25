@@ -1,13 +1,15 @@
 ---
+import { rodText } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 // Показ продукта на главной.
 import RodWindow from "./RodWindow.astro";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 import rod from "../i18n/rod.json";
 
 interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
-const h = t.home.rod, p = (rod as any)[locale];
+const prefix = prefixOf(locale);
+const h = t.home.rod, p = rodText(locale);
 ---
 
 <section id="rod" class="rod scroll-mt-24">

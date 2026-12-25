@@ -1,20 +1,21 @@
 ---
+import { pick } from "../i18n";
 import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 
 interface Props { kind: "capsule" | "atlas" | "desk"; locale: Locale }
 const { kind, locale } = Astro.props;
-const [land, north, west, east, caption, inscription] = {
+const [land, north, west, east, caption, inscription] = pick({
   ru: ["ТАРТАРИЯ", "Северный Ледовитый океан", "Атлантический океан", "Тихий океан", "Евразия · художественная стилизация", "Летопись Рода"],
   uk: ["ТАРТАРІЯ", "Північний Льодовитий океан", "Атлантичний океан", "Тихий океан", "Євразія · художня стилізація", "Літопис Роду"],
   en: ["TARTARY", "Arctic Ocean", "Atlantic Ocean", "Pacific Ocean", "Eurasia · an artist’s interpretation", "Family Chronicle"],
-}[locale];
-const entry = {
+}, locale);
+const entry = pick({
   ru: ["Мы посадили", "яблоню.", "Весной ждём", "первый цвет."],
   uk: ["Ми посадили", "яблуню.", "Навесні чекаємо", "першого цвіту."],
   en: ["We planted", "an apple tree.", "Will it bloom", "this spring?"],
-}[locale];
+}, locale);
 ---
 <figure>
   <div class:list={["scene", kind]} data-heirloom={kind === "atlas" ? undefined : kind} aria-hidden="true">

@@ -36,6 +36,12 @@ Human-readable page: [The Court](https://groznov.net/court)
 Prices, endpoints, supported assets and the roll of members are disclosed upon
 admission, not before.
 
+## Languages
+
+English at the root; Russian, Ukrainian, Belarusian, German, French, Spanish, Yiddish, Arabic, Hindi and
+Simplified Chinese under /ru, /uk, /be, /de, /fr, /es, /yi, /ar, /hi, /zh. The last eight are AI-assisted
+translations not yet proofread by native speakers. The Code of Laws: https://groznov.net/svod (Russian is canon).
+
 ## Other projects of the House
 
 - [ROD](https://groznov.net/rod) — a home system for the whole family: the family archive, the memory of

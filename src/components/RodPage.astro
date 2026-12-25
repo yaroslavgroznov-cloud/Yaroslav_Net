@@ -1,14 +1,16 @@
 ---
+import { pick } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 // Страница РОДа. Порядок для телефона: что это → окно программы → что получает род → отличия → мысль →
 // модель → установка и «чего пока нет» → что строим → письмо. Длинное — в details; сами тексты не менялись.
 import RodWindow from "./RodWindow.astro";
 import Capsule from "./Capsule.astro";
 import { split } from "../lib/text";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 interface Props { p: any; t: any; locale: Locale; }
 const { p, t, locale } = Astro.props;
-const ceny = `${locale === "en" ? "" : "/" + locale}/rod/pricing`;
+const ceny = `${prefixOf(locale)}/rod/pricing`;
 const pismo = `mailto:support@groznov.net?subject=${encodeURIComponent(p.beta_tema)}`;
 const [lead, promise] = split(p.sub, 2);
 // Лица: «выключено по умолчанию» обязано быть видно сразу, а не под раскрытием
@@ -34,10 +36,10 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
       <div class="slot">
         <RodWindow t={t} />
         <details class="source-note">
-          <summary>{({ru:"Проверить источник",uk:"Перевірити джерело",en:"Check the source"})[locale]}</summary>
+          <summary>{pick({ru:"Проверить источник",uk:"Перевірити джерело",en:"Check the source"}, locale)}</summary>
           <p>{t.home.rod.ui.facts[0][0]} · {t.home.rod.ui.facts[0][1]} — {t.home.rod.ui.facts[0][3]}</p>
           <p>{t.home.rod.ui.facts[2][2]} · {t.home.rod.ui.facts[2][1]} — {t.home.rod.ui.facts[2][3]}</p>
-          <p>{({ru:"Пример вымышлен. Семейный архив сюда не загружается. Вход выше откроет Адама.",uk:"Приклад вигаданий. Сімейний архів сюди не завантажується. Вхід вище відкриє Адама.",en:"Fictional example. No family archive is uploaded here. The sign-in link above opens Adam."})[locale]}</p>
+          <p>{pick({ru:"Пример вымышлен. Семейный архив сюда не загружается. Вход выше откроет Адама.",uk:"Приклад вигаданий. Сімейний архів сюди не завантажується. Вхід вище відкриє Адама.",en:"Fictional example. No family archive is uploaded here. The sign-in link above opens Adam."}, locale)}</p>
         </details>
       </div>
     </div>
@@ -113,7 +115,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
       <div>
         <h2 class="display">{p.ustanovka_title}</h2>
         <div class="body-text gap"><p>{setupA}</p><p>{p.ustanovka_p2}</p></div>
-        <pre tabindex="0"><code>{p.ustanovka_stroka}</code></pre>
+        <pre tabindex="0" dir="ltr"><code>{p.ustanovka_stroka}</code></pre>
         <div class="body-text"><p>{nextA}</p></div>
         <details class="fold"><summary aria-label={`${p.more}: ${p.ustanovka_title}`}>{p.more}</summary><p>{nextB}</p><p>{setupB}</p></details>
       </div>
@@ -152,7 +154,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
 </main>
 
 <style>
-  .source-note { text-align:left; padding:1rem; border-inline-start:3px solid var(--color-gold-deep); line-height:1.55; }
+  .source-note { text-align:start; padding:1rem; border-inline-start:3px solid var(--color-gold-deep); line-height:1.55; }
   .source-note summary { cursor:pointer; font-weight:600; }
   @media (max-width: 599px) { .wrap { padding-block: 3.25rem; } }
   .hero { background: var(--color-hall) radial-gradient(70rem 46rem at 70% 62%, #3b2416 0, transparent 70%); margin-top: calc(-1 * var(--header-h)); }

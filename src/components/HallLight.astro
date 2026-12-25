@@ -1,7 +1,7 @@
 ---
-const lang = Astro.currentLocale ?? Astro.url.pathname.split('/')[1];
-const labels = lang === 'ru' ? ['Остановить движение света','Оживить свет'] :
-  lang === 'uk' ? ['Зупинити рух світла','Оживити світло'] : ['Pause the light','Resume the light'];
+import { pick } from "../i18n";
+import { localeFrom } from "../i18n/locales";
+const labels = pick({ ru: ["Остановить движение света", "Оживить свет"], uk: ["Зупинити рух світла", "Оживити світло"], en: ["Pause the light", "Resume the light"] }, localeFrom(Astro.url));
 ---
 <div class="sunbeam" aria-hidden="true">
   {Array.from({length:30}, (_,i) => (

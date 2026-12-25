@@ -1,0 +1,7 @@
+---
+import Garden from "../../components/Garden.astro";
+import { MIR } from "../../i18n/locales";
+export const getStaticPaths = () => MIR.map((lang) => ({ params: { lang }, props: { locale: lang } }));
+const { locale } = Astro.props;
+---
+<Garden {locale} />

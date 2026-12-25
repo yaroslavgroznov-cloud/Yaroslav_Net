@@ -1,14 +1,16 @@
 ---
+import { pick } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 import { getImage } from "astro:assets";
 import hallWide from "../assets/hall-wide.jpg";
 import HallLight from "./HallLight.astro";
 import hallTall from "../assets/hall-tall.jpg";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 
 interface Props { locale: Locale; t: any; }
 const { locale, t } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
-const crestAlt = locale === "en" ? "Coat of arms of the House of Groznov" : locale === "ru" ? "Герб Дома Грозновых" : "Герб Дому Грознових";
+const prefix = prefixOf(locale);
+const crestAlt = pick({ en: "Coat of arms of the House of Groznov", ru: "Герб Дома Грозновых", uk: "Герб Дому Грознових" }, locale);
 
 // Два кадра под две формы экрана (art direction), каждый — avif с запасом в webp.
 const wide = [1280, 1920, 2560], tall = [480, 780, 1300];
@@ -21,11 +23,13 @@ const [wA, wW, tA, tW] = await Promise.all([
 const landscape = "(min-width: 820px) and (min-aspect-ratio: 1/1)";
 // hall-wide обрезается по ширине, поэтому sizes считается от высоты кадра
 const wideSizes = "max(100vw, 220svh)";
-const [title, skip, welcome] = {
+const [title, skip, welcome] = pick({
   ru:["Фильм о Доме","Пропустить","Здесь рады каждому, кто постучится. Мы рядом, чтобы выслушать и помочь."],
   uk:["Фільм про Дім","Пропустити","Тут раді кожному, хто постукає. Ми поруч, щоб вислухати й допомогти."],
   en:["Our House","Skip","Everyone who knocks is welcome here. We are here to listen and help."]
-}[locale];
+}, locale);
+// Фильм озвучен на трёх языках; остальным — английский
+const film = ["en", "ru", "uk"].includes(locale) ? locale : "en";
 ---
 
 <section class="hero hall">
@@ -43,7 +47,7 @@ const [title, skip, welcome] = {
   </div>
   <dialog id="film" aria-label={title}>
     <form method="dialog"><button>{skip} ×</button></form>
-    <video controls playsinline preload="none" data-src={`/film/house-${locale}.mp4`} aria-label={title}></video>
+    <video controls playsinline preload="none" data-src={`/film/house-${film}.mp4`} aria-label={title}></video>
     <p>{welcome}</p>
   </dialog>
 
@@ -53,7 +57,7 @@ const [title, skip, welcome] = {
     <div class="hero-act">
       <a class="btn-house cta-button" href={`${prefix}/rod`}>{t.home.hero.cta}</a>
       <a class="hero-alt link" href="#adam">{t.home.hero.alt}</a>
-      <a class="hero-alt link" href="#projects">{locale === "ru" ? "Все проекты" : locale === "uk" ? "Усі проєкти" : "All projects"}</a>
+      <a class="hero-alt link" href="#projects">{pick({ ru: "Все проекты", uk: "Усі проєкти", en: "All projects" }, locale)}</a>
     </div>
   </div>
 </section>
@@ -107,7 +111,7 @@ const [title, skip, welcome] = {
   }
   #film { margin:auto; width:min(96vw, 68rem); padding:.75rem; background:#190f08; color:#fff3d8; border:1px solid #987444; }
   #film::backdrop { background:#100905eb; }
-  #film form { text-align:right; }
+  #film form { text-align:end; }
   #film video { display:block; width:100%; aspect-ratio:16/9; max-height:65dvh; margin:.6rem auto; background:black; }
   #film p { text-align:center; }
   .hero {
@@ -185,6 +189,17 @@ const [title, skip, welcome] = {
     }
     h1 { max-width: min(46vw, 40rem); }
     .hero-lead { max-width: min(42vw, 36rem); }
+  }
+  /* Справа налево: герб уходит влево, а не зеркалится — на ленте девиз */
+  @media (min-width: 820px) and (min-aspect-ratio: 1/1) {
+    :global([dir="rtl"]) :is(.hero-img, .watch) { translate: -34vw 0; }
+    :global([dir="rtl"]) .hero-img { mask-image: linear-gradient(to right, #000 78%, transparent 98%); }
+    :global([dir="rtl"]) .hero-shade {
+      background:
+        linear-gradient(to bottom, rgb(20 13 8 / .6) 0, transparent 9rem),
+        linear-gradient(to top, var(--color-hall) 0, transparent 22%),
+        linear-gradient(to left, rgb(20 13 8 / .93) 8%, rgb(20 13 8 / .72) 36%, transparent 58%);
+    }
   }
   @media (max-height: 500px) and (min-width: 820px) { .hero-img { object-position: 58% 50%; } h1 { font-size: 3.25rem; } }
   @media (min-aspect-ratio: 2/1) and (min-height: 501px) { .hero-img { object-position: 22% 50%; } }

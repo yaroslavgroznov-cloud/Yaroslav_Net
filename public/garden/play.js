@@ -184,7 +184,7 @@ function render(s){
       text(actions,'p',t.online)
     })
     const link=text(panel,'a',t.rod)
-    link.href=(document.documentElement.lang==='en'?'':'/'+document.documentElement.lang)+'/rod'
+    link.href=(document.documentElement.dataset.code==='en'?'':'/'+document.documentElement.dataset.code)+'/rod'
     text(panel,'small',t.fiction)
   }
   for(const line of chronicle(s))text(book,t.chapter.includes(line)?'h3':'p',line)

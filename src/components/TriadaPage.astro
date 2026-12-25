@@ -1,4 +1,5 @@
 ---
+import type { Locale } from "../i18n/locales";
 // Реестр нотаризаций. Публикуются отпечаток SHA-256, номер блока и .ots; сам PDF открыт только у IP-008.
 // Инструкция проверена 11.12.2026: `ots verify` без своего узла Bitcoin обрывается ошибкой, поэтому
 // посетителю даём `ots info` и сверку merkle root по обозревателю блоков.
@@ -8,7 +9,7 @@ import PageHead from "./PageHead.astro";
 import { artifacts } from "../data/notary";
 import { code } from "../lib/text";
 
-interface Props { t: any; locale: "uk" | "en" | "ru" }
+interface Props { t: any; locale: Locale }
 const { t, locale } = Astro.props;
 const tp = t.triada;
 const birth = artifacts.find((a) => a.pdfHref)!;

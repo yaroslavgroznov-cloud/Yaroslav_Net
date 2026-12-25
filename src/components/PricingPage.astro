@@ -1,13 +1,15 @@
 ---
+import { pick } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 // Цены РОДа (утверждены 14.12.2026): облачный узел семьи и узел дома. Числа — lib/rod-pricing.ts, тексты — i18n/rod-pricing.json.
 // Бета: кнопки «Заявка» — письмо, как у кнопки беты на странице РОДа; купить здесь пока нельзя, и страница это говорит.
 import { PLANS, usd, offers } from "../lib/rod-pricing";
 import prodavec from "../legal/prodavec.json";
 import SellerNotice from "./SellerNotice.astro";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 interface Props { p: any; locale: Locale; }
 const { p, locale } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
+const prefix = prefixOf(locale);
 const back = `${prefix}/rod`;
 const mail = (name: string) => `mailto:support@groznov.net?subject=${encodeURIComponent(`${p.subject}: ${name}`)}`;
 const hosted = PLANS.filter((x) => x.kind === "hosted");
@@ -23,7 +25,7 @@ const ld = {
   publisher: { "@id": "https://groznov.net/#org" },
   offers: offers(names, p.jsonld_desc, `https://groznov.net${prefix}/rod/pricing`),
 };
-const footer = (prodavec.footer as Record<string, string>)[locale];
+const footer = pick(prodavec.footer, locale);
 ---
 
 <main id="main">

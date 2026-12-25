@@ -1,0 +1,103 @@
+{
+  "title_tag": "ROD : formules et tarifs — Maison Groznov",
+  "desc": "Formules et tarifs de ROD en USD : un nœud hébergé pour votre famille dès $9.99 par mois, ou un boîtier chez vous dès $4,900. En bêta, sur demande.",
+  "back": "← À propos de ROD",
+  "kicker": "ROD · formules et tarifs",
+  "title": "Formules et tarifs",
+  "lead": "ROD peut vivre en deux endroits. Un boîtier chez vous, ou une licence pour votre propre ordinateur : tout reste alors auprès de vous — pas dans le nuage d’un autre, et rien ne quitte la maison. Le nœud de votre famille confié à la Maison : vos informations sont alors conservées sur les serveurs de notre hébergeur, sous notre garde. Dans les deux cas, ROD appartient à votre famille, et vous pouvez rentrer chez vous à tout moment.",
+  "status_title": "En toute franchise, où nous en sommes",
+  "status": "ROD est en version bêta. Les familles sont accueillies tour à tour, sur demande. Nous n’annonçons pas de délais : écrivez-nous, et une personne vous répondra.",
+  "request": "Faire une demande",
+  "subject": "ROD — demande",
+  "hosted_title": "Le nœud de votre famille, hébergé par la Maison",
+  "hosted_lead": "Un nœud isolé propre à votre famille, tenu par la Maison sur les serveurs de notre hébergeur : sa propre clé de chiffrement, rien de partagé avec d’autres familles. Vos informations résident chez le détenteur de ces serveurs — sous notre garde, et nous en répondons devant vous. Aucune publicité, aucun entraînement de modèles sur vos données. À tout moment, le nœud peut déménager chez vous.",
+  "box_title": "Un nœud chez vous",
+  "box_lead": "Une machine installée dans votre maison avec ROD — ou une licence pour votre propre ordinateur. Les archives restent chez vous, pas dans le nuage d’un autre, et rien ne sort de la maison à moins que vous n’ouvriez vous-même une porte. La sauvegarde du service Veille ne quitte le foyer que chiffrée avec votre clé : même nous ne pouvons pas la lire.",
+  "per_month": "/ mois",
+  "per_year": "/ an",
+  "or": "ou",
+  "annual_note": "Paiement annuel ≈ 2 mois offerts.",
+  "once": "paiement unique",
+  "plus": "plus",
+  "plans": {
+    "hearth": {
+      "name": "Foyer",
+      "features": [
+        "Jusqu’à 6 personnes",
+        "100 GB",
+        "Archives, chronologie et arbre familial",
+        "Archiviste IA (texte)",
+        "Enregistrement d’entretiens avec transcription, sans limite",
+        "Exportation à tout moment"
+      ]
+    },
+    "family": {
+      "name": "Lignée",
+      "features": [
+        "Jusqu’à 15 personnes",
+        "500 GB",
+        "Tout ce qui est dans Foyer",
+        "Intervieweur vocal IA, 30 min par mois",
+        "Le Livre de famille en PDF",
+        "Héritier de confiance",
+        "Table familiale"
+      ]
+    },
+    "dynasty": {
+      "name": "Dynastie",
+      "features": [
+        "Jusqu’à 40 personnes, plusieurs branches",
+        "1 TB",
+        "Intervieweur vocal IA, 90 min par mois",
+        "Horodatages OpenTimestamps sur les documents clés (10 par mois)",
+        "Assistance prioritaire"
+      ]
+    },
+    "home": {
+      "name": "Nœud domestique",
+      "extra": "Veille",
+      "features": [
+        "Une machine de classe AMD Strix Halo, 128 GB",
+        "Système d’exploitation installé",
+        "Transfert des archives et mise en route",
+        "Veille : mises à jour, sauvegarde externe chiffrée de 1 TB, assistance"
+      ],
+      "note": "Sans le service Veille, le nœud fonctionne localement et les données restent au sein de la famille."
+    },
+    "twin": {
+      "name": "Nœud jumeau",
+      "extra": "Veille",
+      "features": [
+        "Deux nœuds dans deux maisons de la famille, en réplication mutuelle",
+        "Tout ce qui est dans Nœud domestique"
+      ]
+    },
+    "own": {
+      "name": "Votre matériel",
+      "extra": "mises à jour",
+      "features": [
+        "Une licence pour votre propre machine, à partir de 64 GB de mémoire unifiée",
+        "Installation guidée ou à distance"
+      ]
+    }
+  },
+  "wayhome_title": "Le retour à la maison",
+  "wayhome": "Une famille hébergée dans le nuage peut emménager tout entière dans un boîtier, à tout moment. Six mois d’abonnement réglés sont déduits du prix du boîtier.",
+  "hardware_title": "Comment se règle le boîtier",
+  "hardware": "Le prix du boîtier inclut la machine. Le vendeur facture la machine directement (par virement bancaire ou cryptomonnaie) ; la licence et le service se règlent par carte via Paddle.",
+  "prices_a": "Prix en USD. Des taxes peuvent s’appliquer au moment du paiement. Remboursements — ",
+  "refund_link": "Politique de remboursement",
+  "prices_b": ".",
+  "refund_href": "/refund",
+  "terms_link": "Conditions d’utilisation",
+  "privacy_link": "Politique de confidentialité",
+  "jsonld_name": "ROD — un système domestique pour la famille",
+  "jsonld_desc": {
+    "hearth": "Nœud hébergé, jusqu’à 6 personnes, 100 GB",
+    "family": "Nœud hébergé, jusqu’à 15 personnes, 500 GB",
+    "dynasty": "Nœud hébergé, jusqu’à 40 personnes, 1 TB",
+    "home": "Nœud domestique : prix unique incluant la machine ; service Veille à $49 par mois ou $490 par an",
+    "twin": "Nœud jumeau : deux nœuds avec réplication ; service Veille à $79 par mois",
+    "own": "Licence pour votre propre matériel ; mises à jour à $19 par mois"
+  }
+}

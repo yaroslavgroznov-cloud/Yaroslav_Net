@@ -1,3 +1,4 @@
+import { prefixOf, type Locale } from "../i18n/locales";
 import { HOUSE_RESOURCES, estateUrl } from "./house-resources";
 
 type ProjectCopy = { name: string; desc: string };
@@ -8,8 +9,8 @@ type CatalogCopy = {
   house_resources: { vector: ProjectCopy; rupor: ProjectCopy };
 };
 
-export function houseProjects(copy: CatalogCopy, locale: "en" | "ru" | "uk") {
-  const prefix = locale === "en" ? "" : `/${locale}`;
+export function houseProjects(copy: CatalogCopy, locale: Locale) {
+  const prefix = prefixOf(locale);
   const catalog = copy.projects.catalog;
   return [
     { ...catalog.rod, href: `${prefix}/rod` },

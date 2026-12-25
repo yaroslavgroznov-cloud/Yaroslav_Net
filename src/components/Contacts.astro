@@ -1,9 +1,11 @@
 ---
-interface Props { t: any; locale: "uk" | "en" | "ru"; }
+import type { Locale } from "../i18n/locales";
+import { prefixOf } from "../i18n/locales";
+interface Props { t: any; locale: Locale; }
 const { t, locale } = Astro.props;
 
 // Префикс локали для путей внутри сайта: en — корень, остальные — /ru, /uk.
-const localePrefix = locale === "en" ? "" : "/" + locale;
+const localePrefix = prefixOf(locale);
 
 const items = [
   { label: t.contact.press,    value: "press@groznov.net",   href: "mailto:press@groznov.net" },
