@@ -615,7 +615,21 @@
     },
     "band_alt": "Cờ hiệu của gia đình Groznov mang đầu bò rừng",
     "letter_row": "Thư của con đầu lòng",
-    "anthem_row": "Quốc ca của gia đình"
+    "anthem_row": "Quốc ca của gia đình",
+    "news": {
+      "hook": "“Đã thanh toán” chưa có nghĩa là “đã nhận tiền”",
+      "order": "Đơn hàng số 1. Trạng thái: “Đã thanh toán”",
+      "ask": "Nhưng tiền đã đến chưa?",
+      "answer": "Dấu này không cho biết điều đó. Một chương trình đã đặt nó, và chương trình có thể sai. “Круг” đối chiếu dấu này với tiền và với hàng.",
+      "date": "25 tháng 12, 2026",
+      "title": "“Круг”: Gia đình đang chuẩn bị đơn xin cấp bằng sáng chế",
+      "p1": "Gia đình đã quyết định xin cấp bằng sáng chế cho “Круг”, giao thức mua bán của mình. Tên gọi là từ tiếng Nga có nghĩa là vòng tròn. Lợi ích:",
+      "b1": "Cho người mua: bằng chứng mua hàng vẫn còn ngay cả khi cửa hàng đóng cửa.",
+      "b2": "Cho cửa hàng: thấy rõ đơn nào chưa nhận được tiền và món hàng nào chưa giao.",
+      "b3": "Cho đối tác: miễn phí đến 1.000 giao dịch mỗi tháng, không thu phần trăm doanh thu ở bất kỳ quy mô nào. Ba đối tác đầu tiên được miễn phí sáu tháng nếu cho phép chúng tôi nêu tên.",
+      "p2": "Hiện chúng tôi đang thử nghiệm “Круг” trên sổ sách của chính mình và chưa mở bán. Đơn xin cấp bằng sáng chế chưa được nộp. Chúng tôi sẽ giải thích cách hoạt động sau khi nộp đơn.",
+      "link": "Trở thành một trong ba đối tác đầu tiên"
+    }
   },
   "notfound": {
     "title": "Trang này không tồn tại.",

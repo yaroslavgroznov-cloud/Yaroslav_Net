@@ -8,7 +8,7 @@ import re
 def verify(root, lang):
     prefix = "" if lang == "en" else lang + "/"
     home = (root / (lang + ".html" if prefix else "index.html")).read_text()
-    order = ("manifest", "rod", "adam", "estate", "capsule", "trust",
+    order = ("news", "manifest", "rod", "adam", "estate", "capsule", "trust",
              "projects", "chronicle", "svod", "tur", "heritage", "contact")
     sections = re.findall(r'<section\b[^>]*\bid="([^"]+)"', home)
     assert [key for key in sections if key in order] == list(order), sections

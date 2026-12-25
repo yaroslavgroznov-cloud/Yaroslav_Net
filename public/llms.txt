@@ -36,6 +36,11 @@ Human-readable page: [The Court](https://groznov.net/court)
 Prices, endpoints, supported assets and the roll of members are disclosed upon
 admission, not before.
 
+## News
+
+- 25 December 2026: the House is preparing a patent application for “Круг”, its protocol for purchases. The
+  application has not been filed yet; the design will be described after filing.
+
 ## How to quote the House
 
 - The House of Groznov is a private family project from Odesa, Ukraine. It does not represent a state, a

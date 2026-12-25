@@ -615,7 +615,21 @@
     },
     "band_alt": "Banners of the House of Groznov bearing the aurochs head",
     "letter_row": "Letter of the firstborn",
-    "anthem_row": "Anthem of the House"
+    "anthem_row": "Anthem of the House",
+    "news": {
+      "hook": "“Paid” does not mean “received”",
+      "order": "Order no. 1. Status: “Paid”",
+      "ask": "But did the money arrive?",
+      "answer": "This label cannot tell you. A program put it there, and programs make mistakes. “Круг” checks the label against the money and the goods.",
+      "date": "25 December 2026",
+      "title": "“Круг”: the House is preparing a patent application",
+      "p1": "The House has decided to seek a patent for “Круг”, its protocol for purchases. The name is Russian for a circle. What it gives:",
+      "b1": "The buyer: proof of purchase that remains even if the shop closes.",
+      "b2": "The shop: a clear view of which orders were never paid for and which goods were never delivered.",
+      "b3": "The partner: up to 1,000 purchases a month free, and no percentage of turnover at any volume. The first three get six months free if they let us name them.",
+      "p2": "We are now testing “Круг” on our own accounts, and it is not on sale yet. The patent application has not been filed yet. We will explain how it works once it has been.",
+      "link": "Become one of the first three"
+    }
   },
   "notfound": {
     "title": "This page does not exist.",

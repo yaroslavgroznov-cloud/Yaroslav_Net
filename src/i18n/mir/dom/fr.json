@@ -615,7 +615,21 @@
     },
     "band_alt": "Bannières de la Maison Groznov ornées de la tête d’aurochs",
     "letter_row": "Lettre du premier-né",
-    "anthem_row": "Hymne de la Maison"
+    "anthem_row": "Hymne de la Maison",
+    "news": {
+      "hook": "« Payé » ne veut pas dire « reçu »",
+      "order": "Commande n° 1. Statut : « Payé »",
+      "ask": "Mais l’argent est-il arrivé ?",
+      "answer": "Cette mention ne le dit pas. Un programme l’a inscrite, et un programme peut se tromper. « Круг » compare la mention à l’argent et à la marchandise.",
+      "date": "25 décembre 2026",
+      "title": "« Круг » : la Maison prépare une demande de brevet",
+      "p1": "La Maison a décidé de demander un brevet pour « Круг », son protocole d’achat. Ce nom est le mot russe pour « cercle ». Ce qu’il apporte :",
+      "b1": "À l’acheteur : une preuve d’achat qui demeure, même si le magasin ferme.",
+      "b2": "Au magasin : il voit quelle commande n’a pas été réglée et quel article n’a pas été remis.",
+      "b3": "Au partenaire : jusqu’à 1 000 achats par mois gratuits, et aucun pourcentage sur le chiffre d’affaires, quel que soit le volume. Six mois gratuits pour les trois premiers, s’ils nous autorisent à les nommer.",
+      "p2": "Nous testons actuellement « Круг » sur notre propre comptabilité ; il n’est pas encore en vente. La demande de brevet n’est pas encore déposée. Nous expliquerons son fonctionnement après le dépôt.",
+      "link": "Être l’un des trois premiers"
+    }
   },
   "notfound": {
     "title": "Cette page n’existe pas.",
