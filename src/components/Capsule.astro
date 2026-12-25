@@ -1,4 +1,5 @@
 ---
+import Heirloom from "./Heirloom.astro";
 import type { Locale } from "../layouts/BaseLayout.astro";
 interface Props { t: any; locale: Locale; full?: boolean }
 const {t, locale, full = false} = Astro.props;
@@ -19,6 +20,7 @@ const sample = `<!doctype html><html lang="${locale}"><meta charset="utf-8">
     <div>
       <p class="eyebrow">{v.capsule}</p>
       <h2 id="capsule-title" class="display">{v.future}</h2>
+      {!full && <Heirloom kind="capsule" {locale} />}
     </div>
     <div>
       <p class="opening">{v.answer}</p>

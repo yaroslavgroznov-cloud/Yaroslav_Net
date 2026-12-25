@@ -1,4 +1,5 @@
 ---
+import Heirloom from "./Heirloom.astro";
 import type { Locale } from "../layouts/BaseLayout.astro";
 import { HOUSE_RESOURCES, estateUrl } from "../lib/house-resources";
 interface Props { t: any; locale: Locale }
@@ -12,6 +13,7 @@ const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
     <div>
       <p class="eyebrow">Estate</p>
       <h2 class="display" id="chronicle-title">{v.chronicle}</h2>
+      <Heirloom kind="desk" {locale} />
     </div>
     <div>
       <ul hidden>{[0,1,2].map(() => <li hidden><time></time><a class="link"></a></li>)}</ul>
