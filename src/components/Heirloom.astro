@@ -4,8 +4,8 @@ import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
 import type { Locale } from "../i18n/locales";
 
-interface Props { kind: "capsule" | "atlas" | "desk"; locale: Locale }
-const { kind, locale } = Astro.props;
+interface Props { kind: "capsule" | "atlas" | "desk"; locale: Locale; podpis?: string }
+const { kind, locale, podpis } = Astro.props;
 const [land, north, west, east, caption, inscription] = pick({
   ru: ["ТАРТАРИЯ", "Северный Ледовитый океан", "Атлантический океан", "Тихий океан", "Евразия · художественная стилизация", "Летопись Рода"],
   uk: ["ТАРТАРІЯ", "Північний Льодовитий океан", "Атлантичний океан", "Тихий океан", "Євразія · художня стилізація", "Літопис Роду"],
@@ -43,7 +43,7 @@ const entry = pick({
       </div>
     )}
   </div>
-  {kind === "atlas" && <figcaption>{caption}<span class="sr-only">. {[land,north,west,east].join(", ")}</span></figcaption>}
+  {kind === "atlas" && <figcaption>{podpis ?? caption}<span class="sr-only">. {[land,north,west,east].join(", ")}</span></figcaption>}
 </figure>
 <script>
   if ("IntersectionObserver" in window) {

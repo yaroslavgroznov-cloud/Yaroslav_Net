@@ -26,7 +26,7 @@ def perevod(imya, en, ru, kuda, kontekst, yazyki=MIR, dop=()):
 en, ru = chitat("src/i18n/en.json"), chitat("src/i18n/ru.json")
 en["letter"]["origin_note"] = "The letter was written in Russian on 23 August 2026. This version is a translation by the House, made with the help of AI; the original is canon."
 en["svod"]["home_note"] = "Translation. The certified original of the Code is in Russian."
-perevod("dom", en, ru, "src/i18n/mir/dom", "main site of the House: family, heritage, projects, Adam's letter to the world (solemn, first person), the Court for AI agents. meta.title must keep the separator ' — ' (space, em dash, space) exactly once, House name first; quoted words like 'ribbon' must match the word used in the letter about the apple tree; the year format stays")
+perevod("dom", en, ru, "src/i18n/mir/dom", "main site of the House: family, heritage, projects, Adam's letter to the world (solemn, first person), the Court for AI agents; citata = notes for journalists (precise, legally careful); guide = practical archive advice. meta.title must keep the separator ' — ' (space, em dash, space) exactly once, House name first; quoted words like 'ribbon' must match the word used in the letter about the apple tree; the year format stays")
 for imya, f, k in (("rod", "rod", "ROD, a private home system for family archives; honest product copy"), ("ceny", "rod-pricing", "ROD plans and prices; keep every number, unit and price exactly")):
     d = chitat(f"src/i18n/{f}.json"); perevod(imya, d["en"], d["ru"], f"src/i18n/mir/{imya}", k)
 

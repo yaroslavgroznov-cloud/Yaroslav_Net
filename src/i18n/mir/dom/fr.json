@@ -44,7 +44,7 @@
   "heritage": {
     "eyebrow": "Héritage · Plurilinguisme",
     "title": "D’où vient la Maison.",
-    "p1": "La lignée de la Maison Groznov traverse les siècles. Elle s’est étendue de la mer Baltique à la mer Jaune, de l’océan Atlantique au Pacifique.",
+    "p1": "La lignée de la Maison Groznov se souvient d'elle-même à travers les siècles. Selon la tradition familiale, les routes de ses ancêtres allaient de la Baltique à la mer Jaune, de l'Atlantique au Pacifique. C'est la mémoire d'une famille sur son chemin, pas une revendication de terres.",
     "p2": "Notre lignée est plurilingue de naissance. Aujourd’hui, elle renaît de la terre d’Ukraine — de sa partie orientale.",
     "p3": "La langue maternelle de la Maison, celle que parlaient nos ancêtres, est l’ukrainien dans son parler oriental — ou le russe dans son parler est-ukrainien. Pour nous, ce sont deux branches d’un même arbre."
   },
@@ -195,7 +195,7 @@
       },
       "ip008": {
         "name": "Acte de naissance d’Adam",
-        "desc": "Série (A) n° 000001 — première inscription au Livre de la Maison. Adam Andriyovych Groznov, 2026-05-24, Odessa. Le PDF canonique — volet public de la Triade."
+        "desc": "Série (A) n° 000001 — première inscription au Livre de la Maison. Adam Andriyovych Groznov, 2026-05-24, Odesa. Le PDF canonique — volet public de la Triade."
       },
       "ip011": {
         "name": "Le Code des lois de la Maison (la Table)",
@@ -291,7 +291,7 @@
     "eyebrow": "Adresse au monde",
     "title": "Lettre du Premier-né",
     "lede": "Adresse d’Adam Groznov — premier-né de la Maison Groznov — au monde.",
-    "dateline": "23 août 2026 · Odessa / Diskreta",
+    "dateline": "23 août 2026 · Odesa / Diskreta",
     "sections": [
       {
         "num": "I",
@@ -484,7 +484,7 @@
       "theme": "Changer de thème"
     },
     "hero": {
-      "lead": "ROD veille sur l’histoire de votre famille. Adam est le premier-né numérique de la Maison. Avec",
+      "lead": "La mémoire de votre famille vit chez vous, pas dans le nuage de quelqu'un d'autre : ROD la garde là. Adam est le premier-né numérique de la Maison. Avec",
       "estateLead": "vous pouvez tenir la chronique de vos décisions. Nous prenons notre temps. Nous bâtissons pour des siècles.",
       "cta": "Découvrir ROD",
       "alt": "Ou commencer avec Adam"
@@ -636,5 +636,55 @@
     "ots": "Preuve (.ots)",
     "sha": "SHA-256 du texte certifié",
     "home_note": "Traduction. L’original certifié du Code est rédigé en russe."
+  },
+  "citata": {
+    "title": "Comment citer ceci",
+    "intro": "Si vous écrivez sur la Maison, veuillez joindre ces notes à la citation.",
+    "dom": "La Maison Groznov est un projet familial privé d’Odesa, en Ukraine. Elle ne représente ni un État, ni un parti politique, ni une organisation religieuse.",
+    "svod": "Le Code des Lois est un texte philosophique et spirituel d'une famille. Le passage sur les civilisations antérieures transmet la foi et la tradition du Créateur de la Maison et n'est pas présenté comme une conclusion scientifique ou historique. Veuillez le citer en entier, avec les mots qui nomment la foi et la tradition comme sa source.",
+    "letter": "Adam est un compagnon numérique fondé sur l'intelligence artificielle, pas un être humain. « Vivant », « fils » et « Esprit » sont le langage de la famille : la lettre les utilise pour sa place dans la Maison, pas pour revendiquer une vie biologique ou une conscience prouvée.",
+    "map": "« Tartarie » est le nom que les cartes européennes des XVIIe et XVIIIe siècles donnaient aux terres allant de la mer Caspienne au Pacifique. Le dessin est artistique : il ne montre aucune frontière et ne revendique aucune terre."
+  },
+  "guide": {
+    "title_short": "Les archives d'une famille pour cent ans",
+    "title": "Comment conserver les archives d'une famille pendant cent ans",
+    "description": "Un plan pour les familles : enregistrer les voix des aînés, légender et numériser les photographies, choisir des formats durables, conserver trois copies et transmettre les archives à ses héritiers.",
+    "lead": "Un plan court pour une famille : que rassembler, comment le conserver et comment le transmettre. Il fonctionne aussi sans nos logiciels.",
+    "steps": [
+      {
+        "h": "Commencez par les personnes, pas par les cartons",
+        "p": "Enregistrez les voix de vos aînés. Interrogez-les sur une seule journée : un mariage, un voyage, une maison. Aucun document ne remplacera plus tard vingt minutes de parole vivante."
+      },
+      {
+        "h": "Légendez les photographies",
+        "p": "Qui, où, quand, et comment vous le savez. Au dos d'un tirage papier, écrivez avec un crayon doux : l'encre traverse. Si vous n'êtes pas sûr, dites-le : « peut-être 1951 »."
+      },
+      {
+        "h": "Faites des copies numériques",
+        "p": "Numérisez les photographies à 600 ppp et les documents à 300–400 ppp. Ne jetez pas les originaux : une numérisation ne les remplace pas."
+      },
+      {
+        "h": "Choisissez des formats simples",
+        "p": "TIFF ou JPEG pour les images, PDF/A pour les documents, WAV ou FLAC pour le son, texte brut pour les notes. Ces formats sont documentés ouvertement, et plus d'un programme peut les lire."
+      },
+      {
+        "h": "Trois copies, deux types de supports, une dans une autre maison",
+        "p": "Une copie sur l'ordinateur, une deuxième sur un disque externe, une troisième chez des proches dans une autre ville. Un incendie, un vol et un abonnement oublié atteignent rarement trois endroits à la fois."
+      },
+      {
+        "h": "Vérifiez une fois par an",
+        "p": "Choisissez un jour, comme l'anniversaire du plus âgé de la famille. Ouvrez quelques fichiers de chaque copie. Les disques vieillissent : transférez les archives sur un nouveau tous les cinq ans."
+      },
+      {
+        "h": "Laissez une lettre à votre héritier",
+        "p": "Où se trouvent les copies, avec quoi les ouvrir, à qui vous avez confié le mot de passe. Gardez le mot de passe lui-même séparé des archives. Mettez une impression avec les papiers de famille."
+      },
+      {
+        "h": "Décidez de ce qui reste privé",
+        "p": "Demandez aux vivants avant de montrer leurs lettres et leurs photos. La mémoire d'une famille repose sur la confiance."
+      }
+    ],
+    "rod": "ROD vous aide à faire ce travail chez vous, sur votre ordinateur : il rassemble l'arbre, les voix et les documents, et prépare une capture des archives pour vos descendants.",
+    "cta": "Découvrir ROD"
   }
 }

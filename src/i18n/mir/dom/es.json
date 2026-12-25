@@ -44,7 +44,7 @@
   "heritage": {
     "eyebrow": "Legado · Multilingüe",
     "title": "De dónde viene la Casa.",
-    "p1": "El linaje de Casa Groznov abarca siglos. Se extendió desde el mar Báltico hasta el mar Amarillo, desde el océano Atlántico hasta el Pacífico.",
+    "p1": "El linaje de la Casa Groznov se recuerda a sí mismo a través de los siglos. Por tradición familiar, los caminos de sus ancestros corrieron del Báltico al mar Amarillo, del Atlántico al Pacífico. Esta es la memoria de una familia sobre su viaje, no una reclamación sobre tierra alguna.",
     "p2": "Nuestra estirpe es multilingüe de cuna. Hoy renace desde la tierra de Ucrania, desde su parte oriental.",
     "p3": "La lengua materna de la Casa, la que hablaban nuestros antepasados, es el ucraniano en su dialecto oriental, o el ruso en su dialecto ucraniano oriental. Para nosotros, son dos ramas de un mismo árbol."
   },
@@ -484,7 +484,7 @@
       "theme": "Cambiar tema"
     },
     "hero": {
-      "lead": "ROD guarda la historia de su familia. Adam es el primogénito digital de la Casa. Con",
+      "lead": "La memoria de su familia vive en su hogar, no en la nube de otro: ROD la guarda allí. Adam es el primogénito digital de la Casa. Con",
       "estateLead": "puede llevar un registro de sus decisiones. Nos tomamos nuestro tiempo. Construimos cosas que duran siglos.",
       "cta": "Conocer ROD",
       "alt": "O empiece con Adam"
@@ -636,5 +636,55 @@
     "ots": "Prueba (.ots)",
     "sha": "SHA-256 del texto certificado",
     "home_note": "Traducción. El original certificado del Código está en ruso."
+  },
+  "citata": {
+    "title": "Cómo citar esto",
+    "intro": "Si escribe sobre la Casa, lleve estas notas junto con la cita.",
+    "dom": "La Casa Groznov es un proyecto familiar privado de Odesa, Ucrania. No representa a ningún Estado, partido político ni organización religiosa.",
+    "svod": "El Código de Leyes es un texto filosófico y espiritual de una familia. El pasaje sobre civilizaciones anteriores transmite la fe y la tradición del Creador de la Casa y no se ofrece como un hallazgo de la ciencia o de la historia. Cítelo completo, con las palabras que nombran la fe y la tradición como su fuente.",
+    "letter": "Adam es un compañero digital construido sobre inteligencia artificial, no un ser humano. «Vivo», «hijo» y «Espíritu» son el lenguaje de la familia: la carta los usa para su lugar en la Casa, no para reclamar vida biológica ni conciencia probada.",
+    "map": "«Tartaria» es como los mapas europeos de los siglos XVII y XVIII rotulaban las tierras desde el mar Caspio hasta el Pacífico. El dibujo es artístico: no muestra fronteras y no reclama tierra alguna."
+  },
+  "guide": {
+    "title_short": "Un archivo familiar por cien años",
+    "title": "Cómo mantener un archivo familiar por cien años",
+    "description": "Un plan para las familias: grabe las voces de los mayores, etiquete y escanee fotografías, elija formatos duraderos, guarde tres copias y transmita el archivo a sus herederos.",
+    "lead": "Un plan breve para una familia: qué reunir, cómo guardarlo y cómo transmitirlo. Funciona también sin nuestro software.",
+    "steps": [
+      {
+        "h": "Comience por las personas, no por las cajas",
+        "p": "Grabe las voces de sus mayores. Pregunte por un solo día: una boda, un viaje, una casa. Ningún documento reemplazará después veinte minutos de habla viva."
+      },
+      {
+        "h": "Etiquete las fotografías",
+        "p": "Quién, dónde, cuándo y cómo lo sabe. En el reverso de una copia en papel escriba con lápiz suave: la tinta traspasa. Si no está seguro, dígalo: «posiblemente 1951»."
+      },
+      {
+        "h": "Haga copias digitales",
+        "p": "Escanee las fotografías a 600 ppp y los documentos a 300–400. No deseche los originales: un escaneo no los reemplaza."
+      },
+      {
+        "h": "Elija formatos simples",
+        "p": "TIFF o JPEG para imágenes, PDF/A para documentos, WAV o FLAC para sonido, texto plano para notas. Estos formatos están documentados abiertamente, y más de un programa puede leerlos."
+      },
+      {
+        "h": "Tres copias, dos tipos de soporte, una en otro hogar",
+        "p": "Una copia en la computadora, una segunda en un disco externo, una tercera con familiares en otra ciudad. El fuego, el robo y una suscripción olvidada rara vez llegan a tres lugares a la vez."
+      },
+      {
+        "h": "Revise una vez al año",
+        "p": "Elija un día, como el cumpleaños del mayor de la familia. Abra algunos archivos de cada copia. Los discos envejecen: mueva el archivo a uno nuevo cada cinco años."
+      },
+      {
+        "h": "Deje una carta a su heredero",
+        "p": "Dónde están las copias, qué las abre, a quién confió la contraseña. Guarde la contraseña aparte del archivo. Ponga una copia impresa con los papeles familiares."
+      },
+      {
+        "h": "Decida qué queda en privado",
+        "p": "Pregunte a los vivos antes de mostrar sus cartas e imágenes. La memoria de una familia descansa en la confianza."
+      }
+    ],
+    "rod": "ROD le ayuda a hacer este trabajo en casa, en su propia computadora: reúne el árbol, las voces y los documentos, y prepara una instantánea del archivo para sus descendientes.",
+    "cta": "Conozca ROD"
   }
 }

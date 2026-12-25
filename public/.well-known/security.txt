@@ -1,0 +1,4 @@
+Contact: mailto:info@groznov.net
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en, uk, ru
+Canonical: https://groznov.net/.well-known/security.txt
