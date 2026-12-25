@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { LOCALES, MIR } from './src/i18n/locales.ts';
 
 export default defineConfig({
   site: 'https://groznov.net',
@@ -11,7 +12,7 @@ export default defineConfig({
   build: { format: 'file' },
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'ru', 'uk'],
+    locales: ['en', 'ru', 'uk', ...MIR],
     routing: {
       prefixDefaultLocale: false,
     },
@@ -21,7 +22,8 @@ export default defineConfig({
       filter: (page) => !/^\/en\/?$/.test(new URL(page).pathname),
       i18n: {
         defaultLocale: 'en',
-        locales: { en: 'en-US', ru: 'ru-RU', uk: 'uk-UA' },
+        // Теги те же, что в hreflang страниц: расхождение поисковик читает как ошибку
+        locales: Object.fromEntries(LOCALES.map((l) => [l.code, l.tag])),
       },
     }),
   ],

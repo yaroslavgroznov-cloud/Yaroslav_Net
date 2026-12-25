@@ -1,6 +1,8 @@
 ---
+import { pick } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 import Heirloom from "./Heirloom.astro";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 import { HOUSE_RESOURCES, estateUrl } from "../lib/house-resources";
 interface Props { t: any; locale: Locale }
 const {t, locale} = Astro.props;
@@ -22,10 +24,10 @@ const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
     </div>
   </div>
   <div class="wrap invitation">
-    <a class="btn-house" href={locale === "en" ? "/sad" : "/" + locale + "/sad"}>
-      {{ru:"Посадить дерево на сто лет",uk:"Посадити дерево на сто років",en:"Plant a tree for the next hundred years"}[locale]} →
+    <a class="btn-house" href={prefixOf(locale) + "/sad"}>
+      {pick({ru:"Посадить дерево на сто лет",uk:"Посадити дерево на сто років",en:"Plant a tree for the next hundred years"}, locale)} →
     </a>
-    <span>{{ru:"Игра Дома · 15 минут",uk:"Гра Дому · 15 хвилин",en:"A House game · 15 minutes"}[locale]}</span>
+    <span>{pick({ru:"Игра Дома · 15 минут",uk:"Гра Дому · 15 хвилин",en:"A House game · 15 minutes"}, locale)}</span>
   </div>
 </section>
 <script>

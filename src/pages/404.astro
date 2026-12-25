@@ -1,14 +1,14 @@
 ---
 // 09.12.2026: без своей 404 Cloudflare Pages отдавал главную со статусом 200 на любой несуществующий адрес
 // (поисковик видит дубли). Со страницей 404 Pages отвечает честным 404.
-// Файл один на весь сайт, поэтому в нём три языка: скрипт выводит первым язык адреса, без скрипта видны все.
+// Файл один на весь сайт, поэтому в нём все языки: скрипт показывает язык адреса, без скрипта видны все.
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import en from "../i18n/en.json";
-import ru from "../i18n/ru.json";
-import uk from "../i18n/uk.json";
-const all = [["en", en, "/"], ["ru", ru, "/ru/"], ["uk", uk, "/uk/"]] as const;
+import { dict } from "../i18n";
+import { LOCALES, prefixOf } from "../i18n/locales";
+const en = dict("en");
+const all = LOCALES.map((l) => [l, dict(l.code), prefixOf(l.code) || "/"] as const);
 ---
 <BaseLayout locale="en" pageTitle="404 · House of Groznov" pageDescription={en.notfound.desc} path="/404" noindex>
   <Header locale="en" t={en} hall />
@@ -16,7 +16,7 @@ const all = [["en", en, "/"], ["ru", ru, "/ru/"], ["uk", uk, "/uk/"]] as const;
     <div class="wrap">
       <p class="num">404</p>
       {all.map(([l, t, home], i) => (
-        <div class="say" lang={l} data-l={l}>
+        <div class="say" lang={l.tag} dir={l.dir} data-l={l.code}>
           <Fragment>{i === 0 ? <h1>{t.notfound.title}</h1> : <p class="h">{t.notfound.title}</p>}</Fragment>
           <p class="lead-in">{t.notfound.lead}</p>
           <p><a class="btn-house cta-button" href={home}>{t.notfound.home}</a></p>
@@ -26,8 +26,8 @@ const all = [["en", en, "/"], ["ru", ru, "/ru/"], ["uk", uk, "/uk/"]] as const;
   </main>
   <script is:inline>
     (function () {
-      var m = location.pathname.match(/^\/(ru|uk)(\/|$)/), l = m ? m[1] : "en";
-      document.documentElement.lang = l;
+      var m = location.pathname.split("/")[1], x = document.querySelector('.say[data-l="' + (/^[a-z]{2}$/.test(m) ? m : "en") + '"]'), l = x ? x.dataset.l : "en";
+      if (x) { document.documentElement.lang = x.lang; document.documentElement.dir = x.dir; }
       document.querySelectorAll(".say").forEach(function (x) { x.hidden = x.dataset.l !== l; });
     })();
   </script>

@@ -1,0 +1,27 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import LetterPage from "../../components/LetterPage.astro";
+import Footer from "../../components/Footer.astro";
+import { dict } from "../../i18n";
+import { MIR } from "../../i18n/locales";
+
+export const getStaticPaths = () => MIR.map((lang) => ({ params: { lang }, props: { locale: lang } }));
+const { locale } = Astro.props;
+const t = dict(locale);
+const pageTitle = `${t.letter.title} · ${t.meta.title.split(" — ")[0]}`;
+const pageDescription = t.letter.lede;
+---
+
+<BaseLayout
+  locale={locale}
+  pageTitle={pageTitle}
+  pageDescription={pageDescription}
+  path="/letter"
+>
+  <Header locale={locale} t={t} path="/letter" hall />
+  <main id="main">
+    <LetterPage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>

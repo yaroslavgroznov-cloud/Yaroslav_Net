@@ -1,0 +1,148 @@
+{
+  "title_tag": "ROD: la memoria y los asuntos de su familia, guardados en casa",
+  "back": "← A la Casa",
+  "kicker": "ROD · beta para familias",
+  "title": "La memoria de su familia vive en casa, no en una nube ajena",
+  "sub": "ROD es un sistema doméstico para toda la familia. Resguarda el archivo familiar, la memoria de los suyos y los asuntos de la casa. Los asistentes de ROD trabajan únicamente para su familia y piden permiso a las personas. Cuando ROD vive en su hogar —ya sea en nuestro dispositivo o en su propio ordenador— nada sale de casa, y todo sigue funcionando incluso si algún día nosotros ya no estamos.",
+  "motto": "Sirve a la familia durante generaciones y no rinde cuentas a nadie más.",
+  "idea_eyebrow": "La idea central",
+  "idea_title": "No es una aplicación. Es un sistema operativo para la familia",
+  "idea_p1": "Un ordenador común conoce «usuarios» y «programas». ROD conoce personas y sus asistentes. En él están la cabeza de familia, quien guarda el hogar, adultos, adolescentes, niños e invitados, cada uno con sus propios derechos. En la familia, un niño siempre cuenta con un tutor adulto. La cabeza de familia y quien guarda el hogar tienen la última palabra, y cada ajuste del dispositivo está en sus manos: qué activar, qué desactivar, qué puerta hacia el exterior abrir.",
+  "idea_p2": "Los asistentes nunca actúan a sus espaldas. Piden permiso. Lo cotidiano lo hacen al momento, lo importante lo comunican a la familia y lo serio aguarda la decisión de una persona. Todo lo desconocido está prohibido. Si algo falla, la respuesta es «no».",
+  "compare_eyebrow": "Qué nos diferencia",
+  "compare_title": "Cómo lo hace el mercado y cómo lo hace ROD",
+  "compare_col_rynok": "Lo habitual",
+  "compare_col_rod": "En ROD",
+  "compare": [
+    {
+      "tema": "Dónde viven sus fotos y recuerdos",
+      "rynok": "En la nube de una empresa. Usted conserva el acceso mientras pague y mientras la empresa exista.",
+      "rod": "Un dispositivo en su hogar o una licencia para su propio ordenador: todo permanece con usted, no en una nube ajena. Un plan alojado: un nodo aislado y exclusivo de su familia, alojado en los servidores de nuestro proveedor bajo el cuidado de la Casa, que puede trasladarse a su hogar en cualquier momento. En ambos casos: sin publicidad y sin entrenar modelos con sus datos."
+    },
+    {
+      "tema": "Quién más los ve",
+      "rynok": "El servicio analiza sus datos, entrena sus modelos con ellos y le muestra publicidad.",
+      "rod": "Sin rastreo. Tres puertas hacia el exterior (un modelo en la nube, una voz en la nube, Telegram) permanecen cerradas hasta que usted mismo las abre. Cada una de estas promesas se verifica mediante una prueba automática. En un nodo alojado, el acceso de nuestro personal se limita al mantenimiento y cada entrada queda registrada."
+    },
+    {
+      "tema": "El asistente con IA",
+      "rynok": "Un mismo asistente para todos, y lo que recuerda sobre usted queda en manos de desconocidos.",
+      "rod": "Seis asistentes para su familia: Secretario, Cronista, Administrador, Mentor, Consejero y Custodio. Cada uno tiene su propia tarea y sus propios límites. Piensan en la máquina de su familia, ya sea en casa o en su nodo alojado."
+    },
+    {
+      "tema": "La familia",
+      "rynok": "Una cuenta equivale a una persona. Los niños están «bajo control parental».",
+      "rod": "Una familia es un linaje: roles, tutela de los menores, derecho a veto. Un asistente solo accede a los niños con permiso explícito."
+    },
+    {
+      "tema": "Árbol genealógico y datos",
+      "rynok": "Un árbol en un servicio en la nube, con datos que no indican de dónde salieron.",
+      "rod": "Cada dato muestra su origen: un documento, una fotografía, el testimonio de un pariente. La máquina puede sugerir; una persona confirma. Nada se borra en silencio."
+    },
+    {
+      "tema": "Si deja de pagar",
+      "rynok": "El acceso se cierra; tiene que recomprar o exportar su archivo.",
+      "rod": "El derecho de uso es perpetuo. La licencia se verifica sin conexión a internet, y el dispositivo sigue funcionando incluso si el fabricante desaparece."
+    },
+    {
+      "tema": "Honestidad sobre su estado",
+      "rynok": "«Todo bien», hasta el día en que resulta que no es así.",
+      "rod": "El dispositivo se comprueba a sí mismo y siempre responde una de tres cosas: «en orden», «fallo» o «no se pudo comprobar». Lo desconocido jamás se hace pasar por correcto."
+    }
+  ],
+  "vygoda_eyebrow": "Lo que recibe su familia",
+  "vygoda_title": "Útil hoy y para los nietos",
+  "vygoda": [
+    {
+      "num": "I",
+      "title": "El archivo familiar en un solo lugar",
+      "desc": "Fotos, videos, audios, cartas y documentos se incorporan por carpetas completas. La fecha de captura se lee del propio archivo, no de la fecha en que fue copiado. Importar dos veces la misma carpeta no duplica nada, y una carga interrumpida se retoma justo donde quedó."
+    },
+    {
+      "num": "II",
+      "title": "El Libro de la Familia",
+      "desc": "Árbol, personas, cronología, lista de fuentes y un capítulo honesto sobre «lo que la familia desconoce», todo en un único archivo que se abre en cualquier ordenador, se puede imprimir y se puede legar."
+    },
+    {
+      "num": "III",
+      "title": "Una copia de toda la familia",
+      "desc": "Una copia completa del archivo y la memoria, cifrada con una llave que solo usted posee. Se verifica y se restaura en una máquina nueva si la anterior falla."
+    },
+    {
+      "num": "IV",
+      "title": "Asuntos familiares",
+      "desc": "Recordatorios, encargos, un calendario compartido. Los asistentes preparan y asignan tareas; una persona las acepta. Nadie actúa en nombre de la familia sin su conocimiento."
+    },
+    {
+      "num": "V",
+      "title": "Crónica de decisiones",
+      "desc": "Cada decisión se anota en un registro, y cada asiento queda enlazado con el anterior. Si alguien modifica una entrada en silencio a posteriori, queda a la vista. Esto es lo que permanece para los hijos: no solo fotografías, sino por qué la familia hizo lo que hizo."
+    },
+    {
+      "num": "VI",
+      "title": "Lectura de fotos y documentos",
+      "desc": "El dispositivo lee el texto en fotografías, escaneos y archivos PDF —en ruso, ucraniano e inglés— y encuentra un documento por cualquier palabra que contenga. A partir de lo leído, el Cronista sugiere datos sobre su familia; una persona decide si son correctos."
+    },
+    {
+      "num": "VII",
+      "title": "Rostros en las fotos familiares",
+      "desc": "El dispositivo puede reconocer rostros en las fotografías de su familia. Viene desactivado por defecto: solo la cabeza de familia o quien guarda el hogar pueden activarlo, con el consentimiento de los adultos y, en el caso de los niños, el de sus tutores. La máquina solo sugiere «se parece a…»; una persona asigna el nombre. Las huellas faciales nunca salen del ordenador, y cualquiera puede borrar su propio rostro con un solo botón."
+    },
+    {
+      "num": "VIII",
+      "title": "El gabinete familiar: un programa propio",
+      "desc": "El programa ROD en el menú de su computadora: el árbol por generaciones, fichas de las personas con sus años de vida, un archivo con vistas previas y búsqueda por palabras en las fotos, asuntos familiares y conversación con los asistentes. La letra grande y el tema oscuro están a un botón de distancia. Un adulto inicia sesión con un código de un solo uso emitido por la caja."
+    }
+  ],
+  "ustanovka_eyebrow": "Instalación",
+  "ustanovka_title": "Una sola línea y la caja está en su casa",
+  "ustanovka_p1": "ROD se instala en una computadora con Linux (Ubuntu y similares) con un solo comando. Antes de instalarse, comprueba por sí mismo que el paquete descargado sea exactamente el que publicamos, sin sustituciones. La caja queda lista en uno o dos minutos; lo que más tarda es descargar su propio modelo: 5 o 21 GB. Si se corta la conexión, ejecute la misma línea otra vez: la descarga continuará desde donde se detuvo.",
+  "ustanovka_p2": "Cada familia en la beta recibe un enlace personal con su propia clave. El enlace sirve para descargar durante 30 días; una vez instalada, la caja funciona para siempre.",
+  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<su clave>/install.sh | sudo sh",
+  "ustanovka_dalee": "Tras la instalación, el cabeza de familia inicia el sistema familiar con un comando — rod start — y abre el programa ROD desde el menú de la computadora. Todo lo demás se hace en la ventana: agregar personas, incorporar las primeras fotos y activar lo que su familia necesite.",
+  "chestno_eyebrow": "Con honestidad, antes de que decida",
+  "chestno_title": "Lo que aún no está",
+  "chestno": [
+    "Solo Linux. Windows y Mac llegarán más adelante.",
+    "La segunda copia en otro disco debe trasladarla una persona; la caja no lo hace por sí sola."
+  ],
+  "beta_eyebrow": "Beta",
+  "beta_title": "Aceptamos pocas familias y trabajamos con cada una en persona",
+  "beta_p1": "Esta es una etapa temprana. Buscamos familias que tengan algo que resguardar: un archivo, una historia, hijos que lo heredarán. Escríbanos unas palabras sobre su familia; le responderá una persona, no una respuesta automática.",
+  "beta_knopka": "Cuéntenos sobre su familia",
+  "beta_tema": "ROD — beta para una familia",
+  "razum_eyebrow": "Su propia Mente",
+  "razum_title": "El modelo es suyo, y las reglas también",
+  "razum_p1": "La caja viene con un modelo propio y lo instala por sí sola según la memoria de su computadora: el menor (unos 5 GB, requiere 8 GB de memoria libre) o el mayor (unos 21 GB, requiere 26 GB). Ambos son abiertos, sin filtros ajenos, y funcionan sin internet. Sin tarjeta gráfica, una respuesta breve toma segundos y revisar un documento lleva minutos. Puede sustituir el modelo por cualquier otro local, ajustado para su familia, o conectar uno en la nube si lo desea: esa puerta hacia afuera permanece cerrada hasta que el propietario la abre. Si mantiene varios modelos a la vez, el Consejero consultará a cada uno y mostrará las respuestas lado a lado.",
+  "razum_p2": "La caja no impone censura ajena. Lo que está permitido lo deciden las reglas de su familia: qué puede hacer cada asistente, a qué tiene acceso cada niño, qué acciones esperan la decisión de un adulto. Todo lo que distingue a una familia de otra es un ajuste, no código: el propietario lo cambia, lo amplía y adapta la caja a su medida.",
+  "dom_eyebrow": "En construcción · Asistente del hogar",
+  "dom_title": "Un hogar que reconoce a cada quien por su voz",
+  "dom_p1": "El siguiente paso de ROD es un asistente del hogar para toda la familia. Escucha quién habla —la madre, el padre, la abuela, un niño— y responde a cada quien según quién es, con sus propios permisos y su propia memoria. Puede simplemente conversar con él, pedirle que le recuerde algo, tomar una nota o buscar en el archivo familiar.",
+  "dom_p2": "Si en su casa hay dispositivos inteligentes, el asistente los maneja: luces, calefacción, enchufes, persianas, sensores, electrodomésticos. Se conecta mediante estándares abiertos de hogar inteligente; no fabricamos aparatos cerrados propios. También lleva la marcha de la casa: despensa y refrigerador, lista de compras, fechas de vencimiento, cuentas, cumpleaños, medicamentos a su hora y tareas domésticas.",
+  "dom_p3": "La diferencia frente a los altavoces de las grandes compañías: su voz no va a una nube ajena ni se almacena afuera; toda la comprensión ocurre en su propia computadora. Las acciones delicadas —abrir una cerradura, encender la caldera, cortar el gas— solo se ejecutan por decisión de un adulto, y a un niño se le niegan según las reglas de su familia.",
+  "dom_note": "Con claridad: la memoria familiar, los recordatorios y las tareas ya están listos; la caja mantiene una conversación por voz si en la misma computadora corre un servidor de reconocimiento de voz. El reconocimiento de cada persona por su voz y el control de dispositivos se están construyendo. Añadiremos cada capacidad a esta página el día en que esté probada.",
+  "more": "Leer más",
+  "compare_more": "Mostrar todas las diferencias",
+  "desc": "Un sistema doméstico para toda la familia: el archivo, la memoria de los suyos y los asuntos familiares, en su propia computadora sin nubes ajenas, o en un nodo alojado y aislado para su familia bajo el cuidado de la Casa. Beta para familias.",
+  "tiers_cap": "Qué modelo le conviene a su computadora",
+  "tiers_head": [
+    "Modelo",
+    "Descarga",
+    "Memoria libre"
+  ],
+  "tiers": [
+    [
+      "Menor",
+      "unos 5 GB",
+      "8 GB"
+    ],
+    [
+      "Mayor",
+      "unos 21 GB",
+      "26 GB"
+    ]
+  ],
+  "ceny_title": "Planes y precios",
+  "ceny_p": "Un nodo alojado para su familia desde $9.99 al mes, o una caja en su casa desde $4,900. En beta, previa solicitud.",
+  "ceny_link": "Planes y precios"
+}

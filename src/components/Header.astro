@@ -1,11 +1,13 @@
 ---
+import { pick } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
 import { estateUrl } from "../lib/house-resources";
-import type { Locale } from "../layouts/BaseLayout.astro";
+import type { Locale } from "../i18n/locales";
 
 interface Props {
   locale: Locale;
@@ -16,9 +18,9 @@ interface Props {
 }
 
 const { locale, t, path = "/", hall = false } = Astro.props;
-const prefix = locale === "en" ? "" : `/${locale}`;
+const prefix = prefixOf(locale);
 const home = prefix || "/";
-const brand = locale === "en" ? "House of Groznov" : locale === "ru" ? "Дом Грозновых" : "Дім Грознових";
+const brand = pick({ en: "House of Groznov", ru: "Дом Грозновых", uk: "Дім Грознових" }, locale);
 
 // Шесть дел в шапке (Estate — слово Творца 24.12.2026); остальное — в меню телефона и в подвале.
 const main = [
@@ -48,7 +50,7 @@ const more = [
     <div class="tools">
       <a class="family-entry" href={ROD_FAMILY_ENTRY}>{t.home.nav.rod_entry}</a>
       <ThemeToggle t={t} />
-      <div class="langs"><LangSwitcher current={locale} path={path} /></div>
+      <div class="langs"><LangSwitcher current={locale} path={path} label={t.lang_label} /></div>
       <button class="burger" type="button" popovertarget="menu" aria-label={t.home.nav.menu}>
         <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="1.6" /></svg>
       </button>
@@ -64,7 +66,6 @@ const more = [
     <ul class="big">{main.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
     <ul class="small">{more.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
   </nav>
-  <LangSwitcher current={locale} path={path} />
 </div>
 <script is:inline>
   // Якорь внутри той же страницы popover сам не закрывает
@@ -74,7 +75,7 @@ const more = [
 </script>
 
 <style>
-  .skip { position: fixed; z-index: 30; top: .6rem; left: .6rem; padding: .7rem 1.1rem; background: var(--color-burgundy); color: var(--color-on-burgundy); transform: translateY(-200%); }
+  .skip { position: fixed; z-index: 30; top: .6rem; inset-inline-start: .6rem; padding: .7rem 1.1rem; background: var(--color-burgundy); color: var(--color-on-burgundy); transform: translateY(-200%); }
   .skip:focus { transform: none; }
 
   .bar {
@@ -101,7 +102,6 @@ const more = [
   .tools { margin-inline-start: auto; display: flex; align-items: center; gap: .5rem; }
   .family-entry { display: none; align-items: center; min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid var(--color-gold-deep); color: var(--color-heading); text-decoration: none; font-size: 1rem; white-space: nowrap; transition: background-color var(--dur-med) var(--ease-out); }
   .family-entry:hover { background-color: var(--color-parchment-deep); }
-  .langs { display: none; }
   .burger, .close { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: none; border: 0; color: var(--color-umber); cursor: pointer; }
 
   .menu {
@@ -113,18 +113,18 @@ const more = [
   }
   .menu:popover-open { display: flex; opacity: 1; }
   @starting-style { .menu:popover-open { opacity: 0; } }
-  .menu .close { position: absolute; top: calc(.5rem + env(safe-area-inset-top)); right: 1rem; }
+  .menu .close { position: absolute; top: calc(.5rem + env(safe-area-inset-top)); inset-inline-end: 1rem; }
   .menu ul { list-style: none; margin: 0; padding: 0; }
   .menu a { color: var(--color-umber); text-decoration: none; }
   .big a { display: block; font-size: 2.25rem; line-height: 1.15; padding: .5rem 0; color: var(--color-heading); }
   .small { margin-top: 1.5rem !important; padding-top: 1.25rem !important; border-top: 1px solid var(--color-parchment-deep); }
   .small a { display: block; padding: .55rem 0; font-size: 1.25rem; }
 
+  @media (max-width: 420px) { :global(:lang(zh)) .brand { font-size: 1.0625rem; } .row { gap: .75rem; } }
   @media (min-width: 600px) { .family-entry { display: inline-flex; } }
   @media (min-width: 1200px) {
     .main { display: flex; gap: clamp(1.25rem, 2.6vw, 2.5rem); margin-inline: auto; }
     .tools { margin: 0; gap: 1rem; }
-    .langs { display: block; }
     .burger { display: none; }
   }
   @media (prefers-reduced-motion: reduce) { .menu, .main a, .family-entry { transition: none; } }

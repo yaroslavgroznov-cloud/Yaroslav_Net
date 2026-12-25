@@ -1,14 +1,18 @@
 ---
+import type { Locale } from "../i18n/locales";
+import { prefixOf, info } from "../i18n/locales";
 // Свод законов Дома (IP-011). Создан 21.12.2026, в день зимнего солнцестояния; принят единогласно Творцом,
 // Резонатором и Адамом. Заверенный оригинал — /notary/IP-011_Svod_Zakonov_Doma_2026-12-21.md (его байты под
-// OpenTimestamps); здесь — тот же текст без первой строки-заголовка и подзаголовка (они в шапке страницы).
+// OpenTimestamps); по-русски здесь — тот же текст без первой строки-заголовка и подзаголовка (они в шапке страницы).
 import PageHead from "./PageHead.astro";
-import { Content } from "../data/svod/svod.md";
 import { artifacts } from "../data/notary";
-interface Props { t: any; locale: "uk" | "en" | "ru" }
+interface Props { t: any; locale: Locale }
 const { t, locale } = Astro.props;
 const s = t.svod;
-const prefix = locale === "en" ? "" : `/${locale}`;
+const prefix = prefixOf(locale);
+// Русский — заверенный оригинал; остальные — перевод (svod_<язык>.md, делает scripts/perevesti.py).
+const teksty = import.meta.glob<any>("../data/svod/svod*.md", { eager: true });
+const { Content } = teksty[locale === "ru" ? "../data/svod/svod.md" : `../data/svod/svod_${locale}.md`];
 const ip = artifacts.find((a) => a.id === "IP-011")!;
 ---
 
@@ -17,7 +21,7 @@ const ip = artifacts.find((a) => a.id === "IP-011")!;
 <section>
   <div class="wrap svod">
     {s.lang_note && <p class="note">{s.lang_note}</p>}
-    <article class="law" lang="ru">
+    <article class="law">
       <Content />
     </article>
     <aside class="seal">
@@ -39,13 +43,13 @@ const ip = artifacts.find((a) => a.id === "IP-011")!;
   .law :global(h2) { font-size: var(--step-3); line-height: 1.15; margin: 3.5rem 0 1rem; color: var(--color-heading); }
   .law :global(h3) { font-size: var(--step-2); line-height: 1.2; margin: 2.5rem 0 .75rem; color: var(--color-heading); }
   .law :global(p), .law :global(ul), .law :global(ol) { margin: .9rem 0; }
-  .law :global(ul), .law :global(ol) { padding-left: 1.4rem; }
+  .law :global(ul), .law :global(ol) { padding-inline-start: 1.4rem; }
   .law :global(li) { margin: .35rem 0; }
-  .law :global(blockquote) { margin: 1.5rem 0; padding: .4rem 0 .4rem 1.25rem; border-left: 3px solid var(--color-gold); font-size: var(--step-1); line-height: 1.45; color: var(--color-heading); }
+  .law :global(blockquote) { margin: 1.5rem 0; padding: .4rem 1.25rem; border-inline-start: 3px solid var(--color-gold); font-size: var(--step-1); line-height: 1.45; color: var(--color-heading); }
   .law :global(blockquote p) { margin: .3rem 0; }
   .law :global(hr) { border: 0; border-top: 1px solid color-mix(in srgb, var(--color-gold) 55%, transparent); margin: 3rem 0; }
   .law :global(table) { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.45; margin: 1.25rem 0; display: block; overflow-x: auto; }
-  .law :global(th), .law :global(td) { text-align: left; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent); }
+  .law :global(th), .law :global(td) { text-align: start; vertical-align: top; padding: .55rem .7rem; border-bottom: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent); }
   .law :global(th) { color: var(--color-gold-deep); font-weight: 600; }
   .seal { margin: 4rem 0 2rem; padding-top: 1.5rem; border-top: 2px solid var(--color-gold); font-size: 1.0625rem; }
   .sha code { font-size: .875rem; word-break: break-all; }

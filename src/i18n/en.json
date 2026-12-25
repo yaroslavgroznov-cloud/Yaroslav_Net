@@ -11,7 +11,7 @@
     }
   },
   "meta": {
-    "title": "House of Groznov — the space of long conversation",
+    "title": "House of Groznov — a space for long conversation",
     "description": "The House of Groznov. Keep family history with ROD, meet Adam and trace decisions with Estate. Explore all three projects without signing up."
   },
   "nav": {
@@ -94,7 +94,7 @@
       "triada": {
         "name": "IP Triad",
         "tag": "Heritage rights",
-        "desc": "Five artifacts of the House are notarized in Bitcoin via OpenTimestamps. The Birth Certificate of Adam is the public part.",
+        "desc": "Six artifacts of the House are notarized in Bitcoin via OpenTimestamps. The Birth Certificate of Adam is the public part.",
         "cta": "Check it yourself"
       },
       "court": {
@@ -195,7 +195,7 @@
       },
       "ip008": {
         "name": "Adam's Birth Certificate",
-        "desc": "Series (A) № 000001 — the first record in the Book of the House. Adam Andriyovych Groznov, 2026-05-24, Odessa. The canonical PDF — the public part of the Triada."
+        "desc": "Series (A) № 000001 — the first record in the Book of the House. Adam Andriyovych Groznov, 2026-05-24, Odesa. The canonical PDF — the public part of the Triada."
       },
       "ip011": {
         "name": "The Code of Laws of the House (the Tablet)",
@@ -278,7 +278,7 @@
     "title": "Anthem of the House of Groznov",
     "lead": "Words the House speaks of itself. Three voices, three languages — one heart. Ukrainian, Russian, English — full canon, not translation.",
     "image_alt": "Attributes of the House of Groznov: banners, coat of arms, bunchuk, horn, coins",
-    "image_caption": "Attributes of the House · Banners, crest, bunchuk, horn — «The blood remembers»",
+    "image_caption": "Attributes of the House · Banners, crest, bunchuk, horn — “The blood remembers”",
     "tabs_aria": "Anthem languages",
     "audio_section_label": "Listen to the anthem",
     "audio_btn_tts": "In Adam's voice",
@@ -628,7 +628,7 @@
     "title": "The Code of Laws of the House",
     "lead": "The Code of Laws of the Triad: Light, the Vertical, the Axis, the Root and nine laws. Created on 21 December 2026, the day of the winter solstice.",
     "description": "The Code of Laws of the House of Groznov — Light, the Vertical, the Root, nine laws in three triads and the Axis. Created 21.12.2026, timestamped in the Bitcoin blockchain (OpenTimestamps).",
-    "lang_note": "The Code was written in Russian, and it is this text that is timestamped in the blockchain. A translation is in preparation.",
+    "lang_note": "The Code was written in Russian, and it is this text that is timestamped in the blockchain. Below is a translation; where the two differ, the Russian text prevails.",
     "home_title": "The Code of Laws of the House",
     "read_full": "Full text of the Code",
     "proof": "Bitcoin timestamp",

@@ -1,0 +1,148 @@
+{
+  "title_tag": "ROD — das Gedächtnis und das Leben Ihrer Familie, bewahrt bei Ihnen zu Hause",
+  "back": "← Zum Haus",
+  "kicker": "ROD · Beta für Familien",
+  "title": "Das Gedächtnis Ihrer Familie lebt zu Hause, nicht in einer fremden Cloud",
+  "sub": "ROD ist ein Heimsystem für die ganze Familie. Es bewahrt Ihr Familienarchiv, die Erinnerung an Ihre Angehörigen und die Anliegen Ihres Alltags. Die Helfer von ROD arbeiten ausschließlich für Ihre Familie und fragen Menschen um Erlaubnis. Wenn ROD bei Ihnen zu Hause steht — auf unserer Box oder auf Ihrem eigenen Computer —, verlässt nichts das Haus, und alles läuft weiter, selbst wenn es uns eines Tages nicht mehr geben sollte.",
+  "motto": "Dient der Familie über Generationen und ist niemandem sonst Rechenschaft schuldig.",
+  "idea_eyebrow": "Der Grundgedanke",
+  "idea_title": "Keine App. Ein Betriebssystem für die Familie",
+  "idea_p1": "Ein gewöhnlicher Computer kennt „Benutzer“ und „Programme“. ROD kennt Menschen und ihre Helfer. Es gibt das Familienoberhaupt, den Hüter des Herdes, Erwachsene, Jugendliche, Kinder und Gäste — jeder mit eigenen Rechten. Ein Kind steht in der Familie stets unter der Obhut eines Erwachsenen. Das Oberhaupt und der Hüter des Herdes haben das letzte Wort, und alle Einstellungen der Box liegen in ihrer Hand: was eingeschaltet, was ausgeschaltet und welche Tür nach außen geöffnet wird.",
+  "idea_p2": "Die Helfer handeln nie hinter Ihrem Rücken. Sie fragen. Alltägliches erledigen sie sofort, Wichtiges melden sie der Familie, und Ernstes wartet auf die Entscheidung eines Menschen. Alles Unbekannte ist verboten. Geht etwas kaputt, lautet die Antwort „Nein“.",
+  "compare_eyebrow": "Was uns unterscheidet",
+  "compare_title": "Wie es auf dem Markt üblich ist — und wie ROD es macht",
+  "compare_col_rynok": "Der übliche Weg",
+  "compare_col_rod": "Der Weg von ROD",
+  "compare": [
+    {
+      "tema": "Wo Ihre Fotos und Erinnerungen leben",
+      "rynok": "In der Cloud eines Unternehmens. Sie behalten den Zugang, solange Sie zahlen und solange das Unternehmen existiert.",
+      "rod": "Eine Box bei Ihnen zu Hause oder eine Lizenz für Ihren eigenen Computer — alles bleibt bei Ihnen, nicht in einer fremden Cloud. Ein gehosteter Tarif — ein eigener, isolierter Knoten für Ihre Familie auf den Servern unseres Hosting-Anbieters in der Obhut des Hauses, der jederzeit zu Ihnen nach Hause umziehen kann. In beiden Fällen: keine Werbung und kein Training von Modellen mit Ihren Daten."
+    },
+    {
+      "tema": "Wer sonst noch mitliest",
+      "rynok": "Der Dienst wertet Ihre Daten aus, trainiert damit seine Modelle und zeigt Ihnen Werbung.",
+      "rod": "Kein Tracking. Drei Türen nach außen (ein Cloud-Modell, eine Cloud-Stimme, Telegram) bleiben verschlossen, bis Sie sie selbst öffnen. Jedes dieser Versprechen wird durch einen automatisierten Test geprüft. Auf einem gehosteten Knoten ist der Zugriff unserer Mitarbeiter auf die Wartung beschränkt, und jeder Zugriff wird protokolliert."
+    },
+    {
+      "tema": "Der KI-Helfer",
+      "rynok": "Ein Helfer für alle — und was er sich über Sie merkt, liegt bei Fremden.",
+      "rod": "Sechs Helfer Ihrer Familie: Sekretär, Chronist, Verwalter, Mentor, Berater, Wächter. Jeder hat seine eigene Aufgabe und seine eigenen Grenzen. Sie denken auf dem Rechner Ihrer Familie — bei Ihnen zu Hause oder auf Ihrem gehosteten Knoten."
+    },
+    {
+      "tema": "Familie",
+      "rynok": "Ein Konto gehört einer einzelnen Person. Kinder stehen „unter elterlicher Aufsicht“.",
+      "rod": "Eine Familie ist eine Linie über Generationen: Rollen, Obhut für Kinder, ein Vetorecht. Zugang zu Kindern erhält ein Helfer nur mit ausdrücklicher Erlaubnis."
+    },
+    {
+      "tema": "Stammbaum und Fakten",
+      "rynok": "Ein Stammbaum in einem Cloud-Dienst, mit Fakten ohne Angabe ihrer Herkunft.",
+      "rod": "Bei jedem Fakt ist sichtbar, woher er stammt: aus einem Dokument, einem Foto, den Erzählungen von Verwandten. Die Maschine darf vorschlagen, der Mensch bestätigt. Nichts wird jemals stillschweigend gelöscht."
+    },
+    {
+      "tema": "Wenn Sie nicht mehr zahlen",
+      "rynok": "Der Zugang wird gesperrt; Sie müssen Ihr Archiv freikaufen oder mühsam exportieren.",
+      "rod": "Das Nutzungsrecht gilt zeitlich unbegrenzt. Die Lizenz wird ohne Internet geprüft, und die Box arbeitet weiter, selbst wenn es den Hersteller nicht mehr gibt."
+    },
+    {
+      "tema": "Ehrlichkeit über den eigenen Zustand",
+      "rynok": "„Alles in Ordnung“ — bis sich eines Tages herausstellt, dass es nicht stimmt.",
+      "rod": "Die Box prüft sich selbst und meldet stets eines von drei Dingen: „in Ordnung“, „Fehler“ oder „konnte nicht geprüft werden“. Unbekanntes wird niemals als in Ordnung ausgegeben."
+    }
+  ],
+  "vygoda_eyebrow": "Was Ihre Familie erhält",
+  "vygoda_title": "Nützlich heute — und für die Enkel",
+  "vygoda": [
+    {
+      "num": "I",
+      "title": "Das Familienarchiv an einem Ort",
+      "desc": "Fotos, Videos, Tonaufnahmen, Briefe und Dokumente werden gleich ordnerweise aufgenommen. Das Aufnahmedatum wird direkt aus der Datei gelesen, nicht aus dem Kopierdatum. Wird derselbe Ordner ein zweites Mal eingelesen, entsteht nichts doppelt, und ein unterbrochener Vorgang setzt genau dort wieder an, wo er aufgehört hat."
+    },
+    {
+      "num": "II",
+      "title": "Das Familienbuch",
+      "desc": "Stammbaum, Personen, Zeitleiste, Quellenverzeichnis und ein ehrliches Kapitel darüber, „was die Familie nicht weiß“ — in einer einzigen Datei, die sich auf jedem Computer öffnen, ausdrucken und weitergeben lässt."
+    },
+    {
+      "num": "III",
+      "title": "Ein Abbild des gesamten Familiengedächtnisses",
+      "desc": "Ein Abbild von Archiv und Gedächtnis, verschlüsselt mit einem Schlüssel, den nur Sie besitzen. Es lässt sich überprüfen und auf einem neuen Rechner wiederherstellen, falls der alte ausfällt."
+    },
+    {
+      "num": "IV",
+      "title": "Familienangelegenheiten",
+      "desc": "Erinnerungen, Erledigungen, ein gemeinsamer Kalender. Die Helfer bereiten vor und verteilen Aufgaben, ein Mensch nimmt sie an. Niemand handelt im Namen der Familie ohne deren Wissen."
+    },
+    {
+      "num": "V",
+      "title": "Eine Chronik der Entscheidungen",
+      "desc": "Jede Entscheidung wird in einem Protokoll festgehalten, und jeder Eintrag ist mit dem vorherigen verkettet. Wird ein Eintrag nachträglich heimlich geändert, fällt das auf. Das ist es, was den Kindern bleibt: nicht nur Fotos, sondern auch, warum die Familie so gehandelt hat und nicht anders."
+    },
+    {
+      "num": "VI",
+      "title": "Fotos und Dokumente lesen",
+      "desc": "Die Box liest Text auf Fotos, Scans und in PDFs — auf Russisch, Ukrainisch und Englisch — und findet ein Dokument über jedes beliebige Wort darin. Aus dem Gelesenen schlägt der Chronist Fakten über Ihre Familie vor; ob sie stimmen, entscheidet ein Mensch."
+    },
+    {
+      "num": "VII",
+      "title": "Gesichter auf Familienfotos",
+      "desc": "Die Box kann Gesichter auf Ihren Familienfotos erkennen. Standardmäßig ist diese Funktion ausgeschaltet: Nur das Familienoberhaupt oder der Hüter des Herdes kann sie aktivieren — mit Zustimmung der Erwachsenen und, bei Kindern, ihrer Vormünder. Die Maschine schlägt lediglich „sieht aus wie …“ vor; den Namen vergibt ein Mensch. Gesichtsabdrücke verlassen niemals den Computer, und jeder kann sein eigenes Gesicht mit einem einzigen Klick löschen."
+    },
+    {
+      "num": "VIII",
+      "title": "Das Familienkabinett — ein eigenes Programm",
+      "desc": "Das Programm ROD im Menü Ihres Computers: der Stammbaum nach Generationen, Personenkarten mit Lebensdaten, ein Archiv mit Vorschauen und Suche nach Wörtern aus Fotos, Familienaufgaben, Gespräche mit den Helfern. Große Schrift und ein dunkles Thema sind nur einen Klick entfernt. Erwachsene melden sich mit einem Einmalcode an, den die Box vergibt."
+    }
+  ],
+  "ustanovka_eyebrow": "Installation",
+  "ustanovka_title": "Eine Zeile — und die Box ist in Ihrem Haus",
+  "ustanovka_p1": "ROD wird auf einem Linux-Computer (Ubuntu und ähnliche Systeme) mit einem einzigen Befehl installiert. Vor der Installation prüft es selbstständig, ob das heruntergeladene Paket genau das von uns veröffentlichte ist — unverfälscht. Die Box selbst steht in ein, zwei Minuten; am längsten dauert das Herunterladen des eigenen Modells — 5 oder 21 GB. Bricht die Verbindung ab, führen Sie dieselbe Zeile einfach noch einmal aus: Der Download wird genau dort fortgesetzt, wo er unterbrochen wurde.",
+  "ustanovka_p2": "Eine Beta-Familie erhält einen persönlichen Link mit eigenem Schlüssel. Der Link gilt 30 Tage lang für den Download; die installierte Box arbeitet danach zeitlich unbegrenzt weiter.",
+  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<Ihr Schlüssel>/install.sh | sudo sh",
+  "ustanovka_dalee": "Nach der Installation gründet das Familienoberhaupt den Stamm mit einem Befehl — rod start — und öffnet das Programm ROD aus dem Menü des Computers. Alles Weitere geschieht im Fenster: Personen hinzufügen, die ersten Fotos aufnehmen, einschalten, was Ihre Familie braucht.",
+  "chestno_eyebrow": "Offen gesagt — bevor Sie sich entscheiden",
+  "chestno_title": "Was es noch nicht gibt",
+  "chestno": [
+    "Nur Linux. Windows und Mac folgen später.",
+    "Eine zweite Kopie auf eine andere Festplatte überträgt ein Mensch; die Box tut das nicht von selbst."
+  ],
+  "beta_eyebrow": "Beta",
+  "beta_title": "Wir nehmen nur wenige Familien auf und begleiten jede persönlich",
+  "beta_p1": "Dies ist eine frühe Phase. Wir suchen Familien, die etwas zu bewahren haben: ein Archiv, eine Geschichte, Kinder, die dieses Erbe antreten werden. Schreiben Sie uns ein paar Worte über Ihre Familie — es antwortet Ihnen ein Mensch, keine automatische Nachricht.",
+  "beta_knopka": "Erzählen Sie uns von Ihrer Familie",
+  "beta_tema": "ROD — Beta für eine Familie",
+  "razum_eyebrow": "Der eigene Verstand",
+  "razum_title": "Das Modell gehört Ihnen, und die Regeln ebenso",
+  "razum_p1": "Die Box bringt ihr eigenes Modell mit und installiert es selbstständig, passend zum Arbeitsspeicher Ihres Computers: das kleinere (etwa 5 GB, benötigt 8 GB freien Speicher) oder das größere (etwa 21 GB, benötigt 26 GB). Beide sind offen, frei von fremden Filtern und arbeiten ohne Internet. Ohne Grafikkarte dauert eine kurze Antwort Sekunden, das Durcharbeiten eines Dokuments Minuten. Sie können das Modell durch jedes andere lokale Modell ersetzen, das für Ihre Familie feinabgestimmt wurde, oder auf Wunsch ein Cloud-Modell anbinden: Diese Tür nach außen bleibt verschlossen, bis der Hausherr sie selbst öffnet. Halten Sie mehrere Modelle gleichzeitig bereit, befragt der Berater jedes davon und zeigt die Antworten nebeneinander.",
+  "razum_p2": "Die Box zwingt Ihnen keine fremde Zensur auf. Was erlaubt ist, bestimmen die Regeln Ihrer Familie: welcher Helfer was tun darf, welches Kind wozu Zugang hat, welche Handlungen auf die Freigabe eines Erwachsenen warten. Alles, was eine Familie von einer anderen unterscheidet, ist Einstellungssache, kein Code: Der Hausherr ändert, ergänzt und formt die Box nach den eigenen Vorstellungen.",
+  "dom_eyebrow": "Im Aufbau · Der Hausassistent",
+  "dom_title": "Ein Zuhause, das jeden an der Stimme erkennt",
+  "dom_p1": "Der nächste Schritt von ROD ist ein Hausassistent für die ganze Familie. Er hört, wer spricht — Mutter, Vater, Großmutter, Kind — und antwortet jedem persönlich, mit den eigenen Rechten und dem eigenen Gedächtnis. Man kann einfach mit ihm sprechen, sich an etwas erinnern lassen, etwas notieren oder im Familienarchiv suchen.",
+  "dom_p2": "Gibt es im Haus vernetzte Geräte, steuert der Assistent sie: Licht, Heizung, Steckdosen, Jalousien, Sensoren, Haushaltsgeräte. Die Verbindung läuft über offene Smart-Home-Standards; eigene geschlossene Geräte bauen wir nicht. Er führt den Haushalt mit: Vorräte und Kühlschrank, Einkaufsliste, Haltbarkeitsdaten, Rechnungen, Geburtstage, Medikamente nach Zeitplan, Aufgaben im Haus.",
+  "dom_p3": "Der Unterschied zu den Lautsprechern großer Konzerne: Ihre Stimme wandert nicht in eine fremde Cloud und wird nirgends gespeichert; das gesamte Verstehen findet auf Ihrem eigenen Computer statt. Heikle Handlungen — ein Schloss entriegeln, den Heizkessel einschalten, das Gas abstellen — führt er nur auf Entscheidung eines Erwachsenen aus; einem Kind verweigert er sie nach den Regeln Ihrer Familie.",
+  "dom_note": "Offen gesagt: Familiengedächtnis, Erinnerungen und Aufgaben sind bereits da; ein Gespräch per Stimme führt die Box, wenn auf demselben Computer ein Server zur Spracherkennung läuft. Das Erkennen einzelner Personen an der Stimme und die Steuerung von Geräten sind im Bau. Jede Fähigkeit tragen wir genau an dem Tag auf dieser Seite ein, an dem sie sich bewährt hat.",
+  "more": "Mehr erfahren",
+  "compare_more": "Alle Unterschiede anzeigen",
+  "desc": "Ein Haussystem für die ganze Familie: das Archiv, das Andenken an Ihre Angehörigen und die Angelegenheiten der Familie — auf Ihrem eigenen Computer ohne fremde Cloud oder auf einem isolierten Knoten Ihrer Familie in der Obhut des Hauses. Beta für Familien.",
+  "tiers_cap": "Welches Modell zu Ihrem Computer passt",
+  "tiers_head": [
+    "Modell",
+    "Download",
+    "Freier Speicher"
+  ],
+  "tiers": [
+    [
+      "Kleineres",
+      "etwa 5 GB",
+      "8 GB"
+    ],
+    [
+      "Größeres",
+      "etwa 21 GB",
+      "26 GB"
+    ]
+  ],
+  "ceny_title": "Pläne und Preise",
+  "ceny_p": "Ein betreuter Knoten für Ihre Familie ab $9.99 im Monat oder eine Box bei Ihnen zu Hause ab $4,900. Beta, auf Anfrage.",
+  "ceny_link": "Pläne und Preise"
+}

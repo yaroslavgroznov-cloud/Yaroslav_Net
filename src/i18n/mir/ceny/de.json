@@ -1,0 +1,103 @@
+{
+  "title_tag": "ROD: Pläne und Preise — Haus Groznov",
+  "desc": "Pläne und Preise für ROD in USD: ein gehosteter Knoten für Ihre Familie ab $9.99 im Monat oder ein Gerät bei Ihnen zu Hause ab $4,900. Beta, auf Anfrage.",
+  "back": "← Über ROD",
+  "kicker": "ROD · Pläne und Preise",
+  "title": "Pläne und Preise",
+  "lead": "ROD kann an zwei Orten wohnen. Als Gerät bei Ihnen zu Hause oder als Lizenz auf Ihrem eigenen Rechner: Dann bleibt alles bei Ihnen — nicht in einer fremden Cloud, und nichts verlässt das Haus. Oder als Knoten Ihrer Familie, betreut durch das Haus: Dann liegen Ihre Daten auf den Servern unseres Hosting-Anbieters, in unserer Obhut. In beiden Fällen gehört ROD Ihrer Familie, und Sie können jederzeit nach Hause umziehen.",
+  "status_title": "Ein offenes Wort zum Stand",
+  "status": "ROD ist in der Beta-Phase. Familien werden der Reihe nach aufgenommen, auf Anfrage. Wir nennen keine Termine: Schreiben Sie uns, und ein Mensch wird Ihnen antworten.",
+  "request": "Anfragen",
+  "subject": "ROD — Anfrage",
+  "hosted_title": "Der Knoten Ihrer Familie, betreut durch das Haus",
+  "hosted_lead": "Ein eigener, isolierter Knoten für Ihre Familie, den das Haus auf den Servern unseres Hosting-Anbieters betreibt: mit eigenem Schlüssel, ohne jede Verbindung zu anderen Familien. Ihre Daten liegen beim Betreiber dieser Server — in unserer Obhut, und wir stehen Ihnen dafür ein. Keine Werbung, kein Training von Modellen mit Ihren Daten. Der Knoten kann jederzeit zu Ihnen nach Hause umziehen.",
+  "box_title": "Ein Knoten bei Ihnen zu Hause",
+  "box_lead": "Ein Rechner mit installiertem ROD, der bei Ihnen zu Hause steht — oder eine Lizenz für Ihren eigenen Computer. Das Archiv bleibt bei Ihnen, nicht in einer fremden Cloud, und nichts verlässt das Haus, solange Sie nicht selbst eine Tür öffnen. Die Sicherungskopie der „Obhut“ verlässt das Haus nur mit Ihrem Schlüssel verschlüsselt: Nicht einmal wir können sie lesen.",
+  "per_month": "/ Monat",
+  "per_year": "/ Jahr",
+  "or": "oder",
+  "annual_note": "Jährliche Zahlung ≈ 2 Monate frei.",
+  "once": "einmalig",
+  "plus": "zuzüglich",
+  "plans": {
+    "hearth": {
+      "name": "Herd",
+      "features": [
+        "Bis zu 6 Personen",
+        "100 GB",
+        "Archiv, Chronik und Stammbaum",
+        "KI-Archivar (Text)",
+        "Interviewaufnahmen mit Transkription, ohne Begrenzung",
+        "Export jederzeit möglich"
+      ]
+    },
+    "family": {
+      "name": "Familie",
+      "features": [
+        "Bis zu 15 Personen",
+        "500 GB",
+        "Alles aus „Herd“",
+        "KI-Sprachinterviewer, 30 Min. im Monat",
+        "Das Familienbuch als PDF",
+        "Vertrauenswürdiger Erbe",
+        "Familientisch"
+      ]
+    },
+    "dynasty": {
+      "name": "Dynastie",
+      "features": [
+        "Bis zu 40 Personen, mehrere Zweige",
+        "1 TB",
+        "KI-Sprachinterviewer, 90 Min. im Monat",
+        "OpenTimestamps-Zeitstempel für wichtige Dokumente (10 im Monat)",
+        "Bevorzugte Betreuung"
+      ]
+    },
+    "home": {
+      "name": "Heimknoten",
+      "extra": "Obhut",
+      "features": [
+        "Ein Rechner der Klasse AMD Strix Halo, 128 GB",
+        "Vorinstalliertes Betriebssystem",
+        "Archivumzug und Einrichtung",
+        "Obhut: Updates, verschlüsselte externe Sicherung mit 1 TB, Betreuung"
+      ],
+      "note": "Ohne „Obhut“ arbeitet der Knoten lokal, und die Daten bleiben bei der Familie."
+    },
+    "twin": {
+      "name": "Zwillingsknoten",
+      "extra": "Obhut",
+      "features": [
+        "Zwei Knoten in zwei Häusern der Familie, die sich gegenseitig spiegeln",
+        "Alles aus „Heimknoten“"
+      ]
+    },
+    "own": {
+      "name": "Eigene Hardware",
+      "extra": "Updates",
+      "features": [
+        "Eine Lizenz für Ihren eigenen Rechner, ab 64 GB gemeinsamem Speicher",
+        "Installation nach Anleitung oder per Fernzugriff"
+      ]
+    }
+  },
+  "wayhome_title": "Der Weg nach Hause",
+  "wayhome": "Eine Familie in der Cloud kann jederzeit als Ganzes auf ein eigenes Gerät umziehen. Sechs bezahlte Monate des Abonnements werden auf den Preis des Geräts angerechnet.",
+  "hardware_title": "Wie das Gerät bezahlt wird",
+  "hardware": "Der Preis des Geräts schließt den Rechner ein. Den Rechner stellt der Händler direkt in Rechnung (Banküberweisung oder Kryptowährung); Lizenz und Betreuung werden per Karte über Paddle bezahlt.",
+  "prices_a": "Preise in USD. Beim Bezahlvorgang können Steuern anfallen. Erstattungen — ",
+  "refund_link": "Erstattungsrichtlinie",
+  "prices_b": ".",
+  "refund_href": "/refund",
+  "terms_link": "Nutzungsbedingungen",
+  "privacy_link": "Datenschutz",
+  "jsonld_name": "ROD — ein Heimsystem für die Familie",
+  "jsonld_desc": {
+    "hearth": "Gehosteter Knoten, bis zu 6 Personen, 100 GB",
+    "family": "Gehosteter Knoten, bis zu 15 Personen, 500 GB",
+    "dynasty": "Gehosteter Knoten, bis zu 40 Personen, 1 TB",
+    "home": "Heimknoten: Einmalpreis inklusive Rechner; Dienst „Obhut“ $49 im Monat oder $490 im Jahr",
+    "twin": "Zwillingsknoten: zwei Knoten mit Spiegelung; Dienst „Obhut“ $79 im Monat",
+    "own": "Lizenz für eigene Hardware; Updates $19 im Monat"
+  }
+}

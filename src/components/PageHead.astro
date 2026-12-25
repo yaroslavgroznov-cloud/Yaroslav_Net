@@ -69,5 +69,12 @@ const src = art && { hall: hallWide, tur, banners }[art];
     .ph.ph--tur .art { inset: calc(var(--header-h) - 1rem) clamp(1rem, 5vw, 6rem) 0 48%; height: auto; mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
     .ph--tur { min-height: min(86svh, 50rem); }
     .ph--tur .art::after { display: none; }
+    /* Справа налево: образ уходит влево, а не зеркалится — на гербе и стягах надписи */
+    :global([dir="rtl"]) :is(.ph--hall, .ph--banners) .art { translate: -28vw 0; mask-image: linear-gradient(to right, #000 78%, transparent 98%); }
+    :global([dir="rtl"]) .ph--banners .art { translate: -40vw 0; }
+    :global([dir="rtl"]) .art::after {
+      background: linear-gradient(to bottom, rgb(20 13 8 / .6) 0, transparent 9rem), linear-gradient(to top, var(--color-hall) 0, transparent 26%);
+    }
+    :global([dir="rtl"]) .ph.ph--tur .art { inset: calc(var(--header-h) - 1rem) 48% 0 clamp(1rem, 5vw, 6rem); }
   }
 </style>

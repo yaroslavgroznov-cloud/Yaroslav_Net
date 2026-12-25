@@ -1,25 +1,43 @@
 ---
-import type { Locale } from "../layouts/BaseLayout.astro";
+import { info, LOCALES, prefixOf, type Locale } from "../i18n/locales";
+import { dict, pick } from "../i18n";
 interface Props { locale: Locale }
 const {locale} = Astro.props;
-const title = {ru:"Сад на сто лет",uk:"Сад на сто років",en:"The Hundred-Year Orchard"}[locale];
-const root = locale === "en" ? "/" : "/" + locale;
+const title = pick({ru:"Сад на сто лет",uk:"Сад на сто років",en:"The Hundred-Year Orchard"}, locale);
+const brand = dict(locale).meta.title.split(" — ")[0];
+const desc = pick({
+  ru:"Браузерная игра Дома: посадите яблоню, проведите её через четыре поколения семьи и соберите всех за одним столом. 15 минут, без регистрации, работает без сети.",
+  uk:"Браузерна гра Дому: посадіть яблуню, проведіть її крізь чотири покоління родини й зберіть усіх за одним столом. 15 хвилин, без реєстрації, працює без мережі.",
+  en:"A browser game from the House: plant an apple tree, tend it through four generations of a family and bring everyone to one table. 15 minutes, no sign-up, works offline.",
+}, locale);
+const url = (code: Locale) => `https://groznov.net${prefixOf(code)}/sad`;
+const root = prefixOf(locale) || "/";
 ---
 <!DOCTYPE html>
-<html lang={locale}>
+<html lang={info(locale).tag} dir={info(locale).dir} data-code={locale}>
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>{title} · House of Groznov</title>
+  <title>{`${title} · ${brand}`}</title>
+  <meta name="description" content={desc}/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content={`${title} · ${brand}`}/>
+  <meta property="og:description" content={desc}/>
+  <meta property="og:url" content={url(locale)}/>
+  <meta property="og:image" content={`https://groznov.net/og/sad-${locale}.jpg`}/>
+  <meta property="og:locale" content={info(locale).og}/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  {LOCALES.map((l) => <link rel="alternate" hreflang={l.tag} href={url(l.code)}/>)}
+  <link rel="alternate" hreflang="x-default" href={url("en")}/>
   <link rel="icon" href="/favicon.svg"/>
-  <link rel="canonical" href={new URL(root === "/" ? "/sad" : root + "/sad", Astro.site)}/>
+  <link rel="canonical" href={url(locale)}/>
   <link rel="stylesheet" href="/garden/style.css"/>
   <script is:inline type="module" src="/garden/play.js"></script>
 </head>
 <body>
   <header>
-    <a href={root} id="home"><img width="40" height="58" style="object-fit:cover" src="/crest-main.png" alt=""/>House of Groznov</a>
-    <nav>{["en","ru","uk"].map(l=><a href={l==="en"?"/sad":"/"+l+"/sad"} aria-current={l===locale?"page":undefined}>{l==="uk"?"UA":l.toUpperCase()}</a>)}</nav>
+    <a href={root} id="home"><img width="40" height="58" style="object-fit:cover" src="/crest-main.png" alt=""/>{brand}</a>
+    <nav>{LOCALES.map((l) => <a href={prefixOf(l.code) + "/sad"} lang={l.tag} hreflang={l.tag} title={l.name} aria-current={l.code === locale ? "page" : undefined}>{l.label}</a>)}</nav>
   </header>
   <main>
     <div class="heading"><h1>{title}</h1><span id="year"></span></div>

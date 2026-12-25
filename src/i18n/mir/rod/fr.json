@@ -1,0 +1,148 @@
+{
+  "title_tag": "ROD — la mémoire et la vie de votre famille, gardées chez vous",
+  "back": "← Vers la Maison",
+  "kicker": "ROD · bêta pour les familles",
+  "title": "La mémoire de votre famille vit chez vous, pas dans le nuage d’un autre",
+  "sub": "ROD est un système domestique conçu pour toute la famille. Il conserve vos archives familiales, la mémoire des vôtres et les affaires courantes du foyer. Les assistants de ROD ne travaillent que pour votre famille et demandent toujours la permission. Lorsque ROD est installé chez vous — sur notre boîtier ou sur votre propre ordinateur — rien ne sort de la maison, et tout continue de fonctionner même si un jour nous ne sommes plus là.",
+  "motto": "Au service de la famille pour des générations, sans jamais rendre de comptes à personne d’autre.",
+  "idea_eyebrow": "L’idée essentielle",
+  "idea_title": "Pas une application. Un système d’exploitation pour la famille",
+  "idea_p1": "Un ordinateur ordinaire connaît des « utilisateurs » et des « programmes ». ROD connaît des personnes et leurs assistants. Il y a le chef de famille, le gardien du foyer, les adultes, les adolescents, les enfants et les invités, chacun avec ses propres droits. Dans la famille, un enfant est toujours placé sous la tutelle d’un adulte. Le chef de famille et le gardien du foyer ont le dernier mot, et tous les réglages du boîtier sont entre leurs mains : quoi activer, quoi couper, quelle porte ouvrir vers l’extérieur.",
+  "idea_p2": "Les assistants n’agissent jamais dans votre dos. Ils demandent. Ils accomplissent les tâches courantes d’eux-mêmes, signalent ce qui est important à la famille, et attendent une décision humaine pour les questions sérieuses. Tout ce qui est inconnu est interdit. En cas de panne, la réponse par défaut est « non ».",
+  "compare_eyebrow": "Ce qui nous distingue",
+  "compare_title": "Les usages du marché — et la voie choisie par ROD",
+  "compare_col_rynok": "L’usage courant",
+  "compare_col_rod": "Dans ROD",
+  "compare": [
+    {
+      "tema": "Où vivent vos photos et vos souvenirs",
+      "rynok": "Dans le nuage d’une entreprise. Vous y avez accès tant que vous payez et tant que l’entreprise existe.",
+      "rod": "Un boîtier chez vous ou une licence sur votre propre ordinateur : tout reste à la maison, loin du nuage d’un tiers. Une formule hébergée : un nœud isolé propre à votre famille, sur les serveurs de notre hébergeur et sous la garde de la Maison, que vous pouvez rapatrier chez vous à tout moment. Dans les deux cas : aucune publicité, et aucun modèle entraîné sur vos données."
+    },
+    {
+      "tema": "Qui d’autre les regarde",
+      "rynok": "Le service analyse vos données, entraîne ses modèles dessus et vous affiche de la publicité.",
+      "rod": "Aucun pistage. Trois portes vers l’extérieur (un modèle dans le nuage, une voix dans le nuage, Telegram) restent fermées tant que vous ne les ouvrez pas vous-même. Chacune de ces promesses est vérifiée par un test automatisé. Sur un nœud hébergé, l’accès de notre équipe se limite à la maintenance et chaque intervention est consignée dans un journal."
+    },
+    {
+      "tema": "L’assistant IA",
+      "rynok": "Un seul assistant pour tout le monde, et ce qu’il retient de vous est stocké chez des inconnus.",
+      "rod": "Six assistants au service de votre famille : le Secrétaire, le Chroniqueur, l’Intendant, le Précepteur, le Conseiller et le Gardien. Chacun a son rôle et ses propres limites. Ils réfléchissent sur la machine de votre famille — chez vous ou sur son nœud hébergé."
+    },
+    {
+      "tema": "La famille",
+      "rynok": "Un compte équivaut à une personne. Les enfants sont « sous contrôle parental ».",
+      "rod": "Une famille est une lignée : des rôles, la tutelle des enfants, un droit de veto. Un assistant n’a accès aux enfants qu’avec une autorisation explicite."
+    },
+    {
+      "tema": "Arbre généalogique et faits",
+      "rynok": "Un arbre sur un service en ligne, avec des faits dont l’origine n’est pas précisée.",
+      "rod": "Chaque fait indique sa source : un document, une photo, le récit d’un proche. La machine peut suggérer, une personne confirme. Rien n’est jamais effacé en silence."
+    },
+    {
+      "tema": "Si vous cessez de payer",
+      "rynok": "L’accès est coupé ; vous devez racheter ou exporter vos archives.",
+      "rod": "Le droit d’usage est perpétuel. La licence se vérifie sans connexion Internet, et le boîtier continue de fonctionner même si son fabricant disparaît."
+    },
+    {
+      "tema": "Franchise sur son état",
+      "rynok": "« Tout va bien » — jusqu’au jour où l’on découvre que ce n’est plus le cas.",
+      "rod": "Le boîtier se contrôle lui-même et donne toujours l’une de ces trois réponses : « en ordre », « défaillance » ou « vérification impossible ». L’inconnu ne se fait jamais passer pour normal."
+    }
+  ],
+  "vygoda_eyebrow": "Ce que reçoit votre famille",
+  "vygoda_title": "Utile aujourd’hui — et pour vos petits-enfants",
+  "vygoda": [
+    {
+      "num": "I",
+      "title": "Les archives familiales au même endroit",
+      "desc": "Photos, vidéos, enregistrements audio, lettres et documents sont importés par dossiers entiers. La date de prise de vue est lue directement dans le fichier, et non à partir de la date de copie. Importer deux fois le même dossier ne crée aucun doublon, et une importation interrompue reprend là où elle s’était arrêtée."
+    },
+    {
+      "num": "II",
+      "title": "Le Livre de Famille",
+      "desc": "Arbre généalogique, personnes, chronologie, liste des sources et un chapitre honnête sur « ce que la famille ignore » — réunis dans un seul fichier qui s’ouvre sur n’importe quel ordinateur, s’imprime et se transmet."
+    },
+    {
+      "num": "III",
+      "title": "Une copie de toute la mémoire familiale",
+      "desc": "Une image complète des archives et de la mémoire, chiffrée avec une clé que vous seul détenez. Elle est vérifiée et peut être restaurée sur une nouvelle machine si l’ancienne tombe en panne."
+    },
+    {
+      "num": "IV",
+      "title": "Les affaires de la famille",
+      "desc": "Rappels, tâches à accomplir, calendrier partagé. Les assistants préparent et répartissent, une personne valide. Nul n’agit au nom de la famille à son insu."
+    },
+    {
+      "num": "V",
+      "title": "Une chronique des décisions",
+      "desc": "Chaque décision est inscrite dans un journal où chaque entrée est liée à la précédente. Toute modification discrète a posteriori laisse une trace visible. C’est ce qui restera aux enfants : pas seulement des photos, mais les raisons des choix de la famille."
+    },
+    {
+      "num": "VI",
+      "title": "Lecture de photos et de documents",
+      "desc": "Le boîtier lit le texte présent sur les photos, les numérisations et les PDF — en russe, en ukrainien et en anglais — et retrouve un document à partir de n’importe quel mot qu’il contient. Le Chroniqueur propose des faits sur votre famille d’après ses lectures ; c’est à une personne de confirmer s’ils sont exacts."
+    },
+    {
+      "num": "VII",
+      "title": "Les visages sur les photos de famille",
+      "desc": "Le boîtier peut reconnaître les visages sur vos photos de famille. Cette fonction est désactivée par défaut : seuls le chef de famille ou le gardien du foyer peuvent l’activer, avec l’accord des adultes et, pour les enfants, de leurs tuteurs. La machine suggère simplement « ressemble à… » ; c’est une personne qui attribue le nom. Les empreintes faciales ne quittent jamais l’ordinateur, et chacun peut effacer son propre visage d’un seul clic."
+    },
+    {
+      "num": "VIII",
+      "title": "L’espace familial — une application à part entière",
+      "desc": "L’application ROD dans le menu de votre ordinateur : un arbre par générations, les fiches des membres avec leurs dates de vie, les archives avec aperçus et recherche par mots reconnus sur les photos, les affaires familiales, la conversation avec les assistants. Grands caractères et thème sombre s’activent d’un clic. Les adultes se connectent avec un code à usage unique délivré par le boîtier."
+    }
+  ],
+  "ustanovka_eyebrow": "Installation",
+  "ustanovka_title": "Une seule ligne — et le boîtier est chez vous",
+  "ustanovka_p1": "ROD s’installe sur un ordinateur Linux (Ubuntu et systèmes proches) en une seule commande. Avant l’installation, il vérifie lui-même que le paquet téléchargé est bien celui que nous avons publié, sans altération. Le boîtier lui-même est prêt en une ou deux minutes ; le plus long est le téléchargement de son propre modèle — 5 ou 21 Go. Si la connexion coupe, relancez la même ligne : le téléchargement reprendra là où il s’est arrêté.",
+  "ustanovka_p2": "Chaque famille bêta reçoit un lien personnel muni de sa propre clé. Ce lien permet le téléchargement pendant 30 jours ; une fois installé, le boîtier fonctionne sans limite de durée.",
+  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<votre clé>/install.sh | sudo sh",
+  "ustanovka_dalee": "Après l’installation, le chef de famille crée l’espace familial en une commande — rod start — puis ouvre l’application ROD depuis le menu de l’ordinateur. Tout le reste se passe dans la fenêtre : ajouter des proches, importer les premières photos, activer ce dont votre famille a besoin.",
+  "chestno_eyebrow": "En toute franchise — avant de vous décider",
+  "chestno_title": "Ce qui n’existe pas encore",
+  "chestno": [
+    "Linux uniquement. Windows et Mac viendront plus tard.",
+    "La seconde copie sur un autre disque doit être faite à la main ; le boîtier ne s’en charge pas encore seul."
+  ],
+  "beta_eyebrow": "Bêta",
+  "beta_title": "Nous accueillons peu de familles et accompagnons chacune personnellement",
+  "beta_p1": "Nous n’en sommes qu’aux débuts. Nous cherchons des familles qui ont quelque chose à préserver : des archives, une histoire, des enfants qui en hériteront. Écrivez-nous quelques mots sur votre famille ; c’est une personne qui vous répondra, pas un robot.",
+  "beta_knopka": "Parlez-nous de votre famille",
+  "beta_tema": "ROD — bêta familiale",
+  "razum_eyebrow": "Votre propre Esprit",
+  "razum_title": "Le modèle est à vous, les règles aussi",
+  "razum_p1": "Le boîtier arrive avec son propre modèle et l’installe seul selon la mémoire de votre ordinateur : le plus léger (environ 5 Go, demande 8 Go de mémoire libre) ou le plus grand (environ 21 Go, demande 26 Go). Tous deux sont ouverts, exempts de filtres extérieurs, et fonctionnent sans internet. Sans carte graphique, une réponse courte prend quelques secondes, l’analyse d’un document quelques minutes. Vous pouvez remplacer ce modèle par tout autre modèle local affiné pour votre famille, ou connecter un modèle dans le cloud si vous le souhaitez : cette porte vers l’extérieur reste fermée tant que le maître des lieux ne l’ouvre pas. Vous pouvez aussi garder plusieurs modèles à la fois : le Conseiller interrogera chacun d’eux et affichera leurs réponses côte à côte.",
+  "razum_p2": "Le boîtier n’impose aucune censure extérieure. Ce qui est permis dépend des règles de votre famille : quel assistant a le droit de faire quoi, à quoi chaque enfant a accès, quelles actions attendent l’accord d’un adulte. Tout ce qui distingue une famille d’une autre relève du réglage, non du code : vous modifiez, complétez et façonnez le boîtier à votre mesure.",
+  "dom_eyebrow": "En construction · Assistant domestique",
+  "dom_title": "Une maison qui reconnaît chacun à sa voix",
+  "dom_p1": "La prochaine étape de ROD est un assistant domestique pour toute la famille. Il entend qui parle — la mère, le père, la grand-mère, l’enfant — et répond à chacun personnellement, selon ses droits et sa mémoire propre. On peut simplement discuter avec lui, lui demander un rappel, prendre une note ou chercher un souvenir dans les archives familiales.",
+  "dom_p2": "Si votre maison compte des appareils connectés, l’assistant les pilote : éclairage, chauffage, prises, volets, capteurs, électroménager. La connexion passe par les standards ouverts de la domotique ; nous ne fabriquons pas nos propres boîtiers fermés. Il veille aussi sur l’intendance : réserves et réfrigérateur, liste de courses, dates de péremption, factures, anniversaires, prise de médicaments à l’heure, tâches ménagères.",
+  "dom_p3": "La différence avec les enceintes des grandes entreprises : votre voix ne part pas vers le cloud d’un tiers et n’est pas conservée ; toute la compréhension se fait sur votre ordinateur. Les actions sensibles — déverrouiller une porte, allumer la chaudière, couper le gaz — ne s’exécutent que sur décision d’un adulte, et sont refusées à un enfant selon les règles de votre famille.",
+  "dom_note": "Disons-le simplement : la mémoire familiale, les rappels et les tâches sont déjà là ; le boîtier tient une conversation vocale si un serveur de reconnaissance vocale tourne sur le même ordinateur. La reconnaissance de chacun à la voix et le pilotage des appareils sont en cours de construction. Nous ajouterons chaque fonction sur cette page le jour où elle aura fait ses preuves.",
+  "more": "En savoir plus",
+  "compare_more": "Voir toutes les différences",
+  "desc": "Un système domestique pour toute la famille : les archives, la mémoire des vôtres et la vie quotidienne — sur votre propre ordinateur, sans le cloud d’un tiers, ou sur un nœud hébergé isolé pour votre famille, confié aux soins de la Maison. Bêta ouverte aux familles.",
+  "tiers_cap": "Quel modèle convient à votre ordinateur",
+  "tiers_head": [
+    "Modèle",
+    "Téléchargement",
+    "Mémoire libre"
+  ],
+  "tiers": [
+    [
+      "Léger",
+      "environ 5 Go",
+      "8 Go"
+    ],
+    [
+      "Grand",
+      "environ 21 Go",
+      "26 Go"
+    ]
+  ],
+  "ceny_title": "Formules et tarifs",
+  "ceny_p": "Un nœud hébergé pour votre famille à partir de $9.99 par mois, ou un boîtier chez vous à partir de $4,900. En bêta, sur demande.",
+  "ceny_link": "Formules et tarifs"
+}

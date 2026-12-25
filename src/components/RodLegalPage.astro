@@ -1,9 +1,10 @@
 ---
+import type { Locale } from "../i18n/locales";
 // Условия и конфиденциальность РОДа — из канона src/legal/rod-pravo.json (слово Творца 14.12.2026).
 import PageHead from "./PageHead.astro";
 import SellerNotice from "./SellerNotice.astro";
 import pravo from "../legal/rod-pravo.json";
-interface Props { locale: "uk" | "en" | "ru"; kind: "terms" | "privacy" }
+interface Props { locale: Locale; kind: "terms" | "privacy" }
 const { locale, kind } = Astro.props;
 const doc = (pravo[kind] as Record<string, any>)[locale];
 ---

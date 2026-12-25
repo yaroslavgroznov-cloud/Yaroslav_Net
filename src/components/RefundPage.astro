@@ -1,8 +1,9 @@
 ---
+import type { Locale } from "../i18n/locales";
 // Политика возврата и отмены — из канона продавца (src/legal/prodavec.json, копия _control/prodavec; руками не править).
 import PageHead from "./PageHead.astro";
 import prodavec from "../legal/prodavec.json";
-interface Props { locale: "uk" | "en" | "ru" }
+interface Props { locale: Locale }
 const { locale } = Astro.props;
 const doc = (prodavec.refund as Record<string, any>)[locale];
 ---
