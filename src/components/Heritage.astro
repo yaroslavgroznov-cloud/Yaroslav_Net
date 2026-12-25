@@ -1,11 +1,17 @@
 ---
-interface Props { t: any; }
-const { t } = Astro.props;
+import Heirloom from "./Heirloom.astro";
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { t: any; locale: Locale }
+const { t, locale } = Astro.props;
 ---
 
 <section id="heritage" class="scroll-mt-24">
   <div class="wrap h">
-    <div><p class="eyebrow">{t.heritage.eyebrow}</p><h2 class="display">{t.heritage.title}</h2></div>
+    <div>
+      <p class="eyebrow">{t.heritage.eyebrow}</p>
+      <h2 class="display">{t.heritage.title}</h2>
+      <Heirloom kind="atlas" {locale} />
+    </div>
     <div class="body">
       <p class="first">{t.heritage.p1}</p>
       <p>{t.heritage.p2}</p>

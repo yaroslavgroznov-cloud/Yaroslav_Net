@@ -25,7 +25,9 @@
 
 /* Переходы между страницами — нативные, без библиотеки. Прежний <meta name="view-transition">
    в BaseLayout браузеры не читают: правило живёт в CSS. */
-@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
 
 @theme {
   /* House of Groznov — Brand Kit v1.3 */
