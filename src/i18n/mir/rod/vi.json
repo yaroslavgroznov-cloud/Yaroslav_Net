@@ -1,0 +1,148 @@
+{
+  "title_tag": "ROD — ký ức và cuộc sống của gia đình bạn, được giữ tại nhà",
+  "back": "← Về Gia đình",
+  "kicker": "ROD · bản beta cho các gia đình",
+  "title": "Ký ức gia đình bạn sống tại nhà, không phải trong đám mây của người khác",
+  "sub": "ROD là một hệ thống tại nhà cho cả gia đình. Nó giữ kho lưu trữ gia đình, ký ức về những người thân và công việc của gia đình. Những người trợ giúp của ROD chỉ làm việc cho gia đình bạn và xin phép mọi người. Khi ROD sống trong nhà bạn — trên hộp của chúng tôi hoặc trên chính máy tính của bạn — không gì rời khỏi nhà, và mọi thứ vẫn hoạt động kể cả khi một ngày nào đó chúng tôi không còn.",
+  "motto": "Phục vụ gia đình qua nhiều thế hệ và không trả lời cho ai khác.",
+  "idea_eyebrow": "Ý tưởng cốt lõi",
+  "idea_title": "Không phải ứng dụng. Một hệ điều hành cho gia đình",
+  "idea_p1": "Máy tính thông thường biết \"người dùng\" và \"chương trình\". ROD biết con người và những người trợ giúp của họ. Trong đó có chủ gia đình, người giữ lửa, người lớn, thanh thiếu niên, trẻ em và khách, mỗi người có quyền riêng. Trẻ em trong gia đình luôn có người giám hộ là người lớn. Chủ gia đình và người giữ lửa có tiếng nói cuối cùng, và mọi cài đặt của hộp đều nằm trong tay họ: bật gì, tắt gì, mở cánh cửa nào ra bên ngoài.",
+  "idea_p2": "Những người trợ giúp không bao giờ hành động sau lưng bạn. Họ xin phép. Việc thường nhật họ cứ làm, việc quan trọng họ báo cáo cho gia đình, và việc hệ trọng chờ quyết định của con người. Bất cứ điều gì chưa biết đều bị cấm. Nếu có gì hỏng, câu trả lời là \"không\".",
+  "compare_eyebrow": "Điều làm chúng tôi khác biệt",
+  "compare_title": "Thị trường làm thế nào — và ROD làm thế nào",
+  "compare_col_rynok": "Cách thông thường",
+  "compare_col_rod": "Cách của ROD",
+  "compare": [
+    {
+      "tema": "Nơi ảnh và ký ức của bạn sống",
+      "rynok": "Trong đám mây của công ty. Bạn giữ quyền truy cập khi bạn trả tiền và khi công ty còn tồn tại.",
+      "rod": "Một hộp trong nhà bạn hoặc giấy phép cho máy tính của bạn — mọi thứ ở lại với bạn, không phải trong đám mây của người khác. Gói lưu trữ — một nút riêng biệt của gia đình bạn, chạy trên máy chủ của nhà cung cấp hosting của chúng tôi dưới sự chăm sóc của Gia đình, có thể chuyển về nhà bất cứ lúc nào. Dù cách nào: không quảng cáo, và không huấn luyện mô hình trên dữ liệu của bạn."
+    },
+    {
+      "tema": "Ai khác nhìn vào chúng",
+      "rynok": "Dịch vụ phân tích dữ liệu của bạn, huấn luyện mô hình của nó trên đó và hiển thị quảng cáo cho bạn.",
+      "rod": "Không theo dõi. Ba cánh cửa ra bên ngoài (mô hình đám mây, giọng nói đám mây, Telegram) vẫn đóng cho đến khi bạn tự mở chúng. Mỗi lời hứa này đều được kiểm tra bằng một bài kiểm tra tự động. Trên nút lưu trữ, quyền truy cập của nhân viên chúng tôi được giới hạn ở việc bảo trì và mọi truy cập đều được ghi nhật ký."
+    },
+    {
+      "tema": "Trợ lý AI",
+      "rynok": "Một trợ lý cho tất cả mọi người, và những gì nó nhớ về bạn được lưu bởi người lạ.",
+      "rod": "Sáu trợ lý của gia đình bạn: Thư ký, Biên niên, Quản gia, Người cố vấn, Cố vấn, Người giám hộ. Mỗi người có việc riêng và giới hạn riêng. Họ suy nghĩ trên máy của gia đình bạn — tại nhà hoặc trên nút lưu trữ của nó."
+    },
+    {
+      "tema": "Gia đình",
+      "rynok": "Một tài khoản là một người. Trẻ em bị \"kiểm soát của cha mẹ\".",
+      "rod": "Gia đình là một dòng họ: vai trò, giám hộ trẻ em, quyền phủ quyết. Một trợ lý chỉ được truy cập vào trẻ em khi có sự cho phép rõ ràng."
+    },
+    {
+      "tema": "Cây gia phả và sự kiện",
+      "rynok": "Một cây trong dịch vụ đám mây, với các sự kiện không cho biết chúng đến từ đâu.",
+      "rod": "Mỗi sự kiện cho thấy nó đến từ đâu: một tài liệu, một bức ảnh, lời kể của họ hàng. Máy có thể gợi ý, con người xác nhận. Không gì bị xóa im lặng."
+    },
+    {
+      "tema": "Nếu bạn ngừng trả tiền",
+      "rynok": "Quyền truy cập đóng lại; bạn phải mua lại hoặc xuất kho lưu trữ của mình.",
+      "rod": "Quyền sử dụng là vĩnh viễn. Giấy phép được kiểm tra mà không cần internet, và hộp vẫn hoạt động ngay cả khi nhà sản xuất không còn."
+    },
+    {
+      "tema": "Trung thực về trạng thái của nó",
+      "rynok": "\"Mọi thứ đều ổn\" — cho đến ngày hóa ra là không.",
+      "rod": "Hộp tự kiểm tra và luôn nói một trong ba điều: \"trật tự\", \"hỏng\" hoặc \"không thể kiểm tra\". Điều chưa biết không bao giờ bị coi là ổn."
+    }
+  ],
+  "vygoda_eyebrow": "Gia đình bạn nhận được gì",
+  "vygoda_title": "Hữu ích hôm nay — và cho con cháu",
+  "vygoda": [
+    {
+      "num": "I",
+      "title": "Kho lưu trữ gia đình ở một nơi",
+      "desc": "Ảnh, video, âm thanh, thư từ và tài liệu được nhận cả một thư mục cùng lúc. Ngày chụp được đọc từ chính tệp, không phải từ ngày sao chép. Nhận cùng một thư mục hai lần không trùng lặp gì, và quá trình nhận bị gián đoạn sẽ tiếp tục từ nơi nó dừng."
+    },
+    {
+      "num": "II",
+      "title": "Sách Gia đình",
+      "desc": "Cây phả hệ, con người, dòng thời gian, danh sách nguồn và một chương trung thực về \"những gì gia đình không biết\" — trong một tệp mở được trên bất kỳ máy tính nào, in ra và truyền lại."
+    },
+    {
+      "num": "III",
+      "title": "Một bản sao của cả gia đình",
+      "desc": "Một ảnh chụp nhanh của kho lưu trữ và ký ức, được mã hóa bằng khóa chỉ bạn giữ. Nó được kiểm tra và khôi phục trên máy mới nếu máy cũ hỏng."
+    },
+    {
+      "num": "IV",
+      "title": "Công việc gia đình",
+      "desc": "Nhắc nhở, việc vặt, lịch chung. Các trợ lý chuẩn bị và phân công, con người chấp nhận. Không ai hành động nhân danh gia đình mà gia đình không biết."
+    },
+    {
+      "num": "V",
+      "title": "Biên niên các quyết định",
+      "desc": "Mỗi quyết định được ghi vào nhật ký, và mỗi mục được liên kết với mục trước đó. Việc lặng lẽ sửa lại một mục sau thời điểm ghi sẽ lộ ra. Đây là điều còn lại cho con cái: không chỉ ảnh, mà cả lý do gia đình làm những gì họ đã làm."
+    },
+    {
+      "num": "VI",
+      "title": "Đọc ảnh và tài liệu",
+      "desc": "Hộp đọc văn bản trong ảnh, bản quét và PDF — bằng tiếng Nga, tiếng Ukraina và tiếng Anh — và tìm tài liệu theo bất kỳ từ nào trong đó. Biên niên đề xuất các sự kiện về gia đình bạn từ những gì nó đã đọc; con người quyết định xem chúng có đúng không."
+    },
+    {
+      "num": "VII",
+      "title": "Khuôn mặt trong ảnh gia đình",
+      "desc": "Hộp có thể nhận diện khuôn mặt trong ảnh gia đình của bạn. Theo mặc định tính năng này tắt: chỉ chủ gia đình hoặc người giữ lửa mới có thể bật nó, với sự đồng ý của người lớn và, đối với trẻ em, của người giám hộ. Máy chỉ gợi ý \"trông giống…\"; con người đặt tên. Dấu vân khuôn mặt không bao giờ rời khỏi máy tính, và bất kỳ ai cũng có thể xóa khuôn mặt của mình bằng một nút."
+    },
+    {
+      "num": "VIII",
+      "title": "Tủ gia đình — một chương trình riêng",
+      "desc": "Chương trình ROD trong menu máy tính của bạn: cây theo thế hệ, thẻ người với năm sống, kho lưu trữ có xem trước và tìm kiếm theo từ trong ảnh, việc gia đình, trò chuyện với các trợ lý. Phông chữ lớn và giao diện tối chỉ cách một nút bấm. Người lớn đăng nhập bằng mã dùng một lần do hộp cấp."
+    }
+  ],
+  "ustanovka_eyebrow": "Cài đặt",
+  "ustanovka_title": "Một dòng lệnh — và hộp đã ở trong nhà bạn",
+  "ustanovka_p1": "ROD cài đặt trên máy tính Linux (Ubuntu và các hệ tương tự) bằng một lệnh. Trước khi cài, chương trình tự kiểm tra gói tải về đúng là gói chúng tôi xuất bản, không bị thay thế. Bản thân hộp sẵn sàng trong một hai phút; lâu nhất là tải mô hình riêng — 5 hoặc 21 GB. Nếu kết nối bị ngắt, hãy chạy lại dòng lệnh đó: quá trình tải tiếp tục từ chỗ đã dừng.",
+  "ustanovka_p2": "Một gia đình beta nhận liên kết cá nhân với khóa riêng. Liên kết có hiệu lực tải trong 30 ngày; hộp đã cài đặt sau đó hoạt động vĩnh viễn.",
+  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<your key>/install.sh | sudo sh",
+  "ustanovka_dalee": "Sau khi cài đặt, chủ gia đình khởi tạo dòng họ bằng một lệnh — rod start — và mở chương trình ROD từ menu máy tính. Mọi việc còn lại thực hiện trong cửa sổ: thêm người, đưa những bức ảnh đầu tiên vào, bật những gì gia đình bạn cần.",
+  "chestno_eyebrow": "Thành thật — trước khi bạn quyết định",
+  "chestno_title": "Những gì chưa có",
+  "chestno": [
+    "Chỉ Linux. Windows và Mac sẽ có sau.",
+    "Bản sao thứ hai trên ổ đĩa khác do con người mang sang; hộp không tự làm việc đó."
+  ],
+  "beta_eyebrow": "Beta",
+  "beta_title": "Chúng tôi nhận một số ít gia đình và làm việc trực tiếp với từng nhà",
+  "beta_p1": "Đây là giai đoạn đầu. Chúng tôi tìm những gia đình có điều để gìn giữ: một kho lưu trữ, một lịch sử, những đứa trẻ sẽ thừa kế nó. Hãy viết vài dòng về gia đình bạn, và một người sẽ trả lời, không phải máy tự động.",
+  "beta_knopka": "Kể cho chúng tôi về gia đình bạn",
+  "beta_tema": "ROD — bản beta cho một gia đình",
+  "razum_eyebrow": "Trí tuệ của riêng bạn",
+  "razum_title": "Mô hình là của bạn, và các quy tắc cũng vậy",
+  "razum_p1": "Hộp đi kèm một mô hình riêng và tự cài đặt tùy theo bộ nhớ máy tính của bạn: mô hình nhỏ hơn (khoảng 5 GB, cần 8 GB bộ nhớ trống) hoặc lớn hơn (khoảng 21 GB, cần 26 GB). Cả hai đều mở, không có bộ lọc của bên thứ ba, và hoạt động không cần internet. Không có card đồ họa, một câu trả lời ngắn mất vài giây, và duyệt một tài liệu mất vài phút. Bạn có thể thay mô hình bằng bất kỳ mô hình cục bộ nào khác, được tinh chỉnh cho gia đình bạn, hoặc kết nối mô hình đám mây nếu muốn: cánh cửa ra bên ngoài vẫn đóng cho đến khi chủ nhân tự mở. Có thể giữ nhiều mô hình cùng lúc, và Người Cố vấn sẽ hỏi từng mô hình và hiển thị các câu trả lời cạnh nhau.",
+  "razum_p2": "Hộp sống theo các quy tắc của gia đình bạn, không theo cài đặt của người khác. Luật pháp và sự an toàn của trẻ em đứng trên mọi cài đặt. Phần còn lại do dòng họ quyết định: trợ lý nào được phép làm gì, đứa trẻ nào được tiếp cận cái gì, hành động nào chờ quyết định của người lớn. Tất cả những gì làm gia đình này khác gia đình kia đều là cài đặt, không phải mã: chủ nhân thay đổi, mở rộng và định hình hộp cho phù hợp với mình.",
+  "dom_eyebrow": "Đang xây dựng · Trợ lý tại nhà",
+  "dom_title": "Một ngôi nhà nhận ra từng người qua giọng nói",
+  "dom_p1": "Bước tiếp theo của ROD là một trợ lý tại nhà cho cả gia đình. Nó nghe ra ai đang nói — mẹ, cha, bà, trẻ con — và trả lời từng người như người thân, với quyền riêng và ký ức riêng của họ. Bạn có thể trò chuyện đơn giản với nó, nhờ nó nhắc nhở, ghi chép điều gì đó, hoặc tìm kiếm trong kho lưu trữ gia đình.",
+  "dom_p2": "Nếu nhà bạn có thiết bị thông minh, trợ lý sẽ điều khiển chúng: đèn, sưởi, ổ cắm, rèm, cảm biến, đồ gia dụng. Kết nối thông qua các tiêu chuẩn nhà thông minh mở; chúng tôi không tạo ra thiết bị đóng riêng. Nó quản lý gia đình: kho và tủ lạnh, danh sách mua sắm, hạn sử dụng, hóa đơn, sinh nhật, thuốc theo lịch, việc nhà.",
+  "dom_p3": "Điểm khác biệt so với loa của các công ty lớn: giọng nói của bạn không đi vào đám mây của người khác và không bị lưu trữ; toàn bộ việc nhận diện xảy ra trên máy tính của chính bạn. Các hành động nguy hiểm — mở khóa cửa, bật nồi hơi, khóa gas — chỉ được thực hiện khi có quyết định của người lớn, và trẻ con sẽ bị từ chối theo quy tắc của gia đình bạn.",
+  "dom_note": "Nói rõ: ký ức gia đình, nhắc nhở và việc nhà đã có sẵn; hộp thực hiện hội thoại bằng giọng nói nếu có máy chủ nhận dạng giọng nói chạy trên cùng máy tính. Nhận ra từng người qua giọng nói và điều khiển thiết bị đang được xây dựng. Chúng tôi sẽ thêm từng khả năng vào trang này vào ngày nó được kiểm chứng.",
+  "more": "Đọc thêm",
+  "compare_more": "Xem tất cả khác biệt",
+  "desc": "Hệ thống tại nhà cho cả gia đình: kho lưu trữ, ký ức về những người trong dòng họ và công việc gia đình — trên máy tính của riêng bạn, không có đám mây của người khác, hoặc trên nút lưu trữ đám mây riêng biệt của gia đình dưới sự chăm sóc của Ngôi nhà. Bản beta dành cho các gia đình.",
+  "tiers_cap": "Mô hình nào phù hợp với máy tính của bạn",
+  "tiers_head": [
+    "Mô hình",
+    "Tải về",
+    "Bộ nhớ trống"
+  ],
+  "tiers": [
+    [
+      "Nhỏ hơn",
+      "khoảng 5 GB",
+      "8 GB"
+    ],
+    [
+      "Lớn hơn",
+      "khoảng 21 GB",
+      "26 GB"
+    ]
+  ],
+  "ceny_title": "Các gói và giá",
+  "ceny_p": "Nút lưu trữ đám mây riêng cho gia đình bạn từ $9.99 mỗi tháng, hoặc hộp tại nhà bạn từ $4,900. Bản beta, theo yêu cầu.",
+  "ceny_link": "Các gói và giá"
+}

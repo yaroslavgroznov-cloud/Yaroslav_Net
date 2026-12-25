@@ -596,3 +596,10 @@ a.house-link-cta:active {
 
 /* Буквица рвёт слитное письмо и огласовки: где буквы соединяются, её нет */
 :is(:lang(ar), :lang(hi), :lang(yi)) p::first-letter { all: unset !important; }
+
+/* Keep family names intact where possible. Allow wrapping in narrow controls. */
+:root:lang(ja) { --font-serif:"Noto Serif CJK JP","Yu Mincho",serif; --reading:var(--font-serif); --interface:system-ui,"Yu Gothic",sans-serif; line-break:strict }
+:root:lang(ko) { --font-serif:"Noto Serif CJK KR","AppleMyungjo",serif; --reading:var(--font-serif); --interface:system-ui,"Malgun Gothic",sans-serif; word-break:keep-all; overflow-wrap:anywhere }
+:root:lang(th) { --font-serif:"Noto Serif Thai","Thonburi",serif; --reading:var(--font-serif); --interface:system-ui,"Noto Sans Thai",sans-serif }
+:root:is(:lang(ja),:lang(ko),:lang(th)) :is(h1,h2,h3,button,a,.eyebrow,.headline,.display) { letter-spacing:normal!important; line-height:1.45!important; overflow-wrap:anywhere }
+:root:is(:lang(ja),:lang(ko),:lang(th)) :is(em,i,.motto) { font-style:normal }

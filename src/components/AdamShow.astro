@@ -1,4 +1,5 @@
 ---
+import { adamUrl } from "../lib/house-resources";
 import { pick } from "../i18n";
 import { prefixOf } from "../i18n/locales";
 // Адам на главной — его собственными словами: три Закона из опубликованного письма (t.letter, раздел с laws),
@@ -38,7 +39,7 @@ const replies = ["II", "V"].map(num => t.letter.sections.find((s: any) => s.num 
         ))}
       </div>
       <div class="act">
-        <a class="btn-house btn-house--gold cta-button" href="https://adam.groznov.uk/" rel="noopener">{a.cta}</a>
+        <a class="btn-house btn-house--gold cta-button" href={adamUrl(locale)} rel="noopener">{a.cta}</a>
         <a class="link" href={`${prefix}/letter`}>{a.letter}</a>
       </div>
     </div>

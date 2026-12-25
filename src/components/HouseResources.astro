@@ -1,11 +1,13 @@
 ---
-import { HOUSE_RESOURCES } from '../lib/house-resources';
+import { localeFrom } from "../i18n/locales";
+import { readerUrl } from '../lib/house-resources';
 interface Props { t: any; compact?: boolean; }
 const { t, compact = false } = Astro.props;
 const p = t.house_resources;
+const locale = localeFrom(Astro.url);
 const resources = [
-  { ...p.vector, href: HOUSE_RESOURCES.vector, domain: 'oracle-vector.com' },
-  { ...p.rupor, href: HOUSE_RESOURCES.rupor, domain: 'rupor.media' },
+  { ...p.vector, href: readerUrl("vector", locale), domain: 'oracle-vector.com' },
+  { ...p.rupor, href: readerUrl("rupor", locale), domain: 'rupor.media' },
 ];
 ---
 <nav class:list={['resources', { compact }]} aria-label={p.title}>

@@ -1,4 +1,6 @@
 ---
+import visits from "../i18n/visits.json";
+import { estateUrl } from "../lib/house-resources";
 import { pick } from "../i18n";
 import { prefixOf } from "../i18n/locales";
 // Страница РОДа. Порядок для телефона: что это → окно программы → что получает род → отличия → мысль →
@@ -148,6 +150,7 @@ const modelOpen = modelA.slice(split(p.razum_p1, 1)[0].length).trim();
     <div class="wrap">
       <h2 class="display">{p.beta_title}</h2>
       <p class="hero-lead">{p.beta_p1}</p>
+      <p><a class="link" href={estateUrl(locale).replace(/\/$/, "") + "/visits"}>Estate · {visits[locale][0]} →</a></p>
       <p class="act"><a class="btn-house cta-button" href={pismo}>{p.beta_knopka}</a><a class="link mail" href="mailto:support@groznov.net">support@groznov.net</a></p>
     </div>
   </section>

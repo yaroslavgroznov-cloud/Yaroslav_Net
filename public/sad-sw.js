@@ -1,6 +1,6 @@
 // Only game routes and known, public artwork go into this cache.
-const version='sad-house-3'
-const mir=['be','de','fr','es','yi','ar','hi','zh']
+const version='sad-house-4'
+const mir=['be','de','fr','es','yi','ar','hi','zh','ja','ko','id','th','vi','ms']
 const pages=['/sad',...['ru','uk',...mir].map(l=>'/'+l+'/sad')]
 const files=[...pages,'/crest-main.png','/favicon.svg',
   ...['play.js','words.js','rules.js','scene.js','style.css','roman.woff2','cyrillic.woff2',
