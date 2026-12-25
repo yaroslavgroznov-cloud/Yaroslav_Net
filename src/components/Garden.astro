@@ -18,7 +18,7 @@ const root = locale === "en" ? "/" : "/" + locale;
 </head>
 <body>
   <header>
-    <a href={root} id="home"><img width="35" height="45" src="/crest-main.png" alt=""/>House of Groznov</a>
+    <a href={root} id="home"><img width="40" height="58" style="object-fit:cover" src="/crest-main.png" alt=""/>House of Groznov</a>
     <nav>{["en","ru","uk"].map(l=><a href={l==="en"?"/sad":"/"+l+"/sad"} aria-current={l===locale?"page":undefined}>{l==="uk"?"UA":l.toUpperCase()}</a>)}</nav>
   </header>
   <main>

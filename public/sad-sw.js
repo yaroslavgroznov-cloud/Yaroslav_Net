@@ -1,5 +1,5 @@
 // Only game routes and known, public artwork go into this cache.
-const version='sad-house-1'
+const version='sad-house-2'
 const pages=['/sad','/ru/sad','/uk/sad']
 const files=[...pages,'/crest-main.png','/favicon.svg',
   ...['play.js','words.js','rules.js','scene.js','style.css','roman.woff2','cyrillic.woff2',
