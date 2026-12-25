@@ -1,0 +1,48 @@
+---
+import type { Locale } from "../layouts/BaseLayout.astro";
+interface Props { locale: Locale }
+const {locale} = Astro.props;
+const title = {ru:"Сад на сто лет",uk:"Сад на сто років",en:"The Hundred-Year Orchard"}[locale];
+const root = locale === "en" ? "/" : "/" + locale;
+---
+<!DOCTYPE html>
+<html lang={locale}>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{title} · House of Groznov</title>
+  <link rel="icon" href="/favicon.svg"/>
+  <link rel="canonical" href={new URL(root === "/" ? "/sad" : root + "/sad", Astro.site)}/>
+  <link rel="stylesheet" href="/garden/style.css"/>
+  <script is:inline type="module" src="/garden/play.js"></script>
+</head>
+<body>
+  <header>
+    <a href={root} id="home"><img width="35" height="45" src="/crest-main.png" alt=""/>House of Groznov</a>
+    <nav>{["en","ru","uk"].map(l=><a href={l==="en"?"/sad":"/"+l+"/sad"} aria-current={l===locale?"page":undefined}>{l==="uk"?"UA":l.toUpperCase()}</a>)}</nav>
+  </header>
+  <main>
+    <div class="heading"><h1>{title}</h1><span id="year"></span></div>
+    <div id="board">
+      <div>
+        <div id="view">
+          <canvas width="1600" height="800" aria-hidden="true"></canvas>
+          <div id="spots"></div>
+        </div>
+        <div id="stats"></div>
+        <div id="forecast"></div>
+        <p id="inventory"></p>
+      </div>
+      <section id="panel" aria-live="polite" aria-atomic="true"></section>
+    </div>
+    <details id="rules"><summary></summary><p></p></details>
+    <details id="book"><summary></summary><div></div></details>
+    <footer>
+      <span id="saved"></span><span id="offline"></span>
+      <button id="save"></button><button id="load"></button><input hidden type="file" accept=".json" id="file"/>
+      <button id="again"></button>
+    </footer>
+    <noscript>JavaScript · {title}</noscript>
+  </main>
+</body>
+</html>

@@ -21,6 +21,12 @@ const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
       <a class="link feed" href={feed}>{v.feed} →</a>
     </div>
   </div>
+  <div class="wrap invitation">
+    <a class="btn-house" href={locale === "en" ? "/sad" : "/" + locale + "/sad"}>
+      {{ru:"Посадить дерево на сто лет",uk:"Посадити дерево на сто років",en:"Plant a tree for the next hundred years"}[locale]} →
+    </a>
+    <span>{{ru:"Игра Дома · 15 минут",uk:"Гра Дому · 15 хвилин",en:"A House game · 15 minutes"}[locale]}</span>
+  </div>
 </section>
 <script>
   const root = document.querySelector<HTMLElement>('#chronicle')!;
@@ -58,6 +64,8 @@ const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
   loadChronicle();
 </script>
 <style>
+  .invitation { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:2.5rem; color:var(--color-sepia); }
+  .invitation a { white-space:normal; text-align:center; }
   .columns { display:grid; gap:2rem 5rem; }
   ul { margin:0; padding:0; list-style:none; }
   li { padding:1.25rem 0; border-top:1px solid var(--color-ochre); font-size:var(--step-2); line-height:1.25; }
