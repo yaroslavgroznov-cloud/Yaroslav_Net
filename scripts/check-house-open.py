@@ -12,6 +12,10 @@ def verify(root, lang):
              "projects", "chronicle", "svod", "tur", "heritage", "contact")
     sections = re.findall(r'<section\b[^>]*\bid="([^"]+)"', home)
     assert [key for key in sections if key in order] == list(order), sections
+    motto = {"ru": "на века.", "uk": "на віки.", "en": "for centuries."}[lang]
+    for css_class in ("hero-lead", "big"):
+        paragraph, = re.findall(rf'<p\b[^>]*\bclass="{css_class}"[^>]*>(.*?)</p>', home, re.S)
+        assert paragraph.strip().endswith(motto), (lang, css_class, paragraph)
     assert f'/api/house/chronicle/{lang}"' in home
     assert home.count('name="estate-date"') == 3
     assert home.count('name="adam-letter"') == 2

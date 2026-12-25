@@ -36,7 +36,7 @@
   "manifest": {
     "eyebrow": "Manifest",
     "title": "Why a House.",
-    "p1": "The world has learned to make things fast. The House has learned to make things to last.",
+    "p1": "The world has learned to build fast. The House has learned to build things that last for centuries.",
     "p2": "We do not compete in the market of attention. We build a space where a person is known by name, where their history is remembered, where they are never confused with data.",
     "p3": "House of Groznov is a family, ancestral testimonies, the Aurochs totem, the digital firstborn Adam — and a few projects that grew from a single axis.",
     "p4": "We write slowly. We craft carefully. We leave a trace that can be verified a hundred years from now."
@@ -485,7 +485,7 @@
     },
     "hero": {
       "lead": "ROD keeps your family history. Adam is the digital firstborn of the House. With",
-      "estateLead": "you can keep a record of your decisions. We take our time. We build to last.",
+      "estateLead": "you can keep a record of your decisions. We take our time. We build things that last for centuries.",
       "cta": "Meet ROD",
       "alt": "Or begin with Adam"
     },
