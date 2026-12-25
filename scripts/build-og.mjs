@@ -21,7 +21,7 @@ const pages = {
   "": [(t) => t.hero.title, "hall"], rod: [(t, l) => rod[l].title, "hall"], about: [(t) => t.about.title, "tur"],
   letter: [(t) => t.letter.title, "hall"], triada: [(t) => t.triada.lead, "hall"], oracle: [(t) => "Oracle<br>Vector<br>Rupor", "banners"],
   court: [(t) => t.court.title, "banners"], anthem: [(t) => t.anthem.title, "banners"], support: [(t) => t.support.title, "hall"],
-  svod: [(t) => t.svod.title, "hall"], sad: [(t, l) => garden[l], "sad"],
+  svod: [(t) => t.svod.title, "hall"], sad: [(t, l) => garden[l], "sad"], guide: [(t) => t.guide.title, "hall"],
 };
 await mkdir("public/og", { recursive: true });
 
@@ -33,6 +33,7 @@ for (const l of yazyki) {
   garden[l] ??= (await json(`src/i18n/mir/prochee/${l}.json`))["The Hundred-Year Orchard"];
   const brand = t.meta.title.split(" — ")[0];
   for (const [name, [title, img]] of Object.entries(pages)) {
+    if (process.env.STRANICY && !process.env.STRANICY.split(",").includes(name)) continue;
     const text = title(t, l), size = text.length > 60 ? 50 : text.length > 42 ? 58 : text.length > 21 ? 70 : 100;
     const html = `<!doctype html><html lang=${tag}><meta charset=utf-8><style>${css}*{margin:0;box-sizing:border-box}
     body{width:1200px;height:630px;overflow:hidden;font-family:G,"Noto Serif Hebrew","Noto Naskh Arabic","Noto Serif Devanagari","Noto Serif CJK SC","Noto Sans Arabic","Noto Sans Devanagari",serif;background:#160f0a;color:#F8EBD3;position:relative}

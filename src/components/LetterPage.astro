@@ -39,6 +39,8 @@ const homeHref = prefixOf(locale) || "/";
       <h1>{l.title}</h1>
       <p class="lede">{l.lede}</p>
       <p class="date">{l.dateline}</p>
+      {/* Пояснение для читателя, не часть письма: письмо публикуется дословно */}
+      <p class="poyasnenie">{t.citata.letter}</p>
     </header>
 
     {l.sections.map((s: any, si: number) => (
@@ -68,6 +70,7 @@ const homeHref = prefixOf(locale) || "/";
 </div>
 
 <style>
+  .poyasnenie { max-width: 34rem; margin: 1.5rem auto 0; padding-block: 1rem; border-block: 1px solid var(--color-ochre); font-size: 1rem; line-height: 1.55; color: var(--color-sepia); text-align: start; }
   .room {
     background: var(--color-hall) radial-gradient(70rem 60rem at 50% 18rem, #3b2416 0, transparent 72%) no-repeat;
     margin-top: calc(-1 * var(--header-h));

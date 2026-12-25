@@ -1,0 +1,27 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import GuidePage from "../../components/GuidePage.astro";
+import Footer from "../../components/Footer.astro";
+import { dict } from "../../i18n";
+import { MIR } from "../../i18n/locales";
+
+export const getStaticPaths = () => MIR.map((lang) => ({ params: { lang }, props: { locale: lang } }));
+const { locale } = Astro.props;
+const t = dict(locale);
+const pageTitle = `${t.guide.title_short} · ${t.meta.title.split(" — ")[0]}`;
+const pageDescription = t.guide.description;
+---
+
+<BaseLayout
+  locale={locale}
+  pageTitle={pageTitle}
+  pageDescription={pageDescription}
+  path="/guide"
+>
+  <Header locale={locale} t={t} path="/guide" />
+  <main id="main">
+    <GuidePage t={t} locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>

@@ -21,6 +21,8 @@ const ip = artifacts.find((a) => a.id === "IP-011")!;
 <section>
   <div class="wrap svod">
     {s.lang_note && <p class="note">{s.lang_note}</p>}
+    {/* Пояснение стоит вне заверенного текста: его байты под отметкой Bitcoin и не меняются */}
+    <p class="note citata"><strong>{t.citata.title}.</strong> {t.citata.svod}</p>
     <article class="law">
       <Content />
     </article>

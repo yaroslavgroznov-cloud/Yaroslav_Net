@@ -10,7 +10,7 @@ const { t, locale } = Astro.props;
     <div>
       <p class="eyebrow">{t.heritage.eyebrow}</p>
       <h2 class="display">{t.heritage.title}</h2>
-      <Heirloom kind="atlas" {locale} />
+      <Heirloom kind="atlas" podpis={t.citata.map} {locale} />
     </div>
     <div class="body">
       <p class="first">{t.heritage.p1}</p>

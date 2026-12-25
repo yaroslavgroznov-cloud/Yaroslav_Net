@@ -19,7 +19,7 @@ const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
     </div>
     <div>
       <ul hidden>{[0,1,2].map(() => <li hidden><time></time><a class="link"></a></li>)}</ul>
-      <p role="status" hidden>{v.failed}</p>
+      <p role="status" hidden data-failed={v.failed}></p>
       <a class="link feed" href={feed}>{v.feed} →</a>
     </div>
   </div>
@@ -58,7 +58,9 @@ const feed = estateUrl(locale).replace(/\/$/, "") + "/lenta";
       });
       root.querySelector('ul')!.hidden = false;
     } catch {
-      root.querySelector('p[role=status]')!.removeAttribute('hidden');
+      const status = root.querySelector<HTMLElement>('p[role=status]')!;
+      status.textContent = status.dataset.failed!; // текст отказа не лежит в разметке: роботы читали его как поломку
+      status.hidden = false;
     } finally {
       clearTimeout(timer);
     }

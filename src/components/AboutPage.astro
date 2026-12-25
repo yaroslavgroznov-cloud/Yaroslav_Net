@@ -31,6 +31,9 @@ const v = t.home.visit;
         {["rod", "adam", "estate"].map((key, i) =>
           <a class="link" href={`/press/${key}-${shot}.webp`} download>{[t.nav.rod,t.home.nav.adam,"Estate"][i]} · WebP</a>)}
       </p>
+      <h3>{t.citata.title}</h3>
+      <p>{t.citata.intro}</p>
+      <ul class="citata">{[t.citata.dom, t.citata.letter, t.citata.svod, t.citata.map].map((x: string) => <li>{x}</li>)}</ul>
       <p>{t.contact.press} · <a class="link" href="mailto:press@groznov.net">press@groznov.net</a></p>
     </div>
   </div>
@@ -59,6 +62,8 @@ const v = t.home.visit;
 <style>
   #press h3 { font-size:var(--step-2); }
   #press p { overflow-wrap:anywhere; }
+  .citata { margin: 1rem 0 1.5rem; padding-inline-start: 1.2rem; }
+  .citata li { margin: .7rem 0; line-height: 1.6; }
   .shots { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; }
   .voices { list-style: none; margin: 0; padding: 0; }
   .voices li { display: grid; gap: .3rem 2rem; padding: 1.25rem 0; border-top: 1px solid var(--color-ochre); }

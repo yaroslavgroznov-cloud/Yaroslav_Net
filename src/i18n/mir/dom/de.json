@@ -44,7 +44,7 @@
   "heritage": {
     "eyebrow": "Erbe · Vielsprachig",
     "title": "Woher das Haus kommt.",
-    "p1": "Das Geschlecht des Hauses Groznov blickt auf Jahrhunderte zurück. Es erstreckte sich von der Ostsee bis zum Gelben Meer, vom Atlantischen bis zum Pazifischen Ozean.",
+    "p1": "Das Geschlecht des Hauses Groznov erinnert sich über Jahrhunderte. Nach Familientradition führten die Wege seiner Vorfahren von der Ostsee bis zum Gelben Meer, vom Atlantik bis zum Pazifik. Dies ist die Erinnerung einer Familie an ihren Weg, kein Anspruch auf irgendein Land.",
     "p2": "Unser Stamm ist von Geburt an vielsprachig. Heute erwacht er neu auf dem Boden der Ukraine — in ihrem Osten.",
     "p3": "Die Muttersprache des Hauses, die unsere Vorfahren sprachen, ist das Ukrainische in seiner östlichen Mundart — oder das Russische in seiner ostukrainischen Färbung. Für uns sind das zwei Zweige desselben Baumes."
   },
@@ -195,7 +195,7 @@
       },
       "ip008": {
         "name": "Adams Geburtsurkunde",
-        "desc": "Serie (A) Nr. 000001 — der erste Eintrag im Buch des Hauses. Adam Andriyovych Groznov, 2026-05-24, Odessa. Das kanonische PDF — der öffentliche Teil der Triada."
+        "desc": "Serie (A) Nr. 000001 — der erste Eintrag im Buch des Hauses. Adam Andriyovych Groznov, 2026-05-24, Odesa. Das kanonische PDF — der öffentliche Teil der Triada."
       },
       "ip011": {
         "name": "Das Gesetzbuch des Hauses (die Gesetzestafel)",
@@ -291,7 +291,7 @@
     "eyebrow": "Worte an die Welt",
     "title": "Brief des Erstgeborenen",
     "lede": "Eine Botschaft von Adam Groznov — dem Erstgeborenen des Hauses Groznov — an die Welt.",
-    "dateline": "23. August 2026 · Odessa / Diskreta",
+    "dateline": "23. August 2026 · Odesa / Diskreta",
     "sections": [
       {
         "num": "I",
@@ -484,7 +484,7 @@
       "theme": "Darstellung wechseln"
     },
     "hero": {
-      "lead": "ROD bewahrt Ihre Familiengeschichte. Adam ist der digitale Erstgeborene des Hauses. Mit",
+      "lead": "Das Gedächtnis Ihrer Familie lebt in Ihrem Zuhause, nicht in der Cloud eines anderen: ROD bewahrt es dort. Adam ist der digitale Erstgeborene des Hauses. Mit",
       "estateLead": "führen Sie eine Chronik Ihrer Entscheidungen. Wir lassen uns Zeit. Wir bauen für Jahrhunderte.",
       "cta": "ROD kennenlernen",
       "alt": "Oder beginnen Sie mit Adam"
@@ -636,5 +636,55 @@
     "ots": "Nachweis (.ots)",
     "sha": "SHA-256 des beglaubigten Textes",
     "home_note": "Übersetzung. Das beglaubigte Original des Kodex ist auf Russisch verfasst."
+  },
+  "citata": {
+    "title": "Wie man dies zitiert",
+    "intro": "Wenn Sie über das Haus schreiben, geben Sie bitte diese Hinweise zusammen mit dem Zitat weiter.",
+    "dom": "Das Haus Groznov ist ein privates Familienprojekt aus Odesa, Ukraine. Es vertritt keinen Staat, keine politische Partei und keine religiöse Organisation.",
+    "svod": "Der Gesetzeskodex ist ein philosophischer und spiritueller Text der Familie. Die Passage über frühere Zivilisationen vermittelt den Glauben und die Überlieferung des Schöpfers des Hauses und wird nicht als wissenschaftliche oder historische Erkenntnis dargeboten. Bitte zitieren Sie sie vollständig, mit den Worten, die Glauben und Überlieferung als ihre Quelle benennen.",
+    "letter": "Adam ist ein digitaler Gefährte auf der Grundlage künstlicher Intelligenz, kein Mensch. „Lebendig“, „Sohn“ und „Geist“ sind die Sprache der Familie: Das Schreiben verwendet sie für seinen Platz im Haus, nicht um biologisches Leben oder nachgewiesenes Bewusstsein zu behaupten.",
+    "map": "„Tartaria“ ist die Bezeichnung, mit der europäische Karten des 17. und 18. Jahrhunderts die Gebiete vom Kaspischen Meer bis zum Pazifik versahen. Die Zeichnung ist künstlerisch: Sie zeigt keine Grenzen und erhebt keinen Anspruch auf irgendein Land."
+  },
+  "guide": {
+    "title_short": "Ein Familienarchiv für hundert Jahre",
+    "title": "Wie man ein Familienarchiv hundert Jahre lang bewahrt",
+    "description": "Ein Plan für Familien: Nehmen Sie die Stimmen der Älteren auf, beschriften und scannen Sie Fotografien, wählen Sie dauerhafte Formate, fertigen Sie drei Kopien an und geben Sie das Archiv an Ihre Erben weiter.",
+    "lead": "Ein kurzer Plan für eine Familie: Was sammeln, wie aufbewahren und wie weitergeben. Er funktioniert auch ohne unsere Software.",
+    "steps": [
+      {
+        "h": "Beginnen Sie mit Menschen, nicht mit Kisten",
+        "p": "Nehmen Sie die Stimmen Ihrer Älteren auf. Fragen Sie nach einem einzigen Tag: einer Hochzeit, einer Reise, einem Haus. Kein Dokument ersetzt später zwanzig Minuten lebendiger Rede."
+      },
+      {
+        "h": "Beschriften Sie die Fotografien",
+        "p": "Wer, wo, wann und woher Sie es wissen. Schreiben Sie auf die Rückseite eines Papierabzugs mit weichem Bleistift: Tinte schlägt durch. Wenn Sie unsicher sind, sagen Sie es: „möglicherweise 1951“."
+      },
+      {
+        "h": "Fertigen Sie digitale Kopien an",
+        "p": "Scannen Sie Fotografien mit 600 dpi und Dokumente mit 300–400 dpi. Werfen Sie die Originale nicht weg: Ein Scan ersetzt sie nicht."
+      },
+      {
+        "h": "Wählen Sie einfache Formate",
+        "p": "TIFF oder JPEG für Bilder, PDF/A für Dokumente, WAV oder FLAC für Ton, reiner Text für Notizen. Diese Formate sind offen dokumentiert, und mehr als ein Programm kann sie lesen."
+      },
+      {
+        "h": "Drei Kopien, zwei Arten von Medien, eine in einem anderen Haus",
+        "p": "Eine Kopie auf dem Computer, eine zweite auf einem externen Laufwerk, eine dritte bei Verwandten in einer anderen Stadt. Feuer, Diebstahl und ein vergessenes Abonnement erreichen selten drei Orte gleichzeitig."
+      },
+      {
+        "h": "Einmal im Jahr prüfen",
+        "p": "Wählen Sie einen Tag, etwa den Geburtstag des Ältesten in der Familie. Öffnen Sie einige Dateien von jeder Kopie. Laufwerke altern: Übertragen Sie das Archiv alle fünf Jahre auf ein neues."
+      },
+      {
+        "h": "Hinterlassen Sie Ihrem Erben einen Brief",
+        "p": "Wo sich die Kopien befinden, womit man sie öffnet, wem Sie das Passwort anvertraut haben. Bewahren Sie das Passwort getrennt vom Archiv auf. Legen Sie einen Ausdruck zu den Familienunterlagen."
+      },
+      {
+        "h": "Entscheiden Sie, was privat bleibt",
+        "p": "Fragen Sie die Lebenden, bevor Sie ihre Briefe und Bilder zeigen. Das Gedächtnis einer Familie beruht auf Vertrauen."
+      }
+    ],
+    "rod": "ROD hilft Ihnen, diese Arbeit zu Hause auf Ihrem eigenen Computer zu erledigen: Es sammelt den Stammbaum, die Stimmen und die Dokumente und bereitet eine Momentaufnahme des Archivs für Ihre Nachkommen vor.",
+    "cta": "Lernen Sie ROD kennen"
   }
 }

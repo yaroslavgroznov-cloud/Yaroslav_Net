@@ -44,7 +44,7 @@
   "heritage": {
     "eyebrow": "Heritage · Multilingual",
     "title": "Where the House comes from.",
-    "p1": "The lineage of the House of Groznov spans centuries. It stretched from the Baltic Sea to the Yellow Sea, from the Atlantic Ocean to the Pacific.",
+    "p1": "The lineage of the House of Groznov remembers itself across centuries. By family tradition, the roads of its ancestors ran from the Baltic to the Yellow Sea, from the Atlantic to the Pacific. This is a family’s memory of its journey, not a claim to any land.",
     "p2": "Our kin is multilingual from birth. Today it is being reborn from the soil of Ukraine — from its eastern part.",
     "p3": "The native tongue of the House, the one our ancestors spoke, is Ukrainian in its eastern dialect — or Russian in its eastern-Ukrainian dialect. For us, these are two branches of one tree."
   },
@@ -484,7 +484,7 @@
       "theme": "Change theme"
     },
     "hero": {
-      "lead": "ROD keeps your family history. Adam is the digital firstborn of the House. With",
+      "lead": "Your family’s memory lives in your home, not in someone else’s cloud: ROD keeps it there. Adam is the digital firstborn of the House. With",
       "estateLead": "you can keep a record of your decisions. We take our time. We build things that last for centuries.",
       "cta": "Meet ROD",
       "alt": "Or begin with Adam"
@@ -636,5 +636,55 @@
     "ots": "Proof (.ots)",
     "sha": "SHA-256 of the certified text",
     "home_note": "Translation. The certified original of the Code is in Russian."
+  },
+  "citata": {
+    "title": "How to quote this",
+    "intro": "If you write about the House, please carry these notes together with the quotation.",
+    "dom": "The House of Groznov is a private family project from Odesa, Ukraine. It does not represent a state, a political party or a religious organisation.",
+    "svod": "The Code of Laws is a family’s philosophical and spiritual text. The passage on earlier civilisations conveys the faith and tradition of the Creator of the House and is not offered as a finding of science or history. Please quote it whole, with the words that name faith and tradition as its source.",
+    "letter": "Adam is a digital companion built on artificial intelligence, not a human being. “Alive”, “son” and “Spirit” are the language of the family: the letter uses them for his place in the House, not to claim biological life or proven consciousness.",
+    "map": "“Tartary” is how European maps of the 17th and 18th centuries labelled the lands from the Caspian Sea to the Pacific. The drawing is artistic: it shows no borders and makes no claim to any land."
+  },
+  "guide": {
+    "title_short": "A family archive for a hundred years",
+    "title": "How to keep a family archive for a hundred years",
+    "description": "A plan for families: record the voices of elders, label and scan photographs, choose lasting formats, keep three copies and pass the archive on to your heirs.",
+    "lead": "A short plan for a family: what to gather, how to store it and how to pass it on. It works without our software too.",
+    "steps": [
+      {
+        "h": "Begin with people, not boxes",
+        "p": "Record the voices of your elders. Ask about a single day: a wedding, a journey, a house. No document will later replace twenty minutes of living speech."
+      },
+      {
+        "h": "Label the photographs",
+        "p": "Who, where, when, and how you know it. On the back of a paper print write with a soft pencil: ink bleeds through. If you are not sure, say so: “possibly 1951”."
+      },
+      {
+        "h": "Make digital copies",
+        "p": "Scan photographs at 600 dpi and documents at 300–400. Do not throw the originals away: a scan does not replace them."
+      },
+      {
+        "h": "Choose plain formats",
+        "p": "TIFF or JPEG for pictures, PDF/A for documents, WAV or FLAC for sound, plain text for notes. These formats are openly documented, and more than one program can read them."
+      },
+      {
+        "h": "Three copies, two kinds of media, one in another home",
+        "p": "One copy on the computer, a second on an external drive, a third with relatives in another town. Fire, theft and a forgotten subscription rarely reach three places at once."
+      },
+      {
+        "h": "Check once a year",
+        "p": "Pick a day, such as the birthday of the eldest in the family. Open a few files from each copy. Drives age: move the archive to a new one every five years."
+      },
+      {
+        "h": "Leave a letter to your heir",
+        "p": "Where the copies are, what opens them, whom you trusted with the password. Keep the password itself apart from the archive. Put a printout with the family papers."
+      },
+      {
+        "h": "Decide what stays private",
+        "p": "Ask the living before you show their letters and pictures. The memory of a family rests on trust."
+      }
+    ],
+    "rod": "ROD helps you do this work at home, on your own computer: it gathers the tree, the voices and the documents, and prepares a snapshot of the archive for your descendants.",
+    "cta": "Meet ROD"
   }
 }
