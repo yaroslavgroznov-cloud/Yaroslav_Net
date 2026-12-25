@@ -615,7 +615,21 @@
     },
     "band_alt": "Panji-panji Keluarga Groznov dengan kepala auroch",
     "letter_row": "Surat anak sulung",
-    "anthem_row": "Lagu kebangsaan Keluarga"
+    "anthem_row": "Lagu kebangsaan Keluarga",
+    "news": {
+      "hook": "“Dibayar” belum bermakna “diterima”",
+      "order": "Pesanan no. 1. Status: “Dibayar”",
+      "ask": "Tetapi adakah wangnya sudah masuk?",
+      "answer": "Tanda ini tidak dapat menjawabnya. Tanda itu diletakkan oleh program, dan program boleh silap. “Круг” memadankan tanda itu dengan wang dan barangnya.",
+      "date": "25 Disember 2026",
+      "title": "“Круг”: Keluarga sedang menyediakan permohonan paten",
+      "p1": "Keluarga memutuskan untuk memohon paten bagi “Круг”, protokol pembelian miliknya. Namanya ialah perkataan Rusia bagi bulatan. Manfaatnya:",
+      "b1": "Bagi pembeli: bukti pembelian yang kekal walaupun kedai ditutup.",
+      "b2": "Bagi kedai: nampak pesanan mana yang wangnya belum masuk dan barang mana yang belum diserahkan.",
+      "b3": "Bagi rakan kongsi: sehingga 1,000 pembelian sebulan percuma, tanpa peratusan daripada jualan pada sebarang jumlah. Tiga yang pertama mendapat enam bulan percuma jika membenarkan kami menyebut nama mereka.",
+      "p2": "Kini kami menguji “Круг” pada akaun kami sendiri dan belum menjualnya. Permohonan paten belum difailkan. Kami akan menerangkan cara ia berfungsi selepas permohonan difailkan.",
+      "link": "Jadi salah satu daripada tiga yang pertama"
+    }
   },
   "notfound": {
     "title": "Halaman ini tidak wujud.",

@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Header from "../../components/Header.astro";
 import Hero from "../../components/Hero.astro";
+import News from "../../components/News.astro";
 import Manifest from "../../components/Manifest.astro";
 import SvodHome from "../../components/SvodHome.astro";
 import Heritage from "../../components/Heritage.astro";
@@ -23,6 +24,7 @@ const locale = "ru" as const;
   <Header locale={locale} t={t} hall />
   <main id="main">
     <Hero locale={locale} t={t} />
+    <News t={t} />
     <Manifest t={t} />
     <RodShow locale={locale} t={t} />
     <AdamShow locale={locale} t={t} />

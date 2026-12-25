@@ -615,7 +615,21 @@
     },
     "band_alt": "Panji Wangsa Groznov bergambar kepala aurochs",
     "letter_row": "Surat anak sulung",
-    "anthem_row": "Himne Wangsa"
+    "anthem_row": "Himne Wangsa",
+    "news": {
+      "hook": "“Dibayar” belum berarti “diterima”",
+      "order": "Pesanan no. 1. Status: “Dibayar”",
+      "ask": "Tapi apakah uangnya sudah masuk?",
+      "answer": "Tanda ini tidak bisa menjawabnya. Tanda itu dipasang oleh program, dan program bisa keliru. “Круг” mencocokkan tanda itu dengan uang dan barangnya.",
+      "date": "25 Desember 2026",
+      "title": "“Круг”: Wangsa menyiapkan permohonan paten",
+      "p1": "Wangsa memutuskan untuk mengajukan paten bagi “Круг”, protokol pembelian miliknya. Namanya adalah kata Rusia untuk lingkaran. Manfaatnya:",
+      "b1": "Bagi pembeli: bukti pembelian yang tetap ada meskipun toko tutup.",
+      "b2": "Bagi toko: terlihat pesanan mana yang uangnya belum masuk dan barang mana yang belum diserahkan.",
+      "b3": "Bagi mitra: hingga 1.000 pembelian per bulan gratis, tanpa persentase dari omzet pada volume berapa pun. Tiga mitra pertama mendapat enam bulan gratis jika mengizinkan kami menyebut nama mereka.",
+      "p2": "Saat ini kami menguji “Круг” pada pembukuan kami sendiri dan belum menjualnya. Permohonan paten belum diajukan. Cara kerjanya akan kami jelaskan setelah permohonan diajukan.",
+      "link": "Jadi salah satu dari tiga yang pertama"
+    }
   },
   "notfound": {
     "title": "Halaman ini tidak ada.",

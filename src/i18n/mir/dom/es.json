@@ -615,7 +615,21 @@
     },
     "band_alt": "Estandartes de la Casa Groznov con la cabeza de uro",
     "letter_row": "Carta del primogénito",
-    "anthem_row": "Himno de la Casa"
+    "anthem_row": "Himno de la Casa",
+    "news": {
+      "hook": "«Pagado» no significa «recibido»",
+      "order": "Pedido n.º 1. Estado: «Pagado»",
+      "ask": "¿Pero llegó el dinero?",
+      "answer": "Esta marca no lo dice. La puso un programa, y los programas se equivocan. «Круг» coteja la marca con el dinero y con la mercancía.",
+      "date": "25 de diciembre de 2026",
+      "title": "«Круг»: la Casa prepara una solicitud de patente",
+      "p1": "La Casa ha decidido solicitar una patente para «Круг», su protocolo de compras. El nombre es la palabra rusa para «círculo». Lo que aporta:",
+      "b1": "Al comprador: una prueba de compra que permanece aunque la tienda cierre.",
+      "b2": "A la tienda: ve qué pedido no se cobró y qué mercancía no se entregó.",
+      "b3": "Al socio: hasta 1000 compras al mes gratis y ningún porcentaje sobre la facturación, sea cual sea el volumen. Los tres primeros tendrán seis meses gratis si nos permiten nombrarlos.",
+      "p2": "Ahora probamos «Круг» en nuestra propia contabilidad y todavía no está a la venta. La solicitud de patente aún no se ha presentado. Explicaremos cómo funciona después de presentarla.",
+      "link": "Ser uno de los tres primeros"
+    }
   },
   "notfound": {
     "title": "Esta página no existe.",
