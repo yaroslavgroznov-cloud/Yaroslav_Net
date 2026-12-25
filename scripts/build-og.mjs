@@ -36,11 +36,11 @@ for (const l of yazyki) {
     if (process.env.STRANICY && !process.env.STRANICY.split(",").includes(name)) continue;
     const text = title(t, l), size = text.length > 60 ? 50 : text.length > 42 ? 58 : text.length > 21 ? 70 : 100;
     const html = `<!doctype html><html lang=${tag}><meta charset=utf-8><style>${css}*{margin:0;box-sizing:border-box}
-    body{width:1200px;height:630px;overflow:hidden;font-family:G,"Noto Serif Hebrew","Noto Naskh Arabic","Noto Serif Devanagari","Noto Serif CJK SC","Noto Sans Arabic","Noto Sans Devanagari",serif;background:#160f0a;color:#F8EBD3;position:relative}
+    body{width:1200px;height:630px;overflow:hidden;font-family:G,${l === "ja" ? '"Noto Serif CJK JP",' : l === "ko" ? '"Noto Serif CJK KR",' : l === "th" ? '"Noto Serif Thai",' : ""}"Noto Serif Hebrew","Noto Naskh Arabic","Noto Serif Devanagari","Noto Serif CJK SC","Noto Sans Arabic","Noto Sans Devanagari",serif;background:#160f0a;color:#F8EBD3;position:relative}
     .i{position:absolute;inset:0;background:url(data:image/${img === "sad" ? "webp" : "jpeg"};base64,${art[img]}) ${pos[img]}}
     .s{position:absolute;inset:0;background:linear-gradient(to right,#160f0a 10%,${img === "tur" ? "#160f0a 47%" : "rgb(20 13 8/.8) 42%"},transparent 68%)}
     .t{position:absolute;left:72px;top:0;height:100%;width:530px;display:flex;flex-direction:column;justify-content:center}
-    h1{font-size:${size}px;font-weight:500;line-height:${["en", "ru", "uk", "be", "de", "fr", "es"].includes(l) ? "1;letter-spacing:-.025em" : "1.3"};text-wrap:balance}p{font-size:34px;color:#E9C65A;margin-top:36px}</style>
+    h1{font-size:${["ja", "ko", "th"].includes(l) ? Math.min(size, text.length > 32 ? 48 : 65) : size}px;font-weight:500;line-height:${["en", "ru", "uk", "be", "de", "fr", "es"].includes(l) ? "1;letter-spacing:-.025em" : "1.3"};text-wrap:balance}p{font-size:34px;color:#E9C65A;margin-top:36px}</style>
     <div class=i></div><div class=s></div><div class=t dir=${dir}><h1>${text}</h1><p>${brand} · groznov.net</p></div>`;
     const f = path.join(tmp, `${name}${l}.html`), o = path.join(tmp, `${name}${l}.png`);
     await writeFile(f, html);

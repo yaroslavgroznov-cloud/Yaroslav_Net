@@ -4,7 +4,7 @@ import type { Locale } from "../i18n/locales";
 import { isMir, pravoPrefix, prefixOf } from "../i18n/locales";
 // Подвал — всегда «зал» (тёмный) в обеих темах; здесь вся карта сайта, чтобы шапка оставалась короткой.
 interface Props { t: any; locale?: Locale; }
-import { HOUSE_RESOURCES, estateUrl } from '../lib/house-resources';
+import { adamUrl, readerUrl, estateUrl } from '../lib/house-resources';
 import prodavec from '../legal/prodavec.json';
 import SellerNotice from './SellerNotice.astro';
 const { t, locale = "en" } = Astro.props;
@@ -25,9 +25,9 @@ const paddleScope = pick({
   uk: "Через Paddle продається лише РІД: його хмарні плани, ліцензії та сервіс. Інші проєкти Дому на цьому сайті через Paddle не продаються.",
 }, locale);
 const links = [
-  [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, "https://adam.groznov.uk/"],
+  [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, adamUrl(locale)],
   ["Estate", estateUrl(locale)], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
-  [t.house_resources.vector.name, HOUSE_RESOURCES.vector], [t.house_resources.rupor.name, HOUSE_RESOURCES.rupor],
+  [t.house_resources.vector.name, readerUrl("vector", locale)], [t.house_resources.rupor.name, readerUrl("rupor", locale)],
   [t.svod.title_short, `${prefix}/svod`], [t.triada_page.title_short, `${prefix}/triada`], [t.projects.items.court.name, `${prefix}/court`],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`],
   [t.guide.title_short, `${prefix}/guide`],

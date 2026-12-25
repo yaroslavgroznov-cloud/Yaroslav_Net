@@ -1,0 +1,103 @@
+{
+  "title_tag": "Pelan dan harga ROD — Keluarga Groznov",
+  "desc": "Pelan dan harga ROD dalam USD: nod hos untuk keluarga anda dari $9.99 sebulan, atau kotak di rumah anda dari $4,900. Beta, atas permintaan.",
+  "back": "← Tentang ROD",
+  "kicker": "ROD · pelan dan harga",
+  "title": "Pelan dan harga",
+  "lead": "ROD boleh tinggal di dua tempat. Kotak di rumah anda, atau lesen untuk komputer anda sendiri: maka semuanya kekal bersama anda — bukan dalam awan orang lain, dan tiada apa-apa meninggalkan rumah. Nod keluarga anda dijaga oleh Keluarga: maka maklumat anda disimpan pada pelayan pembekal hosting kami, dalam jagaan kami. Bagaimanapun ROD milik keluarga anda, dan anda sentiasa boleh berpindah pulang.",
+  "status_title": "Sejujurnya, tentang status",
+  "status": "ROD sedang dalam beta. Keluarga diterima mengikut giliran, atas permintaan. Kami tidak menetapkan tarikh: tulis kepada kami, dan seorang manusia akan menjawab.",
+  "request": "Permintaan",
+  "subject": "ROD — permintaan",
+  "hosted_title": "Nod keluarga anda, dijaga oleh Keluarga",
+  "hosted_lead": "Nod terasing keluarga anda sendiri, dikendalikan oleh Keluarga pada pelayan pembekal hosting kami: kunci penyulitan sendiri, tiada perkongsian dengan keluarga lain. Maklumat anda dipegang oleh pemilik pelayan tersebut — dalam jagaan kami, dan kami bertanggungjawab kepada anda untuknya. Tiada iklan dan tiada latihan model pada data anda. Pada bila-bila masa nod boleh berpindah ke rumah anda.",
+  "box_title": "Nod di rumah anda",
+  "box_lead": "Mesin yang tinggal di rumah anda dengan ROD dipasang — atau lesen untuk komputer anda sendiri. Arkib kekal bersama anda, bukan dalam awan orang lain, dan tiada apa-apa meninggalkan rumah melainkan anda membuka pintu sendiri. Sandaran Penjagaan meninggalkan rumah hanya disulitkan dengan kunci anda: walaupun kami tidak boleh membacanya.",
+  "per_month": "/ bulan",
+  "per_year": "/ tahun",
+  "or": "atau",
+  "annual_note": "Bayaran tahunan ≈ 2 bulan percuma.",
+  "once": "sekali",
+  "plus": "tambah",
+  "plans": {
+    "hearth": {
+      "name": "Perapian",
+      "features": [
+        "Sehingga 6 orang",
+        "100 GB",
+        "Arkib, garis masa dan salasilah keluarga",
+        "Pengarkib AI (teks)",
+        "Rakaman temu bual dengan transkripsi, tanpa had",
+        "Eksport pada bila-bila masa"
+      ]
+    },
+    "family": {
+      "name": "Keluarga",
+      "features": [
+        "Sehingga 15 orang",
+        "500 GB",
+        "Semua dalam Perapian",
+        "Penemu bual AI suara, 30 minit sebulan",
+        "Buku Keluarga sebagai PDF",
+        "Pewaris Dipercayai",
+        "Meja keluarga"
+      ]
+    },
+    "dynasty": {
+      "name": "Dinasti",
+      "features": [
+        "Sehingga 40 orang, beberapa cabang",
+        "1 TB",
+        "Penemu bual AI suara, 90 minit sebulan",
+        "Cop masa OpenTimestamps pada dokumen penting (10 sebulan)",
+        "Sokongan keutamaan"
+      ]
+    },
+    "home": {
+      "name": "Nod Rumah",
+      "extra": "Penjagaan",
+      "features": [
+        "Mesin kelas AMD Strix Halo, 128 GB",
+        "Sistem pengendalian dipasang",
+        "Pemindahan arkib dan persediaan",
+        "Penjagaan: kemas kini, sandaran luar tapak tersulit 1 TB, sokongan"
+      ],
+      "note": "Tanpa Penjagaan nod berfungsi secara setempat, dan data kekal bersama keluarga."
+    },
+    "twin": {
+      "name": "Nod Kembar",
+      "extra": "Penjagaan",
+      "features": [
+        "Dua nod di dua rumah keluarga, saling mereplikasi",
+        "Semua dalam Nod Rumah"
+      ]
+    },
+    "own": {
+      "name": "Perkakasan Sendiri",
+      "extra": "kemas kini",
+      "features": [
+        "Lesen untuk mesin anda sendiri, dari 64 GB memori bersatu",
+        "Pemasangan mengikut arahan atau dari jauh"
+      ]
+    }
+  },
+  "wayhome_title": "Jalan pulang",
+  "wayhome": "Keluarga dalam awan boleh berpindah ke dalam kotak sepenuhnya, pada bila-bila masa. Enam bulan langganan berbayar dikreditkan ke arah harga kotak.",
+  "hardware_title": "Cara kotak dibayar",
+  "hardware": "Harga kotak termasuk mesin. Penjual menginvois mesin secara langsung (pindahan bank atau mata wang kripto); lesen dan perkhidmatan dibayar melalui kad melalui Paddle.",
+  "prices_a": "Harga dalam USD. Cukai mungkin dikenakan semasa daftar keluar. Bayaran balik — ",
+  "refund_link": "Dasar Bayaran Balik",
+  "prices_b": ".",
+  "refund_href": "/refund",
+  "terms_link": "Terma Perkhidmatan",
+  "privacy_link": "Dasar Privasi",
+  "jsonld_name": "ROD — sistem rumah untuk keluarga",
+  "jsonld_desc": {
+    "hearth": "Nod hos, sehingga 6 orang, 100 GB",
+    "family": "Nod hos, sehingga 15 orang, 500 GB",
+    "dynasty": "Nod hos, sehingga 40 orang, 1 TB",
+    "home": "Nod Rumah: harga sekali termasuk mesin; perkhidmatan Penjagaan $49 sebulan atau $490 setahun",
+    "twin": "Nod Kembar: dua nod dengan replikasi; perkhidmatan Penjagaan $79 sebulan",
+    "own": "Lesen untuk perkakasan anda sendiri; kemas kini $19 sebulan"
+  }
+}

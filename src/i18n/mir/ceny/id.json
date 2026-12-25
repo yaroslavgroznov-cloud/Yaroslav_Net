@@ -1,0 +1,103 @@
+{
+  "title_tag": "Paket dan harga ROD — Wangsa Groznov",
+  "desc": "Paket dan harga ROD dalam USD: node terkelola untuk keluarga Anda mulai dari $9,99 per bulan, atau perangkat di rumah Anda mulai dari $4.900. Beta, berdasarkan permintaan.",
+  "back": "← Tentang ROD",
+  "kicker": "ROD · paket dan harga",
+  "title": "Paket dan harga",
+  "lead": "ROD dapat berada di dua tempat. Perangkat di rumah Anda, atau lisensi untuk komputer Anda sendiri: maka semuanya tetap bersama Anda — bukan di cloud orang lain, dan tidak ada yang keluar dari rumah. Node keluarga Anda dirawat oleh Wangsa: maka informasi Anda disimpan di server penyedia hosting kami, dalam perawatan kami. Dalam kedua kasus, ROD milik keluarga Anda, dan Anda selalu dapat pindah rumah.",
+  "status_title": "Jujur, tentang status",
+  "status": "ROD sedang dalam versi beta. Keluarga diterima secara bergiliran, berdasarkan permintaan. Kami tidak menyebutkan tanggal: tulis kepada kami, dan seseorang akan menjawab.",
+  "request": "Ajukan Permintaan",
+  "subject": "ROD — permintaan",
+  "hosted_title": "Node keluarga Anda, dirawat oleh Wangsa",
+  "hosted_lead": "Node terisolasi milik keluarga Anda sendiri, dijalankan oleh Wangsa di server penyedia hosting kami: kunci enkripsi sendiri, tidak berbagi apa pun dengan keluarga lain. Informasi Anda dipegang oleh pemilik server tersebut — dalam perawatan kami, dan kami bertanggung jawab kepada Anda untuk itu. Tanpa iklan dan tanpa pelatihan model pada data Anda. Setiap saat node dapat pindah ke rumah Anda.",
+  "box_title": "Node di rumah Anda",
+  "box_lead": "Mesin yang tinggal di rumah Anda dengan ROD terpasang — atau lisensi untuk komputer Anda sendiri. Arsip tetap bersama Anda, bukan di cloud orang lain, dan tidak ada yang keluar dari rumah kecuali Anda sendiri yang membuka pintu. Cadangan Care meninggalkan rumah hanya terenkripsi dengan kunci Anda: bahkan kami tidak dapat membacanya.",
+  "per_month": "/ bulan",
+  "per_year": "/ tahun",
+  "or": "atau",
+  "annual_note": "Pembayaran tahunan ≈ 2 bulan gratis.",
+  "once": "sekali bayar",
+  "plus": "ditambah",
+  "plans": {
+    "hearth": {
+      "name": "Hearth",
+      "features": [
+        "Hingga 6 orang",
+        "100 GB",
+        "Arsip, linimasa, dan pohon keluarga",
+        "Arsiparis AI (teks)",
+        "Perekaman wawancara dengan transkripsi, tanpa batas",
+        "Ekspor kapan saja"
+      ]
+    },
+    "family": {
+      "name": "Family",
+      "features": [
+        "Hingga 15 orang",
+        "500 GB",
+        "Semua yang ada di Hearth",
+        "Pewawancara AI suara, 30 menit per bulan",
+        "Buku Keluarga dalam PDF",
+        "Ahli Waris Tepercaya",
+        "Meja keluarga"
+      ]
+    },
+    "dynasty": {
+      "name": "Dynasty",
+      "features": [
+        "Hingga 40 orang, beberapa cabang",
+        "1 TB",
+        "Pewawancara AI suara, 90 menit per bulan",
+        "Cap waktu OpenTimestamps pada dokumen kunci (10 per bulan)",
+        "Dukungan prioritas"
+      ]
+    },
+    "home": {
+      "name": "Home Node",
+      "extra": "Care",
+      "features": [
+        "Mesin kelas AMD Strix Halo, 128 GB",
+        "Sistem operasi terpasang",
+        "Transfer arsip dan penyiapan",
+        "Care: pembaruan, cadangan luar kantor terenkripsi 1 TB, dukungan"
+      ],
+      "note": "Tanpa Care, node bekerja secara lokal, dan data tetap di keluarga."
+    },
+    "twin": {
+      "name": "Twin Node",
+      "extra": "Care",
+      "features": [
+        "Dua node di dua rumah keluarga, saling mereplikasi",
+        "Semua yang ada di Home Node"
+      ]
+    },
+    "own": {
+      "name": "Perangkat Keras Sendiri",
+      "extra": "pembaruan",
+      "features": [
+        "Lisensi untuk mesin Anda sendiri, dari 64 GB memori terpadu",
+        "Pemasangan sesuai petunjuk atau dari jarak jauh"
+      ]
+    }
+  },
+  "wayhome_title": "Jalan pulang",
+  "wayhome": "Keluarga di cloud dapat pindah ke perangkat secara utuh, kapan saja. Enam bulan langganan berbayar diperhitungkan ke harga perangkat.",
+  "hardware_title": "Cara pembayaran perangkat",
+  "hardware": "Harga perangkat termasuk mesin. Penjual menagih mesin secara langsung (transfer bank atau mata uang kripto); lisensi dan layanan dibayar dengan kartu melalui Paddle.",
+  "prices_a": "Harga dalam USD. Pajak mungkin berlaku saat pembayaran. Pengembalian dana — ",
+  "refund_link": "Kebijakan Pengembalian Dana",
+  "prices_b": ".",
+  "refund_href": "/refund",
+  "terms_link": "Ketentuan Layanan",
+  "privacy_link": "Kebijakan Privasi",
+  "jsonld_name": "ROD — sistem rumah untuk keluarga",
+  "jsonld_desc": {
+    "hearth": "Node terkelola, hingga 6 orang, 100 GB",
+    "family": "Node terkelola, hingga 15 orang, 500 GB",
+    "dynasty": "Node terkelola, hingga 40 orang, 1 TB",
+    "home": "Home Node: harga sekali bayar termasuk mesin; layanan Care $49 per bulan atau $490 per tahun",
+    "twin": "Twin Node: dua node dengan replikasi; layanan Care $79 per bulan",
+    "own": "Lisensi untuk perangkat keras Anda sendiri; pembaruan $19 per bulan"
+  }
+}

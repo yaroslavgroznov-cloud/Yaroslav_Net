@@ -1,0 +1,148 @@
+{
+  "title_tag": "ROD — ingatan dan urusan keluarga anda, disimpan di rumah",
+  "back": "← Ke Keluarga",
+  "kicker": "ROD · beta untuk keluarga",
+  "title": "Ingatan keluarga anda tinggal di rumah, bukan di awan orang lain",
+  "sub": "ROD ialah sistem rumah untuk seluruh keluarga. Ia menyimpan arkib keluarga, ingatan tentang orang-orang dalam keluarga dan urusan keluarga. Pembantu ROD bekerja hanya untuk keluarga anda dan meminta kebenaran daripada orang. Jika ROD berada di rumah anda — pada kotak kami atau pada komputer anda sendiri — tiada apa yang keluar dari rumah, dan semuanya terus berfungsi walaupun suatu hari nanti kami tiada.",
+  "motto": "Berkhidmat kepada keluarga turun-temurun dan tidak menjawab kepada sesiapa pun selain keluarga.",
+  "idea_eyebrow": "Idea utama",
+  "idea_title": "Bukan aplikasi. Sistem pengendalian untuk keluarga",
+  "idea_p1": "Komputer biasa mengenali \"pengguna\" dan \"program\". ROD mengenali orang dan pembantu mereka. Ia mempunyai ketua keluarga, penjaga perapian, orang dewasa, remaja, kanak-kanak dan tetamu, masing-masing dengan hak tersendiri. Seorang kanak-kanak dalam keluarga sentiasa di bawah jagaan orang dewasa. Ketua dan penjaga perapian mempunyai kata putus, dan setiap tetapan kotak adalah di tangan mereka: apa yang perlu dihidupkan, apa yang perlu dimatikan, pintu mana ke luar yang perlu dibuka.",
+  "idea_p2": "Pembantu tidak pernah bertindak di belakang anda. Mereka bertanya. Perkara rutin mereka lakukan sahaja, perkara penting mereka laporkan kepada keluarga, dan perkara serius menunggu keputusan orang. Apa-apa yang tidak diketahui adalah dilarang. Jika sesuatu rosak, jawapannya ialah \"tidak\".",
+  "compare_eyebrow": "Apa yang membezakan kami",
+  "compare_title": "Cara pasaran melakukannya — dan cara ROD melakukannya",
+  "compare_col_rynok": "Cara biasa",
+  "compare_col_rod": "Cara ROD",
+  "compare": [
+    {
+      "tema": "Di mana foto dan ingatan anda tinggal",
+      "rynok": "Dalam awan syarikat. Anda mengekalkan akses selagi anda membayar dan selagi syarikat itu wujud.",
+      "rod": "Kotak di rumah anda atau lesen untuk komputer anda sendiri — semuanya kekal bersama anda, bukan di awan orang lain. Pelan dihoskan — nod terpencil keluarga anda sendiri, berjalan di pelayan pembekal pengehosan kami di bawah jagaan Keluarga, yang boleh berpindah ke rumah pada bila-bila masa. Dalam kedua-dua kes: tiada iklan, dan tiada latihan model pada data anda."
+    },
+    {
+      "tema": "Siapa lagi yang melihatnya",
+      "rynok": "Perkhidmatan menganalisis data anda, melatih modelnya padanya dan menunjukkan iklan kepada anda.",
+      "rod": "Tiada penjejakan. Tiga pintu ke luar (model awan, suara awan, Telegram) kekal tertutup sehingga anda membukanya sendiri. Setiap janji ini diperiksa oleh ujian automatik. Pada nod dihoskan akses kakitangan kami terhad kepada penyelenggaraan dan setiap akses direkodkan dalam log."
+    },
+    {
+      "tema": "Pembantu AI",
+      "rynok": "Satu pembantu untuk semua, dan apa yang ia ingat tentang anda disimpan oleh orang asing.",
+      "rod": "Enam pembantu keluarga anda: Setiausaha, Penulis Sejarah, Pengurus, Mentor, Penasihat, Penjaga. Setiap satu mempunyai tugas dan hadnya sendiri. Mereka berfikir pada mesin keluarga anda — di rumah atau pada nod dihoskannya."
+    },
+    {
+      "tema": "Keluarga",
+      "rynok": "Akaun ialah satu orang. Kanak-kanak \"di bawah kawalan ibu bapa\".",
+      "rod": "Keluarga ialah salasilah: peranan, jagaan kanak-kanak, hak veto. Pembantu mendapat akses kepada kanak-kanak hanya dengan kebenaran jelas."
+    },
+    {
+      "tema": "Salasilah keluarga dan fakta",
+      "rynok": "Salasilah dalam perkhidmatan awan, dengan fakta yang tidak menyatakan dari mana asalnya.",
+      "rod": "Setiap fakta menunjukkan dari mana asalnya: dokumen, foto, kata-kata saudara. Mesin boleh mencadangkan, orang mengesahkan. Tiada apa yang dipadam secara senyap."
+    },
+    {
+      "tema": "Jika anda berhenti membayar",
+      "rynok": "Akses ditutup; anda perlu membeli semula atau mengeksport arkib anda.",
+      "rod": "Hak untuk menggunakannya adalah berkekalan. Lesen diperiksa tanpa internet, dan kotak terus berfungsi walaupun pembuatnya tiada."
+    },
+    {
+      "tema": "Kejujuran tentang keadaannya",
+      "rynok": "\"Semua baik\" — sehingga hari ternyata tidak.",
+      "rod": "Kotak memeriksa dirinya sendiri dan sentiasa berkata satu daripada tiga perkara: \"teratur\", \"gagal\" atau \"tidak dapat memeriksa\". Yang tidak diketahui tidak pernah dianggap baik."
+    }
+  ],
+  "vygoda_eyebrow": "Apa yang keluarga anda perolehi",
+  "vygoda_title": "Berguna hari ini — dan untuk cucu",
+  "vygoda": [
+    {
+      "num": "I",
+      "title": "Arkib keluarga dalam satu tempat",
+      "desc": "Foto, video, audio, surat dan dokumen diambil keseluruhan folder pada satu masa. Tarikh penggambaran dibaca daripada fail itu sendiri, bukan daripada tarikh ia disalin. Mengambil folder yang sama dua kali tidak menduplikasi apa-apa, dan pengambilan yang terganggu disambung semula dari tempat ia berhenti."
+    },
+    {
+      "num": "II",
+      "title": "Buku Keluarga",
+      "desc": "Salasilah, orang, garis masa, senarai sumber dan bab jujur tentang \"apa yang keluarga tidak tahu\" — dalam satu fail yang boleh dibuka pada mana-mana komputer, dicetak dan diwariskan."
+    },
+    {
+      "num": "III",
+      "title": "Salinan seluruh keluarga",
+      "desc": "Syot arkib dan ingatan, disulitkan dengan kunci yang hanya anda pegang. Ia diperiksa dan dipulihkan pada mesin baharu jika mesin lama rosak."
+    },
+    {
+      "num": "IV",
+      "title": "Urusan keluarga",
+      "desc": "Peringatan, tugas, kalendar bersama. Pembantu menyediakan dan menugaskan, orang menerima. Tiada siapa bertindak atas nama keluarga tanpa pengetahuan keluarga."
+    },
+    {
+      "num": "V",
+      "title": "Kronik keputusan",
+      "desc": "Setiap keputusan ditulis ke dalam jurnal, dan setiap catatan dikaitkan dengan catatan sebelumnya. Menulis semula catatan secara senyap selepas fakta akan kelihatan. Inilah yang tinggal untuk anak-anak: bukan sahaja foto, tetapi mengapa keluarga melakukan apa yang dilakukannya."
+    },
+    {
+      "num": "VI",
+      "title": "Membaca foto dan dokumen",
+      "desc": "Kotak membaca teks dalam foto, imbasan dan PDF — dalam bahasa Rusia, Ukraine dan Inggeris — dan mencari dokumen melalui mana-mana perkataan di dalamnya. Penulis Sejarah mencadangkan fakta tentang keluarga anda daripada apa yang telah dibacanya; orang memutuskan sama ada ia betul."
+    },
+    {
+      "num": "VII",
+      "title": "Wajah dalam foto keluarga",
+      "desc": "Kotak boleh mengecam wajah dalam foto keluarga anda. Ia dimatikan secara lalai: hanya ketua keluarga atau penjaga perapian boleh menghidupkannya, dengan persetujuan orang dewasa dan, untuk kanak-kanak, penjaga mereka. Mesin hanya mencadangkan \"kelihatan seperti…\"; orang memberikan nama. Cap wajah tidak pernah meninggalkan komputer, dan sesiapa sahaja boleh memadam wajah mereka sendiri dengan satu butang."
+    },
+    {
+      "num": "VIII",
+      "title": "Kabin Keluarga — program khas",
+      "desc": "Program ROD dalam menu komputer anda: salasilah mengikut generasi, kad individu dengan tahun hayat, arkib dengan pratonton dan carian mengikut perkataan daripada foto, urusan keluarga, perbualan dengan pembantu. Teks besar dan tema gelap hanya satu butang. Orang dewasa log masuk dengan kod sekali guna yang dikeluarkan oleh kotak."
+    }
+  ],
+  "ustanovka_eyebrow": "Pemasangan",
+  "ustanovka_title": "Satu baris — dan kotak berada di rumah anda",
+  "ustanovka_p1": "ROD dipasang pada komputer Linux (Ubuntu dan sistem serupa) dengan satu arahan. Sebelum memasang, ia sendiri menyemak bahawa pakej yang dimuat turun betul-betul yang kami terbitkan, bukan pengganti. Kotak itu siap dalam satu atau dua minit; yang paling lama ialah memuat turun modelnya sendiri — 5 atau 21 GB. Jika sambungan terputus, jalankan baris yang sama sekali lagi: muat turun akan bersambung dari tempat ia berhenti.",
+  "ustanovka_p2": "Keluarga beta menerima pautan peribadi dengan kuncinya sendiri. Pautan itu berfungsi selama 30 hari untuk memuat turun; kotak yang dipasang selepas itu berfungsi untuk selama-lamanya.",
+  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<your key>/install.sh | sudo sh",
+  "ustanovka_dalee": "Selepas pemasangan, ketua keluarga memulakan keluarga dengan satu arahan — rod start — dan membuka program ROD dari menu komputer. Selepas itu semuanya dilakukan dalam tetingkap: tambah orang, masukkan foto pertama, hidupkan apa yang keluarga anda perlukan.",
+  "chestno_eyebrow": "Secara jujur — sebelum anda membuat keputusan",
+  "chestno_title": "Apa yang belum ada",
+  "chestno": [
+    "Linux sahaja. Windows dan Mac kemudian.",
+    "Salinan kedua pada cakera lain dibawa oleh manusia; kotak tidak melakukannya sendiri."
+  ],
+  "beta_eyebrow": "Beta",
+  "beta_title": "Kami mengambil beberapa keluarga dan bekerjasama dengan setiap satu secara peribadi",
+  "beta_p1": "Ini peringkat awal. Kami mencari keluarga yang mempunyai sesuatu untuk disimpan: arkib, sejarah, anak-anak yang akan mewarisinya. Tulis beberapa patah perkataan tentang keluarga anda, dan seorang manusia akan menjawab, bukan autoresponder.",
+  "beta_knopka": "Beritahu kami tentang keluarga anda",
+  "beta_tema": "ROD — beta untuk keluarga",
+  "razum_eyebrow": "Minda Sendiri",
+  "razum_title": "Model itu milik anda, dan peraturannya juga",
+  "razum_p1": "Kotak itu datang dengan modelnya sendiri dan memasangnya sendiri, mengikut memori komputer anda: yang lebih kecil (kira-kira 5 GB, memerlukan 8 GB memori bebas) atau yang lebih besar (kira-kira 21 GB, memerlukan 26 GB). Kedua-duanya terbuka, bebas daripada penapis orang lain, dan berfungsi tanpa internet. Tanpa kad grafik, jawapan ringkas mengambil masa beberapa saat, dan menyemak dokumen mengambil masa beberapa minit. Anda boleh menggantikan model itu dengan mana-mana model tempatan lain, ditala halus untuk keluarga anda, atau sambungkan model awan jika anda mahu: pintu ke luar itu kekal tertutup sehingga pemilik membukanya. Simpan beberapa model serentak, dan Penasihat akan bertanya setiap satu dan menunjukkan jawapan bersebelahan.",
+  "razum_p2": "Kotak itu hidup mengikut peraturan keluarga anda, bukan mengikut tetapan orang lain. Undang-undang dan keselamatan kanak-kanak mengatasi sebarang tetapan. Selebihnya diputuskan oleh keluarga: pembantu mana yang boleh buat apa, anak mana yang boleh akses apa, tindakan mana yang menunggu keputusan orang dewasa. Segala yang membezakan satu keluarga dengan keluarga lain adalah tetapan, bukan kod: pemilik mengubah, melanjutkan dan membentuk kotak itu mengikut keperluan.",
+  "dom_eyebrow": "Sedang dibina · Pembantu rumah",
+  "dom_title": "Rumah yang mengenali setiap orang melalui suara",
+  "dom_p1": "Langkah seterusnya ROD ialah pembantu rumah untuk seluruh keluarga. Ia mendengar siapa yang bercakap — ibu, ayah, nenek, anak — dan menjawab setiap seorang seperti diri mereka sendiri, dengan kebenaran dan ingatan masing-masing. Anda boleh bercakap dengannya, minta ia mengingatkan, menulis sesuatu, atau mencari sesuatu dalam arkib keluarga.",
+  "dom_p2": "Jika rumah anda mempunyai peranti pintar, pembantu itu mengendalikannya: lampu, pemanas, soket, bidai, penderia, perkakas. Ia bersambung melalui piawaian rumah pintar terbuka; kami tidak membuat gajet tertutup sendiri. Ia menguruskan rumah tangga: stor dan peti sejuk, senarai beli-belah, tarikh luput, bil, hari lahir, ubat mengikut jadual, kerja rumah.",
+  "dom_p3": "Perbezaan dengan pembesar suara syarikat besar: suara anda tidak pergi ke awan orang lain dan tidak disimpan; semua pemahaman berlaku pada komputer anda sendiri. Tindakan berbahaya — membuka kunci pintu, menghidupkan dandang, menutup gas — berlaku hanya atas keputusan orang dewasa, dan kanak-kanak ditolak mengikut peraturan keluarga anda.",
+  "dom_note": "Secara mudah: ingatan keluarga, peringatan dan kerja rumah sudah ada; kotak itu mengadakan perbualan suara jika pelayan pengecaman pertuturan berjalan pada komputer yang sama. Mengenali setiap orang melalui suara dan mengawal peranti sedang dibina. Kami akan menambah setiap keupayaan pada halaman ini pada hari ia terbukti.",
+  "more": "Baca lanjut",
+  "compare_more": "Tunjukkan semua perbezaan",
+  "desc": "Sistem rumah untuk seluruh keluarga: arkib, ingatan tentang orang keluarga dan urusan keluarga — pada komputer anda sendiri tanpa awan orang lain, atau pada nod hos terpencil keluarga di bawah jagaan Keluarga. Beta untuk keluarga.",
+  "tiers_cap": "Model mana yang sesuai dengan komputer anda",
+  "tiers_head": [
+    "Model",
+    "Muat turun",
+    "Memori bebas"
+  ],
+  "tiers": [
+    [
+      "Lebih kecil",
+      "kira-kira 5 GB",
+      "8 GB"
+    ],
+    [
+      "Lebih besar",
+      "kira-kira 21 GB",
+      "26 GB"
+    ]
+  ],
+  "ceny_title": "Pelan dan harga",
+  "ceny_p": "Nod hos untuk keluarga anda daripada $9.99 sebulan, atau kotak di rumah anda daripada $4,900. Beta, atas permintaan.",
+  "ceny_link": "Pelan dan harga"
+}

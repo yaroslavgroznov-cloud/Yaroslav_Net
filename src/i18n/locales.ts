@@ -12,11 +12,17 @@ export const LOCALES = [
   { code: "ar", label: "ع", name: "العربية", tag: "ar", og: "ar_AR", dir: "rtl" },
   { code: "hi", label: "हि", name: "हिन्दी", tag: "hi", og: "hi_IN", dir: "ltr" },
   { code: "zh", label: "中", name: "中文", tag: "zh-Hans", og: "zh_CN", dir: "ltr" },
+  { code: "ja", label: "JA", name: "日本語", tag: "ja", og: "ja_JP", dir: "ltr" },
+  { code: "ko", label: "KO", name: "한국어", tag: "ko", og: "ko_KR", dir: "ltr" },
+  { code: "id", label: "ID", name: "Bahasa Indonesia", tag: "id", og: "id_ID", dir: "ltr" },
+  { code: "vi", label: "VI", name: "Tiếng Việt", tag: "vi", og: "vi_VN", dir: "ltr" },
+  { code: "th", label: "TH", name: "ไทย", tag: "th", og: "th_TH", dir: "ltr" },
+  { code: "ms", label: "MS", name: "Bahasa Melayu", tag: "ms", og: "ms_MY", dir: "ltr" },
 ] as const;
 
 export type Locale = (typeof LOCALES)[number]["code"];
 /** Языки, чьи страницы собраны из src/pages/[lang]; у EN, RU и UK свои файлы страниц. */
-export const MIR = ["be", "de", "fr", "es", "yi", "ar", "hi", "zh"] as const satisfies readonly Locale[];
+export const MIR = ["be", "de", "fr", "es", "yi", "ar", "hi", "zh", "ja", "ko", "id", "vi", "th", "ms"] as const satisfies readonly Locale[];
 /** Правовые страницы: их текст утверждён на трёх языках, остальным языкам — английский. */
 export const PRAVO = ["en", "ru", "uk"] as const satisfies readonly Locale[];
 export const PRAVO_PATHS = ["/refund", "/rod/terms", "/rod/privacy"];

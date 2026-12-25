@@ -6,6 +6,17 @@ import PageHead from "./PageHead.astro";
 interface Props { t: any; locale: Locale }
 const { t, locale } = Astro.props;
 const g = t.guide;
+const examples: Partial<Record<Locale, [string, string]>> = {
+  ja: ["写真の裏の一言も一緒に", "「母方の祖母と、お盆に」。家での呼び名と名前の読み方を添え、日付が曖昧なら「頃」と残しましょう。"],
+  ko: ["가족이 쓰던 호칭도 기록하세요", "추석 사진에 ‘외할머니와 큰이모’라고 적혀 있다면 그대로 옮겨 보세요. 누가 그렇게 불렀는지, 날짜가 음력인지 양력인지도 함께 적어 두세요."],
+  zh: ["记下家里的称呼", "照片背面写着“清明，和外婆、舅舅一起”，就把原话留下来。注明是谁这样称呼他们的，日期用的是农历还是公历。"],
+  vi: ["Giữ cả cách xưng hô trong nhà", "Nếu bà kể “Tết ấy về thăm ông ngoại”, hãy ghi nguyên lời bà. Ghi thêm người kể và cho biết ngày tháng theo âm lịch hay dương lịch."],
+  th: ["เก็บคำเรียกขานในครอบครัวไว้ด้วย", "หากหลังภาพเขียนว่า “สงกรานต์ที่บ้านยาย” ให้เก็บข้อความเดิมไว้ ระบุว่าใครเป็นคนเขียนและปีที่บันทึกเป็น พ.ศ. หรือ ค.ศ."],
+  ms: ["Simpan panggilan dalam keluarga", "Jika catatan pada gambar menyebut “balik kampung bersama Tok”, simpan kata-kata itu. Catat siapa yang memanggilnya Tok dan kekalkan susunan nama asal."],
+  id: ["Simpan sapaan keluarga", "Jika di balik foto tertulis “mudik bersama Eyang”, simpan tulisan aslinya. Catat siapa yang memanggilnya Eyang dan tulis namanya sebagaimana ia menggunakannya, meski hanya satu kata."],
+  hi: ["रिश्ते का नाम भी सहेजें", "तस्वीर के पीछे ‘नानी के घर’ लिखा हो तो वही शब्द रखें। साथ में लिखें कि यह किसने लिखा था और तारीख किस कैलेंडर की है।"],
+};
+const example = examples[locale];
 ---
 
 <PageHead title={g.title} lead={g.lead} />
@@ -15,6 +26,7 @@ const g = t.guide;
     <ol>
       {g.steps.map((s: any) => <li><h2>{s.h}</h2><p>{s.p}</p></li>)}
     </ol>
+    {example && <aside><h2>{example[0]}</h2><p>{example[1]}</p></aside>}
     <aside>
       <p>{g.rod}</p>
       <a class="btn-house" href={`${prefixOf(locale)}/rod`}>{g.cta}</a>

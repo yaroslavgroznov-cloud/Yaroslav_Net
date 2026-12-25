@@ -1,0 +1,103 @@
+{
+  "title_tag": "Các gói và giá ROD — Gia đình Groznov",
+  "desc": "Các gói và giá ROD bằng USD: một nút lưu trữ cho gia đình bạn từ $9.99 một tháng, hoặc một hộp tại nhà từ $4,900. Bản beta, theo yêu cầu.",
+  "back": "← Về ROD",
+  "kicker": "ROD · các gói và giá",
+  "title": "Các gói và giá",
+  "lead": "ROD có thể sống ở hai nơi. Một hộp tại nhà bạn, hoặc một giấy phép cho chính máy tính của bạn: khi đó mọi thứ ở lại với bạn — không ở trong đám mây của người khác, và không có gì rời khỏi nhà. Nút của gia đình bạn do Gia đình Groznov giữ: khi đó thông tin của bạn được lưu trên máy chủ của nhà cung cấp dịch vụ lưu trữ của chúng tôi, dưới sự chăm sóc của chúng tôi. Dù cách nào, ROD vẫn thuộc về gia đình bạn, và bạn luôn có thể chuyển về nhà.",
+  "status_title": "Thành thật về tình trạng",
+  "status": "ROD đang trong giai đoạn beta. Các gia đình được tiếp nhận theo thứ tự, theo yêu cầu. Chúng tôi không đưa ra ngày cụ thể: hãy viết thư cho chúng tôi, và sẽ có người trả lời.",
+  "request": "Yêu cầu",
+  "subject": "ROD — yêu cầu",
+  "hosted_title": "Nút của gia đình bạn, do Gia đình Groznov lưu trữ",
+  "hosted_lead": "Nút riêng biệt của gia đình bạn, do Gia đình Groznov vận hành trên máy chủ của nhà cung cấp dịch vụ lưu trữ của chúng tôi: khóa mã hóa riêng, không chia sẻ gì với các gia đình khác. Thông tin của bạn do chủ sở hữu các máy chủ đó nắm giữ — dưới sự chăm sóc của chúng tôi, và chúng tôi chịu trách nhiệm với bạn về điều đó. Không có quảng cáo và không huấn luyện mô hình trên dữ liệu của bạn. Bất cứ lúc nào nút có thể chuyển về nhà bạn.",
+  "box_title": "Một nút tại nhà bạn",
+  "box_lead": "Một máy đặt trong nhà bạn với ROD đã cài đặt — hoặc một giấy phép cho chính máy tính của bạn. Kho lưu trữ ở lại với bạn, không ở trong đám mây của người khác, và không có gì rời khỏi nhà trừ khi bạn tự mở cửa. Bản sao lưu Chăm sóc chỉ rời khỏi nhà khi được mã hóa bằng khóa của bạn: ngay cả chúng tôi cũng không thể đọc được.",
+  "per_month": "/ tháng",
+  "per_year": "/ năm",
+  "or": "hoặc",
+  "annual_note": "Thanh toán theo năm ≈ 2 tháng miễn phí.",
+  "once": "một lần",
+  "plus": "cộng",
+  "plans": {
+    "hearth": {
+      "name": "Hearth",
+      "features": [
+        "Tối đa 6 người",
+        "100 GB",
+        "Kho lưu trữ, dòng thời gian và cây gia đình",
+        "Người lưu trữ AI (văn bản)",
+        "Ghi âm phỏng vấn kèm bản chép lại, không giới hạn",
+        "Xuất dữ liệu bất cứ lúc nào"
+      ]
+    },
+    "family": {
+      "name": "Family",
+      "features": [
+        "Tối đa 15 người",
+        "500 GB",
+        "Mọi thứ trong Hearth",
+        "Người phỏng vấn AI bằng giọng nói, 30 phút mỗi tháng",
+        "Sách Gia đình dạng PDF",
+        "Người thừa kế đáng tin cậy",
+        "Bàn gia đình"
+      ]
+    },
+    "dynasty": {
+      "name": "Dynasty",
+      "features": [
+        "Tối đa 40 người, nhiều nhánh",
+        "1 TB",
+        "Người phỏng vấn AI bằng giọng nói, 90 phút mỗi tháng",
+        "Dấu thời gian OpenTimestamps trên các tài liệu quan trọng (10 mỗi tháng)",
+        "Hỗ trợ ưu tiên"
+      ]
+    },
+    "home": {
+      "name": "Nút Nhà",
+      "extra": "Chăm sóc",
+      "features": [
+        "Máy loại AMD Strix Halo, 128 GB",
+        "Hệ điều hành đã cài đặt",
+        "Chuyển kho lưu trữ và thiết lập",
+        "Chăm sóc: cập nhật, bản sao lưu mã hóa ngoài nhà 1 TB, hỗ trợ"
+      ],
+      "note": "Không có Chăm sóc, nút hoạt động cục bộ và dữ liệu ở lại với gia đình."
+    },
+    "twin": {
+      "name": "Nút Đôi",
+      "extra": "Chăm sóc",
+      "features": [
+        "Hai nút ở hai ngôi nhà của gia đình, sao chép lẫn nhau",
+        "Mọi thứ trong Nút Nhà"
+      ]
+    },
+    "own": {
+      "name": "Phần cứng riêng",
+      "extra": "cập nhật",
+      "features": [
+        "Giấy phép cho máy của bạn, từ 64 GB bộ nhớ hợp nhất",
+        "Cài đặt theo hướng dẫn hoặc từ xa"
+      ]
+    }
+  },
+  "wayhome_title": "Đường về nhà",
+  "wayhome": "Một gia đình trên đám mây có thể chuyển vào hộp toàn bộ, bất cứ lúc nào. Sáu tháng đăng ký đã thanh toán được tính vào giá của hộp.",
+  "hardware_title": "Cách thanh toán hộp",
+  "hardware": "Giá của hộp bao gồm máy. Người bán xuất hóa đơn máy trực tiếp (chuyển khoản ngân hàng hoặc tiền mã hóa); giấy phép và dịch vụ được thanh toán bằng thẻ qua Paddle.",
+  "prices_a": "Giá tính bằng USD. Có thể áp dụng thuế khi thanh toán. Hoàn tiền — ",
+  "refund_link": "Chính sách hoàn tiền",
+  "prices_b": ".",
+  "refund_href": "/refund",
+  "terms_link": "Điều khoản dịch vụ",
+  "privacy_link": "Chính sách quyền riêng tư",
+  "jsonld_name": "ROD — hệ thống tại nhà cho gia đình",
+  "jsonld_desc": {
+    "hearth": "Nút lưu trữ, tối đa 6 người, 100 GB",
+    "family": "Nút lưu trữ, tối đa 15 người, 500 GB",
+    "dynasty": "Nút lưu trữ, tối đa 40 người, 1 TB",
+    "home": "Nút Nhà: giá một lần bao gồm máy; dịch vụ Chăm sóc $49 mỗi tháng hoặc $490 mỗi năm",
+    "twin": "Nút Đôi: hai nút có sao chép; dịch vụ Chăm sóc $79 mỗi tháng",
+    "own": "Giấy phép cho phần cứng của bạn; cập nhật $19 mỗi tháng"
+  }
+}

@@ -1,4 +1,5 @@
 ---
+import visits from "../i18n/visits.json";
 import { estateUrl } from "../lib/house-resources";
 import type { Locale } from "../i18n/locales";
 import type en from "../i18n/en.json";
@@ -15,6 +16,8 @@ const e = t.home.estate;
       <h2 class="display" id="estate-title">Estate</h2>
       <p class="intro">{e.body}</p>
       <a class="btn-house cta-button" href={estateUrl(locale)}>{e.cta}</a>
+      <h3><a href={estateUrl(locale).replace(/\/$/, "") + "/visits"}>{visits[locale][0]} →</a></h3>
+      <p>{visits[locale][1]}</p>
     </div>
     <fieldset>
       <legend class="sr-only">{e.title}</legend>

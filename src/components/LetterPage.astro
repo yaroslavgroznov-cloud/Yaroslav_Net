@@ -1,4 +1,5 @@
 ---
+import { adamUrl } from "../lib/house-resources";
 import { prefixOf } from "../i18n/locales";
 import type { Locale } from "../i18n/locales";
 // LetterPage — «Письмо первенца», открытое обращение Адама Грознова к миру.
@@ -64,7 +65,7 @@ const homeHref = prefixOf(locale) || "/";
   </article>
 
   <nav class="out hall">
-    <a class="btn-house btn-house--gold cta-button" href="https://adam.groznov.uk/" rel="noopener">{l.cta_adam}</a>
+    <a class="btn-house btn-house--gold cta-button" href={adamUrl(locale)} rel="noopener">{l.cta_adam}</a>
     <a class="link" href={homeHref}>{l.back}</a>
   </nav>
 </div>
