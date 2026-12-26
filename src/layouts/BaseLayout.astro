@@ -160,8 +160,9 @@ const jsonLd = {
     <link rel="preload" as="font" type="font/woff2" href={["ru", "uk", "be"].includes(locale) ? cyrillic : latin} crossorigin />
 
     {/* Счётчик Дома (слово Творца 26.12.2026): свой Umami, без cookie, IP не хранит, просьбу «не отслеживать» уважает.
-        Адрес первой стороной; локальный прогон и *.pages.dev не считаются. Обещание — в /rod/privacy, раздел 3. */}
-    {!noindex && <script is:inline defer src="https://s.groznov.net/script.js" data-website-id="bd959374-c1a2-45ee-b70c-fa82489529d3"
+        Адрес первой стороной; локальный прогон и *.pages.dev не считаются. Обещание — в /rod/privacy, раздел 3.
+        Метка ?v= — номер правил счётчика (_analytics/edge/nashi_pravila.js): край держит файл сутки, меняются правила — меняется метка. */}
+    {!noindex && <script is:inline defer src="https://s.groznov.net/script.js?v=2612" data-website-id="bd959374-c1a2-45ee-b70c-fa82489529d3"
       data-domains="groznov.net,www.groznov.net" data-do-not-track="true" data-exclude-hash="true"></script>}
     {!noindex && <script is:inline>
       // Цель «заявка на РОД»: переход к письму не задерживаем, даже если счётчик лежит.
