@@ -32,6 +32,11 @@ const root = prefixOf(locale) || "/";
   <link rel="icon" href="/favicon.svg"/>
   <link rel="canonical" href={url(locale)}/>
   <link rel="stylesheet" href="/garden/style.css"/>
+  <script is:inline>
+    // Тема до первой отрисовки: по часам гостя или по его выбору на сайте
+    (function(){var p="auto";try{var v=localStorage.getItem("groznov.theme");if(v==="dark"||v==="light")p=v}catch(e){}
+      var h=new Date().getHours(),d=document.documentElement;d.dataset.themePref=p;d.dataset.theme=p==="auto"?(h>=19||h<7?"dark":"light"):p})();
+  </script>
   <script is:inline type="module" src="/garden/play.js"></script>
 </head>
 <body>
@@ -40,13 +45,18 @@ const root = prefixOf(locale) || "/";
     <nav>{LOCALES.map((l) => <a href={prefixOf(l.code) + "/sad"} lang={l.tag} hreflang={l.tag} title={l.name} aria-current={l.code === locale ? "page" : undefined}>{l.label}</a>)}</nav>
   </header>
   <main>
-    <div class="heading"><h1>{title}</h1><span id="year"></span></div>
+    <div class="heading"><h1>{title}</h1><span id="year"></span><span id="tools"><button id="sound"></button><button id="theme"></button></span></div>
     <div id="board">
       <div>
         <div id="view">
-          <canvas width="1600" height="800" aria-hidden="true"></canvas>
+          <canvas width="1600" height="800" tabindex="-1"></canvas>
           <div id="spots"></div>
+          <div id="say" hidden></div>
+          <div id="hud" hidden></div>
+          <div id="fun-card" role="dialog" hidden></div>
         </div>
+        <p id="fun-hint"></p>
+        <div id="funs"></div>
         <div id="stats"></div>
         <div id="forecast"></div>
         <p id="inventory"></p>

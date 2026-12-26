@@ -53,5 +53,22 @@
   "unsaved": "Enregistrez dans un fichier — sauvegarde automatique indisponible",
   "offline": "Prêt hors connexion",
   "online": "Reconnectez-vous pour recharger",
-  "year": "Année"
+  "year": "Année",
+  "theme": "Auto|Jour|Nuit",
+  "sound": "Son",
+  "tip": "Cliquez sur la cour, un personnage ou un repère. Le gardien de cette génération s’y rendra.",
+  "fun": "Jeux de la cour",
+  "games": "Cache-cache|Les choucas|Attrapez les pommes|Bataille de boules de neige",
+  "how": "Les enfants et le chat se cachent dans la cour et montrent le bout du nez un instant. Cliquez tant qu’ils sont visibles. Laissez la poule tranquille.|Maintenez le bouton de la souris pour chasser les choucas de l’arbre au jet d’eau. N’éclaboussez pas maman.|Déplacez le panier avec la souris. Une pomme d’or compte triple. Laissez tomber le nid de guêpes.|Visez avec la souris et lancez. Vous pouvez toucher une boule de neige en plein vol. Le bouton droit vous abrite derrière un mur.",
+  "keys": "Clavier : flèches pour viser, Entrée pour lancer, Espace pour s’abriter.",
+  "arrows": "Clavier : flèches et Entrée.",
+  "start": "Commencer",
+  "more": "Rejouer",
+  "leave": "Retour dans la cour",
+  "score": "Score",
+  "best": "Record",
+  "pause": "En pause. Cliquez pour reprendre",
+  "cover": "S’abriter",
+  "gift": "+1 planche pour une bonne partie",
+  "lines": "Cet arbre est-il plus vieux que moi ?|Je parie que je peux grimper tout en haut !|Ce soir, nous nous retrouverons tous autour de la même table.|Il faut réparer le perron avant la pluie.|On plante un pépin pour plus tard. Les petits-enfants aussi.|J’ai posé ce portillon avec mon père.|Ouaf !|Ronron…|Cot-cot ?|Bien visé ! Attention maintenant !"
 }

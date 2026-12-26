@@ -8,7 +8,7 @@ export function start(seed=0) {
     ;[weather[j],weather[j+1]]=[weather[j+1],weather[j]]
   }
   return {turn:0,stage:'plant',stats:[1,1,1,2],site:null,work:[],buildings:[],
-    notes:[],skill:null,weather,years:[],ending:null}
+    notes:[],fun:[],skill:null,weather,years:[],ending:null}
 }
 export function loss(s){
   const event=s.weather[s.turn]
@@ -21,16 +21,18 @@ export function loss(s){
 }
 export function choices(s){
   const three=[0,1,2]
+  // «fun» — доска за удачную забаву, одна на поколение. Кнопки нет: ход записывает сама забава.
+  const fun=s.turn<12 && s.stats[3]<5 && !s.fun.includes(chapter(s)) ? ['fun'] : []
   if(s.stage==='plant') return three.map(i=>'plant'+i)
-  if(s.stage==='winter') return three.map(i=>'teach'+i)
+  if(s.stage==='winter') return [...three.map(i=>'teach'+i),...fun]
   if(s.stage==='frame') return three.filter(i=>s.stats[i]===Math.max(...s.stats.slice(0,3))).map(i=>'frame'+i)
   if(s.stage==='end') return []
-  if(s.work.length===2) return ['lamp']
+  if(s.work.length===2) return ['lamp',...fun]
   const options=['tend','craft','meet','rest']
   if(loss(s)) options.push('help')
   if(s.stats[3]>=2) for(const i of three) if(!s.buildings.includes(i)) options.push('build'+i)
   if(s.stats[2]>=2 && !s.notes.some(n=>n.chapter===chapter(s))) options.push('note0','note1')
-  return options.filter(a=>!s.work.includes(a.replace(/\d$/,'')))
+  return [...options.filter(a=>!s.work.includes(a.replace(/\d$/,''))),...fun]
 }
 export function play(state,action){
   if(!choices(state).includes(action)) throw Error('Invalid move')
@@ -46,6 +48,9 @@ export function play(state,action){
   }else if(job==='teach'){
     s.skill=index
     s.stage='work'
+  }else if(job==='fun'){
+    s.fun.push(chapter(s))
+    change(3,1)
   }else if(job==='frame'){
     s.ending=index
     s.stage='end'
@@ -74,7 +79,7 @@ export function play(state,action){
   return s
 }
 export function replay(save){
-  if(!Number.isInteger(save?.seed)||save.seed<0||save.seed>7||!Array.isArray(save.moves)||save.moves.length>40) throw Error('Invalid save')
+  if(!Number.isInteger(save?.seed)||save.seed<0||save.seed>7||!Array.isArray(save.moves)||save.moves.length>44) throw Error('Invalid save')
   return save.moves.reduce(play,start(save.seed))
 }
 export function checkpoint(moves,generation){

@@ -53,5 +53,22 @@
   "unsaved": "Lưu vào tệp — tự động lưu không khả dụng",
   "offline": "Sẵn sàng ngoại tuyến",
   "online": "Kết nối lại để tải lại",
-  "year": "Năm"
+  "year": "Năm",
+  "theme": "Tự động|Ngày|Đêm",
+  "sound": "Âm thanh",
+  "tip": "Nhấp vào sân, một người hoặc dấu mốc. Người giữ ký ức của thế hệ này sẽ bước tới đó.",
+  "fun": "Trò chơi ngoài sân",
+  "games": "Trốn tìm|Đuổi quạ|Hứng táo|Ném tuyết",
+  "how": "Lũ trẻ và chú mèo trốn quanh sân rồi thò đầu ra chốc lát. Hãy nhấp chuột ngay khi thấy. Đừng đụng vào gà mái.|Giữ nút chuột để xịt nước đuổi lũ quạ gáy khỏi cây táo. Cẩn thận kẻo làm ướt mẹ.|Di chuyển rổ theo chuột. Táo vàng tính điểm gấp ba. Hãy tránh tổ ong bắp cày.|Ngắm bằng chuột rồi ném. Có thể bắn hạ bóng tuyết đang bay tới. Nhấp chuột phải để nấp sau tường.",
+  "keys": "Bàn phím: các phím mũi tên để ngắm, Enter để ném, Phím cách để nấp.",
+  "arrows": "Bàn phím: các phím mũi tên và Enter.",
+  "start": "Bắt đầu",
+  "more": "Chơi lại",
+  "leave": "Quay lại sân",
+  "score": "Điểm",
+  "best": "Kỷ lục",
+  "pause": "Tạm dừng. Nhấp để tiếp tục",
+  "cover": "Nấp",
+  "gift": "+1 tấm ván cho ván chơi hay",
+  "lines": "Cây này nhiều tuổi hơn con không?|Cá là tớ trèo được lên tận ngọn đấy!|Tối nay cả gia đình mình sẽ quây quần chung một bàn.|Phải sửa lại hiên nhà trước mùa mưa thôi.|Gieo hạt là để dành cho mai sau. Nuôi cháu cũng vậy.|Cha và ta đã cùng nhau dựng cánh cổng này.|Gâu!|Grừ…|Cục tác?|Trúng rồi! Coi chừng đấy!"
 }

@@ -53,5 +53,22 @@ export default {
  "unsaved": "Guarda en archivo: el autoguardado no está disponible",
  "offline": "Listo sin conexión",
  "online": "Conéctate de nuevo para recargar",
- "year": "Año"
+ "year": "Año",
+ "theme": "Auto|Día|Noche",
+ "sound": "Sonido",
+ "tip": "Haga clic en el patio, en una persona o en un marcador. El guardián de esta generación se acercará hasta allí.",
+ "fun": "Juegos del patio",
+ "games": "Las escondidas|Grajillas|Atrapar manzanas|Guerra de nieve",
+ "how": "Los niños y el gato se esconden por el patio y se asoman un instante. Haga clic mientras estén a la vista. Deje tranquila a la gallina.|Mantenga pulsado el botón del ratón y espante a las grajillas del árbol con un chorro de agua. No moje a la madre.|Mueva la cesta con el ratón. Una manzana dorada vale el triple. Deje caer el avispero.|Apunte con el ratón y lance. Puede derribar una bola de nieve en pleno vuelo. Con el botón derecho se resguarda tras un muro.",
+ "keys": "Teclado: flechas para apuntar, Enter para lanzar, Espacio para cubrirse.",
+ "arrows": "Teclado: flechas y Enter.",
+ "start": "Comenzar",
+ "more": "Jugar de nuevo",
+ "leave": "Volver al patio",
+ "score": "Puntos",
+ "best": "Récord",
+ "pause": "En pausa. Haga clic para continuar",
+ "cover": "Cubrirse",
+ "gift": "+1 tabla por una buena partida",
+ "lines": "¿Este árbol es más viejo que yo?|¡Apuesto a que trepo hasta la copa!|Esta noche nos sentaremos todos a la misma mesa.|Hay que reparar el porche antes de que llueva.|Uno planta una semilla pensando en el mañana. Con los nietos pasa igual.|Mi padre y yo colocamos esta portilla.|¡Guau!|Rrrr…|¿Clo-clo?|¡Buen tiro! ¡Ahora verás!"
 }
