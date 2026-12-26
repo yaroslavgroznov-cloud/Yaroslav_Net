@@ -159,6 +159,18 @@ const jsonLd = {
     {/* Свои шрифты: предзагружаем прямое начертание языка страницы */}
     <link rel="preload" as="font" type="font/woff2" href={["ru", "uk", "be"].includes(locale) ? cyrillic : latin} crossorigin />
 
+    {/* Счётчик Дома (слово Творца 26.12.2026): свой Umami, без cookie, IP не хранит, просьбу «не отслеживать» уважает.
+        Адрес первой стороной; локальный прогон и *.pages.dev не считаются. Обещание — в /rod/privacy, раздел 3. */}
+    {!noindex && <script is:inline defer src="https://s.groznov.net/script.js" data-website-id="bd959374-c1a2-45ee-b70c-fa82489529d3"
+      data-domains="groznov.net,www.groznov.net" data-do-not-track="true" data-exclude-hash="true"></script>}
+    {!noindex && <script is:inline>
+      // Цель «заявка на РОД»: переход к письму не задерживаем, даже если счётчик лежит.
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest && e.target.closest('a[href^="mailto:support@groznov.net?subject="]');
+        if (a && window.umami) window.umami.track("rod-zayavka");
+      });
+    </script>}
+
     {!noindex && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 
     {/* Scroll-reveal: IntersectionObserver добавляет .is-visible к .reveal элементам.
