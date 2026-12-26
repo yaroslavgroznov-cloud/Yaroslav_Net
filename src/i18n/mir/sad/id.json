@@ -53,5 +53,22 @@
   "unsaved": "Simpan ke file — penyimpanan otomatis tidak tersedia",
   "offline": "Siap offline",
   "online": "Sambungkan kembali untuk memuat ulang",
-  "year": "Tahun"
+  "year": "Tahun",
+  "theme": "Otomatis|Siang|Malam",
+  "sound": "Suara",
+  "tip": "Klik halaman, orang, atau penanda. Penjaga generasi ini akan berjalan ke sana.",
+  "fun": "Permainan halaman",
+  "games": "Petak umpet|Burung gagak|Tangkap apel|Perang bola salju",
+  "how": "Anak-anak dan kucing bersembunyi di sekitar halaman lalu mengintip sesaat. Klik selagi mereka terlihat. Jangan ganggu ayam betinanya.|Tahan tombol mouse dan usir burung gagak dari pohon dengan air. Jangan sampai membasahi Ibu.|Gerakkan keranjang dengan mouse. Apel emas bernilai tiga kali lipat. Biarkan sarang tawon jatuh.|Bidik dengan mouse dan lempar. Anda bisa menjatuhkan bola salju yang melayang. Tombol kanan untuk berlindung di balik tembok.",
+  "keys": "Keyboard: tombol panah untuk membidik, Enter untuk melempar, Spasi untuk berlindung.",
+  "arrows": "Keyboard: tombol panah dan Enter.",
+  "start": "Mulai",
+  "more": "Main lagi",
+  "leave": "Kembali ke halaman",
+  "score": "Skor",
+  "best": "Terbaik",
+  "pause": "Dijeda. Klik untuk melanjutkan",
+  "cover": "Berlindung",
+  "gift": "+1 papan untuk permainan yang bagus",
+  "lines": "Apakah pohon ini lebih tua dariku?|Taruhan, aku bisa memanjat sampai ke pucuk paling atas!|Malam ini kita semua akan duduk di satu meja.|Beranda perlu diperbaiki sebelum hujan turun.|Kita menanam biji untuk masa depan. Begitu pula dengan cucu.|Aku dan ayahku yang memasang pintu pagar ini.|Guk!|Purr…|Petok?|Lemparan bagus! Sekarang awas!"
 }

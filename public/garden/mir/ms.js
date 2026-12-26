@@ -53,5 +53,22 @@ export default {
  "unsaved": "Simpan ke fail — autosimpan tidak tersedia",
  "offline": "Sedia luar talian",
  "online": "Sambung semula untuk muat semula",
- "year": "Tahun"
+ "year": "Tahun",
+ "theme": "Auto|Siang|Malam",
+ "sound": "Bunyi",
+ "tip": "Klik pada laman, watak atau penanda. Penjaga generasi ini akan berjalan ke sana.",
+ "fun": "Permainan laman",
+ "games": "Sorok-sorok|Burung gagak|Sambut epal|Perang bola salji",
+ "how": "Anak-anak dan kucing bersembunyi di laman dan menjengah seketika. Klik selagi kelihatan. Jangan usik ayam.|Tahan butang tetikus dan halau burung gagak dari pokok dengan pancutan air. Jangan sampai terkena ibu.|Gerakkan bakul dengan tetikus. Epal emas bernilai tiga kali ganda. Biarkan sarang tebuan jatuh.|Sasar dengan tetikus dan baling. Bola salji yang melayang boleh ditembak jatuh. Butang kanan untuk berlindung di sebalik tembok.",
+ "keys": "Papan kekunci: anak panah untuk menyasar, Enter untuk membaling, Space untuk berlindung.",
+ "arrows": "Papan kekunci: anak panah dan Enter.",
+ "start": "Mula",
+ "more": "Main semula",
+ "leave": "Kembali ke laman",
+ "score": "Markah",
+ "best": "Rekod",
+ "pause": "Dijeda. Klik untuk sambung",
+ "cover": "Berlindung",
+ "gift": "+1 papan untuk permainan yang baik",
+ "lines": "Pokok ini lebih tua daripada sayakah?|Agaknya saya boleh panjat sampai ke pucuk tak!|Malam ini kita semua akan makan semeja.|Serambi ini perlu dibaiki sebelum musim hujan.|Kita menanam benih untuk masa hadapan. Begitu juga dengan cucu-cucu.|Saya pasang pintu pagar ini bersama ayah dahulu.|Guk!|Purr…|Kok-kok?|Balingan yang tepat! Jaga-jaga sekarang!"
 }

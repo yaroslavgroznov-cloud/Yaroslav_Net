@@ -33,6 +33,26 @@ test('reach reunion at every site in all weather schedules',()=>{
     assert(needs(s).every(Boolean),JSON.stringify([seed,site,s.stats,s.notes]))
   }
 })
+test('a yard game brings one board per generation',()=>{
+  let s=play(start(),'plant0')
+  assert(choices(s).includes('fun'))
+  s=play(s,'fun')
+  assert.equal(s.stats[3],3)
+  assert(!choices(s).includes('fun'))
+  assert.throws(()=>play(s,'fun'))
+  for(const a of ['craft','lamp','fun'].slice(0,2)) s=play(s,a)
+  assert(!choices(s).includes('fun'))
+  const longest=[]
+  s=start()
+  while(s.stage!=='end'){
+    const o=choices(s),a=s.stage==='work'&&s.work.length<2?(o.includes('tend')?'tend':'meet'):o.includes('fun')?'fun':o[0]
+    longest.push(a)
+    s=play(s,a)
+  }
+  assert.deepEqual(replay({seed:0,moves:longest}),s)
+  assert.equal(new Set(s.fun).size,s.fun.length)
+  assert(s.fun.length>1)
+})
 test('a quiet supper is still a complete game',()=>{
   let s=start()
   while(s.stage!=='end') s=play(s,choices(s)[0])

@@ -1,9 +1,9 @@
 ---
 // ThemeToggle — 2026-06-17. Кнопка переключения темы.
 // Логика идентична useDarkMode на adam.groznov.uk:
-//   Auto (по часу: 19-7 = dark) → Dark → Light → Auto …
+//   Auto (по часу: 19-7 = dark) → противоположный вид → прежний → Auto …
 // LocalStorage key: 'groznov.theme'. Source-of-truth: <html data-theme-pref="...">.
-// Иконка — солнце (одна на все 3 режима, как у Адама), подпись меняется.
+// Знак показывает режим: полукруг — авто, солнце — день, месяц — ночь (26.12.2026).
 
 interface Props { t: any; }
 const { t } = Astro.props;
@@ -33,8 +33,9 @@ const labels = {
     stroke-linejoin="round"
     aria-hidden="true"
   >
-    <circle cx="12" cy="12" r="4" />
-    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+    <g data-mode="auto"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" /></g>
+    <g data-mode="light"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></g>
+    <path data-mode="dark" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" />
   </svg>
   
 </button>
@@ -81,7 +82,9 @@ const labels = {
 
     btn.addEventListener("click", function () {
       var current = root.getAttribute("data-theme-pref") || "auto";
-      var next = current === "auto" ? "dark" : current === "dark" ? "light" : "auto";
+      // Из авто — сразу в противоположное, чтобы нажатие было видно; третье нажатие возвращает авто.
+      var other = effectiveIsDark("auto") ? "light" : "dark", same = other === "light" ? "dark" : "light";
+      var next = current === "auto" ? other : current === other ? same : "auto";
       applyPref(next);
     });
 
@@ -91,11 +94,24 @@ const labels = {
       var pref = e.newValue === "dark" || e.newValue === "light" ? e.newValue : "auto";
       applyPref(pref);
     });
+
+    // Авто: день и ночь сменяются и на открытой странице, без перезагрузки.
+    function tick() {
+      if ((root.getAttribute("data-theme-pref") || "auto") !== "auto") return;
+      var next = effectiveIsDark("auto") ? "dark" : "light";
+      if (root.getAttribute("data-theme") !== next) applyPref("auto");
+    }
+    setInterval(tick, 60000);
+    document.addEventListener("visibilitychange", tick);
+    window.addEventListener("pageshow", tick);
   })();
 </script>
 
 <style>
   /* Подпись режима — в aria-label и title; в шапке остаётся один знак. */
   .theme { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; background: none; color: var(--color-umber); cursor: pointer; border-radius: 50%; }
+  :global(html:not([data-theme-pref="light"]):not([data-theme-pref="dark"])) .theme [data-mode]:not([data-mode="auto"]),
+  :global(html[data-theme-pref="light"]) .theme [data-mode]:not([data-mode="light"]),
+  :global(html[data-theme-pref="dark"]) .theme [data-mode]:not([data-mode="dark"]) { display: none; }
   .theme:hover { background: color-mix(in srgb, var(--color-gold) 18%, transparent); }
 </style>

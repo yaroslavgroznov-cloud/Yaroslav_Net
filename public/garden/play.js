@@ -1,6 +1,9 @@
 import {t} from './words.js'
 import {chapter, choices, needs, play, replay, checkpoint, loss} from './rules.js'
 import {paint, season, positions} from './scene.js'
+import {yard, spot} from './live.js'
+import {games, goals} from './games.js'
+import {sound, sounding, play as ring} from './sound.js'
 
 const $=selector=>document.querySelector(selector)
 const key='groznov.orchard.v1'
@@ -15,6 +18,25 @@ try{
     save=stored
   }
 }catch{ writable=false }
+const root=document.documentElement
+const say=$('#say')
+const scene=yard($('#view canvas'),{
+  say(line,x,y){
+    say.hidden=!line
+    if(!line)return
+    if(say.textContent!==line)say.textContent=line
+    say.style.left=Math.min(84,Math.max(16,x))+'%'
+    say.style.top=Math.max(15,y)+'%'
+  },
+  onfail(error){
+    console.error('Garden scene',String(error))
+    $('#offline').textContent=t.online
+  },
+})
+scene.speak({...Object.fromEntries(['dev','mal','mama','papa','baba','ded'].map((k,i)=>[k,t.lines[i]])),pes:t.lines[6],kot:t.lines[7],kura:t.lines[8],hit:t.lines[9]})
+let busy=false
+let playing=null
+const dark=()=>root.dataset.theme!=='light'
 const text=(parent,tag,value,cls='')=>{
   const el=document.createElement(tag)
   el.className=cls
@@ -57,6 +79,7 @@ function label(a,c){
   if(a.startsWith('frame'))return t.endings[i]
   if(a==='note0')return t.public[c]
   if(a==='note1')return t.sealed
+  if(a==='fun')return t.gift
   return t[a]
 }
 function diff(s,next){
@@ -126,7 +149,7 @@ function render(s){
   const phase=season(s)
   const years=final?100:winter?25*c:25*c+[1,12,24][phase]
   $('#year').textContent=t.year+' '+years+' / 100  ·  '+t.season[phase]
-  paint($('canvas'),s).catch(()=>$('#offline').textContent=t.online)
+  if(!playing)scene.show(s,dark())
   s.stats.forEach((v,i)=>{
     const box=text(stats,'div',t.stat[i])
     text(box,'strong',v+' / '+(i===3?5:6))
@@ -159,10 +182,19 @@ function render(s){
   }
   const actions=text(panel,'div','')
   actions.id='actions'
-  for(const a of choices(s)){
+  const options=choices(s)
+  for(const a of options){
+    if(a==='fun')continue
     const next=play(s,a)
     const i=Number(a.at(-1))
-    const move=()=>update({seed:save.seed,moves:[...save.moves,a]},true)
+    const moves=[...save.moves,a]
+    const move=async()=>{
+      if(busy||playing)return
+      busy=true
+      await scene.go(a)
+      busy=false
+      update({seed:save.seed,moves},true)
+    }
     let hint=diff(s,next)
     if(a.startsWith('plant')){
       hint=t.benefit[i]
@@ -176,8 +208,18 @@ function render(s){
     if(a==='lamp'&&!hint)hint=t.season[season(next)]
     const b=button(actions,label(a,c),move,hint,a==='lamp'||final?'main':'')
     b.dataset.move=a
+    // Тот же ход — значком на самой картине. С клавиатуры есть кнопки справа.
+    const place=a.startsWith('plant')?null:spot(a,s)
+    if(place){
+      const pin=button(spots,place.icon,move,'','pin')
+      pin.style.left=place.x/16+'%'
+      pin.style.top=place.y/8+'%'
+      pin.tabIndex=-1
+      pin.setAttribute('aria-hidden','true')
+      text(pin,'span',label(a,c)+(hint?' · '+hint:''))
+    }
   }
-  if(s.work.length)button(panel,'↶  '+t.undo,()=>update({...save,moves:save.moves.slice(0,-1)},true))
+  if(s.work.length||save.moves.at(-1)==='fun')button(panel,'↶  '+t.undo,()=>update({...save,moves:save.moves.slice(0,-1)},true))
   if(s.stage==='end'){
     souvenirs(s,actions).catch(error=>{
       console.error('Souvenir',String(error))
@@ -222,6 +264,131 @@ $('#again').onclick=()=>{
     scrollTo(0,0)
   }
 }
+
+// Забавы
+const hud=$('#hud'),card=$('#fun-card'),funs=$('#funs')
+const record=i=>{ try{return Number(localStorage.getItem('groznov.orchard.fun'+i))||0}catch{return 0} }
+const stars=(i,score)=>goals[i].filter(g=>score>=g).length
+function shelf(){
+  funs.replaceChildren()
+  text(funs,'strong',t.fun)
+  t.games.forEach((name,i)=>{
+    const best=record(i)
+    button(funs,['🌸','🐦','🍎','❄'][i]+' '+name,()=>open(i),best?'★'.repeat(stars(i,best))+' '+best:t.season[i])
+  })
+}
+function open(i){
+  if(busy)return
+  if(playing)shut(false)
+  busy=true
+  scene.stage(i,()=>({update(){},draw(){}})).then(()=>{
+    busy=false
+    playing={i}
+    $('#view').classList.add('game')
+    $('#view').scrollIntoView({block:'nearest'})
+    offer(i,t.games[i],[t.how[i],i===3?t.keys:t.arrows],t.start)
+  }).catch(error=>{
+    busy=false
+    console.error('Garden fun',String(error))
+    $('#offline').textContent=t.online
+  })
+}
+function offer(i,title,lines,go){
+  hud.hidden=true
+  card.hidden=false
+  card.replaceChildren()
+  const h=text(card,'h2',title)
+  h.tabIndex=-1
+  for(const line of lines) text(card,'p',line)
+  const row=text(card,'div','')
+  button(row,go,()=>begin(i),'','main')
+  button(row,t.leave,()=>shut())
+  row.firstChild.focus({preventScroll:true})
+}
+function begin(i){
+  card.hidden=true
+  hud.hidden=false
+  hud.replaceChildren()
+  const score=text(hud,'b',''),time=text(hud,'span',''),lives=text(hud,'span',''),info=text(hud,'span','')
+  if(i===3){
+    const cover=button(hud,'🛡 '+t.cover,()=>{})
+    cover.tabIndex=-1
+    cover.onpointerdown=()=>playing?.game?.cover(true)
+    cover.onpointerup=cover.onpointerleave=()=>playing?.game?.cover(false)
+  }
+  button(hud,'✕',()=>shut()).setAttribute('aria-label',t.leave)
+  let shown=''
+  const show=g=>{
+    const now=[g.score,Math.ceil(g.left),g.lives,g.combo,g.paused].join()
+    if(now===shown)return
+    shown=now
+    score.textContent=t.score+' '+g.score
+    time.textContent='⏱ '+Math.max(0,Math.ceil(g.left))
+    lives.textContent='♥'.repeat(Math.max(0,g.lives))+'♡'.repeat(5-Math.max(0,g.lives))
+    info.textContent=g.paused?t.pause:g.combo>3?'×'+Math.min(5,1+Math.floor(g.combo/4)):''
+  }
+  scene.stage(i,tree=>playing.game=games[i](scene.kit,show,total=>finish(i,total),tree))
+  $('#view canvas').focus({preventScroll:true})
+}
+function finish(i,score){
+  const n=stars(i,score),best=Math.max(score,record(i))
+  try{localStorage.setItem('groznov.orchard.fun'+i,best)}catch{ /* рекорд живёт до закрытия страницы */ }
+  let gift=''
+  if(n&&choices(replay(save)).includes('fun')){
+    update({seed:save.seed,moves:[...save.moves,'fun']})
+    gift=t.gift
+  }
+  setTimeout(()=>{
+    if(playing?.i!==i)return
+    offer(i,'★'.repeat(n)+'☆'.repeat(3-n)+'  '+score,[t.best+' '+best+(n<3?' · ★ '+goals[i][n]:''),gift].filter(Boolean),t.more)
+    shelf()
+  },700)
+}
+async function shut(back=true){
+  playing=null
+  hud.hidden=card.hidden=true
+  $('#view').classList.remove('game')
+  if(back){
+    await scene.stage()
+    scene.show(replay(save),dark())
+  }
+}
+addEventListener('keydown',e=>{ if(e.key==='Escape'&&playing)shut() })
+$('#fun-hint').textContent=t.tip
+shelf()
+
+// День и ночь: сами по часам гостя (ночь с 19 до 7), либо выбор рукой. Ключ общий с сайтом.
+const themeKey='groznov.theme'
+const themeButton=$('#theme'),soundButton=$('#sound')
+let mode=root.dataset.themePref||'auto'
+function light(){
+  const h=new Date().getHours()
+  const next=mode==='auto'?(h>=19||h<7?'dark':'light'):mode
+  const changed=root.dataset.theme!==next
+  root.dataset.theme=next
+  root.dataset.themePref=mode
+  themeButton.textContent={auto:'◐',light:'☀',dark:'☾'}[mode]+' '+t.theme[{auto:0,light:1,dark:2}[mode]]
+  if(changed&&!playing)scene.show(replay(save),dark())
+}
+themeButton.onclick=()=>{
+  // Из авто — сразу в противоположное; третье нажатие возвращает авто.
+  const hour=new Date().getHours(),[other,same]=hour>=19||hour<7?['light','dark']:['dark','light']
+  mode={auto:other,[other]:same,[same]:'auto'}[mode]
+  try{mode==='auto'?localStorage.removeItem(themeKey):localStorage.setItem(themeKey,mode)}catch{ /* выбор живёт до закрытия страницы */ }
+  light()
+}
+setInterval(light,60000)
+document.addEventListener('visibilitychange',()=>{ if(!document.hidden)light() })
+addEventListener('storage',e=>{ if(e.key===themeKey){ mode=['dark','light'].includes(e.newValue)?e.newValue:'auto'; light() } })
+light()
+soundButton.textContent='♪ '+t.sound
+soundButton.setAttribute('aria-pressed','false')
+soundButton.onclick=()=>{
+  sound(!sounding())
+  soundButton.setAttribute('aria-pressed',String(sounding()))
+  ring('catch')
+}
+
 $('#offline').textContent=t.online
 if('serviceWorker' in navigator){
   navigator.serviceWorker.register('/sad-sw.js',{scope:location.pathname})

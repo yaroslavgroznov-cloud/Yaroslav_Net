@@ -53,5 +53,22 @@ export default {
  "unsaved": "In Datei speichern – automatisches Speichern nicht verfügbar",
  "offline": "Offline bereit",
  "online": "Erneut verbinden, um neu zu laden",
- "year": "Jahr"
+ "year": "Jahr",
+ "theme": "Auto|Tag|Nacht",
+ "sound": "Ton",
+ "tip": "Klicken Sie auf den Hof, eine Person oder ein Zeichen. Der Hüter dieser Generation geht dorthin.",
+ "fun": "Hofspiele",
+ "games": "Verstecken|Dohlen|Äpfel fangen|Schneeballschlacht",
+ "how": "Kinder und der Kater verstecken sich im Hof und schauen für einen Augenblick hervor. Klicken Sie, solange sie zu sehen sind. Lassen Sie das Huhn in Ruhe.|Halten Sie die Maustaste gedrückt und verjagen Sie die Dohlen mit dem Wasserstrahl vom Baum. Spritzen Sie die Mutter nicht nass.|Führen Sie den Korb mit der Maus. Ein goldener Apfel zählt dreifach. Dem Wespennest weichen Sie aus.|Zielen Sie mit der Maus und werfen Sie. Einen fliegenden Schneeball können Sie abwehren. Mit der rechten Taste gehen Sie hinter der Mauer in Deckung.",
+ "keys": "Tastatur: Pfeiltasten zum Zielen, Eingabetaste zum Werfen, Leertaste für Deckung.",
+ "arrows": "Tastatur: Pfeiltasten und Eingabetaste.",
+ "start": "Beginnen",
+ "more": "Noch einmal",
+ "leave": "Zurück in den Hof",
+ "score": "Punkte",
+ "best": "Bestwert",
+ "pause": "Pause. Zum Fortfahren klicken",
+ "cover": "Deckung",
+ "gift": "+1 Brett für ein gutes Spiel",
+ "lines": "Ist dieser Baum älter als ich?|Wetten, ich klettere bis ganz nach oben!|Heute Abend sitzen wir alle an einem Tisch.|Die Veranda muss vor dem Regen gerichtet werden.|Einen Kern setzt man für später. Enkelkinder auch.|Diese Pforte habe ich noch mit meinem Vater eingehängt.|Wuff!|Schnurr…|Gack?|Treffer! Jetzt mach dich auf was gefasst!"
 }
