@@ -3,6 +3,13 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { LOCALES, MIR } from './src/i18n/locales.ts';
 
+// Только публичный HTTPS-origin. Путь, параметры и данные входа в сборку не попадают.
+const svyaz = process.env.SVYAZ_ORIGIN ?? ''
+if (svyaz && (!URL.canParse(svyaz) || !svyaz.startsWith('https://') ||
+  ![new URL(svyaz).origin, new URL(svyaz).origin + '/'].includes(svyaz))) {
+  throw new Error('SVYAZ_ORIGIN: нужен HTTPS-адрес без пути, параметров и данных входа')
+}
+
 export default defineConfig({
   site: 'https://groznov.net',
   trailingSlash: 'never',
@@ -28,6 +35,7 @@ export default defineConfig({
     }),
   ],
   vite: {
+    define: { 'import.meta.env.SVYAZ_ORIGIN': JSON.stringify(svyaz) },
     plugins: [tailwindcss()],
   },
 });

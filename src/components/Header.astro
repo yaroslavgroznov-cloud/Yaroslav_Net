@@ -6,7 +6,7 @@ import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
-import { estateUrl } from "../lib/house-resources";
+import { estateUrl, svyazLabel, svyazUrl } from "../lib/house-resources";
 import type { Locale } from "../i18n/locales";
 
 interface Props {
@@ -64,7 +64,10 @@ const more = [
   </button>
   <nav aria-label={t.home.nav.menu}>
     <ul class="big">{main.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
-    <ul class="small">{more.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
+    <ul class="small">
+      {svyazUrl && <li><a href={svyazUrl} target="_blank" rel="noopener noreferrer">{svyazLabel[locale]}</a></li>}
+      {more.map(([n, h]) => <li><a href={h}>{n}</a></li>)}
+    </ul>
   </nav>
 </div>
 <script is:inline>

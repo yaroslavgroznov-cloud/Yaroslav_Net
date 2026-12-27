@@ -4,7 +4,7 @@ import type { Locale } from "../i18n/locales";
 import { isMir, pravoPrefix, prefixOf } from "../i18n/locales";
 // Подвал — всегда «зал» (тёмный) в обеих темах; здесь вся карта сайта, чтобы шапка оставалась короткой.
 interface Props { t: any; locale?: Locale; }
-import { adamUrl, readerUrl, estateUrl } from '../lib/house-resources';
+import { adamUrl, readerUrl, estateUrl, svyazLabel, svyazUrl } from '../lib/house-resources';
 import prodavec from '../legal/prodavec.json';
 import SellerNotice from './SellerNotice.astro';
 const { t, locale = "en" } = Astro.props;
@@ -39,7 +39,10 @@ const links = [
 <footer class="foot hall">
   <div class="wrap">
     <nav aria-label={t.home.nav.more}>
-      <ul>{links.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
+      <ul>
+        {svyazUrl && <li><a href={svyazUrl} target="_blank" rel="noopener noreferrer">{svyazLabel[locale]}</a></li>}
+        {links.map(([n, h]) => <li><a href={h}>{n}</a></li>)}
+      </ul>
     </nav>
     <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
     <a href="https://www.groznov.net/" lang="ru">Создано Домом Грозновых</a>
