@@ -1,0 +1,288 @@
+{
+  "soon": "Demnächst",
+  "social": "Das Haus in den sozialen Medien",
+  "meta": "Haus-Messenger: der Messenger des Hauses Groznov",
+  "description": "Der Messenger des Hauses Groznov, auf einem eigenen Server. Nachrichten, Sprachnotizen, Fotos und Dateien werden auf Ihrem Gerät verschlüsselt. Schauen Sie hinein, ohne sich anzumelden.",
+  "card": "Ein Messenger auf unserem eigenen Server. Er öffnet bald, und Sie können bereits hineinsehen.",
+  "home": "Der Haus-Messenger, auf einem eigenen Server. Nachrichten, Sprachnotizen, Fotos und Dateien werden auf Ihrem Gerät verschlüsselt. Er ist noch geschlossen, aber Sie können bereits hineinsehen.",
+  "more": "Mehr über den Messenger",
+  "lead": "Der Messenger des Hauses Groznov, auf einem eigenen Server. Nachrichten, Sprachnotizen, Fotos und Dateien werden auf Ihrem Gerät verschlüsselt, bevor sie gesendet werden.",
+  "cta": "Hineinsehen",
+  "enter": "Messenger öffnen",
+  "cta_note": "Dies ist eine Demo. Keine Anmeldung, und nichts wird irgendwohin gesendet.",
+  "eyes": {
+    "legend": "Dieselbe Nachricht",
+    "you": "Was Sie sehen",
+    "server": "Was der Server sieht",
+    "text": "Ich habe Mamas Brief aus Poltawa gefunden. Ich zeige ihn morgen allen.",
+    "note_you": "Sie und Vera können den Text lesen. Sonst niemand.",
+    "note_server": "Das liegt bei uns. Wir können erkennen, wer wann geschrieben hat und wie viel."
+  },
+  "what": {
+    "title": "Was es kann",
+    "items": [
+      {
+        "h": "Gespräch zu zweit",
+        "p": "Ein privater Raum für zwei. Sie können eine Nachricht bearbeiten, löschen oder direkt darauf antworten."
+      },
+      {
+        "h": "Familienräume",
+        "p": "Man kommt nur auf Einladung hinein. Es gibt keine öffentliche Liste der Räume, daher kann ein Fremder Ihren nicht finden."
+      },
+      {
+        "h": "Sprachnotizen",
+        "p": "Wenn Ihre Hände voll sind, nehmen Sie Ihre Stimme auf. Sie wird genauso verschlüsselt wie Text."
+      },
+      {
+        "h": "Fotos und Dateien",
+        "p": "Bis zu 50 MB pro Datei. Bilder und Dokumente werden zusammen mit dem Gespräch verschlüsselt."
+      },
+      {
+        "h": "Anrufe",
+        "p": "Sprach- und Videoanrufe für zwei funktionieren bereits auf unserem geschlossenen Testserver. Sie werden später in den öffentlichen Messenger kommen."
+      },
+      {
+        "h": "Linux-App",
+        "p": "Installieren Sie sie auf einem Computer oder starten Sie sie von einem USB-Stick. Das Profil lebt im Speicher und verschwindet nach dem Beenden. Wir testen es noch auf einem echten Stick."
+      }
+    ]
+  },
+  "sees": {
+    "title": "Was unser Server sieht",
+    "lead": "Die Verschlüsselung schützt, was Sie sagen. Der Server muss dennoch einige Dinge wissen, um eine Nachricht zuzustellen.",
+    "no": "Kann nicht sehen",
+    "no_list": [
+      "Den Text der Nachrichten",
+      "Sprachnotizen, Fotos und Dateien",
+      "Ihren Wiederherstellungsschlüssel"
+    ],
+    "yes": "Kann sehen",
+    "yes_list": [
+      "Wer in einem Raum ist",
+      "Wann eine Nachricht ankam und wie groß sie ist",
+      "Raumnamen und Reaktionen"
+    ],
+    "note": "Halten Sie daher persönliche Details aus Raumnamen heraus."
+  },
+  "open": {
+    "title": "Wann es öffnet",
+    "steps": [
+      {
+        "h": "Gebaut",
+        "p": "Server und App laufen auf unserer Seite. Wir haben Nachrichten und Anrufe auf einem geschlossenen Server getestet."
+      },
+      {
+        "h": "Öffnung vorbereiten",
+        "p": "Wir richten Adresse und Anmeldung ein. Wir nennen einen Termin, sobald alles geprüft ist."
+      },
+      {
+        "h": "Wer teilnehmen kann",
+        "p": "Inhaber einer bezahlten Haus-Registrierung, Pro-Stufe oder höher. Der Zugang wird derzeit nicht verkauft, Vorbestellungen gibt es nicht."
+      }
+    ],
+    "audit": "Unabhängige Spezialisten haben die Sicherheit noch nicht überprüft. Bis dahin nutzen Sie den Messenger nicht für Passwörter oder Geheimnisse, von denen Ihre Sicherheit abhängt.",
+    "base": "Es basiert auf dem offenen Matrix-Protokoll, dem Synapse-Server und der Element-App. Server, Design und Zugriffsregeln gehören dem Haus."
+  },
+  "news": {
+    "title": "Wir werden die Eröffnung hier ankündigen",
+    "p": "Hausnachrichten erscheinen in vier Netzwerken, meist auf Ukrainisch."
+  },
+  "tour": {
+    "title": "Im Inneren des Messengers",
+    "meta": "Haus-Messenger von innen: eine Demo",
+    "lead": "Schreiben Sie, rufen Sie an, öffnen Sie den Schild. Bei jedem Drücken erscheint eine Erklärung daneben.",
+    "badge": "Demo. Es wird nichts gesendet",
+    "rooms_h": "Räume",
+    "today": "Heute",
+    "me": "Sie",
+    "members": "Mitglieder: 3",
+    "two": "Privater Raum",
+    "explain": "Was das ist",
+    "vera": "Vera",
+    "family": "Unsere Familie",
+    "garden": "Der Garten",
+    "vera_msgs": [
+      "Ich habe Mamas Brief aus Poltawa gefunden und beide Seiten fotografiert.",
+      "Was für ein Schatz! Gibt es ein Datum auf der Rückseite?",
+      "Herbst 1951. Ich zeige ihn morgen allen."
+    ],
+    "family_msgs": [
+      "Wir treffen uns alle am Sonntag bei uns. Wer backt den Kuchen?",
+      "Ich! Mit Äpfeln.",
+      "Dann bringe ich den Tee mit."
+    ],
+    "family_who": [
+      "Papa",
+      "Alex"
+    ],
+    "garden_msgs": [
+      "Ich habe aufgenommen, wie man den Apfelbaum für den Winter abdeckt.",
+      "Danke! Ich mache es am Samstag."
+    ],
+    "garden_who": "Onkel Pavel",
+    "replies": [
+      "Angekommen. Ich umarme dich!",
+      "Wunderbar, wir freuen uns!",
+      "Gut. Ruf mich an, wenn du etwas brauchst."
+    ],
+    "photo": "Alte Familienbriefe und Fotografien",
+    "letter": "Der Brief aus Poltawa",
+    "b": {
+      "write": "Nachricht schreiben",
+      "send": "Senden",
+      "attach": "Foto anhängen",
+      "mic": "Sprachnotiz aufnehmen",
+      "play": "Sprachnotiz abspielen",
+      "pause": "Stopp",
+      "call": "Anrufen",
+      "hang": "Anruf beenden",
+      "shield": "Gesprächspartner überprüfen",
+      "info": "Über den Raum",
+      "delete": "Nachricht löschen",
+      "server": "Als Server ansehen",
+      "mine": "Zurück zur normalen Ansicht",
+      "rooms": "Alle Räume",
+      "match": "Sie stimmen überein",
+      "differ": "Sie stimmen nicht überein",
+      "close": "Schließen",
+      "again": "Von vorn beginnen"
+    },
+    "calling": "Anruf läuft…",
+    "verify_q": "Sieht Vera dieselben sieben Symbole?",
+    "signs": [
+      "Baum",
+      "Apfel",
+      "Schlüssel",
+      "Pferd",
+      "Buch",
+      "Glocke",
+      "Mond"
+    ],
+    "deleted": "Nachricht gelöscht",
+    "typing": "tippt…",
+    "x": {
+      "start": [
+        "Wo beginnen",
+        "Schreiben Sie an Vera oder öffnen Sie einen anderen Raum. Drücken Sie jede Taste, die Sie möchten: Hier kann nichts kaputt gehen."
+      ],
+      "vera": [
+        "Ein privater Raum",
+        "Nur Sie und Vera sind hier. Das Schloss neben dem Namen bedeutet, dass Nachrichten auf Ihren Geräten verschlüsselt werden."
+      ],
+      "family": [
+        "Ein Familienraum",
+        "Man kommt nur auf Einladung hinein. Der Server kann den Raumnamen sehen, halten Sie persönliche Details daraus fern."
+      ],
+      "garden": [
+        "Ein Raum für eine Sache",
+        "Eröffnen Sie einen separaten Raum für den Garten, Reparaturen oder eine Reise, damit Pläne nicht im allgemeinen Gespräch untergehen."
+      ],
+      "send": [
+        "Nachricht gesendet",
+        "Ihr Gerät hat den Text vor dem Senden verschlüsselt. Nur Personen im Raum können ihn lesen. Drücken Sie auf das Auge, um zu sehen, was den Server erreicht hat."
+      ],
+      "server": [
+        "Wie der Server es sieht",
+        "Wir halten Symbole, wo die Worte waren. Adressen der Mitglieder, Zeiten und Größen bleiben sichtbar. Die Symbole in dieser Demo sind ausgedacht."
+      ],
+      "voice": [
+        "Sprachnotiz",
+        "Die Aufnahme wird verschlüsselt und als Datei gesendet. Nur Personen im Raum können sie abspielen. In dieser Demo gibt es keinen Ton."
+      ],
+      "photo": [
+        "Fotos und Dateien",
+        "Bis zu 50 MB pro Datei. Alles, was die andere Person bereits heruntergeladen hat, bleibt bei ihr, auch wenn Sie die Nachricht löschen."
+      ],
+      "call": [
+        "Anruf",
+        "Sprach- und Videoanrufe für zwei funktionieren auf unserem geschlossenen Testserver. Anrufe werden später in den öffentlichen Messenger kommen."
+      ],
+      "verify": [
+        "Eine Person überprüfen",
+        "Rufen Sie Vera auf einem normalen Telefon an und lesen Sie die Symbole laut vor. Wenn Sie beide dieselben haben, ist niemand zwischen Sie getreten."
+      ],
+      "match": [
+        "Vera ist verifiziert",
+        "Der Schild ist nun mit einem Häkchen versehen. Sollten sich Veras Schlüssel je ändern, warnt Sie der Messenger."
+      ],
+      "differ": [
+        "Die Symbole unterscheiden sich",
+        "Schreiben Sie nichts Wichtiges. Kontaktieren Sie Vera auf anderem Weg und wiederholen Sie die Überprüfung."
+      ],
+      "delete": [
+        "Nachricht gelöscht",
+        "Sie verschwindet auch bei der anderen Person. Heruntergeladene Dateien, Screenshots und Backups sind nicht betroffen."
+      ],
+      "info": [
+        "Über den Raum",
+        "Hier sehen Sie Mitglieder und Dateien. „Verlassen und vergessen“ entfernt den Raum für Sie. Für alle anderen bleibt er bestehen."
+      ]
+    },
+    "try": {
+      "title": "Ausprobieren",
+      "send": "An Vera schreiben",
+      "server": "Sehen Sie es wie der Server",
+      "verify": "Vergleichen Sie die sieben Symbole",
+      "photo": "Foto anhängen",
+      "voice": "Sprachnachricht abspielen",
+      "call": "Anrufen",
+      "delete": "Ihre Nachricht löschen",
+      "done": "Sie haben alles gesehen. Unten sehen Sie, wie es bei einer echten Anmeldung funktioniert."
+    }
+  },
+  "how": {
+    "title": "So nutzen Sie es",
+    "note": "So wird es funktionieren, sobald der Messenger geöffnet ist.",
+    "items": [
+      {
+        "h": "Erste Anmeldung",
+        "s": [
+          "Drücken Sie in Ihrem Estate-Konto auf „Haus-Messenger“. Sie erhalten einen Login und ein Passwort.",
+          "Das Passwort gilt einmalig für drei Minuten. Wenn die Zeit abläuft, fordern Sie ein neues an.",
+          "Melden Sie sich an und bewahren Sie den Wiederherstellungsschlüssel getrennt auf. Ohne ihn können Sie alte Nachrichten auf einem neuen Gerät nicht öffnen."
+        ]
+      },
+      {
+        "h": "Jemanden einladen, der Ihnen nahesteht",
+        "s": [
+          "Fragen Sie nach seiner Messenger-Adresse. Sie beginnt mit @.",
+          "Erstellen Sie einen Raum und senden Sie eine Einladung an diese Adresse.",
+          "Sobald die Einladung angenommen ist, können Sie schreiben."
+        ]
+      },
+      {
+        "h": "Person verifizieren",
+        "s": [
+          "Öffnen Sie das Profil und wählen Sie die Verifizierung.",
+          "Vergleichen Sie die sieben Symbole per Telefon oder persönlich.",
+          "Stimmen sie überein, bestätigen Sie. Falls nicht, brechen Sie ab und schreiben Sie nichts Wichtiges."
+        ]
+      },
+      {
+        "h": "Auf ein neues Gerät umziehen",
+        "s": [
+          "Holen Sie sich in Ihrem Konto ein neues Passwort und melden Sie sich an.",
+          "Bestätigen Sie das Gerät mit Ihrem Wiederherstellungsschlüssel.",
+          "Melden Sie sich auf dem alten Gerät ab."
+        ]
+      },
+      {
+        "h": "Fremden Computer nutzen",
+        "s": [
+          "Sicherer ist es, die App von einem USB-Stick zu starten: Das Profil bleibt im Speicher.",
+          "Wenn Sie sich über einen Browser angemeldet haben, melden Sie sich ab und löschen Sie die Websitedaten.",
+          "Prüfen Sie den Downloads-Ordner. Heruntergeladene Dateien bleiben auf dem Computer."
+        ]
+      },
+      {
+        "h": "Unterhaltung löschen",
+        "s": [
+          "Löschen Sie Nachrichten über das Menü jeder einzelnen.",
+          "Verlassen Sie den Raum und wählen Sie „Vergessen“.",
+          "Denken Sie an Kopien: Alles, was die andere Person heruntergeladen hat, bleibt bei ihr."
+        ]
+      }
+    ],
+    "back": "Über den Messenger"
+  }
+}

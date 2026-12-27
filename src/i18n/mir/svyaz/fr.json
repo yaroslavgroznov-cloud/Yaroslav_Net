@@ -1,0 +1,288 @@
+{
+  "soon": "Bientôt",
+  "social": "La Maison sur les réseaux sociaux",
+  "meta": "Messagerie de la Maison Groznov",
+  "description": "La messagerie de la Maison Groznov, sur notre propre serveur. Messages, notes vocales, photos et fichiers sont chiffrés sur votre appareil. Explorez sans vous inscrire.",
+  "card": "Une messagerie sur notre propre serveur. Elle ouvre bientôt, mais vous pouvez déjà découvrir son intérieur.",
+  "home": "La messagerie de la Maison, sur notre propre serveur. Messages, notes vocales, photos et fichiers sont chiffrés sur votre appareil. Elle est encore fermée, mais vous pouvez déjà découvrir son intérieur.",
+  "more": "En savoir plus sur la messagerie",
+  "lead": "La messagerie de la Maison Groznov, sur notre propre serveur. Messages, notes vocales, photos et fichiers sont chiffrés sur votre appareil avant l’envoi.",
+  "cta": "Découvrir l’intérieur",
+  "enter": "Ouvrir la messagerie",
+  "cta_note": "Ceci est une démonstration. Aucune inscription, rien n’est envoyé nulle part.",
+  "eyes": {
+    "legend": "Le même message",
+    "you": "Ce que vous voyez",
+    "server": "Ce que voit le serveur",
+    "text": "J’ai retrouvé la lettre de maman de Poltava. Je la montrerai à tout le monde demain.",
+    "note_you": "Vous et Véra pouvez lire le texte. Personne d’autre.",
+    "note_server": "Voici ce que nous conservons. Nous savons qui a écrit, quand et combien."
+  },
+  "what": {
+    "title": "Ce qu’elle offre",
+    "items": [
+      {
+        "h": "Conversation à deux",
+        "p": "Une pièce privée pour deux. Vous pouvez modifier un message, le supprimer ou y répondre directement."
+      },
+      {
+        "h": "Pièces familiales",
+        "p": "On y entre uniquement sur invitation. Il n’existe pas de liste publique des pièces, un étranger ne peut donc pas trouver la vôtre."
+      },
+      {
+        "h": "Notes vocales",
+        "p": "Quand vos mains sont occupées, enregistrez votre voix. Elle est chiffrée comme le texte."
+      },
+      {
+        "h": "Photos et fichiers",
+        "p": "Jusqu’à 50 Mo chacun. Images et documents sont chiffrés avec la conversation."
+      },
+      {
+        "h": "Appels",
+        "p": "La voix et la vidéo à deux fonctionnent déjà sur notre serveur de test fermé. Elles arriveront plus tard dans la messagerie publique."
+      },
+      {
+        "h": "Application Linux",
+        "p": "Installez-la sur un ordinateur ou lancez-la depuis une clé USB. Le profil vit en mémoire et disparaît à la fermeture. Nous la testons encore sur une vraie clé."
+      }
+    ]
+  },
+  "sees": {
+    "title": "Ce que voit notre serveur",
+    "lead": "Le chiffrement protège ce que vous dites. Le serveur doit néanmoins connaître quelques éléments pour acheminer un message.",
+    "no": "Ne voit pas",
+    "no_list": [
+      "Le texte des messages",
+      "Notes vocales, photos et fichiers",
+      "Votre clé de récupération"
+    ],
+    "yes": "Voit",
+    "yes_list": [
+      "Qui est dans une pièce",
+      "Quand un message est arrivé et sa taille",
+      "Les noms des pièces et les réactions"
+    ],
+    "note": "Évitez donc les détails personnels dans le nom des pièces."
+  },
+  "open": {
+    "title": "Quand ouvrira-t-elle",
+    "steps": [
+      {
+        "h": "Construite",
+        "p": "Le serveur et l’application fonctionnent de notre côté. Nous avons testé la messagerie et les appels sur un serveur fermé."
+      },
+      {
+        "h": "Préparation de l’ouverture",
+        "p": "Nous configurons l’adresse et la connexion. Nous annoncerons une date une fois tout vérifié."
+      },
+      {
+        "h": "Qui pourra y entrer",
+        "p": "Les détenteurs d’une inscription payante à la Maison, niveau Pro ou supérieur. L’accès n’est pas en vente actuellement, et il n’y a pas de précommande."
+      }
+    ],
+    "audit": "Aucun spécialiste indépendant n’a encore examiné la sécurité. Avant cela, n’utilisez pas la messagerie pour des mots de passe ou des secrets dont dépend votre sécurité.",
+    "base": "Elle repose sur le protocole ouvert Matrix, le serveur Synapse et l’application Element. Le serveur, le design et les règles d’accès appartiennent à la Maison."
+  },
+  "news": {
+    "title": "Nous annoncerons l’ouverture ici",
+    "p": "Les nouvelles de la Maison paraissent sur quatre réseaux, le plus souvent en ukrainien."
+  },
+  "tour": {
+    "title": "À l’intérieur de la messagerie",
+    "meta": "À l’intérieur de la Messagerie de la Maison : une démonstration",
+    "lead": "Écrivez, appelez, ouvrez le bouclier. À chaque action, une explication apparaît à côté.",
+    "badge": "Démonstration. Rien n’est envoyé",
+    "rooms_h": "Pièces",
+    "today": "Aujourd’hui",
+    "me": "Vous",
+    "members": "Membres : 3",
+    "two": "Pièce privée",
+    "explain": "Explication",
+    "vera": "Véra",
+    "family": "Notre famille",
+    "garden": "Le jardin",
+    "vera_msgs": [
+      "J’ai retrouvé la lettre de maman de Poltava et photographié les deux faces.",
+      "Quel trésor ! Y a-t-il une date au dos ?",
+      "Automne 1951. Je la montrerai à tout le monde demain."
+    ],
+    "family_msgs": [
+      "On se retrouve tous chez nous dimanche. Qui fait la tarte ?",
+      "Moi ! Aux pommes.",
+      "Alors j’apporte le thé."
+    ],
+    "family_who": [
+      "Papa",
+      "Alex"
+    ],
+    "garden_msgs": [
+      "J’ai enregistré comment protéger le pommier pour l’hiver.",
+      "Merci ! Je le ferai samedi."
+    ],
+    "garden_who": "Oncle Pavel",
+    "replies": [
+      "C’est noté. Je t’embrasse !",
+      "Parfait, à bientôt !",
+      "Bien. Appelle-moi si besoin."
+    ],
+    "photo": "Anciennes lettres et photographies de famille",
+    "letter": "La lettre de Poltava",
+    "b": {
+      "write": "Écrire un message",
+      "send": "Envoyer",
+      "attach": "Joindre une photo",
+      "mic": "Enregistrer une note vocale",
+      "play": "Écouter la note vocale",
+      "pause": "Arrêter",
+      "call": "Appeler",
+      "hang": "Mettre fin à l’appel",
+      "shield": "Vérifier cette personne",
+      "info": "À propos de la pièce",
+      "delete": "Supprimer le message",
+      "server": "Vue du serveur",
+      "mine": "Revenir à la vue normale",
+      "rooms": "Toutes les pièces",
+      "match": "Elles correspondent",
+      "differ": "Elles ne correspondent pas",
+      "close": "Fermer",
+      "again": "Recommencer"
+    },
+    "calling": "Appel…",
+    "verify_q": "Véra voit-elle les sept mêmes symboles ?",
+    "signs": [
+      "Arbre",
+      "Pomme",
+      "Clé",
+      "Cheval",
+      "Livre",
+      "Cloche",
+      "Lune"
+    ],
+    "deleted": "Message supprimé",
+    "typing": "est en train d’écrire…",
+    "x": {
+      "start": [
+        "Par où commencer",
+        "Écrivez à Véra ou ouvrez une autre pièce. Appuyez sur n’importe quel bouton : rien ici ne peut casser."
+      ],
+      "vera": [
+        "Une pièce privée",
+        "Vous et Véra êtes seuls ici. Le cadenas près du nom indique que les messages sont chiffrés sur vos appareils."
+      ],
+      "family": [
+        "Une pièce familiale",
+        "On n’y entre que sur invitation. Le serveur peut voir le nom de la pièce : évitez les détails personnels."
+      ],
+      "garden": [
+        "Une pièce pour un sujet",
+        "Créez une pièce distincte pour le jardin, les travaux ou un voyage, afin que les accords ne se perdent pas dans la conversation générale."
+      ],
+      "send": [
+        "Message envoyé",
+        "Votre appareil a chiffré le texte avant l’envoi. Seules les personnes de la pièce peuvent le lire. Appuyez sur l’œil pour voir ce qui est parvenu au serveur."
+      ],
+      "server": [
+        "Vue du serveur",
+        "Nous stockons des symboles à la place des mots. Les adresses des membres, les heures et les tailles restent visibles. Dans cette démonstration, les symboles sont fictifs."
+      ],
+      "voice": [
+        "Note vocale",
+        "L’enregistrement est chiffré et envoyé comme un fichier. Seules les personnes de la pièce peuvent l’écouter. Cette démonstration ne comporte aucun son."
+      ],
+      "photo": [
+        "Photos et fichiers",
+        "Jusqu’à 50 Mo par fichier. Tout ce que l’interlocuteur a déjà téléchargé lui reste, même si vous supprimez le message."
+      ],
+      "call": [
+        "Appel",
+        "La voix et la vidéo à deux fonctionnent sur notre serveur de test fermé. Les appels arriveront plus tard dans la messagerie publique."
+      ],
+      "verify": [
+        "Vérification d’une personne",
+        "Appelez Véra sur un téléphone ordinaire et lisez les symboles à voix haute. Si vous avez les mêmes, personne ne s’est glissé entre vous."
+      ],
+      "match": [
+        "Véra est vérifiée",
+        "Le bouclier porte désormais une coche. Si les clés de Véra changent un jour, la messagerie vous préviendra."
+      ],
+      "differ": [
+        "Les symboles diffèrent",
+        "N’écrivez rien d’important. Contactez Véra par un autre moyen et refaites la vérification."
+      ],
+      "delete": [
+        "Message supprimé",
+        "Il disparaît aussi chez votre interlocuteur. Les fichiers téléchargés, les captures d’écran et les sauvegardes ne sont pas concernés."
+      ],
+      "info": [
+        "À propos de la pièce",
+        "Ici vous voyez les membres et les fichiers. « Quitter et oublier » supprime la pièce chez vous. Elle reste pour tous les autres."
+      ]
+    },
+    "try": {
+      "title": "Essayez",
+      "send": "Écrire à Véra",
+      "server": "Voyez ce que voit le serveur",
+      "verify": "Comparez les sept symboles",
+      "photo": "Joindre une photo",
+      "voice": "Écouter le message vocal",
+      "call": "Passer un appel",
+      "delete": "Supprimer votre message",
+      "done": "Vous avez tout vu. Voici comment cela fonctionnera lorsque vous vous connecterez réellement."
+    }
+  },
+  "how": {
+    "title": "Mode d’emploi",
+    "note": "Voici comment cela fonctionnera une fois la messagerie ouverte.",
+    "items": [
+      {
+        "h": "Première connexion",
+        "s": [
+          "Dans votre compte Estate, appuyez sur « Messagerie de la Maison ». Vous recevrez un identifiant et un mot de passe.",
+          "Le mot de passe ne fonctionne qu’une seule fois, pendant trois minutes. Si le temps est écoulé, demandez-en un nouveau.",
+          "Connectez-vous et conservez la clé de récupération à part. Sans elle, impossible d’ouvrir les anciens messages sur un nouvel appareil."
+        ]
+      },
+      {
+        "h": "Inviter un proche",
+        "s": [
+          "Demandez-lui son adresse dans la messagerie. Elle commence par @.",
+          "Créez une pièce et envoyez une invitation à cette adresse.",
+          "Une fois qu’il a accepté, vous pouvez écrire."
+        ]
+      },
+      {
+        "h": "Vérifier un interlocuteur",
+        "s": [
+          "Ouvrez son profil et choisissez la vérification.",
+          "Comparez les sept symboles par téléphone ou en personne.",
+          "S’ils correspondent, confirmez. S’ils ne correspondent pas, annulez et n’écrivez rien d’important."
+        ]
+      },
+      {
+        "h": "Changer d’appareil",
+        "s": [
+          "Obtenez un nouveau mot de passe dans votre compte et connectez-vous.",
+          "Confirmez l’appareil avec votre clé de récupération.",
+          "Sur l’ancien appareil, déconnectez-vous."
+        ]
+      },
+      {
+        "h": "Utiliser l’ordinateur de quelqu’un d’autre",
+        "s": [
+          "Lancer l’application depuis une clé USB est plus sûr : le profil est conservé en mémoire.",
+          "Si vous vous êtes connecté via un navigateur, déconnectez-vous et effacez les données du site.",
+          "Vérifiez le dossier des téléchargements. Les fichiers téléchargés restent sur l’ordinateur."
+        ]
+      },
+      {
+        "h": "Supprimer une conversation",
+        "s": [
+          "Supprimez les messages via le menu de chacun.",
+          "Quittez la pièce et choisissez « Oublier ».",
+          "N’oubliez pas les copies : tout ce que l’autre personne a téléchargé reste chez elle."
+        ]
+      }
+    ],
+    "back": "À propos de la messagerie"
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "soon": "Sắp ra mắt",
+  "social": "Gia đình trên mạng xã hội",
+  "meta": "Tin nhắn Gia tộc: ứng dụng nhắn tin của Gia đình Groznov",
+  "description": "Messenger của Gia đình Groznov, trên máy chủ của chúng tôi. Tin nhắn, ghi âm, ảnh và tệp được mã hóa trên thiết bị của bạn. Xem bên trong mà không cần đăng ký.",
+  "card": "Messenger trên máy chủ của chúng tôi. Sắp mở, và bạn có thể xem bên trong ngay bây giờ.",
+  "home": "Messenger của Gia đình, trên máy chủ của chúng tôi. Tin nhắn, ghi âm, ảnh và tệp được mã hóa trên thiết bị của bạn. Vẫn đang đóng, nhưng bạn có thể xem bên trong ngay bây giờ.",
+  "more": "Tìm hiểu thêm về messenger",
+  "lead": "Messenger của Gia đình Groznov, trên máy chủ của chúng tôi. Tin nhắn, ghi âm, ảnh và tệp được mã hóa trên thiết bị của bạn trước khi gửi đi.",
+  "cta": "Xem bên trong",
+  "enter": "Mở messenger",
+  "cta_note": "Đây là bản demo. Không cần đăng ký, và không có gì được gửi đi đâu.",
+  "eyes": {
+    "legend": "Cùng một tin nhắn",
+    "you": "Bạn thấy",
+    "server": "Máy chủ thấy",
+    "text": "Tôi tìm thấy thư của mẹ từ Poltava. Mai tôi sẽ cho mọi người xem.",
+    "note_you": "Bạn và Vera có thể đọc nội dung. Không ai khác có thể.",
+    "note_server": "Đây là những gì chúng tôi giữ. Chúng tôi có thể biết ai viết, khi nào, và kích thước bao nhiêu."
+  },
+  "what": {
+    "title": "Nó có gì",
+    "items": [
+      {
+        "h": "Trò chuyện một đối một",
+        "p": "Phòng riêng cho hai người. Bạn có thể sửa tin nhắn, xóa nó, hoặc trả lời trực tiếp."
+      },
+      {
+        "h": "Phòng gia đình",
+        "p": "Mọi người chỉ tham gia theo lời mời. Không có danh sách phòng công khai, nên người lạ không thể tìm thấy phòng của bạn."
+      },
+      {
+        "h": "Ghi âm giọng nói",
+        "p": "Khi tay bạn bận, hãy ghi âm giọng nói. Nó được mã hóa giống như văn bản."
+      },
+      {
+        "h": "Ảnh và tệp",
+        "p": "Mỗi tệp tối đa 50 MB. Ảnh và tài liệu được mã hóa cùng với cuộc trò chuyện."
+      },
+      {
+        "h": "Cuộc gọi",
+        "p": "Giọng nói và video cho hai người đã hoạt động trên máy chủ thử nghiệm kín của chúng tôi. Chúng sẽ đến với messenger công khai sau."
+      },
+      {
+        "h": "Ứng dụng Linux",
+        "p": "Cài đặt trên máy tính hoặc chạy từ USB. Hồ sơ sống trong bộ nhớ và biến mất khi bạn thoát. Chúng tôi vẫn đang kiểm tra trên USB thực."
+      }
+    ]
+  },
+  "sees": {
+    "title": "Máy chủ của chúng tôi thấy gì",
+    "lead": "Mã hóa che đi những gì bạn nói. Máy chủ vẫn cần biết một vài điều để chuyển tin nhắn.",
+    "no": "Không thể thấy",
+    "no_list": [
+      "Nội dung tin nhắn",
+      "Ghi âm, ảnh và tệp",
+      "Khóa khôi phục của bạn"
+    ],
+    "yes": "Có thể thấy",
+    "yes_list": [
+      "Ai trong phòng",
+      "Khi nào tin nhắn đến và kích thước bao nhiêu",
+      "Tên phòng và phản ứng"
+    ],
+    "note": "Vì vậy, đừng để thông tin cá nhân trong tên phòng."
+  },
+  "open": {
+    "title": "Khi nào mở",
+    "steps": [
+      {
+        "h": "Đã xây dựng",
+        "p": "Máy chủ và ứng dụng đang chạy ở phía chúng tôi. Chúng tôi đã kiểm tra tin nhắn và cuộc gọi trên máy chủ kín."
+      },
+      {
+        "h": "Chuẩn bị mở",
+        "p": "Chúng tôi đang thiết lập địa chỉ và đăng nhập. Chúng tôi sẽ công bố ngày khi mọi thứ đã được kiểm tra."
+      },
+      {
+        "h": "Ai có thể tham gia",
+        "p": "Người sở hữu đăng ký Gia đình đã trả phí, bậc Pro trở lên. Hiện tại không bán quyền truy cập, và không có đặt trước."
+      }
+    ],
+    "audit": "Chưa có chuyên gia độc lập nào xem xét bảo mật. Cho đến khi có, đừng dùng messenger cho mật khẩu hoặc bí mật mà sự an toàn của bạn phụ thuộc vào.",
+    "base": "Nó được xây dựng trên giao thức Matrix mở, máy chủ Synapse và ứng dụng Element. Máy chủ, thiết kế và quy tắc truy cập thuộc về Gia đình."
+  },
+  "news": {
+    "title": "Chúng tôi sẽ thông báo việc mở ở đây",
+    "p": "Tin tức Gia đình xuất hiện trên bốn mạng, chủ yếu bằng tiếng Ukraina."
+  },
+  "tour": {
+    "title": "Bên trong messenger",
+    "meta": "Bên trong Tin nhắn Gia tộc: bản demo",
+    "lead": "Viết, gọi, mở lá chắn. Mỗi khi bạn nhấn gì đó, một lời giải thích xuất hiện bên cạnh.",
+    "badge": "Demo. Không có gì được gửi",
+    "rooms_h": "Phòng",
+    "today": "Hôm nay",
+    "me": "Bạn",
+    "members": "Thành viên: 3",
+    "two": "Phòng riêng",
+    "explain": "Điều này là gì",
+    "vera": "Vera",
+    "family": "Gia đình của chúng tôi",
+    "garden": "Khu vườn",
+    "vera_msgs": [
+      "Tôi tìm thấy thư của mẹ từ Poltava và chụp ảnh cả hai mặt.",
+      "Thật là một kho báu! Mặt sau có ngày không?",
+      "Mùa thu 1951. Mai tôi sẽ cho mọi người xem."
+    ],
+    "family_msgs": [
+      "Chủ nhật chúng ta gặp nhau ở nhà. Ai nướng bánh?",
+      "Em! Bánh táo.",
+      "Vậy tôi mang trà."
+    ],
+    "family_who": [
+      "Bố",
+      "Alex"
+    ],
+    "garden_msgs": [
+      "Tôi đã ghi âm cách che cây táo cho mùa đông.",
+      "Cảm ơn! Thứ bảy tôi sẽ làm."
+    ],
+    "garden_who": "Chú Pavel",
+    "replies": [
+      "Đã nhận. Ôm!",
+      "Tuyệt, hẹn gặp ở đó!",
+      "Tốt. Gọi cho tôi nếu cần gì."
+    ],
+    "photo": "Thư và ảnh gia đình cũ",
+    "letter": "Thư từ Poltava",
+    "b": {
+      "write": "Viết tin nhắn",
+      "send": "Gửi",
+      "attach": "Đính kèm ảnh",
+      "mic": "Ghi âm giọng nói",
+      "play": "Phát ghi âm",
+      "pause": "Dừng",
+      "call": "Gọi",
+      "hang": "Kết thúc cuộc gọi",
+      "shield": "Xác minh người này",
+      "info": "Về phòng",
+      "delete": "Xóa tin nhắn",
+      "server": "Xem như máy chủ",
+      "mine": "Trở về chế độ xem bình thường",
+      "rooms": "Tất cả phòng",
+      "match": "Chúng khớp",
+      "differ": "Chúng không khớp",
+      "close": "Đóng",
+      "again": "Bắt đầu lại"
+    },
+    "calling": "Đang gọi…",
+    "verify_q": "Vera có thấy bảy ký hiệu giống nhau không?",
+    "signs": [
+      "Cây",
+      "Táo",
+      "Chìa khóa",
+      "Ngựa",
+      "Sách",
+      "Chuông",
+      "Mặt trăng"
+    ],
+    "deleted": "Đã xóa tin nhắn",
+    "typing": "đang nhập…",
+    "x": {
+      "start": [
+        "Bắt đầu từ đâu",
+        "Viết cho Vera hoặc mở phòng khác. Nhấn bất kỳ nút nào bạn thích: không gì ở đây có thể hỏng."
+      ],
+      "vera": [
+        "Phòng riêng",
+        "Chỉ có bạn và Vera ở đây. Ổ khóa cạnh tên nghĩa là tin nhắn được mã hóa trên thiết bị của bạn."
+      ],
+      "family": [
+        "Phòng gia đình",
+        "Mọi người vào chỉ bằng lời mời. Máy chủ có thể thấy tên phòng, vì vậy hãy tránh thông tin cá nhân trong đó."
+      ],
+      "garden": [
+        "Phòng cho một việc",
+        "Mở một phòng riêng cho vườn, sửa chữa hoặc chuyến đi, để kế hoạch không bị lạc trong cuộc trò chuyện chung."
+      ],
+      "send": [
+        "Đã gửi tin nhắn",
+        "Thiết bị của bạn đã mã hóa văn bản trước khi gửi. Chỉ những người trong phòng có thể đọc. Nhấn con mắt để xem những gì đến máy chủ."
+      ],
+      "server": [
+        "Như máy chủ thấy",
+        "Chúng tôi giữ các ký hiệu thay cho từ ngữ. Địa chỉ thành viên, thời gian và kích thước vẫn hiển thị. Các ký hiệu trong demo này là giả."
+      ],
+      "voice": [
+        "Ghi âm giọng nói",
+        "Bản ghi được mã hóa và gửi như một tệp. Chỉ những người trong phòng có thể phát. Không có âm thanh trong demo này."
+      ],
+      "photo": [
+        "Ảnh và tệp",
+        "Mỗi tệp tối đa 50 MB. Những gì người kia đã tải xuống vẫn ở lại với họ, ngay cả khi bạn xóa tin nhắn."
+      ],
+      "call": [
+        "Cuộc gọi",
+        "Giọng nói và video cho hai người hoạt động trên máy chủ thử nghiệm kín của chúng tôi. Cuộc gọi sẽ đến messenger công khai sau."
+      ],
+      "verify": [
+        "Xác minh một người",
+        "Gọi cho Vera bằng điện thoại thường và đọc to các ký hiệu. Nếu cả hai đều có cùng ký hiệu, không ai len vào giữa các bạn."
+      ],
+      "match": [
+        "Vera đã được xác minh",
+        "Chiếc khiên giờ đã có dấu tích. Nếu khóa của Vera thay đổi, trình nhắn tin sẽ cảnh báo bạn."
+      ],
+      "differ": [
+        "Các ký hiệu khác nhau",
+        "Đừng viết gì quan trọng. Hãy liên hệ với Vera bằng cách khác và xác minh lại."
+      ],
+      "delete": [
+        "Đã xóa tin nhắn",
+        "Tin nhắn cũng biến mất ở phía người kia. Các tệp đã tải xuống, ảnh chụp màn hình và bản sao lưu không bị ảnh hưởng."
+      ],
+      "info": [
+        "Về phòng",
+        "Phần này hiển thị thành viên và tệp. “Rời đi và quên” sẽ xóa phòng khỏi phía bạn. Phòng vẫn còn với mọi người khác."
+      ]
+    },
+    "try": {
+      "title": "Thử ngay",
+      "send": "Viết cho Vera",
+      "server": "Xem như máy chủ thấy",
+      "verify": "So sánh bảy ký hiệu",
+      "photo": "Đính kèm ảnh",
+      "voice": "Phát ghi âm",
+      "call": "Gọi điện",
+      "delete": "Xóa tin nhắn của bạn",
+      "done": "Bạn đã xem hết. Dưới đây là cách nó hoạt động khi bạn thực sự đăng nhập."
+    }
+  },
+  "how": {
+    "title": "Cách sử dụng",
+    "note": "Đây là cách nó hoạt động sau khi trình nhắn tin mở.",
+    "items": [
+      {
+        "h": "Đăng nhập lần đầu",
+        "s": [
+          "Trong tài khoản Estate, nhấn “Tin nhắn Gia tộc”. Bạn sẽ nhận được tên đăng nhập và mật khẩu.",
+          "Mật khẩu chỉ dùng một lần, trong ba phút. Nếu hết giờ, hãy yêu cầu mật khẩu mới.",
+          "Đăng nhập và giữ khóa khôi phục ở nơi riêng. Không có nó, bạn không thể mở tin nhắn cũ trên thiết bị mới."
+        ]
+      },
+      {
+        "h": "Mời người thân",
+        "s": [
+          "Hỏi địa chỉ messenger của họ. Nó bắt đầu bằng @.",
+          "Tạo phòng và gửi lời mời đến địa chỉ đó.",
+          "Khi họ chấp nhận, bạn có thể nhắn tin."
+        ]
+      },
+      {
+        "h": "Xác minh một người",
+        "s": [
+          "Mở hồ sơ của họ và chọn xác minh.",
+          "So sánh bảy ký hiệu qua điện thoại hoặc gặp trực tiếp.",
+          "Nếu khớp, xác nhận. Nếu không, hủy và đừng viết gì quan trọng."
+        ]
+      },
+      {
+        "h": "Chuyển sang thiết bị mới",
+        "s": [
+          "Lấy mật khẩu mới trong tài khoản của bạn và đăng nhập.",
+          "Xác nhận thiết bị bằng khóa khôi phục.",
+          "Đăng xuất trên thiết bị cũ."
+        ]
+      },
+      {
+        "h": "Dùng máy tính của người khác",
+        "s": [
+          "Chạy ứng dụng từ USB an toàn hơn: nó giữ hồ sơ trong bộ nhớ.",
+          "Nếu đăng nhập qua trình duyệt, hãy đăng xuất và xóa dữ liệu trang web.",
+          "Kiểm tra thư mục tải xuống. Các tệp đã tải vẫn còn trên máy tính."
+        ]
+      },
+      {
+        "h": "Xóa cuộc trò chuyện",
+        "s": [
+          "Xóa tin nhắn qua menu trên từng tin.",
+          "Rời phòng và chọn “Quên”.",
+          "Nhớ về các bản sao: bất cứ thứ gì người kia đã tải xuống vẫn ở với họ."
+        ]
+      }
+    ],
+    "back": "Về trình nhắn tin"
+  }
+}

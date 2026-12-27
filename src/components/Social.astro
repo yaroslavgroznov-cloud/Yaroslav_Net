@@ -1,0 +1,31 @@
+---
+// Соцсети Дома: четыре знака в рамке. named — с названием рядом (раздел «Связь», анонс мессенджера).
+import { SOCIAL } from "../lib/social";
+import { svyazCopy } from "../i18n";
+import type { Locale } from "../i18n/locales";
+interface Props { locale: Locale; named?: boolean }
+const { locale, named = false } = Astro.props;
+---
+
+<ul class:list={["social", { named }]} aria-label={svyazCopy(locale).social}>
+  {SOCIAL.map((s) => (
+    <li><a href={s.href} target="_blank" rel="me noopener noreferrer" aria-label={s.name} title={s.name}>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" set:html={s.icon} />
+      {named && <span>{s.name}</span>}
+    </a></li>
+  ))}
+</ul>
+
+<style>
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+  li { display: block; padding: 0; border: 0; }
+  a { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-width: 3rem; min-height: 3rem; padding: 0; border: 1px solid var(--color-gold-deep);
+    color: var(--color-heading); text-decoration: none; font-size: 1.125rem; line-height: 1.2;
+    transition: background-color var(--dur-med) var(--ease-out), color var(--dur-med) var(--ease-out), transform var(--dur-tap) var(--ease-out); }
+  .named a { padding-inline: 1rem 1.2rem; }
+  svg { flex: none; }
+  span { color: inherit; font-size: inherit; }
+  a:active { transform: scale(.97); }
+  @media (hover: hover) { a:hover { background: var(--color-burgundy); color: var(--color-on-burgundy); } }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } a:active { transform: none; } }
+</style>

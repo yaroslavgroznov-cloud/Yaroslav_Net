@@ -3,6 +3,7 @@ import "../styles/global.css";
 import latin from "../assets/fonts/eb-garamond-latin-wght-normal.woff2?url";
 import cyrillic from "../assets/fonts/eb-garamond-cyrillic-wght-normal.woff2?url";
 import { dict } from "../i18n";
+import { SOCIAL } from "../lib/social";
 import { info, LOCALES, localesFor, prefixOf, type Locale } from "../i18n/locales";
 
 interface Props {
@@ -51,6 +52,7 @@ const jsonLd = {
       sameAs: [
         "https://adam.groznov.uk/",
         "https://github.com/yaroslavgroznov-cloud/Yaroslav_Adam_Web",
+        ...SOCIAL.map((s) => s.href),
       ],
     },
     {

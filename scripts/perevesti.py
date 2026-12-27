@@ -30,6 +30,9 @@ perevod("dom", en, ru, "src/i18n/mir/dom", "main site of the House: family, heri
 for imya, f, k in (("rod", "rod", "ROD, a private home system for family archives; honest product copy"), ("ceny", "rod-pricing", "ROD plans and prices; keep every number, unit and price exactly")):
     d = chitat(f"src/i18n/{f}.json"); perevod(imya, d["en"], d["ru"], f"src/i18n/mir/{imya}", k)
 
+d = chitat("src/i18n/svyaz.json")
+perevod("svyaz", d["en"], d["ru"], "src/i18n/mir/svyaz", "House Messenger, an encrypted family messenger that is announced but NOT open yet: announcement page and a clickable demo. Plain, warm, exact. Never promise more than the source says (calls come later, no independent security review, not on sale). `b` = button labels, short. `signs` = names of emoji. Vera (sister), Dad, Alex, Uncle Pavel are characters: transliterate. Matrix, Synapse, Element, Estate, Linux, Pro stay in Latin script. The messenger's own name must be exactly the one used on this site: " + str(dict(re.findall(r'(\w+): "(.*?)"', (K / "src/lib/house-resources.ts").read_text().split("svyazLabel")[1].split("};")[0]))))
+
 # Подписи рядом с кодом: pick({ ru, uk, en }) в компонентах; ключ перевода — английская строка
 podpisi, smysl = {}, {}
 stroka = r'"((?:[^"\\\\]|\\\\.)*)"'

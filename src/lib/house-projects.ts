@@ -1,5 +1,6 @@
 import { prefixOf, type Locale } from "../i18n/locales";
-import { adamUrl, readerUrl, estateUrl } from "./house-resources";
+import { svyazCopy } from "../i18n";
+import { adamUrl, readerUrl, estateUrl, svyazLabel } from "./house-resources";
 
 type ProjectCopy = { name: string; desc: string };
 type CatalogCopy = {
@@ -16,6 +17,7 @@ export function houseProjects(copy: CatalogCopy, locale: Locale) {
     { ...catalog.rod, href: `${prefix}/rod` },
     { ...catalog.adam, href: adamUrl(locale) },
     { ...catalog.estate, href: estateUrl(locale) },
+    { name: svyazLabel[locale], desc: svyazCopy(locale).card, href: `${prefix}/svyaz` },
     { ...catalog.oracle, href: `${prefix}/oracle` },
     { ...copy.house_resources.vector, href: readerUrl("vector", locale) },
     { ...copy.house_resources.rupor, href: readerUrl("rupor", locale) },

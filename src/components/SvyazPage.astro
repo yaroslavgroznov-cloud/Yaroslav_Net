@@ -1,0 +1,101 @@
+---
+// «Связь Дома» — анонс. Кнопка входа появится сама, когда сайт соберут с SVYAZ_ORIGIN (порядок открытия — svyaz/README.md).
+import { svyazCopy } from "../i18n";
+import { prefixOf, type Locale } from "../i18n/locales";
+import { svyazLabel, svyazUrl } from "../lib/house-resources";
+import SvyazEyes from "./SvyazEyes.astro";
+import Social from "./Social.astro";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = svyazCopy(locale), tour = `${prefixOf(locale)}/svyaz/tour`;
+---
+
+<section class="hero hall">
+  <div class="wrap g">
+    <div>
+      {!svyazUrl && <p class="eyebrow">{s.soon}</p>}
+      <h1>{svyazLabel[locale]}</h1>
+      <p class="lead-in">{s.lead}</p>
+      <p class="acts">
+        <a class="btn-house" href={tour}>{s.cta}</a>
+        {svyazUrl && <a class="btn-house btn-house--gold" href={svyazUrl} target="_blank" rel="noopener noreferrer">{s.enter}</a>}
+      </p>
+      <p class="hint">{s.cta_note}</p>
+    </div>
+    <SvyazEyes locale={locale} name="svyaz-page" />
+  </div>
+</section>
+
+<section aria-labelledby="sv-what">
+  <div class="wrap">
+    <h2 class="display" id="sv-what">{s.what.title}</h2>
+    <ul class="what">{s.what.items.map((i) => <li><h3>{i.h}</h3><p>{i.p}</p></li>)}</ul>
+    <p class="more"><a class="btn-house" href={tour}>{s.cta}</a></p>
+  </div>
+</section>
+
+<section class="tint" aria-labelledby="sv-sees">
+  <div class="wrap cols">
+    <div><h2 class="display" id="sv-sees">{s.sees.title}</h2><p class="side">{s.sees.lead}</p></div>
+    <div>
+      <div class="sees">
+        <div class="no"><h3>{s.sees.no}</h3><ul>{s.sees.no_list.map((x) => <li>{x}</li>)}</ul></div>
+        <div><h3>{s.sees.yes}</h3><ul>{s.sees.yes_list.map((x) => <li>{x}</li>)}</ul></div>
+      </div>
+      <p class="side">{s.sees.note}</p>
+    </div>
+  </div>
+</section>
+
+{!svyazUrl && <section id="open" aria-labelledby="sv-open">
+  <div class="wrap cols">
+    <h2 class="display" id="sv-open">{s.open.title}</h2>
+    <div>
+      <ol class="steps">{s.open.steps.map((x, i) => <li class:list={{ done: i === 0, now: i === 1 }}><h3>{x.h}</h3><p>{x.p}</p></li>)}</ol>
+      <p class="audit">{s.open.audit}</p>
+      <p class="base">{s.open.base}</p>
+    </div>
+  </div>
+</section>}
+
+<section class="tint-deep" aria-labelledby="sv-news">
+  <div class="wrap cols">
+    <div><h2 class="display" id="sv-news">{s.news.title}</h2></div>
+    <div><p class="side first">{s.news.p}</p><Social locale={locale} named /></div>
+  </div>
+</section>
+
+<style>
+  .hero { margin-top: calc(-1 * var(--header-h)); background: linear-gradient(100deg, rgb(22 15 10 / .96) 25%, rgb(22 15 10 / .45)), linear-gradient(to top, var(--color-hall), transparent 30%), url(/desk.webp) center/cover var(--color-hall); }
+  .hero .wrap { padding-top: calc(var(--header-h) + clamp(2.5rem, 6vw, 5.5rem)); padding-bottom: clamp(4rem, 7vw, 6.5rem); }
+  .g { display: grid; gap: 3.5rem 7%; align-items: center; }
+  h1 { margin-top: .9rem; font-size: var(--step-5); line-height: 1; letter-spacing: -.025em; word-break: auto-phrase; color: var(--color-hero-heading); }
+  .lead-in { margin: 1.75rem 0 2rem; max-width: 36rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-hero-lead); }
+  .acts { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .hint { margin-top: 1rem; font-size: 1.0625rem; color: var(--color-sepia); max-width: 32rem; }
+  h3 { font-size: var(--step-2); line-height: 1.2; }
+  .what { list-style: none; margin: clamp(2rem, 5vw, 3.5rem) 0 0; padding: 0; display: grid; gap: 0 4rem; }
+  .what li { padding: 1.5rem 0 1.75rem; border-top: 1px solid var(--color-ochre); }
+  .what p, .steps p { margin-top: .5rem; font-size: 1.1875rem; line-height: 1.55; max-width: 36rem; }
+  .more { margin-top: 1.5rem; }
+  .side { margin-top: 1.5rem; font-size: 1.1875rem; line-height: 1.55; max-width: 38rem; }
+  .first { margin: 0 0 1.5rem; }
+  .sees { display: grid; border: 1px solid var(--color-gold-deep); background: var(--color-parchment); }
+  .sees > div { padding: 1.5rem 1.75rem; }
+  .sees > div + div { border-top: 1px solid var(--color-gold-deep); }
+  .sees ul { list-style: none; margin: .75rem 0 0; padding: 0; }
+  .sees li { padding: .6rem 0; font-size: 1.1875rem; line-height: 1.4; border-top: 1px solid var(--color-parchment-deep); }
+  .sees .no { background: var(--color-burgundy); color: var(--color-on-burgundy); }
+  .sees .no h3 { color: inherit; }
+  .sees .no li { border-color: rgb(251 247 236 / .28); }
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .steps li { position: relative; padding: 0 0 2rem; padding-inline-start: 2.75rem; }
+  .steps li::before { content: ""; position: absolute; inset-inline-start: 0; top: .3rem; width: 1.15rem; height: 1.15rem; border: 1px solid var(--color-gold-deep); border-radius: 50%; }
+  .steps li:not(:last-child)::after { content: ""; position: absolute; inset-inline-start: .56rem; top: 1.6rem; bottom: -.2rem; width: 1px; background: var(--color-gold-deep); }
+  .steps .done::before { background: var(--color-gold-deep); }
+  .steps .now::before { background: radial-gradient(circle, var(--color-gold-deep) 38%, transparent 42%); }
+  .audit { padding: 1.25rem 1.5rem; border: 1px solid var(--color-gold-deep); background: var(--color-parchment-soft); font-size: 1.1875rem; line-height: 1.55; }
+  .base { margin-top: 1.25rem; color: var(--color-sepia); font-size: 1.0625rem; line-height: 1.55; }
+  @media (min-width: 700px) { .what { grid-template-columns: 1fr 1fr; } .sees { grid-template-columns: 1fr 1fr; } .sees > div + div { border-top: 0; border-inline-start: 1px solid var(--color-gold-deep); } }
+  @media (min-width: 1000px) { .g { grid-template-columns: 1.05fr 1fr; } }
+</style>

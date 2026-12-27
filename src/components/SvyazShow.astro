@@ -1,0 +1,31 @@
+---
+// Анонс мессенджера на главной (слово Творца 27.12.2026). Узел закрыт до боевой оплаты: ведём на страницу и в показ, не на chat.
+import { svyazCopy } from "../i18n";
+import { prefixOf, type Locale } from "../i18n/locales";
+import { svyazLabel } from "../lib/house-resources";
+import SvyazEyes from "./SvyazEyes.astro";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = svyazCopy(locale), home = `${prefixOf(locale)}/svyaz`;
+---
+
+<section id="svyaz" class="scroll-mt-24 hall sv" aria-labelledby="svyaz-title">
+  <div class="wrap g">
+    <div>
+      <p class="eyebrow">{s.soon}</p>
+      <h2 class="display" id="svyaz-title">{svyazLabel[locale]}</h2>
+      <p class="intro">{s.home}</p>
+      <p class="acts"><a class="btn-house" href={`${home}/tour`}>{s.cta}</a><a class="link" href={home}>{s.more}</a></p>
+    </div>
+    <SvyazEyes locale={locale} name="svyaz-home" />
+  </div>
+</section>
+
+<style>
+  .sv { background: linear-gradient(100deg, var(--color-hall) 30%, rgb(22 15 10 / .6)), url(/desk.webp) right/cover var(--color-hall); }
+  .g { display: grid; gap: 3rem 7%; align-items: center; }
+  .intro { max-width: 34rem; margin: 1.5rem 0 2rem; font-size: var(--step-1); line-height: 1.5; }
+  .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+  .link { font-size: 1.1875rem; padding-block: .6rem; }
+  @media (min-width: 900px) { .g { grid-template-columns: 1fr 1fr; } }
+</style>
