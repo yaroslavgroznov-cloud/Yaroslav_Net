@@ -6,7 +6,7 @@ import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
 import ThemeToggle from "./ThemeToggle.astro";
 import { ROD_FAMILY_ENTRY } from "../lib/rod";
-import { estateUrl, svyazLabel, svyazUrl } from "../lib/house-resources";
+import { estateUrl, svyazLabel } from "../lib/house-resources";
 import type { Locale } from "../i18n/locales";
 
 interface Props {
@@ -22,11 +22,12 @@ const prefix = prefixOf(locale);
 const home = prefix || "/";
 const brand = pick({ en: "House of Groznov", ru: "Дом Грозновых", uk: "Дім Грознових" }, locale);
 
-// Шесть дел в шапке (Estate — слово Творца 24.12.2026); остальное — в меню телефона и в подвале.
+// Семь дел в шапке (Estate — слово Творца 24.12.2026, мессенджер — 27.12.2026: анонс, не вход); остальное — в меню телефона и в подвале.
 const main = [
   [t.nav.rod, `${home}#rod`, `${prefix}/rod`],
   [t.home.nav.adam, `${home}#adam`],
   ["Estate", estateUrl(locale)],
+  [svyazLabel[locale], `${prefix}/svyaz`],
   [t.nav.projects, `${home}#projects`],
   [t.nav.heritage, `${home}#heritage`],
   [t.nav.contact, `${home}#contact`],
@@ -65,7 +66,6 @@ const more = [
   <nav aria-label={t.home.nav.menu}>
     <ul class="big">{main.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul>
     <ul class="small">
-      {svyazUrl && <li><a href={svyazUrl} target="_blank" rel="noopener noreferrer">{svyazLabel[locale]}</a></li>}
       {more.map(([n, h]) => <li><a href={h}>{n}</a></li>)}
     </ul>
   </nav>
@@ -100,7 +100,7 @@ const more = [
   .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--color-heading); font-size: 1.3125rem; line-height: 1; white-space: nowrap; min-height: 2.75rem; }
   .brand-crest { width: 2.5rem; height: auto; }
   .main { display: none; }
-  .main a { color: var(--color-umber); text-decoration: none; font-size: 1.125rem; padding: .6rem 0; background: linear-gradient(var(--color-gold), var(--color-gold)) 0 80% / 0 1px no-repeat; transition: background-size var(--dur-med) var(--ease-out); }
+  .main a { color: var(--color-umber); text-decoration: none; font-size: 1.125rem; white-space: nowrap; padding: .6rem 0; background: linear-gradient(var(--color-gold), var(--color-gold)) 0 80% / 0 1px no-repeat; transition: background-size var(--dur-med) var(--ease-out); }
   .main a:hover { background-size: 100% 1px; }
   .tools { margin-inline-start: auto; display: flex; align-items: center; gap: .5rem; }
   .family-entry { display: none; align-items: center; min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid var(--color-gold-deep); color: var(--color-heading); text-decoration: none; font-size: 1rem; white-space: nowrap; transition: background-color var(--dur-med) var(--ease-out); }
@@ -123,10 +123,13 @@ const more = [
   .small { margin-top: 1.5rem !important; padding-top: 1.25rem !important; border-top: 1px solid var(--color-parchment-deep); }
   .small a { display: block; padding: .55rem 0; font-size: 1.25rem; }
 
+  @media (max-width: 374px) { .brand { font-size: 1.0625rem; gap: .3rem; } .brand-crest { width: 1.9rem; } .row { gap: .4rem; } .tools { gap: 0; } }
   @media (max-width: 420px) { :global(:lang(zh)) .brand { font-size: 1.0625rem; } .row { gap: .75rem; } }
   @media (min-width: 600px) { .family-entry { display: inline-flex; } }
-  @media (min-width: 1200px) {
-    .main { display: flex; gap: clamp(1.25rem, 2.6vw, 2.5rem); margin-inline: auto; }
+  /* Семь пунктов на самом длинном языке (японский) встают в строку с 1280 px; уже — меню. */
+  @media (min-width: 1280px) {
+    .row { gap: 1rem; }
+    .main { display: flex; gap: clamp(1.15rem, 5vw - 2.85rem, 2.5rem); margin-inline: auto; }
     .tools { margin: 0; gap: 1rem; }
     .burger { display: none; }
   }

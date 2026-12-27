@@ -38,6 +38,10 @@ admission, not before.
 
 ## News
 
+- 27 December 2026: House Messenger is announced: https://groznov.net/svyaz. It runs on the House's own server,
+  built on Matrix, Synapse and Element, with messages, voice notes, photos and files encrypted on the device. It is
+  not open yet: no sign-up, no sale, no pre-orders, no opening date. Its security has not been independently
+  reviewed. A clickable demo that sends nothing: https://groznov.net/svyaz/tour
 - 25 December 2026: the House is preparing a patent application for “Круг”, its protocol for purchases. The
   application has not been filed yet; the design will be described after filing.
 
@@ -76,3 +80,10 @@ Write: [contacts](https://groznov.net/#contact)
 Correspondence concerning the Court is read, though not every letter is answered. The
 House answers in its own time. Persistence is not an argument here, and neither is
 volume.
+
+## The House on social media
+
+- Facebook: https://www.facebook.com/profile.php?id=61598281373102
+- Instagram: https://www.instagram.com/house_of_groznov/
+- Telegram: https://t.me/house_of_groznov
+- X: https://x.com/YGroznov37900

@@ -1,0 +1,288 @@
+{
+  "soon": "Akan datang",
+  "social": "Keluarga di media sosial",
+  "meta": "Mesej Keluarga: aplikasi mesej Keluarga Groznov",
+  "description": "Pemesej Keluarga Groznov, di pelayan kami sendiri. Mesej, nota suara, foto dan fail disulitkan pada peranti anda. Lihat di dalam tanpa mendaftar.",
+  "card": "Pemesej di pelayan kami sendiri. Ia akan dibuka tidak lama lagi, dan anda sudah boleh melihat di dalam.",
+  "home": "Pemesej Keluarga, di pelayan kami sendiri. Mesej, nota suara, foto dan fail disulitkan pada peranti anda. Ia masih ditutup, tetapi anda sudah boleh melihat di dalam.",
+  "more": "Lebih lanjut tentang pemesej",
+  "lead": "Pemesej Keluarga Groznov, di pelayan kami sendiri. Mesej, nota suara, foto dan fail disulitkan pada peranti anda sebelum dihantar.",
+  "cta": "Lihat di dalam",
+  "enter": "Buka pemesej",
+  "cta_note": "Ini ialah demo. Tiada pendaftaran, dan tiada apa-apa dihantar ke mana-mana.",
+  "eyes": {
+    "legend": "Mesej yang sama",
+    "you": "Apa yang anda lihat",
+    "server": "Apa yang pelayan lihat",
+    "text": "Saya jumpa surat ibu dari Poltava. Saya akan tunjukkan kepada semua orang esok.",
+    "note_you": "Anda dan Vera boleh membaca teks itu. Tiada orang lain boleh.",
+    "note_server": "Ini yang kami simpan. Kami boleh tahu siapa yang menulis, bila, dan berapa banyak."
+  },
+  "what": {
+    "title": "Apa fungsinya",
+    "items": [
+      {
+        "h": "Bercakap satu lawan satu",
+        "p": "Bilik peribadi untuk dua orang. Anda boleh mengedit mesej, memadamnya, atau membalas terus kepadanya."
+      },
+      {
+        "h": "Bilik keluarga",
+        "p": "Orang hanya boleh menyertai melalui jemputan. Tiada senarai awam bilik, jadi orang asing tidak dapat mencari bilik anda."
+      },
+      {
+        "h": "Nota suara",
+        "p": "Apabila tangan anda penuh, rakam suara anda. Ia disulitkan sama seperti teks."
+      },
+      {
+        "h": "Foto dan fail",
+        "p": "Sehingga 50 MB setiap satu. Gambar dan dokumen disulitkan bersama perbualan."
+      },
+      {
+        "h": "Panggilan",
+        "p": "Suara dan video untuk dua orang sudah berfungsi pada pelayan ujian tertutup kami. Ia akan sampai ke pemesej awam kemudian."
+      },
+      {
+        "h": "Aplikasi Linux",
+        "p": "Pasang pada komputer atau jalankan daripada pemacu USB. Profil tinggal dalam ingatan dan hilang apabila anda keluar. Kami masih mengujinya pada pemacu fizikal."
+      }
+    ]
+  },
+  "sees": {
+    "title": "Apa yang pelayan kami lihat",
+    "lead": "Penyulitan melindungi apa yang anda katakan. Pelayan masih perlu tahu beberapa perkara untuk menghantar mesej.",
+    "no": "Tidak dapat melihat",
+    "no_list": [
+      "Teks mesej",
+      "Nota suara, foto dan fail",
+      "Kunci pemulihan anda"
+    ],
+    "yes": "Boleh melihat",
+    "yes_list": [
+      "Siapa dalam bilik",
+      "Bila mesej tiba dan saiznya",
+      "Nama bilik dan reaksi"
+    ],
+    "note": "Jadi jangan letak maklumat peribadi dalam nama bilik."
+  },
+  "open": {
+    "title": "Bila ia dibuka",
+    "steps": [
+      {
+        "h": "Dibina",
+        "p": "Pelayan dan aplikasi berjalan di pihak kami. Kami telah menguji mesej dan panggilan pada pelayan tertutup."
+      },
+      {
+        "h": "Bersedia untuk dibuka",
+        "p": "Kami sedang menyediakan alamat dan log masuk. Kami akan umumkan tarikh selepas semuanya diperiksa."
+      },
+      {
+        "h": "Siapa boleh sertai",
+        "p": "Pemegang pendaftaran Keluarga berbayar, tahap Pro atau lebih tinggi. Akses tidak dijual sekarang, dan tiada pra-tempahan."
+      }
+    ],
+    "audit": "Tiada pakar bebas yang menyemak keselamatan lagi. Sehingga mereka berbuat demikian, jangan gunakan pemesej untuk kata laluan atau rahsia yang keselamatan anda bergantung padanya.",
+    "base": "Ia dibina pada protokol terbuka Matrix, pelayan Synapse dan aplikasi Element. Pelayan, reka bentuk dan peraturan akses adalah milik Keluarga."
+  },
+  "news": {
+    "title": "Kami akan umumkan pembukaan di sini",
+    "p": "Berita Keluarga muncul di empat rangkaian, kebanyakannya dalam bahasa Ukraine."
+  },
+  "tour": {
+    "title": "Di dalam pemesej",
+    "meta": "Di dalam Mesej Keluarga: demo",
+    "lead": "Tulis, panggil, buka perisai. Setiap kali anda menekan sesuatu, penjelasan muncul di sebelahnya.",
+    "badge": "Demo. Tiada apa-apa dihantar",
+    "rooms_h": "Bilik",
+    "today": "Hari ini",
+    "me": "Anda",
+    "members": "Ahli: 3",
+    "two": "Bilik peribadi",
+    "explain": "Apa ini",
+    "vera": "Vera",
+    "family": "Keluarga kami",
+    "garden": "Taman",
+    "vera_msgs": [
+      "Saya jumpa surat ibu dari Poltava dan ambil gambar kedua-dua belah.",
+      "Alangkah berharganya! Ada tarikh di belakang?",
+      "Musim luruh 1951. Saya akan tunjukkan kepada semua orang esok."
+    ],
+    "family_msgs": [
+      "Kita semua jumpa di rumah kami pada Ahad. Siapa yang bakar pai?",
+      "Saya! Epal.",
+      "Kalau begitu saya bawa teh."
+    ],
+    "family_who": [
+      "Ayah",
+      "Alex"
+    ],
+    "garden_msgs": [
+      "Saya rakam cara melindungi pokok epal untuk musim sejuk.",
+      "Terima kasih! Saya akan buat pada hari Sabtu."
+    ],
+    "garden_who": "Pak Cik Pavel",
+    "replies": [
+      "Faham. Peluk!",
+      "Bagus, jumpa di sana!",
+      "Baik. Telefon saya jika perlu apa-apa."
+    ],
+    "photo": "Surat dan gambar keluarga lama",
+    "letter": "Surat dari Poltava",
+    "b": {
+      "write": "Tulis mesej",
+      "send": "Hantar",
+      "attach": "Lampirkan foto",
+      "mic": "Rakam nota suara",
+      "play": "Mainkan nota suara",
+      "pause": "Berhenti",
+      "call": "Panggil",
+      "hang": "Tamatkan panggilan",
+      "shield": "Sahkan orang ini",
+      "info": "Tentang bilik",
+      "delete": "Padam mesej",
+      "server": "Lihat sebagai pelayan",
+      "mine": "Kembali ke paparan biasa",
+      "rooms": "Semua bilik",
+      "match": "Padan",
+      "differ": "Tidak padan",
+      "close": "Tutup",
+      "again": "Mula semula"
+    },
+    "calling": "Memanggil…",
+    "verify_q": "Adakah Vera melihat tujuh simbol yang sama?",
+    "signs": [
+      "Pokok",
+      "Epal",
+      "Kunci",
+      "Kuda",
+      "Buku",
+      "Loceng",
+      "Bulan"
+    ],
+    "deleted": "Mesej dipadam",
+    "typing": "sedang menaip…",
+    "x": {
+      "start": [
+        "Di mana untuk bermula",
+        "Tulis kepada Vera atau buka bilik lain. Tekan mana-mana butang yang anda suka: tiada apa-apa di sini boleh rosak."
+      ],
+      "vera": [
+        "Bilik peribadi",
+        "Hanya anda dan Vera di sini. Kunci di sebelah nama bermakna mesej disulitkan pada peranti anda."
+      ],
+      "family": [
+        "Bilik keluarga",
+        "Orang hanya masuk melalui jemputan. Pelayan boleh melihat nama bilik, jadi jangan letak maklumat peribadi di dalamnya."
+      ],
+      "garden": [
+        "Bilik untuk satu perkara",
+        "Buka bilik berasingan untuk taman, pembaikan atau perjalanan, supaya rancangan tidak hilang dalam perbualan umum."
+      ],
+      "send": [
+        "Mesej dihantar",
+        "Peranti anda menyulitkan teks sebelum menghantarnya. Hanya orang dalam bilik boleh membacanya. Tekan mata untuk melihat apa yang sampai ke pelayan."
+      ],
+      "server": [
+        "Seperti yang dilihat pelayan",
+        "Kami menyimpan simbol di mana perkataan berada. Alamat ahli, masa dan saiz kekal kelihatan. Simbol dalam demo ini adalah rekaan."
+      ],
+      "voice": [
+        "Nota suara",
+        "Rakaman disulitkan dan dihantar sebagai fail. Hanya orang dalam bilik boleh memainkannya. Tiada bunyi dalam demo ini."
+      ],
+      "photo": [
+        "Foto dan fail",
+        "Sehingga 50 MB setiap fail. Apa-apa yang orang lain sudah muat turun kekal bersama mereka, walaupun anda memadam mesej."
+      ],
+      "call": [
+        "Panggilan",
+        "Suara dan video untuk dua orang berfungsi pada pelayan ujian tertutup kami. Panggilan akan sampai ke pemesej awam kemudian."
+      ],
+      "verify": [
+        "Mengesahkan seseorang",
+        "Hubungi Vera melalui telefon biasa dan baca simbol dengan kuat. Jika kedua-duanya sama, tiada siapa yang menyelinap di antara anda."
+      ],
+      "match": [
+        "Vera disahkan",
+        "Perisai kini bertanda pangkah. Jika kunci Vera berubah, pemesej akan memberi amaran kepada anda."
+      ],
+      "differ": [
+        "Simbol tidak sama",
+        "Jangan tulis apa-apa yang penting. Hubungi Vera melalui cara lain dan ulangi pengesahan."
+      ],
+      "delete": [
+        "Mesej dipadam",
+        "Ia turut hilang pada pihak lain. Fail yang dimuat turun, tangkapan skrin dan sandaran tidak terjejas."
+      ],
+      "info": [
+        "Tentang bilik",
+        "Ini menunjukkan ahli dan fail. “Tinggalkan dan lupakan” membuang bilik daripada anda. Ia kekal untuk orang lain."
+      ]
+    },
+    "try": {
+      "title": "Cuba",
+      "send": "Tulis kepada Vera",
+      "server": "Lihat seperti yang dilihat pelayan",
+      "verify": "Bandingkan tujuh simbol",
+      "photo": "Lampirkan foto",
+      "voice": "Mainkan nota suara",
+      "call": "Buat panggilan",
+      "delete": "Padam mesej anda",
+      "done": "Anda telah melihat semuanya. Di bawah ialah cara ia berfungsi apabila anda log masuk sebenar."
+    }
+  },
+  "how": {
+    "title": "Cara menggunakannya",
+    "note": "Beginilah ia akan berfungsi sebaik pemesej dibuka.",
+    "items": [
+      {
+        "h": "Log masuk buat kali pertama",
+        "s": [
+          "Dalam akaun Estate anda, tekan “House Messenger”. Anda akan menerima log masuk dan kata laluan.",
+          "Kata laluan berfungsi sekali, selama tiga minit. Jika masa tamat, minta yang baharu.",
+          "Log masuk dan simpan kunci pemulihan di tempat berasingan. Tanpanya anda tidak boleh membuka mesej lama pada peranti baharu."
+        ]
+      },
+      {
+        "h": "Jemput orang terdekat",
+        "s": [
+          "Minta alamat pemesej mereka. Ia bermula dengan @.",
+          "Cipta bilik dan hantar jemputan ke alamat itu.",
+          "Setelah mereka menerima, anda boleh menulis."
+        ]
+      },
+      {
+        "h": "Sahkan seseorang",
+        "s": [
+          "Buka profil mereka dan pilih pengesahan.",
+          "Bandingkan tujuh simbol melalui telefon atau bersemuka.",
+          "Jika sama, sahkan. Jika tidak, batalkan dan jangan tulis apa-apa yang penting."
+        ]
+      },
+      {
+        "h": "Pindah ke peranti baharu",
+        "s": [
+          "Dapatkan kata laluan baharu dalam akaun anda dan log masuk.",
+          "Sahkan peranti dengan kunci pemulihan anda.",
+          "Log keluar pada peranti lama."
+        ]
+      },
+      {
+        "h": "Guna komputer orang lain",
+        "s": [
+          "Menjalankan aplikasi daripada pemacu USB lebih selamat: ia menyimpan profil dalam ingatan.",
+          "Jika anda log masuk melalui pelayar, log keluar dan kosongkan data tapak.",
+          "Semak folder muat turun. Fail yang dimuat turun kekal pada komputer."
+        ]
+      },
+      {
+        "h": "Padam perbualan",
+        "s": [
+          "Padam mesej melalui menu pada setiap satu.",
+          "Tinggalkan bilik dan pilih “Lupakan”.",
+          "Ingat salinan: apa-apa yang dimuat turun pihak lain kekal bersama mereka."
+        ]
+      }
+    ],
+    "back": "Tentang pemesej"
+  }
+}

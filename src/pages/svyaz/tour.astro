@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import SvyazTour from "../../components/SvyazTour.astro";
+import Footer from "../../components/Footer.astro";
+import { dict, svyazCopy } from "../../i18n";
+
+const locale = "en" as const;
+const t = dict(locale);
+const s = svyazCopy(locale);
+---
+
+<BaseLayout locale={locale} pageTitle={s.tour.meta} pageDescription={s.tour.lead} path="/svyaz/tour" ogPage="svyaz">
+  <Header locale={locale} t={t} path="/svyaz/tour" />
+  <main id="main">
+    <SvyazTour locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>

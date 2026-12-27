@@ -1,0 +1,288 @@
+{
+  "soon": "Próximamente",
+  "social": "La Casa en las redes",
+  "meta": "Mensajería de la Casa Groznov",
+  "description": "El mensajero de la Casa Groznov, en un servidor propio. Los mensajes, notas de voz, fotos y archivos se cifran en su dispositivo. Véalo por dentro sin registrarse.",
+  "card": "Un mensajero en nuestro propio servidor. Abre pronto y ya puede verlo por dentro.",
+  "home": "El mensajero de la Casa, en un servidor propio. Los mensajes, notas de voz, fotos y archivos se cifran en su dispositivo. Aún está cerrado, pero ya puede verlo por dentro.",
+  "more": "Más sobre el mensajero",
+  "lead": "El mensajero de la Casa Groznov, en un servidor propio. Los mensajes, notas de voz, fotos y archivos se cifran en su dispositivo antes de enviarse.",
+  "cta": "Ver por dentro",
+  "enter": "Abrir el mensajero",
+  "cta_note": "Esto es una demostración. Sin registro y no se envía nada a ninguna parte.",
+  "eyes": {
+    "legend": "El mismo mensaje",
+    "you": "Lo que ve usted",
+    "server": "Lo que ve el servidor",
+    "text": "Encontré la carta de mamá de Poltava. Mañana se la enseño a todos.",
+    "note_you": "Usted y Vera pueden leer el texto. Nadie más.",
+    "note_server": "Esto es lo que guardamos. Podemos saber quién escribió, cuándo y cuánto."
+  },
+  "what": {
+    "title": "Qué incluye",
+    "items": [
+      {
+        "h": "Conversación entre dos",
+        "p": "Una sala privada para dos. Puede editar un mensaje, borrarlo o responder directamente a él."
+      },
+      {
+        "h": "Salas familiares",
+        "p": "Solo se entra por invitación. No hay lista pública de salas, así que un extraño no puede encontrar la suya."
+      },
+      {
+        "h": "Notas de voz",
+        "p": "Cuando tenga las manos ocupadas, grabe su voz. Se cifra igual que el texto."
+      },
+      {
+        "h": "Fotos y archivos",
+        "p": "Hasta 50 MB cada uno. Las imágenes y documentos se cifran junto con la conversación."
+      },
+      {
+        "h": "Llamadas",
+        "p": "La voz y el vídeo entre dos ya funcionan en nuestro servidor de pruebas cerrado. Llegarán al mensajero público más adelante."
+      },
+      {
+        "h": "Aplicación para Linux",
+        "p": "Se instala en un ordenador o se ejecuta desde una memoria USB. El perfil vive en la memoria y desaparece al salir. Todavía lo estamos probando en una memoria física."
+      }
+    ]
+  },
+  "sees": {
+    "title": "Lo que ve nuestro servidor",
+    "lead": "El cifrado cubre lo que usted dice. El servidor, no obstante, tiene que saber algunas cosas para entregar un mensaje.",
+    "no": "No puede ver",
+    "no_list": [
+      "El texto de los mensajes",
+      "Notas de voz, fotos y archivos",
+      "Su clave de recuperación"
+    ],
+    "yes": "Puede ver",
+    "yes_list": [
+      "Quién está en una sala",
+      "Cuándo llegó un mensaje y cuál es su tamaño",
+      "Nombres de las salas y reacciones"
+    ],
+    "note": "Así que no ponga datos personales en los nombres de las salas."
+  },
+  "open": {
+    "title": "Cuándo abre",
+    "steps": [
+      {
+        "h": "Construido",
+        "p": "El servidor y la aplicación funcionan de nuestro lado. Hemos probado mensajes y llamadas en un servidor cerrado."
+      },
+      {
+        "h": "Preparando la apertura",
+        "p": "Estamos configurando la dirección y el acceso. Daremos una fecha cuando todo esté revisado."
+      },
+      {
+        "h": "Quién podrá entrar",
+        "p": "Los titulares de un registro de pago de la Casa, nivel Pro o superior. Ahora mismo el acceso no está a la venta y no hay reservas."
+      }
+    ],
+    "audit": "Todavía ningún especialista independiente ha revisado la seguridad. Hasta que lo hagan, no use el mensajero para contraseñas ni secretos de los que dependa su seguridad.",
+    "base": "Está construido sobre el protocolo abierto Matrix, el servidor Synapse y la aplicación Element. El servidor, el diseño y las normas de acceso son de la Casa."
+  },
+  "news": {
+    "title": "Anunciaremos la apertura aquí",
+    "p": "Las noticias de la Casa aparecen en cuatro redes, sobre todo en ucraniano."
+  },
+  "tour": {
+    "title": "Dentro del mensajero",
+    "meta": "Dentro de Mensajería de la Casa: una demostración",
+    "lead": "Escriba, llame, abra el escudo. Cada vez que pulse algo, aparecerá una explicación al lado.",
+    "badge": "Demostración. No se envía nada",
+    "rooms_h": "Salas",
+    "today": "Hoy",
+    "me": "Usted",
+    "members": "Miembros: 3",
+    "two": "Sala privada",
+    "explain": "Qué es esto",
+    "vera": "Vera",
+    "family": "Nuestra familia",
+    "garden": "El jardín",
+    "vera_msgs": [
+      "Encontré la carta de mamá de Poltava y fotografié las dos caras.",
+      "¡Qué tesoro! ¿Hay fecha en el reverso?",
+      "Otoño de 1951. Mañana se la enseño a todos."
+    ],
+    "family_msgs": [
+      "El domingo nos reunimos todos en nuestra casa. ¿Quién hace el pastel?",
+      "¡Yo! De manzana.",
+      "Entonces yo llevo el té."
+    ],
+    "family_who": [
+      "Papá",
+      "Alex"
+    ],
+    "garden_msgs": [
+      "Grabé cómo cubrir el manzano para el invierno.",
+      "¡Gracias! Lo haré el sábado."
+    ],
+    "garden_who": "Tío Pavel",
+    "replies": [
+      "Recibido. ¡Un abrazo!",
+      "¡Estupendo, nos vemos allí!",
+      "Bien. Si necesitas algo, llámame."
+    ],
+    "photo": "Cartas y fotografías antiguas de la familia",
+    "letter": "La carta de Poltava",
+    "b": {
+      "write": "Escribir un mensaje",
+      "send": "Enviar",
+      "attach": "Adjuntar una foto",
+      "mic": "Grabar una nota de voz",
+      "play": "Reproducir la nota de voz",
+      "pause": "Detener",
+      "call": "Llamar",
+      "hang": "Finalizar la llamada",
+      "shield": "Verificar a esta persona",
+      "info": "Sobre la sala",
+      "delete": "Eliminar mensaje",
+      "server": "Ver como el servidor",
+      "mine": "Volver a la vista normal",
+      "rooms": "Todas las salas",
+      "match": "Coinciden",
+      "differ": "No coinciden",
+      "close": "Cerrar",
+      "again": "Empezar de nuevo"
+    },
+    "calling": "Llamando…",
+    "verify_q": "¿Vera ve los mismos siete símbolos?",
+    "signs": [
+      "Árbol",
+      "Manzana",
+      "Llave",
+      "Caballo",
+      "Libro",
+      "Campana",
+      "Luna"
+    ],
+    "deleted": "Mensaje eliminado",
+    "typing": "está escribiendo…",
+    "x": {
+      "start": [
+        "Por dónde empezar",
+        "Escriba a Vera o abra otra sala. Pulse cualquier botón que quiera: aquí no se puede romper nada."
+      ],
+      "vera": [
+        "Una sala privada",
+        "Aquí solo están usted y Vera. El candado junto al nombre significa que los mensajes se cifran en sus dispositivos."
+      ],
+      "family": [
+        "Una sala familiar",
+        "Solo se entra por invitación. El servidor puede ver el nombre de la sala, así que no ponga en él datos personales."
+      ],
+      "garden": [
+        "Una sala para un solo asunto",
+        "Abra una sala aparte para el jardín, las reparaciones o un viaje, para que los planes no se pierdan en la conversación general."
+      ],
+      "send": [
+        "Mensaje enviado",
+        "Su dispositivo cifró el texto antes de enviarlo. Solo las personas de la sala pueden leerlo. Pulse el ojo para ver qué llegó al servidor."
+      ],
+      "server": [
+        "Como lo ve el servidor",
+        "Guardamos símbolos donde estaban las palabras. Las direcciones de los miembros, las horas y los tamaños siguen siendo visibles. En esta demostración los símbolos son ficticios."
+      ],
+      "voice": [
+        "Nota de voz",
+        "La grabación se cifra y se envía como un archivo. Solo las personas de la sala pueden reproducirla. En esta demostración no hay sonido."
+      ],
+      "photo": [
+        "Fotos y archivos",
+        "Hasta 50 MB por archivo. Lo que la otra persona ya haya descargado se queda con ella, aunque usted elimine el mensaje."
+      ],
+      "call": [
+        "Llamada",
+        "La voz y el vídeo entre dos funcionan en nuestro servidor de pruebas cerrado. Las llamadas llegarán al mensajero público más adelante."
+      ],
+      "verify": [
+        "Verificar a una persona",
+        "Llame a Vera por un teléfono normal y léale los símbolos en voz alta. Si ambos tienen los mismos, nadie se ha colado entre ustedes."
+      ],
+      "match": [
+        "Vera está verificada",
+        "El escudo ahora tiene una marca de verificación. Si las claves de Vera cambian alguna vez, el mensajero le avisará."
+      ],
+      "differ": [
+        "Los símbolos difieren",
+        "No escriba nada importante. Contacte a Vera por otra vía y verifique de nuevo."
+      ],
+      "delete": [
+        "Mensaje eliminado",
+        "También desaparece para la otra persona. Los archivos descargados, las capturas de pantalla y las copias de seguridad no se ven afectados."
+      ],
+      "info": [
+        "Acerca de la sala",
+        "Aquí se muestran los miembros y los archivos. «Salir y olvidar» elimina la sala para usted. Para todos los demás permanece."
+      ]
+    },
+    "try": {
+      "title": "Pruébelo",
+      "send": "Escriba a Vera",
+      "server": "Véalo como lo ve el servidor",
+      "verify": "Compare los siete símbolos",
+      "photo": "Adjunte una foto",
+      "voice": "Reproduzca la nota de voz",
+      "call": "Haga una llamada",
+      "delete": "Elimine su mensaje",
+      "done": "Lo ha visto todo. A continuación se explica cómo funcionará cuando inicie sesión de verdad."
+    }
+  },
+  "how": {
+    "title": "Cómo usarlo",
+    "note": "Así funcionará una vez que se abra el mensajero.",
+    "items": [
+      {
+        "h": "Inicie sesión por primera vez",
+        "s": [
+          "En su cuenta de Estate, pulse «Mensajería de la Casa». Obtendrá un usuario y una contraseña.",
+          "La contraseña funciona una vez, durante tres minutos. Si se agota el tiempo, solicite una nueva.",
+          "Inicie sesión y guarde la clave de recuperación en un lugar aparte. Sin ella no podrá abrir mensajes antiguos en un dispositivo nuevo."
+        ]
+      },
+      {
+        "h": "Invite a alguien cercano",
+        "s": [
+          "Pídale su dirección del mensajero. Empieza por @.",
+          "Cree una sala y envíe una invitación a esa dirección.",
+          "Una vez que la acepte, podrá escribir."
+        ]
+      },
+      {
+        "h": "Verifique a una persona",
+        "s": [
+          "Abra su perfil y elija la verificación.",
+          "Compare los siete símbolos por teléfono o en persona.",
+          "Si coinciden, confirme. Si no, cancele y no escriba nada importante."
+        ]
+      },
+      {
+        "h": "Cambie a un dispositivo nuevo",
+        "s": [
+          "Obtenga una nueva contraseña en su cuenta e inicie sesión.",
+          "Confirme el dispositivo con su clave de recuperación.",
+          "Cierre sesión en el dispositivo antiguo."
+        ]
+      },
+      {
+        "h": "Use el ordenador de otra persona",
+        "s": [
+          "Ejecutar la aplicación desde una memoria USB es más seguro: mantiene el perfil en la memoria.",
+          "Si inició sesión a través del navegador, cierre sesión y borre los datos del sitio.",
+          "Revise la carpeta de descargas. Los archivos descargados permanecen en el ordenador."
+        ]
+      },
+      {
+        "h": "Eliminar una conversación",
+        "s": [
+          "Elimine los mensajes desde el menú de cada uno.",
+          "Salga de la sala y elija «Olvidar».",
+          "Recuerde las copias: todo lo que la otra persona haya descargado permanece con ella."
+        ]
+      }
+    ],
+    "back": "Acerca del mensajero"
+  }
+}

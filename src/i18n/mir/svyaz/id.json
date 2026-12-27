@@ -1,0 +1,288 @@
+{
+  "soon": "Segera hadir",
+  "social": "Wangsa di media sosial",
+  "meta": "Pesan Keluarga: aplikasi pesan Wangsa Groznov",
+  "description": "Messenger Wangsa Groznov di server sendiri. Pesan, catatan suara, foto, dan file dienkripsi di perangkat Anda. Lihat dari dalam tanpa mendaftar.",
+  "card": "Messenger di server sendiri. Akan segera dibuka, dan Anda sudah bisa melihat dari dalam.",
+  "home": "Messenger Wangsa di server sendiri. Pesan, catatan suara, foto, dan file dienkripsi di perangkat Anda. Masih tertutup, tapi Anda sudah bisa melihat dari dalam.",
+  "more": "Lebih lanjut tentang messenger",
+  "lead": "Messenger Wangsa Groznov di server sendiri. Pesan, catatan suara, foto, dan file dienkripsi di perangkat Anda sebelum dikirim.",
+  "cta": "Lihat dari dalam",
+  "enter": "Buka messenger",
+  "cta_note": "Ini demo. Tanpa pendaftaran, dan tidak mengirim apa pun ke mana pun.",
+  "eyes": {
+    "legend": "Pesan yang sama",
+    "you": "Yang Anda lihat",
+    "server": "Yang dilihat server",
+    "text": "Aku menemukan surat Ibu dari Poltava. Akan kutunjukkan ke semua besok.",
+    "note_you": "Anda dan Vera bisa membaca teksnya. Tidak ada orang lain.",
+    "note_server": "Inilah yang kami simpan. Kami bisa tahu siapa yang menulis, kapan, dan seberapa banyak."
+  },
+  "what": {
+    "title": "Yang ada di dalamnya",
+    "items": [
+      {
+        "h": "Bicara berdua",
+        "p": "Ruang pribadi untuk dua orang. Anda bisa mengedit pesan, menghapusnya, atau membalas langsung."
+      },
+      {
+        "h": "Ruang keluarga",
+        "p": "Orang-orang masuk hanya dengan undangan. Tidak ada daftar ruang publik, jadi orang asing tidak bisa menemukan ruang Anda."
+      },
+      {
+        "h": "Catatan suara",
+        "p": "Saat tangan sedang sibuk, rekam suara Anda. Dienkripsi sama seperti teks."
+      },
+      {
+        "h": "Foto dan file",
+        "p": "Masing-masing hingga 50 MB. Gambar dan dokumen dienkripsi bersama percakapan."
+      },
+      {
+        "h": "Panggilan",
+        "p": "Suara dan video untuk dua orang sudah berfungsi di server uji tertutup kami. Akan masuk ke messenger publik nanti."
+      },
+      {
+        "h": "Aplikasi Linux",
+        "p": "Pasang di komputer atau jalankan dari USB flash drive. Profil tersimpan di memori dan hilang setelah keluar. Kami masih mengujinya di flash drive fisik."
+      }
+    ]
+  },
+  "sees": {
+    "title": "Yang dilihat server kami",
+    "lead": "Enkripsi menutupi isi pembicaraan. Server tetap harus tahu beberapa hal untuk mengantarkan pesan.",
+    "no": "Tidak bisa melihat",
+    "no_list": [
+      "Teks pesan",
+      "Catatan suara, foto, dan file",
+      "Kunci pemulihan Anda"
+    ],
+    "yes": "Bisa melihat",
+    "yes_list": [
+      "Siapa saja di dalam ruang",
+      "Kapan pesan tiba dan seberapa besar ukurannya",
+      "Nama ruang dan reaksi"
+    ],
+    "note": "Maka jangan tulis hal pribadi di nama ruang."
+  },
+  "open": {
+    "title": "Kapan dibuka",
+    "steps": [
+      {
+        "h": "Dibangun",
+        "p": "Server dan aplikasi berjalan di pihak kami. Kami telah menguji pesan dan panggilan di server tertutup."
+      },
+      {
+        "h": "Bersiap membuka",
+        "p": "Kami sedang menyiapkan alamat dan proses masuk. Tanggal akan kami umumkan setelah semuanya diperiksa."
+      },
+      {
+        "h": "Siapa yang bisa bergabung",
+        "p": "Pemegang registrasi Wangsa berbayar, tingkat Pro atau lebih tinggi. Akses tidak dijual saat ini, dan tidak ada pra-pemesanan."
+      }
+    ],
+    "audit": "Belum ada spesialis independen yang meninjau keamanannya. Sampai ada, jangan gunakan messenger untuk kata sandi atau rahasia yang memengaruhi keselamatan Anda.",
+    "base": "Dibangun di atas protokol terbuka Matrix, server Synapse, dan aplikasi Element. Server, desain, dan aturan akses milik Wangsa."
+  },
+  "news": {
+    "title": "Kami akan umumkan pembukaan di sini",
+    "p": "Kabar Wangsa muncul di empat jaringan, sebagian besar dalam bahasa Ukraina."
+  },
+  "tour": {
+    "title": "Di dalam messenger",
+    "meta": "Di dalam Pesan Keluarga: demo",
+    "lead": "Menulis, menelepon, membuka perisai. Setiap kali Anda menekan sesuatu, penjelasan muncul di sampingnya.",
+    "badge": "Demo. Tidak ada yang dikirim",
+    "rooms_h": "Ruang",
+    "today": "Hari ini",
+    "me": "Anda",
+    "members": "Anggota: 3",
+    "two": "Ruang pribadi",
+    "explain": "Apa ini",
+    "vera": "Vera",
+    "family": "Keluarga kami",
+    "garden": "Kebun",
+    "vera_msgs": [
+      "Aku menemukan surat Ibu dari Poltava dan memotret kedua sisinya.",
+      "Sungguh harta karun! Apakah ada tanggal di baliknya?",
+      "Musim gugur 1951. Akan kutunjukkan ke semua besok."
+    ],
+    "family_msgs": [
+      "Kita semua kumpul di rumah kami hari Minggu. Siapa yang membuat pai?",
+      "Aku! Apel.",
+      "Kalau begitu aku bawa teh."
+    ],
+    "family_who": [
+      "Ayah",
+      "Alex"
+    ],
+    "garden_msgs": [
+      "Aku merekam cara menutup pohon apel untuk musim dingin.",
+      "Terima kasih! Akan kulakukan hari Sabtu."
+    ],
+    "garden_who": "Paman Pavel",
+    "replies": [
+      "Diterima. Peluk!",
+      "Bagus, sampai jumpa di sana!",
+      "Baik. Telepon aku jika butuh apa-apa."
+    ],
+    "photo": "Surat dan foto keluarga lama",
+    "letter": "Surat dari Poltava",
+    "b": {
+      "write": "Tulis pesan",
+      "send": "Kirim",
+      "attach": "Lampirkan foto",
+      "mic": "Rekam catatan suara",
+      "play": "Putar catatan suara",
+      "pause": "Berhenti",
+      "call": "Telepon",
+      "hang": "Akhiri panggilan",
+      "shield": "Verifikasi orang ini",
+      "info": "Tentang ruang",
+      "delete": "Hapus pesan",
+      "server": "Lihat sebagai server",
+      "mine": "Kembali ke tampilan normal",
+      "rooms": "Semua ruang",
+      "match": "Cocok",
+      "differ": "Tidak cocok",
+      "close": "Tutup",
+      "again": "Mulai ulang"
+    },
+    "calling": "Memanggil…",
+    "verify_q": "Apakah Vera melihat tujuh simbol yang sama?",
+    "signs": [
+      "Pohon",
+      "Apel",
+      "Kunci",
+      "Kuda",
+      "Buku",
+      "Lonceng",
+      "Bulan"
+    ],
+    "deleted": "Pesan dihapus",
+    "typing": "sedang mengetik…",
+    "x": {
+      "start": [
+        "Di mana memulainya",
+        "Tulis ke Vera atau buka ruang lain. Tekan tombol mana pun yang Anda suka: tidak ada yang bisa rusak di sini."
+      ],
+      "vera": [
+        "Ruang pribadi",
+        "Hanya Anda dan Vera di sini. Gembok di samping nama berarti pesan dienkripsi di perangkat Anda."
+      ],
+      "family": [
+        "Ruang keluarga",
+        "Orang-orang hanya bisa masuk dengan undangan. Server bisa melihat nama ruang, jadi jangan tulis hal pribadi di dalamnya."
+      ],
+      "garden": [
+        "Ruang untuk satu urusan",
+        "Buka ruang terpisah untuk kebun, perbaikan, atau perjalanan, agar rencana tidak hilang dalam percakapan umum."
+      ],
+      "send": [
+        "Pesan terkirim",
+        "Perangkat Anda mengenkripsi teks sebelum dikirim. Hanya orang di ruang ini yang bisa membacanya. Tekan mata untuk melihat apa yang sampai ke server."
+      ],
+      "server": [
+        "Seperti yang dilihat server",
+        "Kami menyimpan simbol di tempat kata-kata berada. Alamat anggota, waktu, dan ukuran tetap terlihat. Simbol dalam demo ini dibuat-buat."
+      ],
+      "voice": [
+        "Catatan suara",
+        "Rekaman dienkripsi dan dikirim sebagai file. Hanya orang di ruang ini yang bisa memutarnya. Tidak ada suara dalam demo ini."
+      ],
+      "photo": [
+        "Foto dan file",
+        "Hingga 50 MB per file. Apa pun yang sudah diunduh orang lain tetap ada pada mereka, meskipun Anda menghapus pesannya."
+      ],
+      "call": [
+        "Panggilan",
+        "Suara dan video untuk dua orang berfungsi di server uji tertutup kami. Panggilan akan masuk ke messenger publik nanti."
+      ],
+      "verify": [
+        "Memverifikasi seseorang",
+        "Hubungi Vera di telepon biasa dan bacakan simbol dengan suara keras. Jika kalian berdua memiliki simbol yang sama, tidak ada yang menyusup di antara kalian."
+      ],
+      "match": [
+        "Vera terverifikasi",
+        "Perisai kini punya tanda centang. Jika kunci Vera berubah, messenger akan memperingatkan Anda."
+      ],
+      "differ": [
+        "Simbol berbeda",
+        "Jangan menulis hal penting. Hubungi Vera lewat cara lain dan ulangi verifikasi."
+      ],
+      "delete": [
+        "Pesan dihapus",
+        "Pesan juga hilang bagi lawan bicara. File yang diunduh, tangkapan layar, dan cadangan tidak terpengaruh."
+      ],
+      "info": [
+        "Tentang ruangan",
+        "Di sini terlihat anggota dan file. “Tinggalkan dan lupakan” menghapus ruangan bagi Anda. Ruangan tetap ada untuk orang lain."
+      ]
+    },
+    "try": {
+      "title": "Coba",
+      "send": "Tulis ke Vera",
+      "server": "Lihat dari sisi server",
+      "verify": "Bandingkan tujuh simbol",
+      "photo": "Lampirkan foto",
+      "voice": "Putar pesan suara",
+      "call": "Lakukan panggilan",
+      "delete": "Hapus pesan Anda",
+      "done": "Anda telah melihat semuanya. Di bawah ini cara kerjanya saat Anda masuk sungguhan."
+    }
+  },
+  "how": {
+    "title": "Cara menggunakannya",
+    "note": "Beginilah cara kerjanya setelah messenger dibuka.",
+    "items": [
+      {
+        "h": "Masuk untuk pertama kali",
+        "s": [
+          "Di akun Estate Anda, tekan “Pesan Keluarga”. Anda akan mendapat login dan kata sandi.",
+          "Kata sandi berlaku sekali, selama tiga menit. Jika waktu habis, minta yang baru.",
+          "Masuk dan simpan kunci pemulihan di tempat terpisah. Tanpanya Anda tidak bisa membuka pesan lama di perangkat baru."
+        ]
+      },
+      {
+        "h": "Undang orang terdekat",
+        "s": [
+          "Minta alamat messenger mereka. Diawali dengan @.",
+          "Buat ruangan dan kirim undangan ke alamat itu.",
+          "Setelah mereka menerima, Anda bisa menulis."
+        ]
+      },
+      {
+        "h": "Verifikasi seseorang",
+        "s": [
+          "Buka profilnya dan pilih verifikasi.",
+          "Bandingkan tujuh simbol lewat telepon atau saat bertemu.",
+          "Jika cocok, konfirmasi. Jika tidak, batalkan dan jangan menulis hal penting."
+        ]
+      },
+      {
+        "h": "Pindah ke perangkat baru",
+        "s": [
+          "Dapatkan kata sandi baru di akun Anda dan masuk.",
+          "Konfirmasi perangkat dengan kunci pemulihan.",
+          "Keluar dari akun di perangkat lama."
+        ]
+      },
+      {
+        "h": "Gunakan komputer orang lain",
+        "s": [
+          "Menjalankan aplikasi dari stik USB lebih aman: profil disimpan di memori.",
+          "Jika masuk lewat browser, keluar dan hapus data situs.",
+          "Periksa folder unduhan. File yang diunduh tetap ada di komputer."
+        ]
+      },
+      {
+        "h": "Hapus percakapan",
+        "s": [
+          "Hapus pesan lewat menu pada masing-masing pesan.",
+          "Tinggalkan ruangan dan pilih “Lupakan”.",
+          "Ingat salinan: apa pun yang diunduh lawan bicara tetap ada pada mereka."
+        ]
+      }
+    ],
+    "back": "Tentang messenger"
+  }
+}

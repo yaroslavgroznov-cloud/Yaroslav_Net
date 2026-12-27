@@ -1,0 +1,866 @@
+{
+  "en": {
+    "soon": "Coming soon",
+    "social": "The House on social media",
+    "meta": "House Messenger from the House of Groznov",
+    "description": "The House of Groznov messenger, on a server of our own. Messages, voice notes, photos and files are encrypted on your device. Look inside without signing up.",
+    "card": "A messenger on our own server. It opens soon, and you can already look inside.",
+    "home": "The House messenger, on a server of our own. Messages, voice notes, photos and files are encrypted on your device. It is still closed, but you can already look inside.",
+    "more": "More about the messenger",
+    "lead": "The House of Groznov messenger, on a server of our own. Messages, voice notes, photos and files are encrypted on your device before they are sent.",
+    "cta": "Look inside",
+    "enter": "Open the messenger",
+    "cta_note": "This is a demo. No sign-up, and nothing is sent anywhere.",
+    "eyes": {
+      "legend": "The same message",
+      "you": "What you see",
+      "server": "What the server sees",
+      "text": "I found Mum’s letter from Poltava. I’ll show everyone tomorrow.",
+      "note_you": "You and Vera can read the text. Nobody else can.",
+      "note_server": "This is what we hold. We can tell who wrote, when, and how much."
+    },
+    "what": {
+      "title": "What it does",
+      "items": [
+        {
+          "h": "Talking one to one",
+          "p": "A private room for two. You can edit a message, delete it, or reply to it directly."
+        },
+        {
+          "h": "Family rooms",
+          "p": "People join by invitation only. There is no public list of rooms, so a stranger cannot find yours."
+        },
+        {
+          "h": "Voice notes",
+          "p": "When your hands are full, record your voice. It is encrypted the same way as text."
+        },
+        {
+          "h": "Photos and files",
+          "p": "Up to 50 MB each. Pictures and documents are encrypted along with the conversation."
+        },
+        {
+          "h": "Calls",
+          "p": "Voice and video for two already work on our closed test server. They will reach the public messenger later."
+        },
+        {
+          "h": "Linux app",
+          "p": "Install it on a computer or run it from a USB stick. The profile lives in memory and is gone when you exit. We are still testing it on a physical stick."
+        }
+      ]
+    },
+    "sees": {
+      "title": "What our server sees",
+      "lead": "Encryption covers what you say. The server still has to know a few things to deliver a message.",
+      "no": "Cannot see",
+      "no_list": [
+        "The text of messages",
+        "Voice notes, photos and files",
+        "Your recovery key"
+      ],
+      "yes": "Can see",
+      "yes_list": [
+        "Who is in a room",
+        "When a message arrived and how large it is",
+        "Room names and reactions"
+      ],
+      "note": "So keep personal details out of room names."
+    },
+    "open": {
+      "title": "When it opens",
+      "steps": [
+        {
+          "h": "Built",
+          "p": "The server and the app are running on our side. We have tested messages and calls on a closed server."
+        },
+        {
+          "h": "Preparing to open",
+          "p": "We are setting up the address and sign-in. We will name a date once everything has been checked."
+        },
+        {
+          "h": "Who can join",
+          "p": "Holders of a paid House registration, Pro tier or higher. Access is not on sale now, and there are no pre-orders."
+        }
+      ],
+      "audit": "No independent specialists have reviewed the security yet. Until they do, do not use the messenger for passwords or secrets your safety depends on.",
+      "base": "It is built on the open Matrix protocol, the Synapse server and the Element app. The server, the design and the access rules are the House’s own."
+    },
+    "news": {
+      "title": "We will announce the opening here",
+      "p": "House news appears on four networks, mostly in Ukrainian."
+    },
+    "tour": {
+      "title": "Inside the messenger",
+      "meta": "Inside House Messenger: a demo",
+      "lead": "Write, call, open the shield. Each time you press something, an explanation appears beside it.",
+      "badge": "Demo. Nothing is sent",
+      "rooms_h": "Rooms",
+      "today": "Today",
+      "me": "You",
+      "members": "Members: 3",
+      "two": "Private room",
+      "explain": "What this is",
+      "vera": "Vera",
+      "family": "Our family",
+      "garden": "The garden",
+      "vera_msgs": [
+        "I found Mum’s letter from Poltava and took photos of both sides.",
+        "What a treasure! Is there a date on the back?",
+        "Autumn 1951. I’ll show everyone tomorrow."
+      ],
+      "family_msgs": [
+        "We’re all meeting at ours on Sunday. Who’s baking the pie?",
+        "Me! Apple.",
+        "Then I’ll bring the tea."
+      ],
+      "family_who": [
+        "Dad",
+        "Alex"
+      ],
+      "garden_msgs": [
+        "I recorded how to cover the apple tree for winter.",
+        "Thank you! I’ll do it on Saturday."
+      ],
+      "garden_who": "Uncle Pavel",
+      "replies": [
+        "Got it. Hugs!",
+        "Great, see you there!",
+        "Good. Call me if you need anything."
+      ],
+      "photo": "Old family letters and photographs",
+      "letter": "The letter from Poltava",
+      "b": {
+        "write": "Write a message",
+        "send": "Send",
+        "attach": "Attach a photo",
+        "mic": "Record a voice note",
+        "play": "Play the voice note",
+        "pause": "Stop",
+        "call": "Call",
+        "hang": "End the call",
+        "shield": "Verify this person",
+        "info": "About the room",
+        "delete": "Delete message",
+        "server": "See as the server",
+        "mine": "Back to normal view",
+        "rooms": "All rooms",
+        "match": "They match",
+        "differ": "They don’t match",
+        "close": "Close",
+        "again": "Start over"
+      },
+      "calling": "Calling…",
+      "verify_q": "Does Vera see the same seven symbols?",
+      "signs": [
+        "Tree",
+        "Apple",
+        "Key",
+        "Horse",
+        "Book",
+        "Bell",
+        "Moon"
+      ],
+      "deleted": "Message deleted",
+      "typing": "is typing…",
+      "x": {
+        "start": [
+          "Where to begin",
+          "Write to Vera or open another room. Press any button you like: nothing here can break."
+        ],
+        "vera": [
+          "A private room",
+          "Only you and Vera are here. The lock by the name means messages are encrypted on your devices."
+        ],
+        "family": [
+          "A family room",
+          "People get in by invitation only. The server can see the room name, so keep personal details out of it."
+        ],
+        "garden": [
+          "A room for one matter",
+          "Open a separate room for the garden, repairs or a trip, so plans don’t get lost in the general conversation."
+        ],
+        "send": [
+          "Message sent",
+          "Your device encrypted the text before sending it. Only people in the room can read it. Press the eye to see what reached the server."
+        ],
+        "server": [
+          "As the server sees it",
+          "We hold symbols where the words were. Members’ addresses, times and sizes stay visible. The symbols in this demo are made up."
+        ],
+        "voice": [
+          "Voice note",
+          "The recording is encrypted and sent as a file. Only people in the room can play it. There is no sound in this demo."
+        ],
+        "photo": [
+          "Photos and files",
+          "Up to 50 MB per file. Anything the other person has already downloaded stays with them, even if you delete the message."
+        ],
+        "call": [
+          "Call",
+          "Voice and video for two work on our closed test server. Calls will reach the public messenger later."
+        ],
+        "verify": [
+          "Verifying a person",
+          "Ring Vera on an ordinary phone and read the symbols aloud. If you both have the same ones, nobody has slipped in between you."
+        ],
+        "match": [
+          "Vera is verified",
+          "The shield now has a tick. If Vera’s keys ever change, the messenger will warn you."
+        ],
+        "differ": [
+          "The symbols differ",
+          "Don’t write anything important. Reach Vera some other way and verify again."
+        ],
+        "delete": [
+          "Message deleted",
+          "It disappears for the other person too. Downloaded files, screenshots and backups are not affected."
+        ],
+        "info": [
+          "About the room",
+          "This shows members and files. “Leave and forget” removes the room for you. It stays for everyone else."
+        ]
+      },
+      "try": {
+        "title": "Try it",
+        "send": "Write to Vera",
+        "server": "See it as the server does",
+        "verify": "Compare the seven symbols",
+        "photo": "Attach a photo",
+        "voice": "Play the voice note",
+        "call": "Make a call",
+        "delete": "Delete your message",
+        "done": "You have seen everything. Below is how it will work when you sign in for real."
+      }
+    },
+    "how": {
+      "title": "How to use it",
+      "note": "This is how it will work once the messenger opens.",
+      "items": [
+        {
+          "h": "Sign in for the first time",
+          "s": [
+            "In your Estate account, press “House Messenger”. You will get a login and a password.",
+            "The password works once, for three minutes. If you run out of time, request a new one.",
+            "Sign in and keep the recovery key somewhere separate. Without it you cannot open old messages on a new device."
+          ]
+        },
+        {
+          "h": "Invite someone close",
+          "s": [
+            "Ask for their messenger address. It begins with @.",
+            "Create a room and send an invitation to that address.",
+            "Once they accept, you can write."
+          ]
+        },
+        {
+          "h": "Verify a person",
+          "s": [
+            "Open their profile and choose verification.",
+            "Compare the seven symbols by phone or in person.",
+            "If they match, confirm. If they don’t, cancel and write nothing important."
+          ]
+        },
+        {
+          "h": "Move to a new device",
+          "s": [
+            "Get a new password in your account and sign in.",
+            "Confirm the device with your recovery key.",
+            "Sign out on the old device."
+          ]
+        },
+        {
+          "h": "Use someone else’s computer",
+          "s": [
+            "Running the app from a USB stick is safer: it keeps the profile in memory.",
+            "If you signed in through a browser, sign out and clear the site data.",
+            "Check the downloads folder. Downloaded files stay on the computer."
+          ]
+        },
+        {
+          "h": "Delete a conversation",
+          "s": [
+            "Delete messages from the menu on each one.",
+            "Leave the room and choose “Forget”.",
+            "Remember copies: anything the other person downloaded stays with them."
+          ]
+        }
+      ],
+      "back": "About the messenger"
+    }
+  },
+  "ru": {
+    "soon": "Скоро",
+    "social": "Дом в соцсетях",
+    "meta": "Связь Дома: мессенджер Дома Грозновых",
+    "description": "Мессенджер Дома Грозновых на собственном сервере. Сообщения, голосовые, фото и файлы шифруются на вашем устройстве. Посмотрите изнутри без регистрации.",
+    "card": "Мессенджер на собственном сервере. Скоро откроется, посмотреть изнутри можно уже сейчас.",
+    "home": "Мессенджер Дома на собственном сервере. Сообщения, голосовые, фото и файлы шифруются на вашем устройстве. Он ещё закрыт, но посмотреть изнутри можно уже сейчас.",
+    "more": "Подробнее о мессенджере",
+    "lead": "Мессенджер Дома Грозновых на собственном сервере. Сообщения, голосовые, фото и файлы шифруются на вашем устройстве ещё до отправки.",
+    "cta": "Посмотреть изнутри",
+    "enter": "Войти в мессенджер",
+    "cta_note": "Это показ. Регистрация не нужна, и ничего никуда не отправляется.",
+    "eyes": {
+      "legend": "Одно и то же сообщение",
+      "you": "Видите вы",
+      "server": "Видит сервер",
+      "text": "Нашла мамино письмо из Полтавы. Завтра покажу всем.",
+      "note_you": "Текст читаете вы и Вера, больше никто.",
+      "note_server": "У нас лежат эти знаки. Видно, кто писал, когда и сколько."
+    },
+    "what": {
+      "title": "Что в нём есть",
+      "items": [
+        {
+          "h": "Разговор вдвоём",
+          "p": "Личная комната для двоих. Сообщение можно исправить, удалить или ответить именно на него."
+        },
+        {
+          "h": "Комнаты семьи",
+          "p": "Войти можно только по приглашению. Общего списка комнат нет, посторонний вашу не найдёт."
+        },
+        {
+          "h": "Голосовые",
+          "p": "Когда руки заняты, запишите голос. Он шифруется так же, как текст."
+        },
+        {
+          "h": "Фото и файлы",
+          "p": "До 50 МБ каждый. Снимки и документы шифруются вместе с перепиской."
+        },
+        {
+          "h": "Звонки",
+          "p": "Голос и видео для двоих уже работают на закрытом стенде. В открытый мессенджер войдут позже."
+        },
+        {
+          "h": "Приложение для Linux",
+          "p": "Ставится на компьютер или запускается с флешки. Профиль живёт в памяти и исчезает после выхода. На настоящей флешке его ещё проверяем."
+        }
+      ]
+    },
+    "sees": {
+      "title": "Что видит наш сервер",
+      "lead": "Шифрование закрывает содержание разговора. Кое-что сервер всё же знает, иначе он не доставит сообщение.",
+      "no": "Не видит",
+      "no_list": [
+        "Текст сообщений",
+        "Голосовые, фото и файлы",
+        "Ваш ключ восстановления"
+      ],
+      "yes": "Видит",
+      "yes_list": [
+        "Кто состоит в комнате",
+        "Когда пришло сообщение и какого оно размера",
+        "Названия комнат и реакции"
+      ],
+      "note": "Поэтому не пишите личное в названии комнаты."
+    },
+    "open": {
+      "title": "Когда откроется",
+      "steps": [
+        {
+          "h": "Построен",
+          "p": "Сервер и приложение работают у нас. Переписку и звонки проверили на закрытом стенде."
+        },
+        {
+          "h": "Готовим открытие",
+          "p": "Настраиваем адрес и вход. Дату назовём, когда всё проверим."
+        },
+        {
+          "h": "Кто сможет войти",
+          "p": "Владельцы оплаченной регистрации Дома от ступени Pro. Сейчас доступ не продаётся, предзаказа нет."
+        }
+      ],
+      "audit": "Независимые специалисты защиту ещё не проверяли. Пока такой проверки нет, не передавайте через мессенджер пароли и тайны, от которых зависит ваша безопасность.",
+      "base": "Внутри открытый протокол Matrix, сервер Synapse и приложение Element. Сервер, оформление и правила доступа принадлежат Дому."
+    },
+    "news": {
+      "title": "Об открытии расскажем здесь",
+      "p": "Новости Дома выходят в четырёх сетях, чаще всего на украинском."
+    },
+    "tour": {
+      "title": "Мессенджер изнутри",
+      "meta": "Связь Дома изнутри: показ мессенджера",
+      "lead": "Пишите, звоните, открывайте щит. На каждое нажатие рядом появится объяснение.",
+      "badge": "Показ. Ничего не отправляется",
+      "rooms_h": "Комнаты",
+      "today": "Сегодня",
+      "me": "Вы",
+      "members": "Участников: 3",
+      "two": "Личная комната",
+      "explain": "Пояснение",
+      "vera": "Вера",
+      "family": "Наша семья",
+      "garden": "Сад и дача",
+      "vera_msgs": [
+        "Нашла мамино письмо из Полтавы. Сфотографировала обе стороны.",
+        "Какое сокровище! На обороте есть дата?",
+        "Осень 1951 года. Завтра покажу всем."
+      ],
+      "family_msgs": [
+        "В воскресенье собираемся у нас. Кто печёт пирог?",
+        "Я! С яблоками.",
+        "Тогда с меня чай."
+      ],
+      "family_who": [
+        "Папа",
+        "Лёша"
+      ],
+      "garden_msgs": [
+        "Рассказал голосом, как укрыть яблоню на зиму.",
+        "Спасибо! Сделаю в субботу."
+      ],
+      "garden_who": "Дядя Павел",
+      "replies": [
+        "Получила. Обнимаю!",
+        "Отлично, ждём!",
+        "Хорошо. Если что, звони."
+      ],
+      "photo": "Старые семейные письма и фотографии",
+      "letter": "Письмо из Полтавы",
+      "b": {
+        "write": "Написать сообщение",
+        "send": "Отправить",
+        "attach": "Прикрепить фото",
+        "mic": "Записать голосовое",
+        "play": "Включить голосовое",
+        "pause": "Остановить",
+        "call": "Позвонить",
+        "hang": "Завершить звонок",
+        "shield": "Проверить собеседника",
+        "info": "О комнате",
+        "delete": "Удалить сообщение",
+        "server": "Глазами сервера",
+        "mine": "Вернуть обычный вид",
+        "rooms": "Все комнаты",
+        "match": "Совпадают",
+        "differ": "Не совпадают",
+        "close": "Закрыть",
+        "again": "Начать сначала"
+      },
+      "calling": "Звоним…",
+      "verify_q": "Вера видит те же семь знаков?",
+      "signs": [
+        "Дерево",
+        "Яблоко",
+        "Ключ",
+        "Конь",
+        "Книга",
+        "Колокол",
+        "Луна"
+      ],
+      "deleted": "Сообщение удалено",
+      "typing": "печатает…",
+      "x": {
+        "start": [
+          "С чего начать",
+          "Напишите Вере или откройте другую комнату. Можно нажимать на любую кнопку, испортить здесь ничего нельзя."
+        ],
+        "vera": [
+          "Личная комната",
+          "Здесь только вы и Вера. Замок у имени означает, что сообщения шифруются на ваших устройствах."
+        ],
+        "family": [
+          "Комната семьи",
+          "Сюда попадают только по приглашению. Название комнаты сервер видит, поэтому личного в нём лучше не писать."
+        ],
+        "garden": [
+          "Комната для одного дела",
+          "Заведите отдельную комнату под сад, ремонт или поездку, чтобы договорённости не терялись в общем разговоре."
+        ],
+        "send": [
+          "Сообщение ушло",
+          "Устройство зашифровало текст до отправки. Прочесть его могут только участники комнаты. Нажмите на глаз и посмотрите, что досталось серверу."
+        ],
+        "server": [
+          "Глазами сервера",
+          "Вместо слов у нас лежат знаки. Адреса участников, время и размер остаются видны. В показе знаки условные."
+        ],
+        "voice": [
+          "Голосовое сообщение",
+          "Запись шифруется и уходит, как файл. Слушают её только участники комнаты. В показе звука нет."
+        ],
+        "photo": [
+          "Фото и файлы",
+          "Каждый файл до 50 МБ. То, что собеседник уже скачал, останется у него, даже если вы удалите сообщение."
+        ],
+        "call": [
+          "Звонок",
+          "Голос и видео для двоих работают на закрытом стенде. В открытый мессенджер звонки войдут позже."
+        ],
+        "verify": [
+          "Проверка собеседника",
+          "Созвонитесь с Верой по обычному телефону и прочтите знаки вслух. Если у обоих они одинаковые, в разговор никто не вклинился."
+        ],
+        "match": [
+          "Вера подтверждена",
+          "Щит закрылся галочкой. Если ключи Веры сменятся, мессенджер вас предупредит."
+        ],
+        "differ": [
+          "Знаки разные",
+          "Не пишите о важном. Свяжитесь с Верой другим способом и повторите проверку."
+        ],
+        "delete": [
+          "Сообщение удалено",
+          "Оно исчезнет и у собеседника. Скачанные файлы, снимки экрана и резервные копии удаление не затронет."
+        ],
+        "info": [
+          "О комнате",
+          "Здесь видно участников и файлы. «Покинуть и забыть» убирает комнату у вас, у остальных она останется."
+        ]
+      },
+      "try": {
+        "title": "Попробуйте",
+        "send": "Напишите Вере",
+        "server": "Посмотрите глазами сервера",
+        "verify": "Сверьте семь знаков",
+        "photo": "Прикрепите фото",
+        "voice": "Включите голосовое",
+        "call": "Позвоните",
+        "delete": "Удалите своё сообщение",
+        "done": "Вы посмотрели всё. Ниже описано, как это будет при настоящем входе."
+      }
+    },
+    "how": {
+      "title": "Как пользоваться",
+      "note": "Так всё будет работать после открытия.",
+      "items": [
+        {
+          "h": "Войти в первый раз",
+          "s": [
+            "В кабинете Estate нажмите «Связь Дома». Вы получите логин и пароль.",
+            "Пароль действует три минуты и один раз. Не успели — запросите новый.",
+            "Войдите и сохраните ключ восстановления отдельно. Без него старую переписку на новом устройстве не открыть."
+          ]
+        },
+        {
+          "h": "Пригласить близкого",
+          "s": [
+            "Спросите его адрес в мессенджере. Он начинается со знака @.",
+            "Создайте комнату и отправьте приглашение на этот адрес.",
+            "Когда он примет приглашение, можно писать."
+          ]
+        },
+        {
+          "h": "Проверить собеседника",
+          "s": [
+            "Откройте его профиль и выберите проверку.",
+            "Сравните семь знаков по телефону или при встрече.",
+            "Знаки совпали — подтвердите. Не совпали — отмените проверку и не пишите о важном."
+          ]
+        },
+        {
+          "h": "Перейти на новое устройство",
+          "s": [
+            "Получите в кабинете новый пароль и войдите.",
+            "Подтвердите устройство ключом восстановления.",
+            "На старом устройстве выйдите из аккаунта."
+          ]
+        },
+        {
+          "h": "Войти с чужого компьютера",
+          "s": [
+            "Надёжнее запустить приложение с флешки: профиль хранится в памяти.",
+            "Если вошли через браузер, выйдите из аккаунта и удалите данные сайта.",
+            "Проверьте папку загрузок. Скачанные файлы остаются на компьютере."
+          ]
+        },
+        {
+          "h": "Удалить переписку",
+          "s": [
+            "Удалите сообщения через меню каждого из них.",
+            "Покиньте комнату и выберите «Забыть».",
+            "Помните о копиях: скачанное собеседником останется у него."
+          ]
+        }
+      ],
+      "back": "О мессенджере"
+    }
+  },
+  "uk": {
+    "soon": "Незабаром",
+    "social": "Дім у соцмережах",
+    "meta": "Зв’язок Дому: месенджер Дому Грознових",
+    "description": "Месенджер Дому Грознових на власному сервері. Повідомлення, голосові, фото й файли шифруються на вашому пристрої. Подивіться зсередини без реєстрації.",
+    "card": "Месенджер на власному сервері. Незабаром відкриється, подивитися зсередини можна вже зараз.",
+    "home": "Месенджер Дому на власному сервері. Повідомлення, голосові, фото й файли шифруються на вашому пристрої. Він ще закритий, але подивитися зсередини можна вже зараз.",
+    "more": "Докладніше про месенджер",
+    "lead": "Месенджер Дому Грознових на власному сервері. Повідомлення, голосові, фото й файли шифруються на вашому пристрої ще до надсилання.",
+    "cta": "Подивитися зсередини",
+    "enter": "Увійти в месенджер",
+    "cta_note": "Це показ. Реєстрація не потрібна, і нічого нікуди не надсилається.",
+    "eyes": {
+      "legend": "Те саме повідомлення",
+      "you": "Бачите ви",
+      "server": "Бачить сервер",
+      "text": "Знайшла мамин лист із Полтави. Завтра покажу всім.",
+      "note_you": "Текст читаєте ви й Віра, більше ніхто.",
+      "note_server": "У нас лежать ці знаки. Видно, хто писав, коли й скільки."
+    },
+    "what": {
+      "title": "Що в ньому є",
+      "items": [
+        {
+          "h": "Розмова вдвох",
+          "p": "Особиста кімната для двох. Повідомлення можна виправити, видалити або відповісти саме на нього."
+        },
+        {
+          "h": "Кімнати родини",
+          "p": "Увійти можна лише за запрошенням. Загального списку кімнат немає, стороння людина вашу не знайде."
+        },
+        {
+          "h": "Голосові",
+          "p": "Коли руки зайняті, запишіть голос. Він шифрується так само, як текст."
+        },
+        {
+          "h": "Фото й файли",
+          "p": "До 50 МБ кожен. Знімки й документи шифруються разом із листуванням."
+        },
+        {
+          "h": "Дзвінки",
+          "p": "Голос і відео для двох уже працюють на закритому стенді. У відкритий месенджер увійдуть пізніше."
+        },
+        {
+          "h": "Застосунок для Linux",
+          "p": "Встановлюється на комп’ютер або запускається з флешки. Профіль живе в пам’яті та зникає після виходу. На справжній флешці його ще перевіряємо."
+        }
+      ]
+    },
+    "sees": {
+      "title": "Що бачить наш сервер",
+      "lead": "Шифрування закриває зміст розмови. Дещо сервер усе ж знає, інакше він не доставить повідомлення.",
+      "no": "Не бачить",
+      "no_list": [
+        "Текст повідомлень",
+        "Голосові, фото й файли",
+        "Ваш ключ відновлення"
+      ],
+      "yes": "Бачить",
+      "yes_list": [
+        "Хто є в кімнаті",
+        "Коли надійшло повідомлення і якого воно розміру",
+        "Назви кімнат і реакції"
+      ],
+      "note": "Тому не пишіть особистого в назві кімнати."
+    },
+    "open": {
+      "title": "Коли відкриється",
+      "steps": [
+        {
+          "h": "Побудовано",
+          "p": "Сервер і застосунок працюють у нас. Листування та дзвінки перевірили на закритому стенді."
+        },
+        {
+          "h": "Готуємо відкриття",
+          "p": "Налаштовуємо адресу та вхід. Дату назвемо, коли все перевіримо."
+        },
+        {
+          "h": "Хто зможе увійти",
+          "p": "Власники оплаченої реєстрації Дому від рівня Pro. Зараз доступ не продається, передзамовлення немає."
+        }
+      ],
+      "audit": "Незалежні фахівці захист ще не перевіряли. Поки такої перевірки немає, не передавайте через месенджер паролі й таємниці, від яких залежить ваша безпека.",
+      "base": "Усередині відкритий протокол Matrix, сервер Synapse і застосунок Element. Сервер, оформлення та правила доступу належать Дому."
+    },
+    "news": {
+      "title": "Про відкриття розповімо тут",
+      "p": "Новини Дому виходять у чотирьох мережах, найчастіше українською."
+    },
+    "tour": {
+      "title": "Месенджер зсередини",
+      "meta": "Зв’язок Дому зсередини: показ месенджера",
+      "lead": "Пишіть, телефонуйте, відкривайте щит. На кожне натискання поруч з’явиться пояснення.",
+      "badge": "Показ. Нічого не надсилається",
+      "rooms_h": "Кімнати",
+      "today": "Сьогодні",
+      "me": "Ви",
+      "members": "Учасників: 3",
+      "two": "Особиста кімната",
+      "explain": "Пояснення",
+      "vera": "Віра",
+      "family": "Наша родина",
+      "garden": "Сад і дача",
+      "vera_msgs": [
+        "Знайшла мамин лист із Полтави. Сфотографувала обидва боки.",
+        "Який скарб! На звороті є дата?",
+        "Осінь 1951 року. Завтра покажу всім."
+      ],
+      "family_msgs": [
+        "У неділю збираємося в нас. Хто пече пиріг?",
+        "Я! З яблуками.",
+        "Тоді з мене чай."
+      ],
+      "family_who": [
+        "Тато",
+        "Олесь"
+      ],
+      "garden_msgs": [
+        "Розповів голосом, як укрити яблуню на зиму.",
+        "Дякую! Зроблю в суботу."
+      ],
+      "garden_who": "Дядько Павло",
+      "replies": [
+        "Отримала. Обіймаю!",
+        "Чудово, чекаємо!",
+        "Добре. Якщо що, телефонуй."
+      ],
+      "photo": "Старі родинні листи й фотографії",
+      "letter": "Лист із Полтави",
+      "b": {
+        "write": "Написати повідомлення",
+        "send": "Надіслати",
+        "attach": "Додати фото",
+        "mic": "Записати голосове",
+        "play": "Увімкнути голосове",
+        "pause": "Зупинити",
+        "call": "Зателефонувати",
+        "hang": "Завершити дзвінок",
+        "shield": "Перевірити співрозмовника",
+        "info": "Про кімнату",
+        "delete": "Видалити повідомлення",
+        "server": "Очима сервера",
+        "mine": "Повернути звичайний вигляд",
+        "rooms": "Усі кімнати",
+        "match": "Збігаються",
+        "differ": "Не збігаються",
+        "close": "Закрити",
+        "again": "Почати спочатку"
+      },
+      "calling": "Телефонуємо…",
+      "verify_q": "Віра бачить ті самі сім знаків?",
+      "signs": [
+        "Дерево",
+        "Яблуко",
+        "Ключ",
+        "Кінь",
+        "Книга",
+        "Дзвін",
+        "Місяць"
+      ],
+      "deleted": "Повідомлення видалено",
+      "typing": "пише…",
+      "x": {
+        "start": [
+          "З чого почати",
+          "Напишіть Вірі або відкрийте іншу кімнату. Можна натискати будь-яку кнопку, зіпсувати тут нічого не можна."
+        ],
+        "vera": [
+          "Особиста кімната",
+          "Тут лише ви й Віра. Замок біля імені означає, що повідомлення шифруються на ваших пристроях."
+        ],
+        "family": [
+          "Кімната родини",
+          "Сюди потрапляють лише за запрошенням. Назву кімнати сервер бачить, тому особистого в ній краще не писати."
+        ],
+        "garden": [
+          "Кімната для однієї справи",
+          "Заведіть окрему кімнату під сад, ремонт чи подорож, щоб домовленості не губилися в загальній розмові."
+        ],
+        "send": [
+          "Повідомлення пішло",
+          "Пристрій зашифрував текст до надсилання. Прочитати його можуть лише учасники кімнати. Натисніть на око й подивіться, що дісталося серверу."
+        ],
+        "server": [
+          "Очима сервера",
+          "Замість слів у нас лежать знаки. Адреси учасників, час і розмір лишаються видимими. У показі знаки умовні."
+        ],
+        "voice": [
+          "Голосове повідомлення",
+          "Запис шифрується й надсилається, як файл. Слухають його лише учасники кімнати. У показі звуку немає."
+        ],
+        "photo": [
+          "Фото й файли",
+          "Кожен файл до 50 МБ. Те, що співрозмовник уже завантажив, залишиться в нього, навіть якщо ви видалите повідомлення."
+        ],
+        "call": [
+          "Дзвінок",
+          "Голос і відео для двох працюють на закритому стенді. У відкритий месенджер дзвінки увійдуть пізніше."
+        ],
+        "verify": [
+          "Перевірка співрозмовника",
+          "Зателефонуйте Вірі звичайним телефоном і прочитайте знаки вголос. Якщо в обох вони однакові, у розмову ніхто не втрутився."
+        ],
+        "match": [
+          "Віру підтверджено",
+          "На щиті з’явилася позначка. Якщо ключі Віри зміняться, месенджер вас попередить."
+        ],
+        "differ": [
+          "Знаки різні",
+          "Не пишіть про важливе. Зв’яжіться з Вірою іншим способом і повторіть перевірку."
+        ],
+        "delete": [
+          "Повідомлення видалено",
+          "Воно зникне й у співрозмовника. Завантажених файлів, знімків екрана та резервних копій видалення не торкнеться."
+        ],
+        "info": [
+          "Про кімнату",
+          "Тут видно учасників і файли. «Залишити й забути» прибирає кімнату у вас, в інших вона залишиться."
+        ]
+      },
+      "try": {
+        "title": "Спробуйте",
+        "send": "Напишіть Вірі",
+        "server": "Подивіться очима сервера",
+        "verify": "Звірте сім знаків",
+        "photo": "Додайте фото",
+        "voice": "Увімкніть голосове",
+        "call": "Зателефонуйте",
+        "delete": "Видаліть своє повідомлення",
+        "done": "Ви подивилися все. Нижче описано, як це буде під час справжнього входу."
+      }
+    },
+    "how": {
+      "title": "Як користуватися",
+      "note": "Так усе працюватиме після відкриття.",
+      "items": [
+        {
+          "h": "Увійти вперше",
+          "s": [
+            "У кабінеті Estate натисніть «Зв’язок Дому». Ви отримаєте логін і пароль.",
+            "Пароль діє три хвилини й один раз. Не встигли — запросіть новий.",
+            "Увійдіть і збережіть ключ відновлення окремо. Без нього старе листування на новому пристрої не відкрити."
+          ]
+        },
+        {
+          "h": "Запросити близьку людину",
+          "s": [
+            "Запитайте її адресу в месенджері. Вона починається зі знака @.",
+            "Створіть кімнату й надішліть запрошення на цю адресу.",
+            "Коли запрошення приймуть, можна писати."
+          ]
+        },
+        {
+          "h": "Перевірити співрозмовника",
+          "s": [
+            "Відкрийте його профіль і виберіть перевірку.",
+            "Порівняйте сім знаків телефоном або під час зустрічі.",
+            "Знаки збіглися — підтвердьте. Не збіглися — скасуйте перевірку й не пишіть про важливе."
+          ]
+        },
+        {
+          "h": "Перейти на новий пристрій",
+          "s": [
+            "Отримайте в кабінеті новий пароль і увійдіть.",
+            "Підтвердьте пристрій ключем відновлення.",
+            "На старому пристрої вийдіть з акаунта."
+          ]
+        },
+        {
+          "h": "Увійти з чужого комп’ютера",
+          "s": [
+            "Надійніше запустити застосунок із флешки: профіль зберігається в пам’яті.",
+            "Якщо увійшли через браузер, вийдіть з акаунта й видаліть дані сайту.",
+            "Перевірте теку завантажень. Завантажені файли залишаються на комп’ютері."
+          ]
+        },
+        {
+          "h": "Видалити листування",
+          "s": [
+            "Видаліть повідомлення через меню кожного з них.",
+            "Залиште кімнату й виберіть «Забути».",
+            "Пам’ятайте про копії: завантажене співрозмовником залишиться в нього."
+          ]
+        }
+      ],
+      "back": "Про месенджер"
+    }
+  }
+}

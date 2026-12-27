@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import SvyazPage from "../../components/SvyazPage.astro";
+import Footer from "../../components/Footer.astro";
+import { dict, svyazCopy } from "../../i18n";
+
+const locale = "uk" as const;
+const t = dict(locale);
+const s = svyazCopy(locale);
+---
+
+<BaseLayout locale={locale} pageTitle={s.meta} pageDescription={s.description} path="/svyaz" ogPage="svyaz">
+  <Header locale={locale} t={t} path="/svyaz" hall />
+  <main id="main">
+    <SvyazPage locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>

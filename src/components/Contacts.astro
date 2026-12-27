@@ -1,6 +1,8 @@
 ---
 import type { Locale } from "../i18n/locales";
 import { prefixOf } from "../i18n/locales";
+import { svyazCopy } from "../i18n";
+import Social from "./Social.astro";
 interface Props { t: any; locale: Locale; }
 const { t, locale } = Astro.props;
 
@@ -26,6 +28,7 @@ const items = [
       {items.map((it) => (
         <li><span>{it.label}</span><a class="link" href={it.href}>{it.value}</a></li>
       ))}
+      <li><span>{svyazCopy(locale).social}</span><Social locale={locale} named /></li>
     </ul>
   </div>
 </section>
@@ -34,9 +37,9 @@ const items = [
   .press { margin-top:1.5rem; font-size:1.1875rem; }
   .contact { background: var(--color-parchment-soft); }
   .c { display: grid; gap: 2rem 5rem; }
-  ul { list-style: none; margin: 0; padding: 0; }
-  li { display: grid; gap: .1rem 2rem; padding: 1.1rem 0; border-top: 1px solid var(--color-parchment-deep); align-items: baseline; }
-  span { color: var(--color-sepia); font-size: 1.125rem; }
-  a { font-size: var(--step-2); line-height: 1.3; padding-block: .25rem; width: fit-content; }
-  @media (min-width: 900px) { .c { grid-template-columns: 1fr 1.7fr; } li { grid-template-columns: 15rem 1fr; } }
+  .c > ul { list-style: none; margin: 0; padding: 0; }
+  .c > ul > li { display: grid; gap: .1rem 2rem; padding: 1.1rem 0; border-top: 1px solid var(--color-parchment-deep); align-items: baseline; }
+  li > span { color: var(--color-sepia); font-size: 1.125rem; }
+  .link { font-size: var(--step-2); line-height: 1.3; padding-block: .25rem; width: fit-content; }
+  @media (min-width: 900px) { .c { grid-template-columns: 1fr 1.7fr; } .c > ul > li { grid-template-columns: 15rem 1fr; } }
 </style>
