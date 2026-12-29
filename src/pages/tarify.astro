@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import TarifyPage from "../components/TarifyPage.astro";
+import Footer from "../components/Footer.astro";
+import t from "../i18n/en.json";
+
+const locale = "en" as const;
+---
+
+<BaseLayout locale={locale} pageTitle={`Services and prices · ${t.meta.title.split(" — ")[0]}`} pageDescription="Adam, ROD, Osnova Estate, Vector and Rupor: prices, payment, delivery and refunds." path="/tarify" ogPage="about">
+  <Header locale={locale} t={t} path="/tarify" />
+  <main id="main">
+    <TarifyPage locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>

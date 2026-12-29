@@ -1,0 +1,110 @@
+---
+import type { Locale } from "../i18n/locales";
+import { pravoPrefix } from "../i18n/locales";
+import PageHead from "./PageHead.astro";
+import prodavec from "../legal/prodavec.json";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const lang = locale === "uk" || locale === "ru" ? locale : "en";
+const pravo = pravoPrefix(locale === "uk" || locale === "ru" ? locale : "en");
+
+// Имя, адрес и телефон — из канона продавца. IBAN присылаем в счёте.
+const copy = {
+  uk: {
+    ceny: "Послуги і ціни",
+    title: "Реквізити продавця",
+    lead: "Хто продає послуги Дому і як з продавцем зв’язатися.",
+    seller: "Продавець",
+    name: prodavec.prodavec.uk,
+    tax: "РНОКПП",
+    country: "Країна",
+    countryVal: "Україна",
+    office: "Орган обліку",
+    officeVal: "ГУ ДПС у Харківській області",
+    address: "Адреса",
+    phone: "Телефон",
+    email: "Електронна пошта",
+    billing: "Питання оплати",
+    note: "Продавець працює під брендом House of Groznov. Ціни й розрахунки в гривнях: за рахунком на IBAN продавця, його надсилаємо листом. Оплату карткою Visa та Mastercard через LiqPay (АТ КБ «ПриватБанк») підключаємо.",
+    refund: "Політика повернення",
+    terms: "Умови РОД",
+    privacy: "Конфіденційність РОД",
+  },
+  ru: {
+    ceny: "Услуги и цены",
+    title: "Реквизиты продавца",
+    lead: "Кто продаёт услуги Дома и как связаться с продавцом.",
+    seller: "Продавец",
+    name: prodavec.prodavec.ru,
+    tax: "РНОКПП",
+    country: "Страна",
+    countryVal: "Украина",
+    office: "Орган учёта",
+    officeVal: "ГУ ГНС в Харьковской области",
+    address: "Адрес",
+    phone: "Телефон",
+    email: "Электронная почта",
+    billing: "Вопросы оплаты",
+    note: "Продавец работает под брендом House of Groznov. Для Украины расчёты в гривне по счёту; оплату картой через LiqPay (АО КБ «ПриватБанк») подключаем. Карточные оплаты РОДа из других стран проводит Paddle как Merchant of Record.",
+    refund: "Политика возврата",
+    terms: "Условия РОД",
+    privacy: "Конфиденциальность РОД",
+  },
+  en: {
+    ceny: "Services and prices",
+    title: "Seller details",
+    lead: "Who sells House services and how to reach the seller.",
+    seller: "Seller",
+    name: prodavec.prodavec.en,
+    tax: "Tax ID (RNOKPP)",
+    country: "Country",
+    countryVal: "Ukraine",
+    office: "Tax office",
+    officeVal: "Main Department of the State Tax Service in Kharkiv Oblast",
+    address: "Address",
+    phone: "Phone",
+    email: "Email",
+    billing: "Billing",
+    note: "The seller trades under the House of Groznov brand. Customers in Ukraine pay in hryvnia by invoice; card payments through LiqPay (JSC CB PrivatBank) are being connected. ROD card payments from other countries go through Paddle as Merchant of Record.",
+    refund: "Refund policy",
+    terms: "ROD terms",
+    privacy: "ROD privacy",
+  },
+}[lang];
+---
+
+<PageHead title={copy.title} lead={copy.lead} />
+
+<section>
+  <div class="wrap">
+    <dl>
+      <div><dt>{copy.seller}</dt><dd>{copy.name}</dd></div>
+      <div><dt>{copy.tax}</dt><dd>{prodavec.rnokpp}</dd></div>
+      <div><dt>{copy.country}</dt><dd>{copy.countryVal}</dd></div>
+      <div><dt>{copy.office}</dt><dd>{copy.officeVal}</dd></div>
+      <div><dt>{copy.address}</dt><dd>{prodavec.adresa[lang]}</dd></div>
+      <div><dt>{copy.phone}</dt><dd><a href={`tel:${prodavec.telefon.replaceAll(" ", "")}`}>{prodavec.telefon}</a></dd></div>
+      <div><dt>{copy.email}</dt><dd><a href={"mailto:" + prodavec.support_email}>{prodavec.support_email}</a></dd></div>
+      <div><dt>{copy.billing}</dt><dd><a href={"mailto:" + prodavec.billing_email}>{prodavec.billing_email}</a></dd></div>
+    </dl>
+    <p class="note">{copy.note}</p>
+    <p class="links">
+      <a href={pravo + "/tarify"}>{copy.ceny}</a>
+      · <a href={pravo + "/refund"}>{copy.refund}</a>
+      · <a href={pravo + "/rod/terms"}>{copy.terms}</a>
+      · <a href={pravo + "/rod/privacy"}>{copy.privacy}</a>
+    </p>
+  </div>
+</section>
+
+<style>
+  .wrap { padding-block: 1rem clamp(3rem, 6vw, 5rem); max-width: 46rem; }
+  dl { margin: 0; }
+  dl > div { display: grid; gap: .2rem 1.5rem; padding: 1rem 0; border-top: 1px solid var(--color-ochre); }
+  dt { color: var(--color-sepia); }
+  dd { margin: 0; font-size: var(--step-1); }
+  a { color: var(--color-gold-deep); }
+  .note, .links { margin-top: 1.4rem; line-height: 1.55; }
+  @media (min-width: 700px) { dl > div { grid-template-columns: 14rem 1fr; align-items: baseline; } }
+</style>

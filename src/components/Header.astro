@@ -1,6 +1,6 @@
 ---
 import { pick } from "../i18n";
-import { prefixOf } from "../i18n/locales";
+import { pravoPrefix, prefixOf } from "../i18n/locales";
 import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
 import LangSwitcher from "./LangSwitcher.astro";
@@ -22,6 +22,8 @@ const prefix = prefixOf(locale);
 const home = prefix || "/";
 const brand = pick({ en: "House of Groznov", ru: "Дом Грозновых", uk: "Дім Грознових" }, locale);
 
+// Цены — в шапке украинской версии: требование LiqPay (29.12.2026); на прочих языках они в меню и подвале.
+const ceny = locale === "uk" ? "Ціни" : "";
 // Семь дел в шапке (Estate — слово Творца 24.12.2026, мессенджер — 27.12.2026: анонс, не вход); остальное — в меню телефона и в подвале.
 const main = [
   [t.nav.rod, `${home}#rod`, `${prefix}/rod`],
@@ -31,8 +33,10 @@ const main = [
   [t.nav.projects, `${home}#projects`],
   [t.nav.heritage, `${home}#heritage`],
   [t.nav.contact, `${home}#contact`],
+  ...(ceny ? [[ceny, `${prefix}/tarify`]] : []),
 ].map(([n, anchor, page]) => [n, path === "/" || !page ? anchor : page]);
 const more = [
+  [{ uk: "Послуги і ціни", ru: "Услуги и цены" }[locale as string] ?? "Services and prices", `${pravoPrefix(locale)}/tarify`],
   [t.home.nav.rod_entry, ROD_FAMILY_ENTRY],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`], [t.about_page.title_short, `${prefix}/about`],
 ];

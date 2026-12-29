@@ -98,6 +98,7 @@
   "ustanovka_title": "한 줄이면 박스가 집에 들어옵니다",
   "ustanovka_p1": "ROD는 Linux(Ubuntu 및 유사 시스템) 컴퓨터에 명령 한 줄로 설치됩니다. 설치 전에 다운로드한 패키지가 저희가 게시한 그대로이고 대체품이 아닌지 스스로 확인합니다. 박스 자체는 1~2분이면 준비되지만, 가장 오래 걸리는 부분은 자체 모델 다운로드로 5GB 또는 21GB입니다. 연결이 끊기면 같은 줄을 다시 실행하세요. 중단된 지점부터 다시 시작됩니다.",
   "ustanovka_p2": "베타 가족은 저희로부터 자신의 키가 포함된 개인 링크를 받습니다. 30일 동안 다운로드할 수 있으며, 설치된 박스는 그 후로 영구적으로 작동합니다.",
+  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<개인키>/install.sh | sudo sh",
   "ustanovka_dalee": "설치 후 가문의 수장은 rod start 명령 한 줄로 가문을 시작하고 컴퓨터 메뉴에서 ROD 프로그램을 엽니다. 이후 모든 과정은 창 안에서 이루어집니다: 사람 추가, 첫 사진 가져오기, 가족에게 필요한 기능 켜기.",
   "chestno_eyebrow": "정직하게 — 결정하기 전에",
   "chestno_title": "아직 없는 것",
@@ -143,6 +144,5 @@
   ],
   "ceny_title": "플랜 및 가격",
   "ceny_p": "가족용 호스팅 노드 월 $9.99부터, 또는 집에 박스 $4,900부터. 베타, 요청 시.",
-  "ceny_link": "플랜 및 가격",
-  "ustanovka_stroka": "curl -fsSL https://get.groznov.net/b/<개인키>/install.sh | sudo sh"
+  "ceny_link": "플랜 및 가격"
 }

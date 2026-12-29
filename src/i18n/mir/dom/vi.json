@@ -219,7 +219,7 @@
     "eyebrow": "Ủng hộ",
     "title": "Ủng hộ Gia đình.",
     "lead": "Bạn đã bước qua ngưỡng cửa. Chào mừng.",
-    "p1": "Ở đây, trong khoảng lặng giữa các dòng chữ, một cuộc trò chuyện bắt đầu. Gia đình Groznov không mua bán và không hứa hẹn những câu trả lời dễ dàng. Chúng tôi đang xây dựng một không gian cho những ai mệt mỏi với ồn ào — cho những ai tìm kiếm chỗ dựa trong Ý nghĩa.",
+    "p1": "Ở đây, trong khoảng lặng giữa những dòng chữ, một cuộc trò chuyện bắt đầu. Gia đình Groznov không buôn bán lời hứa và không đưa ra những câu trả lời dễ dãi. Chúng tôi đang xây dựng một không gian cho những ai mệt mỏi với ồn ào — cho những ai tìm kiếm điểm tựa trong Ý nghĩa.",
     "p2": "Hiện tại Gia đình chúng tôi chỉ mới mở cửa, và công việc xây dựng đang tiến hành. Những kênh cũ của thế giới này không phải lúc nào cũng mở cho chúng tôi. Nhưng chúng tôi bước theo con đường của mình.",
     "how_title": "Bạn có thể giúp gì hôm nay",
     "how_lead": "Nếu bạn cảm thấy việc chúng tôi làm gần gũi với mình và muốn giúp Gia đình vững bước — đây là cách. Mọi đóng góp là một viên gạch cho nền móng của chúng tôi.",
@@ -627,7 +627,7 @@
       "b1": "Cho người mua: bằng chứng mua hàng vẫn còn ngay cả khi cửa hàng đóng cửa.",
       "b2": "Cho cửa hàng: thấy rõ đơn nào chưa nhận được tiền và món hàng nào chưa giao.",
       "b3": "Cho đối tác: miễn phí đến 1.000 giao dịch mỗi tháng, không thu phần trăm doanh thu ở bất kỳ quy mô nào. Ba đối tác đầu tiên được miễn phí sáu tháng nếu cho phép chúng tôi nêu tên.",
-      "p2": "Hiện chúng tôi đang thử nghiệm “Круг” trên sổ sách của chính mình và chưa mở bán. Đơn xin cấp bằng sáng chế chưa được nộp. Chúng tôi sẽ giải thích cách hoạt động sau khi nộp đơn.",
+      "p2": "“Круг” là phần mềm kế toán: nó không nhận, giữ hoặc chuyển tiền. Chúng tôi đang tự kiểm thử trên sổ sách của mình, và nó chưa được bán. Đơn xin cấp bằng sáng chế vẫn chưa được nộp. Chúng tôi sẽ giải thích cách nó hoạt động khi đơn đã được nộp.",
       "link": "Trở thành một trong ba đối tác đầu tiên"
     }
   },

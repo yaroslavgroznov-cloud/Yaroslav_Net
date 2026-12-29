@@ -23,9 +23,9 @@ export const LOCALES = [
 export type Locale = (typeof LOCALES)[number]["code"];
 /** Языки, чьи страницы собраны из src/pages/[lang]; у EN, RU и UK свои файлы страниц. */
 export const MIR = ["be", "de", "fr", "es", "yi", "ar", "hi", "zh", "ja", "ko", "id", "vi", "th", "ms"] as const satisfies readonly Locale[];
-/** Правовые страницы: их текст утверждён на трёх языках, остальным языкам — английский. */
+/** Правовые страницы и тарифы: их текст утверждён на трёх языках, остальным языкам — английский. */
 export const PRAVO = ["en", "ru", "uk"] as const satisfies readonly Locale[];
-export const PRAVO_PATHS = ["/refund", "/rod/terms", "/rod/privacy"];
+export const PRAVO_PATHS = ["/refund", "/rod/terms", "/rod/privacy", "/rekvizyty", "/tarify"];
 
 export const info = (locale: Locale) => LOCALES.find((l) => l.code === locale)!;
 export const isMir = (locale: string) => (MIR as readonly string[]).includes(locale);
