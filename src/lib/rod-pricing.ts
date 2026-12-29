@@ -1,5 +1,8 @@
 // Цены РОДа (USD), утверждены Творцом 14.12.2026. Числа — здесь, тексты — в i18n/rod-pricing.json.
 // Хостед-планы: помесячно и за год (≈ 2 месяца бесплатно); коробки: разово + сервис.
+import { grnZa } from "./ceny.ts";
+import prodavec from "../legal/prodavec.json";
+
 export type PlanId = "hearth" | "family" | "dynasty" | "home" | "twin" | "own";
 export interface Plan { id: PlanId; once?: number; month: number; year?: number; kind: "hosted" | "box"; }
 
@@ -20,11 +23,16 @@ export function usd(n: number, locale: string): string {
   return "$" + grouped + (frac ? (locale === "en" ? "." : ",") + frac : "");
 }
 
+/** Цена гостю: по-украински — твёрдая гривна (требование LiqPay), на остальных языках — доллар. */
+export const cena = (n: number, locale: string): string => (locale === "uk" ? grnZa(n) : usd(n, locale));
+
 // JSON-LD: по одному Offer на план. Хостед — цена за месяц и за год в priceSpecification;
 // коробка — разовая цена, сервис «Опека» описан текстом (в схеме он не цена самого товара).
-export function offers(names: Record<string, string>, descs: Record<string, string>, url: string) {
+export function offers(names: Record<string, string>, descs: Record<string, string>, url: string, uah = false) {
+  const chislo = (n: number) => (uah ? (prodavec.grn as Record<string, number>)[String(n)] : n);
+  const priceCurrency = uah ? "UAH" : "USD";
   const spec = (price: number, unit: "MON" | "ANN") => ({
-    "@type": "UnitPriceSpecification", price, priceCurrency: "USD", unitCode: unit,
+    "@type": "UnitPriceSpecification", price: chislo(price), priceCurrency, unitCode: unit,
     billingDuration: 1, billingIncrement: 1,
   });
   return PLANS.map((p) => ({
@@ -32,8 +40,8 @@ export function offers(names: Record<string, string>, descs: Record<string, stri
     name: names[p.id],
     description: descs[p.id],
     url,
-    priceCurrency: "USD",
-    price: p.kind === "box" ? p.once : p.month,
+    priceCurrency,
+    price: chislo(p.kind === "box" ? p.once! : p.month),
     ...(p.kind === "hosted" ? { priceSpecification: [spec(p.month, "MON"), spec(p.year!, "ANN")] } : {}),
     availability: "https://schema.org/LimitedAvailability",
     seller: { "@type": "Organization", "@id": "https://groznov.net/#org" },

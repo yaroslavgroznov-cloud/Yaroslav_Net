@@ -4,7 +4,9 @@ import QRCode from "qrcode";
 import PageHead from "./PageHead.astro";
 
 interface Props { t: any; locale: Locale }
-const { t } = Astro.props;
+const { t, locale } = Astro.props;
+// Українською — послуги в гривні, без гаманця: вимога LiqPay (29.12.2026).
+const hryvnia = locale === "uk";
 
 // USDT TRC20 — единый кошелёк Дома. Не локализуется.
 const WALLET_USDT_TRC20 = "TXnkWUeYCreKS6K8NV1JNFzV4u9ZHNANud";
@@ -35,7 +37,7 @@ const sup = t.support;
       <h2 class="display">{sup.how_title}</h2>
       <p class="lead-in">{sup.how_lead}</p>
     </div>
-    <div class="card">
+    {hryvnia ? <p><a class="btn-house" href="/uk/tarify">Послуги і ціни</a></p> : <div class="card">
       <div class="qr" role="img" aria-label={sup.qr_alt} set:html={qrSvg} />
       <dl>
         <div><dt>{sup.network_label}</dt><dd>USDT · TRC20</dd></div>
@@ -43,7 +45,7 @@ const sup = t.support;
       </dl>
       <button id="copy-wallet-btn" type="button" class="btn-house cta-button" data-default-label={sup.copy_btn} data-copied-label={sup.copy_btn_copied}><span data-copy-label aria-live="polite">{sup.copy_btn}</span></button>
       <p class="warn">{sup.warning}</p>
-    </div>
+    </div>}
   </div>
 </section>
 
@@ -79,7 +81,7 @@ const sup = t.support;
   }
 </style>
 
-<script is:inline>
+{!hryvnia && <script is:inline>
   (function () {
     const btn = document.getElementById("copy-wallet-btn");
     const addr = document.getElementById("wallet-address");
@@ -106,4 +108,4 @@ const sup = t.support;
       setTimeout(() => { if (labelEl) labelEl.textContent = defaultLabel; }, 1800);
     });
   })();
-</script>
+</script>}

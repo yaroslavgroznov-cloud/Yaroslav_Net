@@ -1,0 +1,80 @@
+---
+// Все платные услуги Дома на одной странице: описание, цена, оплата, оказание, возврат, продавец.
+// Требования LiqPay (liqpay.ua/information/requirements): полный перечень с ценами в гривне и правила рядом.
+import type { Locale } from "../i18n/locales";
+import { pravoPrefix } from "../i18n/locales";
+import { TOVARY, grn, pravoLocale } from "../lib/ceny";
+import { usd } from "../lib/rod-pricing";
+import prodavec from "../legal/prodavec.json";
+import SellerNotice from "./SellerNotice.astro";
+import PageHead from "./PageHead.astro";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const l = pravoLocale(locale);
+const pravo = pravoPrefix(locale);
+const s = {
+  uk: { title: "Послуги і ціни", lead: "Програми та підписки, які продає ФОП Колмикова Ю. В. під брендом House of Groznov.", vid: "від ", more: "Докладніше", refund: "Політика повернення", seller: "Продавець", req: "Реквізити" },
+  ru: { title: "Услуги и цены", lead: "Программы и подписки, которые продаёт ФОП Колмикова Ю. В. под брендом House of Groznov.", vid: "от ", more: "Подробнее", refund: "Политика возврата", seller: "Продавец", req: "Реквизиты" },
+  en: { title: "Services and prices", lead: "Software and subscriptions sold by FOP Kolmykova Y. V. under the House of Groznov brand.", vid: "from ", more: "Details", refund: "Refund policy", seller: "Seller", req: "Seller details" },
+}[l];
+const zakaz = (tovar: string, plan: string) => `mailto:${prodavec.billing_email}?subject=${encodeURIComponent(`${tovar}: ${plan}`)}`;
+const ld = {
+  "@context": "https://schema.org", "@type": "OfferCatalog", name: s.title, inLanguage: l,
+  itemListElement: TOVARY.flatMap((t) => t.items.map((i) => ({
+    "@type": "Offer", name: `${t.name[l]} — ${i.name[l]}`, description: i.desc[l], price: i.uah, priceCurrency: "UAH", url: t.url[l],
+  }))),
+};
+const prodavecTekst = l === "uk" ? prodavec.footer.uk : prodavec.refund[l].sections.at(-1)!.ps.at(-1)!;
+---
+
+<PageHead title={s.title} lead={s.lead} />
+
+{TOVARY.map((t, n) => (
+  <section id={t.id} class:list={["scroll-mt-24", { tint: n % 2 === 0 }]}>
+    <div class="wrap">
+      <h2 class="display">{t.name[l]}</h2>
+      <p class="desc">{t.desc[l]} <a class="link" href={t.url[l]}>{s.more}</a></p>
+      <ul>
+        {t.items.map((i) => (
+          <li>
+            <div><h3>{i.name[l]}</h3><p>{i.desc[l]}</p></div>
+            <p class="price"><span>{i.vid && s.vid}{grn(i.uah)}</span> <small>{prodavec.period[l][i.period]}{l !== "uk" && ` · ${usd(i.usd, l)}`}</small></p>
+            <a class="btn-house" href={zakaz(t.name[l], i.name[l])} aria-label={`${prodavec.zamovyty[l]}: ${t.name[l]}, ${i.name[l]}`}>{prodavec.zamovyty[l]}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+))}
+
+<section id="oplata" class="scroll-mt-24">
+  <div class="wrap rules">
+    {prodavec.oplata[l].map((r) => <div><h2>{r.h}</h2>{r.ps.map((p) => <p>{p}</p>)}</div>)}
+    <div>
+      <h2>{s.seller}</h2>
+      <p><SellerNotice text={prodavecTekst} /></p>
+      <p><a class="link" href={`${pravo}/rekvizyty`}>{s.req}</a> · <a class="link" href={`${pravo}/refund`}>{s.refund}</a></p>
+      <img src="/liqpay.svg" alt="LiqPay" width="154" height="32" />
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+
+<style>
+  .desc { margin-top: 1rem; max-width: 46rem; font-size: 1.1875rem; line-height: 1.6; }
+  ul { list-style: none; margin: 1.75rem 0 0; padding: 0; }
+  li { display: grid; gap: .6rem 2rem; align-items: center; padding: 1.1rem 0; border-top: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); }
+  h3 { font-size: var(--step-1); line-height: 1.25; }
+  li div p { margin: .2rem 0 0; font-size: 1.0625rem; line-height: 1.5; color: var(--color-sepia); }
+  .price { margin: 0; color: var(--color-heading); }
+  .price span { font-size: var(--step-2); white-space: nowrap; }
+  .price small { font-size: 1rem; color: var(--color-sepia); }
+  .btn-house { justify-self: start; }
+  .rules { display: grid; gap: 2rem 3.5rem; }
+  .rules h2 { font-size: var(--step-2); line-height: 1.2; color: var(--color-heading); }
+  .rules p { margin: .7rem 0 0; font-size: 1.0625rem; line-height: 1.6; }
+  .rules img { box-sizing: content-box; margin-top: 1.25rem; padding: .7rem 1rem; background: #fff; }
+  @media (min-width: 800px) { li { grid-template-columns: 1fr 15rem auto; } .rules { grid-template-columns: 1fr 1fr; } }
+</style>

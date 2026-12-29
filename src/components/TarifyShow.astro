@@ -1,0 +1,45 @@
+---
+// Главная: что Дом продаёт и почём. Полный перечень — /tarify.
+import type { Locale } from "../i18n/locales";
+import { prefixOf } from "../i18n/locales";
+import { TOVARY, grn, pravoLocale } from "../lib/ceny";
+import { usd } from "../lib/rod-pricing";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const l = pravoLocale(locale);
+const tarify = `${prefixOf(locale)}/tarify`;
+const s = {
+  uk: { title: "Послуги і ціни", vid: "від", all: "Усі тарифи, оплата і повернення" },
+  ru: { title: "Услуги и цены", vid: "от", all: "Все тарифы, оплата и возврат" },
+  en: { title: "Services and prices", vid: "from", all: "All plans, payment and refunds" },
+}[l];
+const karty = TOVARY.map((t) => ({ ...t, min: t.items.reduce((a, b) => (b.uah < a.uah ? b : a)) }));
+---
+
+<section id="tarify" class="scroll-mt-24">
+  <div class="wrap">
+    <h2 class="display">{s.title}</h2>
+    <ul>
+      {karty.map((t) => (
+        <li>
+          <h3><a href={`${tarify}#${t.id}`}>{t.name[l]}</a></h3>
+          <p>{t.desc[l]}</p>
+          <p class="price">{s.vid} {grn(t.min.uah)}{l !== "uk" && <small> · {usd(t.min.usd, l)}</small>}</p>
+        </li>
+      ))}
+    </ul>
+    <a class="btn-house" href={tarify}>{s.all}</a>
+  </div>
+</section>
+
+<style>
+  ul { list-style: none; margin: 2rem 0; padding: 0; }
+  li { display: grid; gap: .35rem 2rem; padding: 1.15rem 0; border-top: 1px solid var(--color-parchment-deep); }
+  h3 { font-size: var(--step-2); line-height: 1.2; }
+  h3 a { color: var(--color-heading); text-decoration-color: var(--color-gold); text-underline-offset: .2em; }
+  p { margin: 0; font-size: 1.125rem; line-height: 1.55; }
+  .price { color: var(--color-heading); font-size: var(--step-1); white-space: nowrap; }
+  .price small { font-size: 1rem; color: var(--color-sepia); }
+  @media (min-width: 900px) { li { grid-template-columns: 14rem 1fr auto; align-items: baseline; } }
+</style>

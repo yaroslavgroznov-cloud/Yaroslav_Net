@@ -18,14 +18,17 @@ const pricing = pick({ en: "ROD plans and prices", ru: "РОД: планы и ц
 const refund = pick({ en: "Refund Policy", ru: "Политика возврата", uk: "Політика повернення" }, locale);
 const terms = pick({ en: "ROD Terms of Service", ru: "РОД: условия использования", uk: "РІД: умови користування" }, locale);
 const privacy = pick({ en: "ROD Privacy Policy", ru: "РОД: конфиденциальность", uk: "РІД: конфіденційність" }, locale);
+const tarify = pick({ en: "Services and prices", ru: "Услуги и цены", uk: "Послуги і ціни" }, locale);
+const sellerPage = locale === "uk" ? "Реквізити продавця" : locale === "ru" ? "Реквизиты продавца" : "Seller details";
 const seller = pick(prodavec.footer, locale);
 // Охват Paddle (слово Творца 16.12): через Paddle продаётся только РОД. Строка местная, не канон продавца.
 const paddleScope = pick({
   en: "Only ROD is sold through Paddle: its cloud plans, licences and service. Other House projects shown on this site are not sold through Paddle.",
   ru: "Через Paddle продаётся только РОД: его облачные планы, лицензии и сервис. Другие проекты Дома на этом сайте через Paddle не продаются.",
-  uk: "Через Paddle продається лише РІД: його хмарні плани, ліцензії та сервіс. Інші проєкти Дому на цьому сайті через Paddle не продаються.",
+  uk: "",
 }, locale);
 const links = [
+  [tarify, `${pravo}/tarify`],
   [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, adamUrl(locale)],
   ["Estate", estateUrl(locale)], [svyazLabel[locale], `${prefix}/svyaz`], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
   [t.house_resources.vector.name, readerUrl("vector", locale)], [t.house_resources.rupor.name, readerUrl("rupor", locale)],
@@ -34,6 +37,7 @@ const links = [
   [t.guide.title_short, `${prefix}/guide`],
   [t.about_page.title_short, `${prefix}/about`], [t.support_page.title_short, `${prefix}/support`],
   [refund, `${pravo}/refund`], [terms, `${pravo}/rod/terms`], [privacy, `${pravo}/rod/privacy`],
+  [sellerPage, `${pravo}/rekvizyty`],
 ];
 ---
 
@@ -46,9 +50,9 @@ const links = [
     </nav>
     <div class="soc"><Social locale={locale} /></div>
     <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
-    <a href="https://www.groznov.net/" lang="ru">Создано Домом Грозновых</a>
+    {locale === "uk" ? <a href="https://groznov.net/uk">Створено Домом Грознових</a> : <a href="https://www.groznov.net/" lang="ru">Создано Домом Грозновых</a>}
     <p class="seller"><SellerNotice text={seller} /></p>
-    <p class="seller">{paddleScope}</p>
+    {locale !== "uk" && <p class="seller">{paddleScope}</p>}
     {perevod && <p class="seller">{perevod}</p>}
   </div>
 </footer>
