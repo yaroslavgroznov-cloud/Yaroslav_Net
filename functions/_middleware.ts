@@ -9,7 +9,10 @@ const TRI = ["en", "uk", "ru"];
 const VSE = [...TRI, "be", "de", "fr", "es", "yi", "ar", "hi", "zh", "ja", "ko", "id", "vi", "th", "ms"];
 
 export const onRequest = async (context: { request: Request; next: () => Promise<Response> }): Promise<Response> => {
-  const put = new URL(context.request.url).pathname.replace(/(.)\/+$/, "$1");
+  // www — второе имя того же сайта: 301 на основное (30.12.2026). Языковые адреса сюда не заходят, их держит canonical.
+  const url = new URL(context.request.url);
+  if (url.hostname === "www.groznov.net") return Response.redirect(`https://groznov.net${url.pathname}${url.search}`, 301);
+  const put = url.pathname.replace(/(.)\/+$/, "$1");
   const svoi = NA_TREH.includes(put) ? TRI : VSE;
   const adres = (yazyk: string) => `/${yazyk}${put === "/" ? "" : put}`;
   return naYazykGostya(context.request, svoi, "en", "house_lang", adres) ?? context.next();
