@@ -50,7 +50,7 @@ const links = [
     </nav>
     <div class="soc"><Social locale={locale} /></div>
     <p class="sign">{t.footer.copyright}<br />{t.footer.creator}</p>
-    {locale === "uk" ? <a href="https://groznov.net/uk">Створено Домом Грознових</a> : <a href="https://www.groznov.net/" lang="ru">Создано Домом Грозновых</a>}
+    <a href={prefix || "/"}>{locale === "uk" ? "Створено Домом Грознових" : locale === "ru" ? "Создано Домом Грозновых" : "Created by House of Groznov"}</a>
     <p class="seller"><SellerNotice text={seller} /></p>
     {locale !== "uk" && <p class="seller">{paddleScope}</p>}
     {perevod && <p class="seller">{perevod}</p>}
@@ -65,5 +65,5 @@ const links = [
   nav a:hover, .wrap > a:hover { color: var(--color-gold-deep); text-decoration: underline; }
   .soc { margin-top: 1.75rem; }
   .sign { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--color-parchment-deep); color: var(--color-sepia); font-size: 1rem; line-height: 1.6; }
-  .seller { margin-top: 1rem; max-width: 52rem; color: var(--color-sepia); font-size: .8125rem; line-height: 1.55; }
+  .seller { margin-top: 1rem; max-width: 52rem; color: var(--color-sepia); font-size: 1rem; line-height: 1.55; }
 </style>
