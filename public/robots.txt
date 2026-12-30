@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Служебные ссылки Cloudflare (спрятанная почта): страниц там нет
+Disallow: /cdn-cgi/
 
 Sitemap: https://groznov.net/sitemap-index.xml

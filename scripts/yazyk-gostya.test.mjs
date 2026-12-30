@@ -32,6 +32,10 @@ test('выбор гостя, переход внутри узла и поиск�
   assert.equal(await otvet('/', 'UA', { referer: 'https://groznov.net/uk' }), 200)
   assert.equal(await otvet('/', 'UA', { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' }), 200)
 })
+test('www ведёт на основное имя, путь и параметры целы', async () => {
+  const r = await onRequest({ request: new Request('https://www.groznov.net/rod?a=1', { headers: { 'cf-ipcountry': 'UA' } }), next: async () => new Response('') })
+  assert.deepEqual([r.status, r.headers.get('location')], [301, 'https://groznov.net/rod?a=1'])
+})
 test('перечень адресов совпадает со страницами', () => {
   const p = koren + 'src/pages/'
   const est = (y, put) => existsSync(p + y + (put === '/' ? '/index' : put) + '.astro')
