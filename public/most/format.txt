@@ -1,0 +1,39 @@
+HOUSE OF GROZNOV. FORMAT OF THE BRIDGE BETWEEN HOUSES, version 1, 31 December 2026
+Rules of the exchange: https://groznov.net/obmen
+You may take this format, change it and use it at home.
+
+The bridge has no network address. Files are carried by people, after two houses have agreed to exchange.
+
+SIGNING
+  canon(x)      JSON, UTF-8, keys sorted, separators "," and ":" without spaces, no fractional numbers, no repeated keys
+  envelope      {"telo": BODY, "podpisi": {"ed25519": BASE64, "ml-dsa-65": BASE64}}
+  Both signatures are made over canon(BODY), and both must verify.
+  Public keys are SubjectPublicKeyInfo DER in base64.
+  fingerprint   the first 32 hex characters of SHA-256 over canon({"ed25519": KEY, "ml-dsa-65": KEY})
+
+CARD, "format": "vizitka-doma/1"
+  dom           name of the house
+  klyuchi       {"ed25519": KEY, "ml-dsa-65": KEY}
+  otpechatok    fingerprint of these keys. Compare it by voice, never by letter.
+
+PARCEL, "format": "posylka-doma/1", at most 128 KiB
+  ot, komu      fingerprints of the sender and of the recipient
+  nomer         whole number, greater than in every earlier parcel to this house
+  kogda         time with a time zone, ISO 8601. A parcel older than 30 days is not accepted.
+  uroki         up to 20 lessons
+  otzyvy        ids of lessons the sender now calls mistaken
+
+LESSON, exactly these fields, each text up to 1500 characters
+  id            32 hex characters, stays the same in every version of the lesson
+  versiya       whole number from 1
+  avtor         fingerprint of the sender. Lessons of third houses are not accepted.
+  yazyk         two-letter language code
+  utverzhdenie  what is claimed, one thought
+  gde_verno     where it is true
+  gde_neverno   where it is not true, or "I do not know"
+  kak_proverit  how to check it, in words. Nobody will run a command sent in a lesson.
+  provereno     when and with what it was checked, or the word "opinion"
+  oproverglo    what has refuted the lesson, or an empty string
+
+A parcel is accepted whole or not at all. Hidden, control and direction-changing characters are refused.
+The answer to every parcel is the same single word, "received"; it does not say whether anything was accepted.

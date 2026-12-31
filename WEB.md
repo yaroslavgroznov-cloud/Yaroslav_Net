@@ -87,3 +87,5 @@ A — тёплый зал, естественный свет, подпись п�
 Соцсети Дома — один перечень `src/lib/social.ts` (подвал, «Контакты», `/svyaz`, `sameAs`). Те же адреса у Адама, Estate, Вектора и Рупора: список мест — `_control/glashatai/KAK_GLASHATAI.md` Стека.
 
 `/guide` — руководство по семейному архиву, раздел `guide`. `public/.well-known/security.txt` действует до 01.12.2027: продлить заранее.
+
+`/obmen` — свод обмена и мост между домами. Канон текста — DOC-HOUSE-011 в Стеке, здесь копия `src/data/obmen/ru.md`; анонс на главной — `anons` в `shapka.json`. `public/most/vizitka.json` — открытые ключи моста, создаёт `_control/zastava/zastava.py vizitka`; `public/most/format.txt` — формат посылки. Сменился формат или ключ — менять здесь тем же заходом.

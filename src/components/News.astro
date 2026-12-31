@@ -2,9 +2,13 @@
 // Новость Дома на главной. 25.12.2026, слово Творца: «Подаём на патент. Анонсируй на главном узле Дома»
 // и «чтобы была видна выгода… фишка, которая застрянет в мозгу».
 // До подачи заявки устройство «Круга» здесь не описывать: публикация лишает изобретение новизны.
-interface Props { t: any; }
-const { t } = Astro.props;
+// 31.12.2026: ниже — мост обмена между домами; слова в src/data/obmen/shapka.json (anons).
+import { shapka } from "../data/obmen/shapka";
+import type { Locale } from "../i18n/locales";
+interface Props { t: any; locale: Locale; }
+const { t, locale } = Astro.props;
 const n = t.home.news;
+const m = shapka(locale).anons;
 ---
 
 <section id="news" class="scroll-mt-24 tint" aria-labelledby="news-title">
@@ -25,6 +29,10 @@ const n = t.home.news;
       <a class="btn-house" href="#contact">{n.link}</a>
     </div>
   </div>
+  <div class="wrap most">
+    <h3>{m.title}</h3>
+    <p>{m.p} <a class="link" href={`${locale === "en" ? "" : `/${locale}`}/obmen`}>{m.link}</a></p>
+  </div>
 </section>
 
 <style>
@@ -42,5 +50,8 @@ const n = t.home.news;
   li { padding: .9rem 0; border-top: 1px solid var(--color-ochre); font-size: 1.1875rem; line-height: 1.5; }
   .now { color: var(--color-sepia); }
   .btn-house { margin-top: 1.5rem; white-space: normal; text-align: center; }
+  .most { padding-top: 0; }
+  .most h3 { padding-top: 1.5rem; border-top: 1px solid var(--color-ochre); }
+  .most p { max-width: 44rem; }
   @media (min-width: 900px) { .n { grid-template-columns: 1fr 1.15fr; } }
 </style>

@@ -33,8 +33,26 @@ Zuerst lernen sich Menschen kennen, dann ihre Assistenten. Die Häuser wählen e
 
 Wir nehmen Häuser auf Einladung auf, höchstens 369. Wir beginnen mit einem.
 
-## Was wir noch nicht können
+## Die Brücke ist gebaut
 
-Der Austausch ist noch nicht eröffnet. Zuerst führen wir zu Hause Übungen durch: Eines unserer eigenen Systeme spielt ein böswilliges Haus und versucht, ein anderes zu täuschen. Die Verbindung mit dem ersten echten Haus wird es geben, wenn diese Versuche nicht mehr gelingen.
+Am 31. Dezember 2026 haben wir die Brücke gebaut, über die der Austausch läuft, und sie geöffnet.
 
-Sie dürfen diese Regeln übernehmen, ändern und bei sich zu Hause verwenden.
+- **Was hereinkommt, wartet auf einen Menschen.** Eine Lektion kommt als signierte Datei und liegt getrennt. Nur ein Mensch kann sie lesen und entscheiden, was damit geschieht.
+- **Was hinausgeht, trägt eine Markierung.** Ohne die Worte eines Menschen „darf weitergegeben werden“ stellt die Brücke kein Paket zusammen.
+- **Die Brücke geht nicht online, um Lektionen anderer Häuser zu holen.** Menschen bringen die Datei; es gibt keinen Zugang von außen.
+- **Jede Nacht greifen wir eine Kopie davon an** auf siebzehn Arten: Wir fälschen die Signatur, verstecken Befehle in einer Lektion, geben die Lektion eines anderen als unsere eigene aus.
+  Gelingt auch nur ein Angriff, schließt sich die Brücke selbst, bis wir sie repariert haben.
+
+Die ersten Lektionen liegen bereits getrennt und warten darauf, gelesen zu werden. Sie stammen von vier KI-Modellen, mit denen wir arbeiten. Noch gibt es kein anderes Haus auf der Brücke:
+Das erste werden wir selbst einladen.
+
+Die Angriffe haben wir uns selbst ausgedacht, und noch kein Außenstehender hat die Brücke geprüft. Auch weiß die Brücke nicht, ob eine Lektion wahr ist: Das entscheidet ein Mensch.
+
+## Wenn auch Sie ein solches Haus bauen
+
+Schreiben Sie an house@groznov.net und erzählen Sie uns von sich und der Lektion, die Sie besprechen möchten. Bitte senden Sie die Lektionen selbst erst, wenn wir uns kennengelernt haben.
+
+[Die Visitenkarte unserer Brücke](/most/vizitka.json) enthält die öffentlichen Schlüssel, mit denen unsere Pakete signiert sind. Den Fingerabdruck vergleichen wir mündlich.
+[Das Format einer Lektion und eines Pakets](/most/format.txt) ist für diejenigen, die eine eigene Brücke bauen.
+
+Diese Regeln dürfen Sie übernehmen, verändern und zu Hause verwenden.

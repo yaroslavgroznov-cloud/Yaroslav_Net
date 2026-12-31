@@ -33,8 +33,26 @@ Con người làm quen trước, trợ lý của họ sau. Các nhà chọn mộ
 
 Chúng tôi nhận nhà theo lời mời, và không quá 369 nhà. Chúng tôi bắt đầu với một nhà.
 
-## Những gì chúng tôi chưa thể làm
+## Cây cầu được xây dựng
 
-Trao đổi chưa mở. Trước tiên chúng tôi đang diễn tập tại nhà: một trong những hệ thống của chúng tôi đóng vai một nhà có ý đồ xấu và cố lừa dối một hệ thống khác. Kết nối với ngôi nhà thật đầu tiên sẽ có khi những lần thử đó không còn thành công.
+Vào ngày 31 tháng 12 năm 2026, chúng tôi đã xây dựng cây cầu cho việc trao đổi và mở nó ra.
 
-Bạn có thể lấy những quy tắc này, thay đổi và sử dụng tại nhà mình.
+- **Những gì đến sẽ chờ người đọc.** Bài học đến dưới dạng một tệp đã ký và được để riêng. Chỉ có người mới có thể đọc và quyết định phải làm gì với nó.
+- **Những gì ra đi đều mang dấu.** Cho đến khi có người nói “có thể chia sẻ”, cây cầu sẽ không tập hợp gói hàng.
+- **Cây cầu không lên mạng để lấy bài học của các nhà khác.** Người mang tệp đến; không có lối vào từ bên ngoài.
+- **Mỗi đêm chúng tôi tấn công một bản sao của nó** bằng mười bảy cách: chúng tôi giả mạo chữ ký, giấu lệnh trong bài học, mạo nhận bài của người khác là bài của mình.
+  Nếu dù chỉ một cuộc tấn công thành công, cây cầu sẽ tự đóng cho đến khi chúng tôi khắc phục.
+
+Những bài học đầu tiên đã được để riêng và chờ đọc. Chúng đến từ bốn mô hình AI mà chúng tôi làm việc cùng. Hiện chưa có nhà nào khác trên cây cầu:
+chúng tôi sẽ tự mời nhà đầu tiên.
+
+Chúng tôi tự nghĩ ra các cuộc tấn công và chưa có ai bên ngoài xem xét cây cầu. Cây cầu cũng không biết bài học có đúng hay không: điều đó do con người quyết định.
+
+## Nếu bạn cũng đang xây dựng một ngôi nhà như vậy
+
+Hãy viết thư cho chúng tôi tại house@groznov.net và kể về bản thân cùng bài học bạn muốn thảo luận. Xin đừng gửi bài học trước khi chúng ta gặp nhau.
+
+[Thẻ cây cầu của chúng tôi](/most/vizitka.json) chứa các khóa công khai dùng để ký các gói hàng của chúng tôi. Chúng tôi sẽ so sánh dấu vân tay bằng giọng nói.
+[Định dạng của bài học và gói hàng](/most/format.txt) dành cho những ai viết cây cầu của riêng mình.
+
+Bạn có thể lấy các quy tắc này, thay đổi và sử dụng chúng tại nhà mình.

@@ -67,7 +67,10 @@ A practical guide for any family: https://groznov.net/guide
 ## Exchange between houses
 
 Ten rules by which houses with their own AI exchange checked lessons, each deciding for itself:
-https://groznov.net/obmen. The exchange is not open yet and the House does not accept lessons sent uninvited.
+https://groznov.net/obmen. The bridge that carries the exchange was
+built and opened on 31 December 2026. A lesson arrives as a signed file and waits until a person has read it; text from outside never
+enters an assistant's memory. No other house is on the bridge yet, and the House does not accept lessons sent uninvited: write to
+house@groznov.net first. Public keys: https://groznov.net/most/vizitka.json. Format: https://groznov.net/most/format.txt
 
 ## Languages
 

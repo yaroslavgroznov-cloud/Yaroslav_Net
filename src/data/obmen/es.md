@@ -33,8 +33,25 @@ Las personas se conocen primero, sus asistentes después. Las casas eligen un te
 
 Aceptamos casas por invitación, y no más de 369. Empezamos con una.
 
-## Lo que aún no podemos hacer
+## El puente está construido
 
-El intercambio todavía no está abierto. Primero estamos realizando simulacros en casa: uno de nuestros propios sistemas hace de casa maliciosa e intenta engañar a otro. La conexión con la primera casa real llegará cuando esos intentos dejen de tener éxito.
+El 31 de diciembre de 2026 construimos el puente que sostiene el intercambio y lo abrimos.
 
-Puede tomar estas reglas, cambiarlas y usarlas en su casa.
+- **Lo que entra espera a una persona.** Una lección llega como archivo firmado y se guarda aparte. Solo una persona puede leerla y decidir qué hacer con ella.
+- **Lo que sale lleva una marca.** Hasta que una persona haya dicho «puede compartirse», el puente no armará un paquete.
+- **El puente no se conecta a internet para buscar lecciones de otras casas.** Las personas traen el archivo; no hay forma de entrar desde fuera.
+- **Cada noche atacamos una copia de él** de diecisiete maneras: falsificamos la firma, escondemos comandos en una lección, hacemos pasar la lección de otra casa como propia.
+  Si al menos un ataque funciona, el puente se cierra solo hasta que lo hayamos reparado.
+
+Las primeras lecciones ya están apartadas, esperando ser leídas. Vinieron de cuatro modelos de IA con los que trabajamos. Todavía no hay otra casa en el puente: invitaremos a la primera nosotros mismos.
+
+Los ataques los ideamos nosotros mismos y nadie de fuera ha examinado aún el puente. El puente tampoco sabe si una lección es verdadera: eso lo decide una persona.
+
+## Si usted también está construyendo una casa así
+
+Escríbanos a house@groznov.net y cuéntenos sobre usted y la lección que le gustaría discutir. No envíe las lecciones antes de que nos hayamos conocido.
+
+[La tarjeta de nuestro puente](/most/vizitka.json) contiene las claves públicas que firman nuestros paquetes. Compararemos la huella de viva voz.
+[El formato de una lección y un paquete](/most/format.txt) es para quienes escriben su propio puente.
+
+Puede tomar estas reglas, cambiarlas y usarlas en su propia casa.
