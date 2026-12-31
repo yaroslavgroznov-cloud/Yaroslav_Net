@@ -1,5 +1,5 @@
 ---
-import { pick } from "../i18n";
+import { pasporta, pick } from "../i18n";
 import type { Locale } from "../i18n/locales";
 import { isMir, pravoPrefix, prefixOf } from "../i18n/locales";
 // Подвал — всегда «зал» (тёмный) в обеих темах; здесь вся карта сайта, чтобы шапка оставалась короткой.
@@ -27,10 +27,11 @@ const paddleScope = pick({
   ru: "Через Paddle продаётся только РОД: его облачные планы, лицензии и сервис. Другие проекты Дома на этом сайте через Paddle не продаются.",
   uk: "",
 }, locale);
+const pass = pasporta(locale);
 const links = [
   [tarify, `${pravo}/tarify`],
   [t.nav.rod, `${prefix}/rod`], [pricing, `${prefix}/rod/pricing`], [t.home.nav.adam, adamUrl(locale)],
-  ["Estate", estateUrl(locale)], [svyazLabel[locale], `${prefix}/svyaz`], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
+  ["Estate", estateUrl(locale)], [pass.p.studiya.name, `${prefix}/studio`], [svyazLabel[locale], `${prefix}/svyaz`], [pass.ui.all_title, `${prefix}/how`], ["Oracle · Vector · Rupor", `${prefix}/oracle`],
   [t.house_resources.vector.name, readerUrl("vector", locale)], [t.house_resources.rupor.name, readerUrl("rupor", locale)],
   [t.svod.title_short, `${prefix}/svod`], [t.triada_page.title_short, `${prefix}/triada`], [t.projects.items.court.name, `${prefix}/court`],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`],

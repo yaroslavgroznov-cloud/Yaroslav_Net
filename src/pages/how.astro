@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import HowPage from "../components/HowPage.astro";
+import Footer from "../components/Footer.astro";
+import { dict, pasporta } from "../i18n";
+
+const locale = "en" as const;
+const t = dict(locale);
+const s = pasporta(locale);
+---
+
+<BaseLayout locale={locale} pageTitle={`${s.ui.all_title} — ${t.meta.title.split(" — ")[0]}`} pageDescription={s.ui.all_lead} path="/how" ogPage="how">
+  <Header locale={locale} t={t} path="/how" />
+  <main id="main">
+    <HowPage locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>

@@ -33,6 +33,9 @@ for imya, f, k in (("rod", "rod", "ROD, a private home system for family archive
 d = chitat("src/i18n/svyaz.json")
 perevod("svyaz", d["en"], d["ru"], "src/i18n/mir/svyaz", "House Messenger, an encrypted family messenger that is announced but NOT open yet: announcement page and a clickable demo. Plain, warm, exact. Never promise more than the source says (calls come later, no independent security review, not on sale). `b` = button labels, short. `signs` = names of emoji. Vera (sister), Dad, Alex, Uncle Pavel are characters: transliterate. Matrix, Synapse, Element, Estate, Linux, Pro stay in Latin script. The messenger's own name must be exactly the one used on this site: " + str(dict(re.findall(r'(\w+): "(.*?)"', (K / "src/lib/house-resources.ts").read_text().split("svyazLabel")[1].split("};")[0]))))
 
+d = chitat("src/i18n/studiya.json")
+perevod("studiya", d["en"], d["ru"], "src/i18n/mir/studiya", "MOZG DOMA Studio, an online studio on the House's own machine: page on the House site. Plain, warm, exact, never promise more than the source says. MOZG DOMA stays in Latin script; the studio itself speaks only Ukrainian, Russian and English; film = short video; `cta`, `more` = short button labels")
+
 # Подписи рядом с кодом: pick({ ru, uk, en }) в компонентах; ключ перевода — английская строка
 podpisi, smysl = {}, {}
 stroka = r'"((?:[^"\\\\]|\\\\.)*)"'

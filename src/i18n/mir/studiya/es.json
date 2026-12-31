@@ -1,0 +1,33 @@
+{
+  "meta": "Estudio MOZG DOMA: una película terminada a partir de una frase",
+  "description": "El estudio de la Casa Groznov. Una frase se convierte en una película con voz y música, calculada en la propia máquina de la Casa. Chat, imágenes, voz, música y documentos en la misma cuenta.",
+  "lead": "Escriba una frase y obtenga una película terminada con voz y música. La misma cuenta incluye chat, imágenes y documentos.",
+  "cta": "Abrir el estudio",
+  "more": "Cómo funciona",
+  "cta_note": "El estudio habla ucraniano, ruso e inglés. Para probarlo necesita un correo electrónico y una contraseña.",
+  "phrase": "Cómo un faro lanza su haz a veinte millas",
+  "film": "El estudio hizo esta película a partir de una frase. La máquina de la Casa escribió el guion y creó los fotogramas, la voz y la música. La narración está en ruso.",
+  "what": {
+    "title": "Qué hace la gente aquí",
+    "items": [
+      {
+        "h": "Película",
+        "p": "Guion, fotogramas, voz, música y edición a partir de una frase. Puede ver cada etapa a medida que ocurre."
+      },
+      {
+        "h": "Chat",
+        "p": "Responde preguntas, lee sus archivos, calcula y escribe documentos. Cuando busca en la web, las fuentes se muestran junto a la respuesta."
+      },
+      {
+        "h": "Taller",
+        "p": "Una imagen, voz, música, un modelo 3D o la transcripción de una grabación, cada uno por separado."
+      },
+      {
+        "h": "Registro del trabajo",
+        "p": "Una pieza terminada lleva un registro de qué la hizo y cuándo. Puede verificar ese registro en una página aparte."
+      }
+    ]
+  },
+  "pass": "Antes de empezar",
+  "card": "Hace una película a partir de una frase. La misma cuenta incluye chat, imágenes, voz, música y documentos."
+}

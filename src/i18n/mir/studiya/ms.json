@@ -1,0 +1,33 @@
+{
+  "meta": "Studio MOZG DOMA: filem siap daripada satu frasa",
+  "description": "Studio Keluarga Groznov. Satu frasa menjadi filem dengan suara dan muzik, dikira oleh mesin Keluarga sendiri. Sembang, gambar, pertuturan, muzik dan dokumen dalam akaun yang sama.",
+  "lead": "Tulis satu frasa dan dapatkan filem siap dengan suara dan muzik. Akaun yang sama ada sembang, gambar dan dokumen.",
+  "cta": "Buka studio",
+  "more": "Cara ia berfungsi",
+  "cta_note": "Studio bertutur dalam bahasa Ukraine, Rusia dan Inggeris. Untuk mencuba, anda perlukan e-mel dan kata laluan.",
+  "phrase": "Bagaimana rumah api memancarkan alurnya dua puluh batu",
+  "film": "Studio membuat filem ini daripada satu frasa. Mesin Keluarga menulis skrip, membuat bingkai, merakam suara dan muzik. Naratif dalam bahasa Rusia.",
+  "what": {
+    "title": "Apa yang orang lakukan di sini",
+    "items": [
+      {
+        "h": "Filem",
+        "p": "Skrip, bingkai, suara, muzik dan suntingan daripada satu frasa. Anda boleh menyaksikan setiap peringkat ketika ia berlaku."
+      },
+      {
+        "h": "Sembang",
+        "p": "Menjawab soalan, membaca fail anda, mengira dan menulis dokumen. Apabila ia mencari di web, sumber dipaparkan di sebelah jawapan."
+      },
+      {
+        "h": "Bengkel",
+        "p": "Gambar, pertuturan, muzik, model 3D atau transkrip rakaman, setiap satu dibuat berasingan."
+      },
+      {
+        "h": "Rekod kerja",
+        "p": "Karya siap membawa rekod tentang apa yang membuatnya dan bila. Anda boleh semak rekod itu pada halaman berasingan."
+      }
+    ]
+  },
+  "pass": "Sebelum anda bermula",
+  "card": "Membuat filem daripada satu frasa. Akaun yang sama ada sembang, gambar, pertuturan, muzik dan dokumen."
+}

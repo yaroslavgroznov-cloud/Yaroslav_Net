@@ -26,10 +26,16 @@ export const HOUSE_RESOURCES = {
   estate: 'https://estate.groznov.net/',
   vector: 'https://oracle-vector.com/',
   rupor: 'https://rupor.media/',
+  studiya: 'https://studio.groznov.net/',
 } as const;
 
 export function estateUrl(locale: Locale) {
   return HOUSE_RESOURCES.estate + (locale === "en" ? "" : locale);
+}
+
+/** Студия издана на трёх языках; гостю с другим языком открываем английский. */
+export function studiyaUrl(locale: Locale) {
+  return HOUSE_RESOURCES.studiya + (locale === "uk" || locale === "ru" ? locale : "en") + "/";
 }
 
 export function adamUrl(locale: Locale) {

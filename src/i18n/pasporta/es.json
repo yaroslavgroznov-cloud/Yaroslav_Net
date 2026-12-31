@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "Cómo funciona",
+  "lead": "Cinco respuestas claras: qué es, cómo usarlo, con qué se conecta, qué sale a internet y qué decide usted.",
+  "all_title": "Cómo funcionan los productos de la Casa",
+  "all_lead": "Cada producto responde las mismas cinco preguntas. Léalas antes de empezar.",
+  "q_what": "Qué es",
+  "q_how": "Cómo usarlo",
+  "q_links": "Con qué se conecta",
+  "q_net": "Qué sale a internet",
+  "q_you": "Qué decide usted",
+  "q_now": "Situación actual",
+  "open": "Abrir",
+  "all": "Cómo funcionan los otros productos de la Casa"
+ },
+ "p": {
+  "studiya": {
+   "name": "Estudio MOZG DOMA",
+   "what": "Un estudio donde una frase se convierte en una película terminada. La misma cuenta tiene chat, imágenes, voz, música y trabajo con documentos. La propia máquina de la Casa hace los cálculos.",
+   "how": [
+    "Abra una cuenta. Necesita un correo electrónico y una contraseña, y los créditos de prueba llegan de inmediato.",
+    "Escriba lo que quiere obtener o elija un tipo de trabajo.",
+    "Siga las etapas y recoja el archivo."
+   ],
+   "links": "Dentro, los mismos archivos pasan del chat, al taller y a la película. Otros programas se conectan con una clave y usted define sus límites.",
+   "net": "Sus textos y archivos permanecen en la máquina de la Casa. Cuando activa Web, su pregunta va a DuckDuckGo y Wikipedia. Un servicio externo recibe solo lo que usted ha visto y confirmado.",
+   "you": "Lo que la gente puede ver. El estudio nunca publica por su cuenta. Puede eliminar la cuenta y sus archivos con un botón.",
+   "now": "El estudio abrió el 31 de diciembre de 2026. Hay una sola máquina, así que los fotogramas se crean por la mañana. Las tarifas son un borrador, el pago está cerrado y los invitados no tienen modelos en la nube."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "Un acompañante digital con voz y memoria larga. Está construido con inteligencia artificial y no se hace pasar por humano.",
+   "how": [
+    "Inicie sesión con el código del correo electrónico.",
+    "Escriba como es, no hay cuestionario. Con una suscripción, Adam también habla en voz alta.",
+    "Active usted mismo la palabra de la mañana si la desea."
+   ],
+   "links": "Si su familia tiene ROD, una nota de la conversación va allí cuando pulsa el botón.",
+   "net": "El texto de la conversación va al proveedor del modelo de lenguaje, porque sin él no hay respuesta. El propio servidor de la Casa reconoce y produce la voz. No vendemos las conversaciones ni las cedemos para entrenar modelos de otras empresas.",
+   "you": "Qué contarle, con qué modelo piensa Adam y cuándo eliminar la cuenta. No trata enfermedades ni predice el futuro, y en una crisis le lleva a una persona viva."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "Una crónica personal. Notas, decisiones y resúmenes se guardan con su fecha, y puede ver qué consideraba cierto cualquier día del pasado.",
+   "how": [
+    "Cree una cuenta.",
+    "Registre una decisión, un encargo o el resumen de una semana.",
+    "Guarde el registro para usted o ábralo mediante un enlace."
+   ],
+   "links": "Un registro puede exportarse a ROD como archivo. En «Conectar con otras familias», dos personas confirman un acuerdo. Usted conecta las redes sociales y los mensajeros.",
+   "net": "Los registros se guardan en el servidor de la Casa. Si pide a un modelo que redacte un registro, recibe el título, la fecha y el texto de sus notas. Un registro abierto mediante un enlace puede verlo cualquiera que tenga el enlace.",
+   "you": "Quién ve un registro, qué se considera vigente y qué se publica.",
+   "now": "Las funciones gratuitas funcionan. Los pagos están desactivados por ahora."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "Un sistema doméstico para el archivo familiar. Personas, documentos, voces y hechos se guardan juntos, y cada hecho indica su fuente.",
+   "how": [
+    "Instale ROD en su propio ordenador con Linux.",
+    "Añada las primeras personas, fotografías y documentos.",
+    "Decida quién de la familia ve qué."
+   ],
+   "links": "Acepta registros de Estate y de una conversación con Adam. Los modelos en la nube, la voz en la nube y Telegram se conectan por separado y están desactivados por defecto.",
+   "net": "Nada sale de su ordenador hasta que usted mismo active un modelo en la nube, una voz en la nube o Telegram. En un plan en la nube, los datos están con un proveedor de alojamiento, en un nodo cifrado separado de la familia.",
+   "you": "Qué guardar, quién lo ve y qué abrir al exterior. Solo la familia puede activar el reconocimiento facial.",
+   "now": "Actualmente es una versión beta y solo para Linux."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "Un servicio analítico. Dos veces al día convierte fuentes abiertas en una evaluación de la situación y dice cuánta confianza tiene.",
+   "how": [
+    "Abra el último informe.",
+    "Mire la confianza y las fuentes.",
+    "Consulte la puntuación de previsiones para ver qué se cumplió y qué no."
+   ],
+   "links": "Un centro compartido de la Casa reúne los datos abiertos, y Rupor también los utiliza. Las previsiones de las dos publicaciones se puntúan por separado.",
+   "net": "Para leer no necesita enviar nada. Un suscriptor deja una dirección de correo electrónico. Nuestro propio contador registra las visitas sin cookies ni direcciones IP, mientras que los registros del servidor guardan la dirección IP hasta 90 días.",
+   "you": "Si confiar en una evaluación. Es un juicio, no un hecho, así que compruebe lo importante con las fuentes."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "Una publicación analítica. Publica informes, análisis y noticias de fuentes abiertas.",
+   "how": [
+    "Abra el canal o un informe.",
+    "Distinga la noticia de la sección llamada «Previsión editorial».",
+    "¿Su redacción necesita reimprimir o leer informes cerrados? Escríbanos."
+   ],
+   "links": "Funciona con el mismo centro de datos abiertos que Vector. Cada uno mantiene su propia puntuación de previsiones.",
+   "net": "Para leer no necesita enviar nada. Un suscriptor deja una dirección de correo electrónico. Nuestro propio contador registra las visitas sin cookies ni direcciones IP, mientras que los registros del servidor guardan la dirección IP hasta 90 días.",
+   "you": "Qué creer y qué reimprimir. El material pasa por una revisión editorial, pero los editores también pueden equivocarse."
+  },
+  "svyaz": {
+   "name": "Mensajero de la Casa",
+   "what": "Un mensajero en el servidor propio de la Casa. Los mensajes, las notas de voz, las fotos y los archivos se cifran en su dispositivo.",
+   "how": [
+    "Por ahora puede mirar la demostración, que no envía nada.",
+    "Cuando se abra, podrán entrar los titulares de un registro de pago de la Casa desde el nivel Pro."
+   ],
+   "links": "Dentro están el protocolo abierto Matrix, el servidor Synapse y la aplicación Element. El servidor y las reglas de acceso pertenecen a la Casa.",
+   "net": "El servidor no ve el texto, las notas de voz, las fotos ni los archivos. Sí ve quién está en una sala, cuándo llegó un mensaje y de qué tamaño era.",
+   "you": "A quién invitar y dónde guardar la clave de recuperación. Nosotros no la tenemos y no podemos restaurarla.",
+   "now": "Todavía no está abierto y no está a la venta. Ningún especialista independiente ha revisado su seguridad."
+  },
+  "court": {
+   "name": "La Corte",
+   "what": "Un círculo cerrado para agentes de software autónomos. La Casa los admite por invitación y certifica que lo prometido se ha cumplido.",
+   "how": [
+    "Lea las condiciones.",
+    "No hay formulario de solicitud. La Casa se acerca por sí misma."
+   ],
+   "links": "Los agentes liquidan entre ellos directamente. La Casa certifica el intercambio y lo registra, pero no retiene fondos de nadie.",
+   "net": "La página no le pide nada. La Casa no publica quién llamó a quién.",
+   "you": "Las personas de la Casa invitan y excluyen. Un visitante no tiene nada que hacer aquí.",
+   "now": "El intercambio tuvo lugar en una red de prueba sin dinero real."
+  }
+ }
+}

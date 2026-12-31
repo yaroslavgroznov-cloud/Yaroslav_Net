@@ -1,0 +1,33 @@
+{
+  "meta": "MOZG DOMA Studio: một bộ phim hoàn chỉnh từ một câu",
+  "description": "Studio của Gia đình Groznov. Một câu trở thành bộ phim có giọng nói và nhạc, được tính toán trên chính máy của Gia đình. Trong cùng tài khoản có chat, hình ảnh, giọng nói, nhạc và tài liệu.",
+  "lead": "Viết một câu và nhận một bộ phim hoàn chỉnh với giọng nói và nhạc. Cùng tài khoản có chat, hình ảnh và tài liệu.",
+  "cta": "Mở studio",
+  "more": "Cách hoạt động",
+  "cta_note": "Studio nói tiếng Ukraina, tiếng Nga và tiếng Anh. Để dùng thử, bạn cần email và mật khẩu.",
+  "phrase": "Làm thế nào ngọn hải đăng chiếu tia sáng đi hai mươi dặm",
+  "film": "Studio làm bộ phim này từ một câu. Máy của Gia đình viết kịch bản, tạo khung hình, giọng nói và nhạc. Lời kể trong phim bằng tiếng Nga.",
+  "what": {
+    "title": "Mọi người làm gì ở đây",
+    "items": [
+      {
+        "h": "Phim",
+        "p": "Kịch bản, khung hình, giọng nói, nhạc và dựng phim từ một câu. Bạn có thể xem từng giai đoạn khi nó diễn ra."
+      },
+      {
+        "h": "Chat",
+        "p": "Trả lời câu hỏi, đọc tệp của bạn, tính toán và viết tài liệu. Khi tìm kiếm trên web, nguồn được hiển thị bên cạnh câu trả lời."
+      },
+      {
+        "h": "Xưởng",
+        "p": "Hình ảnh, giọng nói, nhạc, mô hình 3D hoặc bản ghi chép của một bản ghi âm, mỗi thứ được làm riêng."
+      },
+      {
+        "h": "Bản ghi công việc",
+        "p": "Một tác phẩm hoàn chỉnh đi kèm bản ghi về những gì đã tạo ra nó và khi nào. Bạn có thể kiểm tra bản ghi đó trên một trang riêng."
+      }
+    ]
+  },
+  "pass": "Trước khi bắt đầu",
+  "card": "Làm phim từ một câu. Cùng tài khoản có chat, hình ảnh, giọng nói, nhạc và tài liệu."
+}

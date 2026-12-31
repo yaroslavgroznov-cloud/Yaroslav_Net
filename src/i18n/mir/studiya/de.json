@@ -1,0 +1,33 @@
+{
+  "meta": "MOZG DOMA Studio: ein fertiger Film aus einem Satz",
+  "description": "Die Studio des Hauses Groznov. Ein Satz wird zu einem Film mit Stimme und Musik, gerechnet auf der eigenen Maschine des Hauses. Im selben Konto: Chat, Bilder, Sprache, Musik und Dokumente.",
+  "lead": "Schreiben Sie einen Satz und erhalten Sie einen fertigen Film mit Stimme und Musik. Im selben Konto gibt es Chat, Bilder und Dokumente.",
+  "cta": "Studio öffnen",
+  "more": "So funktioniert es",
+  "cta_note": "Das Studio spricht Ukrainisch, Russisch und Englisch. Zum Ausprobieren brauchen Sie eine E-Mail und ein Passwort.",
+  "phrase": "Wie ein Leuchtturm seinen Strahl zwanzig Meilen weit wirft",
+  "film": "Diesen Film hat das Studio aus einem Satz gemacht. Die Maschine des Hauses schrieb das Drehbuch und erstellte die Bilder, die Stimme und die Musik. Die Erzählung ist auf Russisch.",
+  "what": {
+    "title": "Was man hier macht",
+    "items": [
+      {
+        "h": "Film",
+        "p": "Drehbuch, Bilder, Stimme, Musik und Schnitt aus einem Satz. Sie können jede Phase live mitverfolgen."
+      },
+      {
+        "h": "Chat",
+        "p": "Er beantwortet Fragen, liest Ihre Dateien, rechnet und schreibt Dokumente. Wenn er im Netz sucht, werden die Quellen neben der Antwort angezeigt."
+      },
+      {
+        "h": "Werkstatt",
+        "p": "Ein Bild, Sprache, Musik, ein 3D-Modell oder die Abschrift einer Aufnahme, jeweils einzeln erstellt."
+      },
+      {
+        "h": "Arbeitsprotokoll",
+        "p": "Ein fertiges Werk trägt eine Aufzeichnung darüber, woraus und wann es entstanden ist. Diesen Nachweis können Sie auf einer separaten Seite prüfen."
+      }
+    ]
+  },
+  "pass": "Bevor Sie beginnen",
+  "card": "Macht aus einem Satz einen Film. Im selben Konto gibt es Chat, Bilder, Sprache, Musik und Dokumente."
+}

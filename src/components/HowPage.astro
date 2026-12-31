@@ -1,0 +1,41 @@
+---
+// Все продукты Дома, у каждого одни и те же пять ответов.
+import { dict, pasporta } from "../i18n";
+import { prefixOf, type Locale } from "../i18n/locales";
+import { adamUrl, estateUrl, readerUrl, studiyaUrl, svyazLabel } from "../lib/house-resources";
+import PageHead from "./PageHead.astro";
+import Pasport from "./Pasport.astro";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { ui, p } = pasporta(locale), t = dict(locale), k = t.projects.catalog, prefix = prefixOf(locale);
+// Имена берём из словаря сайта: они там уже выверены на каждом языке.
+const list = [
+  ["studiya", p.studiya.name, studiyaUrl(locale)], ["adam", k.adam.name, adamUrl(locale)], ["estate", k.estate.name, estateUrl(locale)], ["rod", k.rod.name, `${prefix}/rod`],
+  ["vector", t.house_resources.vector.name, readerUrl("vector", locale)], ["rupor", t.house_resources.rupor.name, readerUrl("rupor", locale)],
+  ["svyaz", svyazLabel[locale], `${prefix}/svyaz`], ["court", k.court.name, `${prefix}/court`],
+] as const;
+---
+
+<PageHead title={ui.all_title} lead={ui.all_lead} />
+
+<section class="how">
+  <div class="wrap">
+    <nav aria-label={ui.all_title}><ul>{list.map(([id, name]) => <li><a href={`#${id}`}>{name}</a></li>)}</ul></nav>
+    {list.map(([id, name, href]) => (
+      <article id={id} aria-labelledby={`${id}-h`}>
+        <h2 id={`${id}-h`}>{name}</h2>
+        <Pasport locale={locale} id={id} />
+        <p class="go"><a class="btn-house" href={href} aria-label={`${ui.open}: ${name}`}>{ui.open}</a></p>
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .how .wrap { padding-top: clamp(1rem, 3vw, 2rem); }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; font-size: 1.1875rem; }
+  nav a { display: inline-block; padding-block: .5rem; }
+  article { margin-top: clamp(3rem, 7vw, 5rem); scroll-margin-top: calc(var(--header-h) + 1.5rem); }
+  h2 { font-size: var(--step-3); line-height: 1.15; margin: 0 0 1.25rem; color: var(--color-heading); }
+  .go { margin-top: 1.25rem; }
+</style>

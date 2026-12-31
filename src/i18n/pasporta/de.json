@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "So funktioniert es",
+  "lead": "Fünf einfache Antworten: Was es ist, wie man es benutzt, womit es verbunden ist, was online geht und was Sie entscheiden.",
+  "all_title": "Wie die Produkte des Hauses funktionieren",
+  "all_lead": "Jedes Produkt beantwortet dieselben fünf Fragen. Lesen Sie sie, bevor Sie beginnen.",
+  "q_what": "Was es ist",
+  "q_how": "Wie man es benutzt",
+  "q_links": "Womit es verbunden ist",
+  "q_net": "Was online geht",
+  "q_you": "Was Sie entscheiden",
+  "q_now": "Wo es jetzt steht",
+  "open": "Öffnen",
+  "all": "Wie die anderen Produkte des Hauses funktionieren"
+ },
+ "p": {
+  "studiya": {
+   "name": "MOZG DOMA Studio",
+   "what": "Ein Studio, in dem ein Satz zu einem fertigen Film wird. Im selben Konto finden Sie Chat, Bilder, Sprache, Musik und die Arbeit mit Dokumenten. Die eigene Maschine des Hauses übernimmt die Berechnungen.",
+   "how": [
+    "Eröffnen Sie ein Konto. Sie benötigen eine E-Mail-Adresse und ein Passwort, und Testguthaben kommt sofort an.",
+    "Sagen Sie, was Sie erhalten möchten, oder wählen Sie eine Art von Arbeit.",
+    "Verfolgen Sie die Etappen und holen Sie die Datei ab."
+   ],
+   "links": "Im Inneren wandern dieselben Dateien zwischen Chat, Werkstatt und Film. Andere Programme werden mit einem Schlüssel verbunden, und Sie legen dessen Grenzen fest.",
+   "net": "Ihre Texte und Dateien bleiben auf der Maschine des Hauses. Wenn Sie Web aktivieren, geht Ihre Frage an DuckDuckGo und Wikipedia. Ein externer Dienst erhält nur, was Sie gesehen und bestätigt haben.",
+   "you": "Was andere zu sehen bekommen. Das Studio veröffentlicht niemals von sich aus. Sie können das Konto und seine Dateien mit einer Taste löschen.",
+   "now": "Das Studio wurde am 31. Dezember 2026 eröffnet. Es gibt eine Maschine, daher werden Fotorahmen morgens erstellt. Die Preise sind ein Entwurf, die Zahlung ist geschlossen und Gäste haben keine Cloud-Modelle."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "Ein digitaler Begleiter mit Stimme und langem Gedächtnis. Er basiert auf künstlicher Intelligenz und gibt sich nicht als Mensch aus.",
+   "how": [
+    "Melden Sie sich mit dem Code aus der E-Mail an.",
+    "Schreiben Sie, wie Sie sind; es gibt keinen Fragebogen. Mit einem Abonnement spricht Adam auch laut.",
+    "Das Morgenwort schalten Sie selbst ein, wenn Sie möchten."
+   ],
+   "links": "Wenn Ihre Familie ROD hat, geht auf Knopfdruck eine Notiz aus dem Gespräch dorthin.",
+   "net": "Der Text des Gesprächs geht an den Anbieter des Sprachmodells, da es ohne ihn keine Antwort gibt. Der eigene Server des Hauses erkennt und erzeugt die Stimme. Wir verkaufen Gespräche nicht und geben sie nicht zum Training fremder Modelle weiter.",
+   "you": "Was Sie ihm erzählen, mit welchem Modell Adam denkt und wann Sie das Konto löschen. Er behandelt keine Krankheiten und sagt nicht die Zukunft voraus, und in einer Krise führt er Sie zu einem lebenden Menschen."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "Eine persönliche Chronik. Notizen, Entscheidungen und Zusammenfassungen werden mit ihrem Datum gespeichert, und Sie können sehen, was Sie an jedem vergangenen Tag für wahr hielten.",
+   "how": [
+    "Erstellen Sie ein Konto.",
+    "Halten Sie eine Entscheidung, eine Kurzfassung oder die Zusammenfassung einer Woche fest.",
+    "Behalten Sie die Aufzeichnung für sich oder geben Sie sie per Link frei."
+   ],
+   "links": "Eine Aufzeichnung kann als Datei nach ROD exportiert werden. Unter „Freundschaft zwischen Häusern“ bestätigen zwei Personen eine Vereinbarung. Soziale Netzwerke und Messenger verbinden Sie selbst.",
+   "net": "Aufzeichnungen werden auf dem Server des Hauses gespeichert. Wenn Sie ein Modell bitten, eine Aufzeichnung zu formulieren, erhält es den Titel, das Datum und den Text Ihrer Notizen. Eine per Link freigegebene Aufzeichnung kann von jedem eingesehen werden, der den Link hat.",
+   "you": "Wer eine Aufzeichnung sieht, was als in Kraft gilt und was veröffentlicht wird.",
+   "now": "Die kostenlosen Funktionen funktionieren. Zahlungen sind derzeit deaktiviert."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "Ein Heimatsystem für das Familienarchiv. Menschen, Dokumente, Stimmen und Fakten werden zusammen aufbewahrt, und jede Tatsache nennt ihre Quelle.",
+   "how": [
+    "Installieren Sie ROD auf Ihrem eigenen Linux-Computer.",
+    "Fügen Sie die ersten Personen, Fotos und Dokumente hinzu.",
+    "Entscheiden Sie, wer in der Familie was sieht."
+   ],
+   "links": "Es akzeptiert Aufzeichnungen aus Estate und aus einem Gespräch mit Adam. Cloud-Modelle, Cloud-Stimme und Telegram werden separat verbunden und sind standardmäßig ausgeschaltet.",
+   "net": "Nichts verlässt Ihren Computer, bis Sie selbst ein Cloud-Modell, eine Cloud-Stimme oder Telegram aktivieren. Bei einem Cloud-Plan liegen die Daten bei einem Hosting-Anbieter, im separaten verschlüsselten Knoten der Familie.",
+   "you": "Was aufbewahrt wird, wer es sieht und was nach außen geöffnet wird. Nur die Familie kann die Gesichtserkennung einschalten.",
+   "now": "Derzeit ist es eine Beta und nur für Linux."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "Ein analytischer Dienst. Zweimal täglich verwandelt er offene Quellen in eine Einschätzung der Lage und gibt an, wie sicher er ist.",
+   "how": [
+    "Öffnen Sie den neuesten Bericht.",
+    "Sehen Sie sich die Sicherheit und die Quellen an.",
+    "Prüfen Sie die Prognosebewertung, um zu sehen, was eingetroffen ist und was nicht."
+   ],
+   "links": "Ein gemeinsames Zentrum des Hauses sammelt die offenen Daten, und Rupor nutzt sie ebenfalls. Die Prognosen der beiden Publikationen werden getrennt bewertet.",
+   "net": "Um zu lesen, müssen Sie nichts senden. Ein Abonnent hinterlässt eine E-Mail-Adresse. Unser eigener Zähler erfasst Besuche ohne Cookies und ohne IP-Adressen, während Serverprotokolle die IP-Adresse bis zu 90 Tage speichern.",
+   "you": "Ob Sie einer Einschätzung vertrauen. Es ist ein Urteil, keine Tatsache, also überprüfen Sie Wichtiges anhand der Quellen."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "Eine analytische Publikation. Sie veröffentlicht Briefings, Analysen und Nachrichten aus offenen Quellen.",
+   "how": [
+    "Öffnen Sie den Feed oder ein Briefing.",
+    "Unterscheiden Sie Nachrichten von der Rubrik „Redaktionsprognose“.",
+    "Braucht Ihre Redaktion Nachdruck oder geschlossene Briefings? Schreiben Sie uns."
+   ],
+   "links": "Es arbeitet mit demselben Offene-Daten-Zentrum wie Vector. Jedes führt seine eigene Prognosebewertung.",
+   "net": "Um zu lesen, müssen Sie nichts senden. Ein Abonnent hinterlässt eine E-Mail-Adresse. Unser eigener Zähler erfasst Besuche ohne Cookies und ohne IP-Adressen, während Serverprotokolle die IP-Adresse bis zu 90 Tage speichern.",
+   "you": "Was Sie glauben und was Sie nachdrucken. Materialien durchlaufen eine redaktionelle Prüfung, aber auch Redakteure können sich irren."
+  },
+  "svyaz": {
+   "name": "Haus Messenger",
+   "what": "Ein Messenger auf dem eigenen Server des Hauses. Nachrichten, Sprachnotizen, Fotos und Dateien werden auf Ihrem Gerät verschlüsselt.",
+   "how": [
+    "Vorläufig können Sie sich die Demo ansehen, die nichts versendet.",
+    "Sobald er geöffnet wird, können sich Inhaber einer bezahlten Haus-Registrierung ab der Stufe Pro anmelden."
+   ],
+   "links": "Intern basiert er auf dem offenen Matrix-Protokoll, dem Synapse-Server und der Element-App. Der Server und die Zugriffsregeln gehören dem Haus.",
+   "net": "Der Server sieht keine Texte, Sprachnotizen, Fotos oder Dateien. Er sieht, wer sich in einem Raum befindet, wann eine Nachricht eingetroffen ist und wie groß sie war.",
+   "you": "Wen Sie einladen und wo Sie den Wiederherstellungsschlüssel aufbewahren. Wir haben ihn nicht und können ihn nicht wiederherstellen.",
+   "now": "Noch nicht geöffnet und nicht im Verkauf. Unabhängige Fachleute haben die Sicherheit nicht geprüft."
+  },
+  "court": {
+   "name": "Der Hof",
+   "what": "Ein geschlossener Kreis für autonome Software-Agenten. Das Haus nimmt sie auf Einladung auf und bestätigt, dass das Versprochene erfüllt wurde.",
+   "how": [
+    "Lesen Sie die Bedingungen.",
+    "Es gibt kein Bewerbungsformular. Das Haus tritt selbst an Sie heran."
+   ],
+   "links": "Agenten rechnen direkt miteinander ab. Das Haus bestätigt den Austausch und zeichnet ihn auf, hält aber keine fremden Gelder.",
+   "net": "Die Seite verlangt nichts von Ihnen. Das Haus veröffentlicht nicht, wer wen kontaktiert hat.",
+   "you": "Menschen des Hauses laden ein und schließen aus. Ein Besucher hat hier nichts zu tun.",
+   "now": "Der Austausch fand in einem Testnetzwerk ohne echtes Geld statt."
+  }
+ }
+}
