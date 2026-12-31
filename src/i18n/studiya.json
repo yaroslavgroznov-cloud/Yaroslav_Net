@@ -1,0 +1,101 @@
+{
+ "en": {
+  "meta": "MOZG DOMA Studio: a finished film from one phrase",
+  "description": "The studio of the House of Groznov. One phrase becomes a film with voice and music, computed on the House’s own machine. Chat, pictures, speech, music and documents in the same account.",
+  "lead": "Write one phrase and get a finished film with voice and music. The same account has chat, pictures and documents.",
+  "cta": "Open the studio",
+  "more": "How it works",
+  "cta_note": "The studio speaks Ukrainian, Russian and English. To try it you need an email and a password.",
+  "phrase": "How a lighthouse throws its beam twenty miles",
+  "film": "The studio made this film from one phrase. The House’s machine wrote the script and made the frames, the voice and the music. The narration is in Russian.",
+  "what": {
+   "title": "What people do here",
+   "items": [
+    {
+     "h": "Film",
+     "p": "Script, frames, voice, music and editing from one phrase. You can watch every stage as it happens."
+    },
+    {
+     "h": "Chat",
+     "p": "It answers questions, reads your files, calculates and writes documents. When it searches the web, the sources are shown next to the answer."
+    },
+    {
+     "h": "Workshop",
+     "p": "A picture, speech, music, a 3D model or the transcript of a recording, each made separately."
+    },
+    {
+     "h": "Record of the work",
+     "p": "A finished piece carries a record of what made it and when. You can check that record on a separate page."
+    }
+   ]
+  },
+  "pass": "Before you begin",
+  "card": "Makes a film from one phrase. The same account has chat, pictures, speech, music and documents."
+ },
+ "ru": {
+  "meta": "Студия «МОЗГ ДОМА»: готовый ролик из одной фразы",
+  "description": "Студия Дома Грозновых. Одна фраза становится роликом с голосом и музыкой, считает собственная машина Дома. В том же кабинете чат, картинки, речь, музыка и документы.",
+  "lead": "Напишите одну фразу и получите готовый ролик с голосом и музыкой. В том же кабинете есть чат, картинки и документы.",
+  "cta": "Открыть студию",
+  "more": "Как это устроено",
+  "cta_note": "Студия говорит на украинском, русском и английском. Для пробы нужны почта и пароль.",
+  "phrase": "Как маяк посылает луч на двадцать миль",
+  "film": "Этот ролик студия сделала из одной фразы. Машина Дома написала сценарий, нарисовала кадры, записала голос и музыку. Речь в ролике на русском.",
+  "what": {
+   "title": "Что здесь делают",
+   "items": [
+    {
+     "h": "Ролик",
+     "p": "Сценарий, кадры, голос, музыка и монтаж из одной фразы. Каждый этап виден по ходу работы."
+    },
+    {
+     "h": "Чат",
+     "p": "Отвечает на вопросы, читает ваши файлы, считает и пишет документы. Когда он ищет в сети, источники стоят рядом с ответом."
+    },
+    {
+     "h": "Мастерская",
+     "p": "Картинка, речь, музыка, 3D-модель или расшифровка записи, каждая работа отдельно."
+    },
+    {
+     "h": "Паспорт работы",
+     "p": "К готовой работе приложена запись, чем и когда она сделана. Её можно сверить на отдельной странице."
+    }
+   ]
+  },
+  "pass": "Прежде чем начать",
+  "card": "Делает ролик из одной фразы. В том же кабинете чат, картинки, речь, музыка и документы."
+ },
+ "uk": {
+  "meta": "Студія «МОЗОК ДОМУ»: готовий ролик з однієї фрази",
+  "description": "Студія Дому Грознових. Одна фраза стає роликом із голосом і музикою, рахує власна машина Дому. У тому самому кабінеті чат, картинки, мовлення, музика й документи.",
+  "lead": "Напишіть одну фразу й отримайте готовий ролик із голосом і музикою. У тому самому кабінеті є чат, картинки й документи.",
+  "cta": "Відкрити студію",
+  "more": "Як це влаштовано",
+  "cta_note": "Студія говорить українською, російською та англійською. Для проби потрібні пошта й пароль.",
+  "phrase": "Як маяк посилає промінь на двадцять миль",
+  "film": "Цей ролик студія зробила з однієї фрази. Машина Дому написала сценарій, намалювала кадри, записала голос і музику. Мовлення в ролику російською.",
+  "what": {
+   "title": "Що тут роблять",
+   "items": [
+    {
+     "h": "Ролик",
+     "p": "Сценарій, кадри, голос, музика й монтаж з однієї фрази. Кожен етап видно під час роботи."
+    },
+    {
+     "h": "Чат",
+     "p": "Відповідає на запитання, читає ваші файли, рахує й пише документи. Коли він шукає в мережі, джерела стоять поруч із відповіддю."
+    },
+    {
+     "h": "Майстерня",
+     "p": "Картинка, мовлення, музика, 3D-модель або розшифрування запису, кожна робота окремо."
+    },
+    {
+     "h": "Паспорт роботи",
+     "p": "До готової роботи додано запис, чим і коли її зроблено. Його можна звірити на окремій сторінці."
+    }
+   ]
+  },
+  "pass": "Перш ніж почати",
+  "card": "Робить ролик з однієї фрази. У тому самому кабінеті чат, картинки, мовлення, музика й документи."
+ }
+}

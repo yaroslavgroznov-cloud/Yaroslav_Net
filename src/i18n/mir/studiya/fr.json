@@ -1,0 +1,33 @@
+{
+  "meta": "Studio MOZG DOMA : un film fini à partir d'une phrase",
+  "description": "Le studio de la Maison Groznov. Une phrase devient un film avec voix et musique, calculé sur la propre machine de la Maison. Chat, images, parole, musique et documents dans le même compte.",
+  "lead": "Écrivez une phrase et obtenez un film fini avec voix et musique. Le même compte inclut le chat, les images et les documents.",
+  "cta": "Ouvrir le studio",
+  "more": "Comment ça marche",
+  "cta_note": "Le studio parle ukrainien, russe et anglais. Pour l'essayer, il vous faut un e-mail et un mot de passe.",
+  "phrase": "Comment un phare envoie son faisceau à vingt milles",
+  "film": "Le studio a réalisé ce film à partir d'une phrase. La machine de la Maison a écrit le scénario, créé les images, la voix et la musique. La narration est en russe.",
+  "what": {
+    "title": "Ce que les gens font ici",
+    "items": [
+      {
+        "h": "Film",
+        "p": "Scénario, images, voix, musique et montage à partir d'une phrase. Vous pouvez observer chaque étape en temps réel."
+      },
+      {
+        "h": "Chat",
+        "p": "Il répond aux questions, lit vos fichiers, calcule et écrit des documents. Lorsqu'il recherche sur le web, les sources sont affichées à côté de la réponse."
+      },
+      {
+        "h": "Atelier",
+        "p": "Une image, une parole, une musique, un modèle 3D ou la transcription d'un enregistrement, chaque travail séparément."
+      },
+      {
+        "h": "Registre du travail",
+        "p": "Une œuvre achevée porte un registre indiquant de quoi elle est faite et quand. Vous pouvez vérifier ce registre sur une page séparée."
+      }
+    ]
+  },
+  "pass": "Avant de commencer",
+  "card": "Crée un film à partir d'une phrase. Le même compte inclut le chat, les images, la parole, la musique et les documents."
+}

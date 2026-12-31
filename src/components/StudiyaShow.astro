@@ -1,0 +1,38 @@
+---
+// Студия на главной: фраза и три кадра, которые из неё вышли. Сам ролик — на странице студии.
+import { pasporta, studiyaCopy } from "../i18n";
+import { prefixOf, type Locale } from "../i18n/locales";
+import { studiyaUrl } from "../lib/house-resources";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = studiyaCopy(locale), { p } = pasporta(locale), page = `${prefixOf(locale)}/studio`;
+// Имя студии не рвём по строкам.
+const name = p.studiya.name.replace(/(МОЗГ|МОЗОК|MOZG) /, "$1\u00a0");
+---
+
+<section id="studio" class="scroll-mt-24 tint" aria-labelledby="studio-title">
+  <div class="wrap g">
+    <div>
+      <h2 class="display" id="studio-title">{name}</h2>
+      <p class="intro">{s.lead}</p>
+      <p class="acts"><a class="btn-house" href={studiyaUrl(locale)}>{s.cta}</a><a class="link" href={page}>{s.more}</a></p>
+    </div>
+    <a class="kadry" href={page} aria-label={s.phrase}>
+      <span class="phrase">{s.phrase}</span>
+      {[0, 1, 2].map((i) => <img src={`/studio/kadr_${i}.webp`} width="960" height="540" alt="" loading="lazy" decoding="async" />)}
+    </a>
+  </div>
+</section>
+
+<style>
+  .g { display: grid; gap: 2.5rem 7%; align-items: center; }
+  .g > * { min-width: 0; }
+  .intro { max-width: 34rem; margin: 1.5rem 0 2rem; font-size: var(--step-1); line-height: 1.5; }
+  .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+  .link { font-size: 1.1875rem; padding-block: .6rem; }
+  .kadry { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; color: var(--color-heading); text-decoration: none; }
+  .phrase { grid-column: 1 / -1; padding-block-end: .5rem; font-size: var(--step-2); line-height: 1.25; text-wrap: balance; }
+  .kadry img { display: block; width: 100%; height: auto; }
+  .kadry img:first-of-type { grid-column: 1 / -1; }
+  @media (min-width: 900px) { .g { grid-template-columns: 1fr 1.1fr; } }
+</style>

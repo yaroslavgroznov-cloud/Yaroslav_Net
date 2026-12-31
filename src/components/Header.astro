@@ -1,5 +1,5 @@
 ---
-import { pick } from "../i18n";
+import { pasporta, pick } from "../i18n";
 import { pravoPrefix, prefixOf } from "../i18n/locales";
 import { Image } from "astro:assets";
 import crest from "../assets/crest.png";
@@ -35,7 +35,9 @@ const main = [
   [t.nav.contact, `${home}#contact`],
   ...(ceny ? [[ceny, `${prefix}/tarify`]] : []),
 ].map(([n, anchor, page]) => [n, path === "/" || !page ? anchor : page]);
+const pass = pasporta(locale);
 const more = [
+  [pass.p.studiya.name, `${prefix}/studio`], [pass.ui.all_title, `${prefix}/how`],
   [{ uk: "Послуги і ціни", ru: "Услуги и цены" }[locale as string] ?? "Services and prices", `${pravoPrefix(locale)}/tarify`],
   [t.home.nav.rod_entry, ROD_FAMILY_ENTRY],
   [t.home.letter_row, `${prefix}/letter`], [t.home.anthem_row, `${prefix}/anthem`], [t.about_page.title_short, `${prefix}/about`],

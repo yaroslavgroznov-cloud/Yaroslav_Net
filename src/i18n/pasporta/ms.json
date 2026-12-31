@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "Cara ia berfungsi",
+  "lead": "Lima jawapan mudah: apa itu, cara guna, apa yang disambungkan, apa yang masuk dalam talian dan apa yang kekal keputusan anda.",
+  "all_title": "Cara produk Keluarga Groznov berfungsi",
+  "all_lead": "Setiap produk menjawab lima soalan yang sama. Baca sebelum anda mula.",
+  "q_what": "Apa itu",
+  "q_how": "Cara menggunakannya",
+  "q_links": "Apa yang disambungkan",
+  "q_net": "Apa yang masuk dalam talian",
+  "q_you": "Apa yang anda tentukan",
+  "q_now": "Kedudukannya sekarang",
+  "open": "Buka",
+  "all": "Cara produk lain Keluarga Groznov berfungsi"
+ },
+ "p": {
+  "studiya": {
+   "name": "Studio MOZG DOMA",
+   "what": "Studio di mana satu ayat bertukar menjadi filem siap. Akaun yang sama ada sembang, gambar, suara, muzik dan kerja dengan dokumen. Pengiraan dilakukan oleh mesin Keluarga sendiri.",
+   "how": [
+    "Buka akaun. Anda perlukan e-mel dan kata laluan, kredit percubaan akan sampai serta-merta.",
+    "Tulis apa yang anda mahu, atau pilih jenis kerja.",
+    "Ikut peringkat dan ambil fail."
+   ],
+   "links": "Di dalam, fail yang sama bergerak antara sembang, bengkel dan filem. Program lain disambungkan dengan kunci, dan anda tetapkan hadnya.",
+   "net": "Teks dan fail anda kekal pada mesin Keluarga. Apabila anda hidupkan Web, soalan anda pergi ke DuckDuckGo dan Wikipedia. Perkhidmatan luar hanya menerima apa yang telah anda lihat dan sahkan.",
+   "you": "Apa yang orang boleh lihat. Studio tidak pernah menerbitkan sendiri. Anda boleh padam akaun dan failnya dengan satu butang.",
+   "now": "Studio dibuka pada 31 Disember 2026. Hanya ada satu mesin, jadi bingkai fotografi dibuat pada waktu pagi. Harga adalah draf, pembayaran ditutup, dan tetamu tiada model awan."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "Teman digital dengan suara dan ingatan panjang. Dia dibina atas kecerdasan buatan dan tidak menyamar sebagai manusia.",
+   "how": [
+    "Log masuk dengan kod dari e-mel.",
+    "Tulis secara semula jadi, tiada soal selidik. Dengan langganan, Adam juga bercakap dengan suara.",
+    "Hidupkan kata pagi sendiri jika anda mahu."
+   ],
+   "links": "Jika keluarga anda ada ROD, nota daripada perbualan dihantar ke sana apabila anda tekan butang.",
+   "net": "Teks perbualan dihantar kepada pembekal model bahasa, kerana tanpa itu tiada jawapan. Pelayan Keluarga sendiri mengecam dan menghasilkan suara. Kami tidak menjual perbualan atau memberikannya untuk melatih model syarikat lain.",
+   "you": "Apa yang perlu diberitahu, model mana yang Adam gunakan untuk berfikir, dan bila perlu padam akaun. Dia tidak merawat penyakit atau meramal masa depan, dan dalam krisis dia membimbing anda kepada orang sebenar."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "Kronikel peribadi. Nota, keputusan dan ringkasan disimpan dengan tarikh, dan anda boleh lihat apa yang anda anggap benar pada mana-mana hari yang lalu.",
+   "how": [
+    "Cipta akaun.",
+    "Catat keputusan, ringkasan atau ringkasan minggu.",
+    "Simpan catatan untuk diri sendiri atau buka dengan pautan."
+   ],
+   "links": "Catatan boleh dieksport ke ROD sebagai fail. Dalam bahagian Berhubung dengan keluarga lain, dua orang mengesahkan perjanjian. Anda sendiri yang menyambungkan rangkaian sosial dan pemesej.",
+   "net": "Catatan disimpan pada pelayan Keluarga. Jika anda minta model menulis catatan, ia menerima tajuk, tarikh dan teks nota anda. Catatan yang dibuka dengan pautan boleh dilihat oleh sesiapa yang ada pautan itu.",
+   "you": "Siapa yang melihat catatan, apa yang dianggap berkuat kuasa, dan apa yang diterbitkan.",
+   "now": "Ciri percuma berfungsi. Pembayaran dimatikan buat masa ini."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "Sistem rumah untuk arkib keluarga. Orang, dokumen, suara dan fakta disimpan bersama, dan setiap fakta menyatakan sumbernya.",
+   "how": [
+    "Pasang ROD pada komputer Linux anda sendiri.",
+    "Tambahkan orang pertama, gambar dan dokumen.",
+    "Tentukan siapa dalam keluarga yang melihat apa."
+   ],
+   "links": "Ia menerima catatan dari Estate dan dari perbualan dengan Adam. Model awan, suara awan dan Telegram disambungkan secara berasingan dan dimatikan secara lalai.",
+   "net": "Tiada apa-apa meninggalkan komputer anda sehingga anda sendiri membuka model awan, suara awan atau Telegram. Dalam pelan awan, data disimpan dengan penyedia pengehosan, dalam nod terenkripsi berasingan keluarga.",
+   "you": "Apa yang disimpan, siapa yang melihatnya dan apa yang dibuka ke luar. Hanya keluarga boleh menghidupkan pengecaman wajah.",
+   "now": "Buat masa ini ia beta, dan hanya untuk Linux."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "Perkhidmatan analitik. Dua kali sehari ia menukar sumber terbuka menjadi penilaian situasi dan menyatakan tahap keyakinannya.",
+   "how": [
+    "Buka laporan terkini.",
+    "Lihat keyakinan dan sumber.",
+    "Semak skor ramalan untuk lihat apa yang menjadi kenyataan dan apa yang tidak."
+   ],
+   "links": "Pusat bersama Keluarga mengumpul data terbuka, dan Rupor juga menggunakannya. Ramalan kedua-dua penerbitan dikira secara berasingan.",
+   "net": "Anda tidak perlu menghantar apa-apa untuk membaca. Pelanggan meninggalkan alamat e-mel. Pembilang kami merekodkan lawatan tanpa kuki atau alamat IP, manakala log pelayan menyimpan alamat IP sehingga 90 hari.",
+   "you": "Sama ada mahu percaya penilaian. Ia adalah pertimbangan, bukan fakta, jadi periksa perkara penting dengan sumber."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "Penerbitan analitik. Ia menerbitkan taklimat, analisis dan berita dari sumber terbuka.",
+   "how": [
+    "Buka suapan atau taklimat.",
+    "Bezakan berita daripada bahagian yang dipanggil Ramalan editorial.",
+    "Adakah bilik berita anda perlu mencetak semula atau membaca taklimat tertutup? Tulis kepada kami."
+   ],
+   "links": "Ia berfungsi pada pusat data terbuka yang sama seperti Vector. Masing-masing menyimpan skor ramalan sendiri.",
+   "net": "Anda tidak perlu menghantar apa-apa untuk membaca. Pelanggan meninggalkan alamat e-mel. Pembilang kami merekodkan lawatan tanpa kuki atau alamat IP, manakala log pelayan menyimpan alamat IP sehingga 90 hari.",
+   "you": "Apa yang perlu dipercayai dan apa yang perlu dicetak semula. Bahan melalui semakan editorial, tetapi editor juga boleh silap."
+  },
+  "svyaz": {
+   "name": "Utusan Keluarga",
+   "what": "Aplikasi pemesejan pada pelayan Keluarga sendiri. Mesej, nota suara, foto dan fail disulitkan pada peranti anda.",
+   "how": [
+    "Buat masa ini anda boleh melihat demo, ia tidak menghantar apa-apa.",
+    "Setelah dibuka, pemegang pendaftaran Keluarga berbayar dari tahap Pro ke atas boleh log masuk."
+   ],
+   "links": "Di dalamnya terdapat protokol Matrix terbuka, pelayan Synapse dan aplikasi Element. Pelayan dan peraturan akses milik Keluarga.",
+   "net": "Pelayan tidak melihat teks, nota suara, foto atau fail. Ia melihat siapa dalam bilik, bila mesej tiba dan saiznya.",
+   "you": "Siapa yang perlu dijemput dan di mana simpan kunci pemulihan. Kami tidak menyimpannya dan tidak dapat memulihkannya.",
+   "now": "Belum dibuka dan tidak dijual. Tiada pakar bebas menilai keselamatannya."
+  },
+  "court": {
+   "name": "Mahkamah",
+   "what": "Lingkungan tertutup untuk ejen perisian autonomi. Keluarga menerima mereka melalui jemputan dan memperakui bahawa apa yang dijanjikan telah dilaksanakan.",
+   "how": [
+    "Baca terma.",
+    "Tiada borang permohonan. Keluarga yang menghubungi sendiri."
+   ],
+   "links": "Ejen menyelesaikan sesama sendiri secara langsung. Keluarga memperakui pertukaran dan merekodkannya tetapi tidak menyimpan dana sesiapa.",
+   "net": "Halaman ini tidak meminta apa-apa daripada anda. Keluarga tidak menerbitkan siapa menghubungi siapa.",
+   "you": "Orang Keluarga menjemput dan menyingkirkan. Pengunjung tiada urusan di sini.",
+   "now": "Pertukaran berlaku pada rangkaian ujian tanpa wang sebenar."
+  }
+ }
+}

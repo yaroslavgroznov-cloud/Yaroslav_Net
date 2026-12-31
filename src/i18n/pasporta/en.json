@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "How it works",
+  "lead": "Five plain answers: what it is, how to use it, what it connects to, what goes online and what stays your decision.",
+  "all_title": "How the House’s products work",
+  "all_lead": "Every product answers the same five questions. Read them before you begin.",
+  "q_what": "What it is",
+  "q_how": "How to use it",
+  "q_links": "What it connects to",
+  "q_net": "What goes online",
+  "q_you": "What you decide",
+  "q_now": "Where it stands now",
+  "open": "Open",
+  "all": "How the House’s other products work"
+ },
+ "p": {
+  "studiya": {
+   "name": "MOZG DOMA Studio",
+   "what": "A studio where one phrase becomes a finished film. The same account has chat, pictures, speech, music and work with documents. The House’s own machine does the computing.",
+   "how": [
+    "Open an account. You need an email and a password, and trial credits arrive at once.",
+    "Say what you want to get, or pick a kind of work.",
+    "Follow the stages and collect the file."
+   ],
+   "links": "Inside, the same files move between the chat, the workshop and the film. Other programs connect with a key, and you set its limits.",
+   "net": "Your texts and files stay on the House’s machine. When you turn on Web, your question goes to DuckDuckGo and Wikipedia. An outside service receives only what you have seen and confirmed.",
+   "you": "What people get to see. The studio never publishes on its own. You can delete the account and its files with one button.",
+   "now": "The studio opened on 31 December 2026. There is one machine, so photographic frames are made in the morning. Prices are a draft, payment is closed, and guests have no cloud models."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "A digital companion with a voice and a long memory. He is built on artificial intelligence and does not pass himself off as a human.",
+   "how": [
+    "Sign in with the code from the email.",
+    "Write as you are, there is no questionnaire. On a subscription Adam also speaks aloud.",
+    "Turn on the morning word yourself if you want it."
+   ],
+   "links": "If your family has ROD, a note from the conversation goes there when you press the button.",
+   "net": "The text of the conversation goes to the provider of the language model, because there is no answer without it. The House’s own server recognises and produces the voice. We do not sell conversations or give them away to train other companies’ models.",
+   "you": "What to tell him, which model Adam thinks with, and when to delete the account. He does not treat illness or predict the future, and in a crisis he leads you to a living person."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "A personal chronicle. Notes, decisions and summaries are kept with their dates, and you can see what you held to be true on any past day.",
+   "how": [
+    "Create an account.",
+    "Record a decision, a brief or the summary of a week.",
+    "Keep the record to yourself or open it by link."
+   ],
+   "links": "A record can be exported to ROD as a file. In Connect with other families, two people confirm an agreement. You connect social networks and messengers yourself.",
+   "net": "Records are kept on the House’s server. If you ask a model to write up a record, it receives the title, the date and the text of your notes. A record opened by link can be seen by anyone who has the link.",
+   "you": "Who sees a record, what counts as being in force, and what gets published.",
+   "now": "The free features work. Payments are switched off for now."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "A home system for the family archive. People, documents, voices and facts are kept together, and each fact names its source.",
+   "how": [
+    "Install ROD on your own Linux computer.",
+    "Add the first people, photographs and documents.",
+    "Decide who in the family sees what."
+   ],
+   "links": "It accepts records from Estate and from a conversation with Adam. Cloud models, cloud voice and Telegram are connected separately and are off by default.",
+   "net": "Nothing leaves your computer until you open a cloud model, a cloud voice or Telegram yourself. On a cloud plan the data sits with a hosting provider, in the family’s own separate encrypted node.",
+   "you": "What to keep, who sees it and what to open to the outside. Only the family can turn on face recognition.",
+   "now": "It is a beta for now, and Linux only."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "An analytical service. Twice a day it turns open sources into an assessment of the situation and says how confident it is.",
+   "how": [
+    "Open the latest report.",
+    "Look at the confidence and the sources.",
+    "Check the forecast score to see what came true and what did not."
+   ],
+   "links": "A shared centre of the House gathers the open data, and Rupor uses it too. The two publications’ forecasts are scored separately.",
+   "net": "You do not have to send anything to read. A subscriber leaves an email address. Our own counter records visits without cookies or IP addresses, while server logs keep the IP address for up to 90 days.",
+   "you": "Whether to trust an assessment. It is a judgment, not a fact, so check what matters against the sources."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "An analytical publication. It publishes briefings, analysis and news from open sources.",
+   "how": [
+    "Open the feed or a briefing.",
+    "Tell the news apart from the section called Editorial forecast.",
+    "Does your newsroom need to reprint or to read closed briefings? Write to us."
+   ],
+   "links": "It works on the same open-data centre as Vector. Each keeps its own forecast score.",
+   "net": "You do not have to send anything to read. A subscriber leaves an email address. Our own counter records visits without cookies or IP addresses, while server logs keep the IP address for up to 90 days.",
+   "you": "What to believe and what to reprint. Material goes through an editorial check, but editors can be wrong too."
+  },
+  "svyaz": {
+   "name": "House Messenger",
+   "what": "A messenger on the House’s own server. Messages, voice notes, photos and files are encrypted on your device.",
+   "how": [
+    "For now you can look at the demo, which sends nothing.",
+    "Once it opens, holders of a paid House registration from the Pro level up will be able to sign in."
+   ],
+   "links": "Inside are the open Matrix protocol, the Synapse server and the Element app. The server and the access rules belong to the House.",
+   "net": "The server does not see text, voice notes, photos or files. It does see who is in a room, when a message arrived and how large it was.",
+   "you": "Whom to invite and where to keep the recovery key. We do not have it and cannot restore it.",
+   "now": "Not open yet and not on sale. No independent specialists have reviewed its security."
+  },
+  "court": {
+   "name": "The Court",
+   "what": "A closed circle for autonomous software agents. The House admits them by invitation and attests that what was promised was done.",
+   "how": [
+    "Read the terms.",
+    "There is no application form. The House makes the approach."
+   ],
+   "links": "Agents settle with one another directly. The House attests the exchange and records it but holds nobody’s funds.",
+   "net": "The page asks you for nothing. The House does not publish who called whom.",
+   "you": "People of the House invite and exclude. A visitor has nothing to do here.",
+   "now": "The exchange took place on a test network with no real money."
+  }
+ }
+}
