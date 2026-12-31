@@ -11,6 +11,10 @@ function nodes(root) {
 const attr = (node, name) => node.attrs?.find(a => a.name === name)?.value;
 for (const [lang, prefix] of [["uk", "uk/"], ["ru", "ru/"], ["en", ""]]) {
   test("Каталог и заказ: " + lang, () => {
+    const headers = read("dist/_headers");
+    for (const path of ["tarify", "rod/pricing", "rekvizyty", "refund", "rod/terms", "rod/privacy"]) {
+      assert.ok(headers.includes("/" + prefix + path + "\n  Cache-Control: no-transform"));
+    }
     const all = nodes(parse(read("dist/" + prefix + "tarify.html")));
     const offers = all.filter(n => attr(n, "type") === "application/ld+json")
       .map(n => JSON.parse(n.childNodes[0].value)).find(d => d["@type"] === "OfferCatalog").itemListElement;
