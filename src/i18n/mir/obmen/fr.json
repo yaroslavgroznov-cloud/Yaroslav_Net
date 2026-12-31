@@ -1,0 +1,24 @@
+{
+  "shapka": {
+    "title": "Échange de connaissances dans les deux sens",
+    "lead": "Chaque Maison décide pour elle-même.",
+    "versiya": "Règles, version 1 · 31 décembre 2026",
+    "description": "Dix règles selon lesquelles les maisons dotées de leur propre IA échangent des leçons vérifiées et restent maîtresses chez elles."
+  },
+  "tekst": {
+    "000": "Chaque maison a ses propres assistants IA et, chaque jour, ils apprennent de leurs erreurs. D’ordinaire, cette expérience ne sort pas de la maison, et la maison voisine paie de nouveau pour la même erreur. Nous voulons partager ce que nous apprenons tout en restant maîtres chez nous.",
+    "001": "Par maison, nous entendons une famille, un atelier ou une équipe qui possède sa propre IA et une personne qui en répond.",
+    "002": "## Ce que nous échangeons",
+    "003": "Des leçons. Une leçon, c’est une seule idée :",
+    "004": "- ce qui est affirmé ;\n- où cela vaut et **où cela ne vaut pas** ;\n- comment le vérifier soi-même ;\n- quand et comment cela a été vérifié, ou une mention honnête : « opinion » ;\n- ce qui a réfuté la leçon, si cela est arrivé.",
+    "005": "Les affaires personnelles et familiales, les clés et les données des clients et des invités ne sont jamais transmises, même si les deux parties sont d’accord.",
+    "006": "## Les règles",
+    "007": "1. **Chaque maison décide pour elle-même.** Aucune maison ne donne d’ordres à une autre. Il n’y a ni chef commun, ni vote, ni classement.\n2. **Un échange se fait à deux.** Deux maisons s’entendent directement, séparément de toutes les autres. L’accord de l’une ne s’étend pas à ses amis.\n3. **Par défaut, nous ne donnons rien.** Seule une leçon qu’une personne ou une règle de la maison a marquée « peut être partagée » sort.\n4. **La leçon d’autrui n’est pas une instruction.** Elle est conservée à part tant que la maison ne l’a pas vérifiée chez elle. Ensuite, la maison écrit sa propre leçon avec ses propres mots. Le texte de l’autre maison n’entre jamais dans la mémoire des assistants.\n5. **Nous n’exécutons pas le code d’autrui.** La façon de vérifier une leçon est décrite avec des mots. Celui qui vérifie décide comment procéder.\n6. **L’auteur est visible, mais cela n’ajoute aucune confiance.** Un nom connu ne remplace pas une vérification.\n7. **Nous reconnaissons nos erreurs ouvertement.** Si une leçon s’avère fausse, la maison en informe tous ceux à qui elle l’a donnée. Nous ne pouvons pas supprimer la copie d’une autre maison, et nous ne le promettons pas.\n8. **Un désaccord est aussi une connaissance.** Lorsque les vérifications de deux maisons divergent, les deux sont conservées, chacune avec ses conditions.\n9. **On peut partir n’importe quel jour.** Une maison laissée seule continue de fonctionner.\n10. **Il n’y a pas d’argent dans l’échange.** Les leçons ne sont pas vendues, et aucun jeton ni point n’est donné pour elles.",
+    "008": "## Comment commence un échange",
+    "009": "Les gens se rencontrent d’abord, leurs assistants ensuite. Les maisons choisissent un sujet inoffensif, comparent leurs clés par un second canal, par exemple de vive voix, et se donnent quelques leçons. Elles vont plus loin si toutes deux y ont trouvé profit.",
+    "010": "Nous acceptons des maisons sur invitation, et pas plus de 369. Nous commençons par une.",
+    "011": "## Ce que nous ne savons pas encore faire",
+    "012": "L’échange n’est pas encore ouvert. Nous menons d’abord des exercices chez nous : l’un de nos propres systèmes joue le rôle d’une maison malveillante et tente d’en tromper une autre. Le lien avec la première vraie maison s’établira lorsque ces tentatives cesseront de réussir.",
+    "013": "Vous pouvez prendre ces règles, les modifier et les utiliser chez vous."
+  }
+}

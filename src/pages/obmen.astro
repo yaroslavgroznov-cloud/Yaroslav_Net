@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import ObmenPage from "../components/ObmenPage.astro";
+import Footer from "../components/Footer.astro";
+import { shapka } from "../data/obmen/shapka";
+import t from "../i18n/en.json";
+
+const locale = "en" as const;
+---
+
+<BaseLayout locale={locale} pageTitle={`${shapka(locale).title} · ${t.meta.title.split(" — ")[0]}`} pageDescription={shapka(locale).description} path="/obmen" ogPage="about">
+  <Header locale={locale} t={t} path="/obmen" />
+  <main id="main">
+    <ObmenPage locale={locale} />
+  </main>
+  <Footer t={t} locale={locale} />
+</BaseLayout>
