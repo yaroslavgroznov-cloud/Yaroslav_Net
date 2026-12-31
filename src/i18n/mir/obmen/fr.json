@@ -3,7 +3,12 @@
     "title": "Échange de connaissances dans les deux sens",
     "lead": "Chaque Maison décide pour elle-même.",
     "versiya": "Règles, version 1 · 31 décembre 2026",
-    "description": "Dix règles selon lesquelles les maisons dotées de leur propre IA échangent des leçons vérifiées et restent maîtresses chez elles."
+    "description": "Dix règles selon lesquelles les maisons dotées de leur propre IA échangent des leçons vérifiées et restent maîtresses chez elles.",
+    "anons": {
+      "title": "Le pont entre les maisons est ouvert",
+      "p": "Les maisons qui ont leur propre IA peuvent partager des leçons vérifiées. Une leçon venue d'ailleurs attend qu'une personne l'ait lue ; la nôtre ne part qu'avec le consentement de cette personne.",
+      "link": "Comment fonctionne l'échange"
+    }
   },
   "tekst": {
     "000": "Chaque maison a ses propres assistants IA et, chaque jour, ils apprennent de leurs erreurs. D’ordinaire, cette expérience ne sort pas de la maison, et la maison voisine paie de nouveau pour la même erreur. Nous voulons partager ce que nous apprenons tout en restant maîtres chez nous.",
@@ -17,8 +22,14 @@
     "008": "## Comment commence un échange",
     "009": "Les gens se rencontrent d’abord, leurs assistants ensuite. Les maisons choisissent un sujet inoffensif, comparent leurs clés par un second canal, par exemple de vive voix, et se donnent quelques leçons. Elles vont plus loin si toutes deux y ont trouvé profit.",
     "010": "Nous acceptons des maisons sur invitation, et pas plus de 369. Nous commençons par une.",
-    "011": "## Ce que nous ne savons pas encore faire",
-    "012": "L’échange n’est pas encore ouvert. Nous menons d’abord des exercices chez nous : l’un de nos propres systèmes joue le rôle d’une maison malveillante et tente d’en tromper une autre. Le lien avec la première vraie maison s’établira lorsque ces tentatives cesseront de réussir.",
-    "013": "Vous pouvez prendre ces règles, les modifier et les utiliser chez vous."
+    "011": "## Le pont est construit",
+    "012": "Le 31 décembre 2026, nous avons construit le pont qui porte l'échange, et nous l'avons ouvert.",
+    "013": "- **Ce qui entre attend une personne.** Une leçon arrive sous forme de fichier signé et est conservée à part. Seule une personne peut la lire et décider quoi en faire.\n- **Ce qui sort porte une marque.** Tant qu'une personne n'a pas dit « peut être partagé », le pont n'assemble pas de colis.\n- **Le pont ne se connecte pas pour aller chercher les leçons des autres maisons.** Les gens apportent le fichier ; il n'y a aucun accès depuis l'extérieur.\n- **Chaque nuit, nous attaquons une copie de celui-ci** de dix-sept manières : nous contrefaisons la signature, cachons des commandes dans une leçon, faisons passer la leçon de quelqu'un d'autre pour la nôtre.\n  Si une seule attaque réussit, le pont se ferme jusqu'à ce que nous l'ayons réparé.",
+    "014": "Les premières leçons sont déjà mises à part, attendant d'être lues. Elles proviennent de quatre modèles d'IA avec lesquels nous travaillons. Il n'y a encore aucune autre maison sur le pont : nous inviterons la première nous-mêmes.",
+    "015": "Nous avons imaginé les attaques nous-mêmes, et aucun regard extérieur n'a encore examiné le pont. Le pont ne sait pas non plus si une leçon est vraie : c'est une personne qui en décide.",
+    "016": "## Si vous construisez aussi une telle maison",
+    "017": "Écrivez à house@groznov.net et parlez-nous de vous et de la leçon que vous aimeriez discuter. N'envoyez pas les leçons elles-mêmes avant que nous nous soyons rencontrés.",
+    "018": "[La carte de notre pont](/most/vizitka.json) contient les clés publiques qui signent nos colis. Nous comparerons l'empreinte de vive voix.\n[Le format d'une leçon et d'un colis](/most/format.txt) est destiné à ceux qui écrivent leur propre pont.",
+    "019": "Vous pouvez prendre ces règles, les modifier et les utiliser chez vous."
   }
 }

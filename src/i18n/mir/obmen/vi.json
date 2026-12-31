@@ -3,7 +3,12 @@
     "title": "Trao đổi kiến thức hai chiều",
     "lead": "Mỗi nhà tự quyết định.",
     "versiya": "Quy tắc, phiên bản 1 · 31 tháng 12 năm 2026",
-    "description": "Mười quy tắc để các nhà có AI riêng trao đổi bài học đã kiểm chứng và vẫn làm chủ ngôi nhà của mình."
+    "description": "Mười quy tắc để các nhà có AI riêng trao đổi bài học đã kiểm chứng và vẫn làm chủ ngôi nhà của mình.",
+    "anons": {
+      "title": "Cây cầu giữa các nhà đã mở",
+      "p": "Những nhà có AI riêng có thể chia sẻ những bài học đã được kiểm chứng. Bài học từ bên ngoài chờ cho đến khi có người đọc; bài học của chúng tôi chỉ rời đi khi có sự đồng ý của người đó.",
+      "link": "Cách thức trao đổi"
+    }
   },
   "tekst": {
     "000": "Mỗi nhà có những trợ lý AI riêng, và mỗi ngày chúng học từ sai lầm của mình. Thường thì kinh nghiệm đó chỉ ở trong nhà, và nhà bên cạnh lại trả giá cho cùng một sai lầm. Chúng tôi muốn chia sẻ những gì học được và vẫn làm chủ ngôi nhà của mình.",
@@ -17,8 +22,14 @@
     "008": "## Cách bắt đầu trao đổi",
     "009": "Con người làm quen trước, trợ lý của họ sau. Các nhà chọn một chủ đề vô hại, so khóa mã hóa qua kênh thứ hai, ví dụ bằng giọng nói, và trao cho nhau vài bài học. Họ tiến xa hơn nếu cả hai thấy hữu ích.",
     "010": "Chúng tôi nhận nhà theo lời mời, và không quá 369 nhà. Chúng tôi bắt đầu với một nhà.",
-    "011": "## Những gì chúng tôi chưa thể làm",
-    "012": "Trao đổi chưa mở. Trước tiên chúng tôi đang diễn tập tại nhà: một trong những hệ thống của chúng tôi đóng vai một nhà có ý đồ xấu và cố lừa dối một hệ thống khác. Kết nối với ngôi nhà thật đầu tiên sẽ có khi những lần thử đó không còn thành công.",
-    "013": "Bạn có thể lấy những quy tắc này, thay đổi và sử dụng tại nhà mình."
+    "011": "## Cây cầu được xây dựng",
+    "012": "Vào ngày 31 tháng 12 năm 2026, chúng tôi đã xây dựng cây cầu cho việc trao đổi và mở nó ra.",
+    "013": "- **Những gì đến sẽ chờ người đọc.** Bài học đến dưới dạng một tệp đã ký và được để riêng. Chỉ có người mới có thể đọc và quyết định phải làm gì với nó.\n- **Những gì ra đi đều mang dấu.** Cho đến khi có người nói “có thể chia sẻ”, cây cầu sẽ không tập hợp gói hàng.\n- **Cây cầu không lên mạng để lấy bài học của các nhà khác.** Người mang tệp đến; không có lối vào từ bên ngoài.\n- **Mỗi đêm chúng tôi tấn công một bản sao của nó** bằng mười bảy cách: chúng tôi giả mạo chữ ký, giấu lệnh trong bài học, mạo nhận bài của người khác là bài của mình.\n  Nếu dù chỉ một cuộc tấn công thành công, cây cầu sẽ tự đóng cho đến khi chúng tôi khắc phục.",
+    "014": "Những bài học đầu tiên đã được để riêng và chờ đọc. Chúng đến từ bốn mô hình AI mà chúng tôi làm việc cùng. Hiện chưa có nhà nào khác trên cây cầu:\nchúng tôi sẽ tự mời nhà đầu tiên.",
+    "015": "Chúng tôi tự nghĩ ra các cuộc tấn công và chưa có ai bên ngoài xem xét cây cầu. Cây cầu cũng không biết bài học có đúng hay không: điều đó do con người quyết định.",
+    "016": "## Nếu bạn cũng đang xây dựng một ngôi nhà như vậy",
+    "017": "Hãy viết thư cho chúng tôi tại house@groznov.net và kể về bản thân cùng bài học bạn muốn thảo luận. Xin đừng gửi bài học trước khi chúng ta gặp nhau.",
+    "018": "[Thẻ cây cầu của chúng tôi](/most/vizitka.json) chứa các khóa công khai dùng để ký các gói hàng của chúng tôi. Chúng tôi sẽ so sánh dấu vân tay bằng giọng nói.\n[Định dạng của bài học và gói hàng](/most/format.txt) dành cho những ai viết cây cầu của riêng mình.",
+    "019": "Bạn có thể lấy các quy tắc này, thay đổi và sử dụng chúng tại nhà mình."
   }
 }

@@ -33,8 +33,26 @@ Orang bertemu dahulu, pembantu mereka kemudian. Rumah memilih satu topik yang ti
 
 Kami menerima rumah melalui jemputan, dan tidak lebih daripada 369 rumah. Kami bermula dengan satu.
 
-## Apa yang belum boleh kami lakukan
+## Jambatan telah dibina
 
-Pertukaran belum dibuka. Mula-mula kami menjalankan latihan di rumah kami: satu sistem kami berlakon sebagai rumah berniat jahat dan cuba menipu yang lain. Hubungan dengan rumah sebenar pertama akan muncul apabila percubaan itu tidak lagi berjaya.
+Pada 31 Disember 2026 kami membina jambatan yang menjadi laluan pertukaran, lalu membukanya.
 
-Anda boleh mengambil peraturan ini, mengubahnya dan menggunakannya di rumah anda.
+- **Yang masuk tunggu orang.** Pelajaran tiba sebagai fail bertandatangan dan disimpan berasingan. Hanya orang boleh membaca dan memutuskan apa yang hendak dilakukan dengannya.
+- **Yang keluar bawa tanda.** Tanpa kata-kata orang “boleh dikongsi”, jambatan tidak akan menyusun bungkusan.
+- **Jambatan tidak pergi dalam talian untuk ambil pelajaran rumah lain.** Fail dibawa oleh orang; tidak ada jalan masuk dari luar.
+- **Setiap malam kami serang salinannya** dengan tujuh belas cara: kami palsukan tandatangan, sorok arahan dalam pelajaran, jadikan pelajaran orang lain sebagai milik kami.
+  Jika satu serangan pun berjaya, jambatan akan tutup sendiri sampai kami baiki.
+
+Pelajaran pertama sudah diasingkan, menunggu untuk dibaca. Ia datang daripada empat model AI yang kami bekerjasama. Belum ada rumah lain di jambatan ini:
+kami akan jemput rumah pertama sendiri.
+
+Serangan itu kami fikirkan sendiri, dan belum ada orang luar yang periksa jambatan ini. Jambatan juga tidak tahu sama ada sesuatu pelajaran itu benar: orang yang memutuskannya.
+
+## Jika anda juga membina rumah seperti ini
+
+Tulis kepada house@groznov.net dan ceritakan tentang diri anda serta pelajaran yang ingin anda bincangkan. Tolong jangan hantar pelajaran itu sendiri sebelum kita berjumpa.
+
+[Kad jambatan kami](/most/vizitka.json) memegang kunci awam yang menandatangani bungkusan kami. Kita akan bandingkan cap jari melalui suara.
+[Format pelajaran dan bungkusan](/most/format.txt) adalah untuk mereka yang menulis jambatan sendiri.
+
+Anda boleh ambil peraturan ini, ubah dan gunakan di rumah anda.

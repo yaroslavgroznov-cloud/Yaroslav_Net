@@ -33,8 +33,26 @@ Orang-orang bertemu lebih dulu, asisten mereka setelahnya. Kedua rumah memilih s
 
 Kami menerima rumah lewat undangan, dan tidak lebih dari 369 rumah. Kami mulai dengan satu.
 
-## Yang belum bisa kami lakukan
+## Jembatan telah dibangun
 
-Pertukaran belum dibuka. Pertama kami menjalankan latihan di rumah kami: salah satu sistem kami berperan sebagai rumah jahat dan mencoba menipu yang lain. Hubungan dengan rumah sungguhan pertama akan muncul ketika upaya itu tidak lagi berhasil.
+Pada 31 Desember 2026 kami membangun jembatan yang membawa pertukaran ini, dan membukanya.
 
-Anda boleh mengambil aturan ini, mengubahnya, dan menggunakannya di rumah Anda.
+- **Yang masuk menunggu seseorang.** Pelajaran tiba sebagai berkas bertanda tangan dan disimpan terpisah. Hanya orang yang bisa membacanya dan memutuskan apa yang harus dilakukan.
+- **Yang keluar membawa tanda.** Sampai seseorang berkata "boleh dibagikan", jembatan tidak akan menyusun paket.
+- **Jembatan tidak pergi daring untuk mengambil pelajaran rumah lain.** Orang membawa berkasnya; tidak ada jalan masuk dari luar.
+- **Setiap malam kami menyerang salinannya** dengan tujuh belas cara: kami memalsukan tanda tangan, menyembunyikan perintah dalam pelajaran, menyamar sebagai pelajaran orang lain.
+  Jika satu saja serangan berhasil, jembatan menutup diri sampai kami memperbaikinya.
+
+Pelajaran-pelajaran pertama sudah dipisahkan, menunggu untuk dibaca. Pelajaran-pelajaran itu datang dari empat model AI yang kami pakai. Belum ada rumah lain di jembatan ini:
+kami akan mengundang yang pertama sendiri.
+
+Serangan-serangan itu kami rancang sendiri, dan belum ada orang luar yang memeriksa jembatan ini. Jembatan juga tidak tahu apakah suatu pelajaran benar: itu keputusan manusia.
+
+## Jika Anda juga membangun rumah seperti ini
+
+Tulislah ke house@groznov.net dan ceritakan tentang diri Anda serta pelajaran yang ingin Anda diskusikan. Mohon jangan kirim pelajarannya dulu sebelum kita bertemu.
+
+[Kartu jembatan kami](/most/vizitka.json) berisi kunci publik yang menandatangani paket-paket kami. Kami akan membandingkan sidik jarinya lewat suara.
+[Format pelajaran dan paket](/most/format.txt) untuk mereka yang menulis jembatan sendiri.
+
+Anda boleh mengambil aturan ini, mengubahnya, dan memakainya di rumah.

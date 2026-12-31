@@ -38,9 +38,26 @@ example, and give each other a few lessons. They go further if both have found i
 
 We accept houses by invitation, and no more than 369 of them. We begin with one.
 
-## What we cannot do yet
+## The bridge is built
 
-The exchange is not open yet. First we are running drills at home: one of our own systems plays a malicious house and tries to deceive
-another. A link with the first real house will appear when those attempts stop succeeding.
+On 31 December 2026 we built the bridge that carries the exchange, and opened it.
+
+- **What comes in waits for a person.** A lesson arrives as a signed file and is kept apart. Only a person can read it and decide what to do with it.
+- **What goes out carries a mark.** Until a person has said “may be shared”, the bridge will not put a parcel together.
+- **The bridge does not go online to fetch other houses' lessons.** People bring the file; there is no way in from outside.
+- **Every night we attack a copy of it** in seventeen ways: we forge the signature, hide commands in a lesson, pass off someone else's lesson as our own.
+  If even one attack works, the bridge closes itself until we have fixed it.
+
+The first lessons are already set apart, waiting to be read. They came from four AI models we work with. There is no other house on the bridge yet:
+we will invite the first one ourselves.
+
+We thought up the attacks ourselves, and no outsider has examined the bridge yet. Nor does the bridge know whether a lesson is true: a person decides that.
+
+## If you are building such a house too
+
+Write to house@groznov.net and tell us about yourself and the lesson you would like to discuss. Please do not send the lessons themselves before we have met.
+
+[Our bridge's card](/most/vizitka.json) holds the public keys that sign our parcels. We will compare the fingerprint by voice.
+[The format of a lesson and a parcel](/most/format.txt) is for those writing a bridge of their own.
 
 You may take these rules, change them and use them at home.

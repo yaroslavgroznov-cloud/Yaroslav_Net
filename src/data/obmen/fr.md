@@ -33,8 +33,25 @@ Les gens se rencontrent d’abord, leurs assistants ensuite. Les maisons choisis
 
 Nous acceptons des maisons sur invitation, et pas plus de 369. Nous commençons par une.
 
-## Ce que nous ne savons pas encore faire
+## Le pont est construit
 
-L’échange n’est pas encore ouvert. Nous menons d’abord des exercices chez nous : l’un de nos propres systèmes joue le rôle d’une maison malveillante et tente d’en tromper une autre. Le lien avec la première vraie maison s’établira lorsque ces tentatives cesseront de réussir.
+Le 31 décembre 2026, nous avons construit le pont qui porte l'échange, et nous l'avons ouvert.
+
+- **Ce qui entre attend une personne.** Une leçon arrive sous forme de fichier signé et est conservée à part. Seule une personne peut la lire et décider quoi en faire.
+- **Ce qui sort porte une marque.** Tant qu'une personne n'a pas dit « peut être partagé », le pont n'assemble pas de colis.
+- **Le pont ne se connecte pas pour aller chercher les leçons des autres maisons.** Les gens apportent le fichier ; il n'y a aucun accès depuis l'extérieur.
+- **Chaque nuit, nous attaquons une copie de celui-ci** de dix-sept manières : nous contrefaisons la signature, cachons des commandes dans une leçon, faisons passer la leçon de quelqu'un d'autre pour la nôtre.
+  Si une seule attaque réussit, le pont se ferme jusqu'à ce que nous l'ayons réparé.
+
+Les premières leçons sont déjà mises à part, attendant d'être lues. Elles proviennent de quatre modèles d'IA avec lesquels nous travaillons. Il n'y a encore aucune autre maison sur le pont : nous inviterons la première nous-mêmes.
+
+Nous avons imaginé les attaques nous-mêmes, et aucun regard extérieur n'a encore examiné le pont. Le pont ne sait pas non plus si une leçon est vraie : c'est une personne qui en décide.
+
+## Si vous construisez aussi une telle maison
+
+Écrivez à house@groznov.net et parlez-nous de vous et de la leçon que vous aimeriez discuter. N'envoyez pas les leçons elles-mêmes avant que nous nous soyons rencontrés.
+
+[La carte de notre pont](/most/vizitka.json) contient les clés publiques qui signent nos colis. Nous comparerons l'empreinte de vive voix.
+[Le format d'une leçon et d'un colis](/most/format.txt) est destiné à ceux qui écrivent leur propre pont.
 
 Vous pouvez prendre ces règles, les modifier et les utiliser chez vous.
