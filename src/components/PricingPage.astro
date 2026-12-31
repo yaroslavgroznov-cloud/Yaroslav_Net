@@ -94,6 +94,8 @@ const footer = pick(prodavec.footer, locale);
     <div class="wrap legal">
       <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b} <a class="link" href={`${pravoPrefix(locale)}/rod/terms`}>{p.terms_link}</a> · <a class="link" href={`${pravoPrefix(locale)}/rod/privacy`}>{p.privacy_link}</a></p>
       <p class="seller"><SellerNotice text={footer} /></p>
+      {locale === "uk" && <p><a class="link" href="/uk/tarify#oplata">Оплата, доставка та повернення</a>
+        <img class="bank-mark" src="/liqpay.svg" width="154" height="32" alt="LiqPay" /></p>}
       <p><a class="link" href={back}>{p.back}</a></p>
     </div>
   </section>

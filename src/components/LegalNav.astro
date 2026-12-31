@@ -1,0 +1,18 @@
+---
+import { pravoPrefix, type Locale } from "../i18n/locales";
+const { locale } = Astro.props as { locale: Locale };
+const p = pravoPrefix(locale);
+const labels = {
+  uk: ["Послуги і ціни", "Оплата й доставка", "Повернення", "Продавець", "Умови РІД", "Конфіденційність РІД"],
+  ru: ["Услуги и цены", "Оплата и доставка", "Возврат", "Продавец", "Условия РОД", "Конфиденциальность РОД"],
+  en: ["Services and prices", "Payment and delivery", "Refunds", "Seller", "ROD terms", "ROD privacy"],
+}[locale === "uk" || locale === "ru" ? locale : "en"];
+---
+<nav class="wrap catalog-nav" aria-label={labels[1]}>
+  {["/tarify", "/tarify#oplata", "/refund", "/rekvizyty", "/rod/terms", "/rod/privacy"].map((path, i) =>
+    <a href={p + path} aria-current={Astro.url.pathname === p + path ? "page" : undefined}>{labels[i]}</a>)}
+</nav>
+<style>
+  nav { max-width: 46rem; }
+  a[aria-current] { text-decoration: none; font-weight: 700; }
+</style>

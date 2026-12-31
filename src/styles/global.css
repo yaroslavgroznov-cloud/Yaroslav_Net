@@ -163,6 +163,24 @@ body {
   max-width: 8rem;
 }
 
+/* Навигация между тарифами и документами Дома */
+.wrap.catalog-nav {
+  display: flex; flex-wrap: wrap; gap: .25rem 1.5rem;
+  padding-block: .75rem; border-block: 1px solid var(--color-ochre);
+  font-family: var(--font-serif); font-size: 1.125rem;
+}
+.catalog-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-heading); text-decoration: underline; }
+.catalog-nav a:hover { color: var(--color-gold-deep); }
+.bank-mark {
+  display: block; box-sizing: content-box; margin-top: 1.25rem; padding: .7rem 1rem;
+  background: #fbf7ec; border: 1px solid var(--color-ochre); /* постоянная светлая подложка знака банка */
+}
+.house-law { max-width: 46rem; overflow-wrap: anywhere; }
+.house-law h2 { margin-bottom: .8rem; font-size: var(--step-2); line-height: 1.15; }
+.house-law .block { padding-block: 1.5rem; border-bottom: 1px solid var(--color-ochre); }
+.house-law .body-text { max-width: none; }
+.house-law a { text-decoration: underline; }
+
 /* Карточка проекта */
 .project-card {
   background: var(--color-parchment-soft);

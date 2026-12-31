@@ -2,6 +2,7 @@
 import type { Locale } from "../i18n/locales";
 import { pravoPrefix } from "../i18n/locales";
 import PageHead from "./PageHead.astro";
+import LegalNav from "./LegalNav.astro";
 import prodavec from "../legal/prodavec.json";
 
 interface Props { locale: Locale }
@@ -28,8 +29,8 @@ const copy = {
     billing: "Питання оплати",
     note: "Продавець працює під брендом House of Groznov. Ціни й розрахунки в гривнях: за рахунком на IBAN продавця, його надсилаємо листом. Оплату карткою Visa та Mastercard через LiqPay (АТ КБ «ПриватБанк») підключаємо.",
     refund: "Політика повернення",
-    terms: "Умови РОД",
-    privacy: "Конфіденційність РОД",
+    terms: "Умови РІД",
+    privacy: "Конфіденційність РІД",
   },
   ru: {
     ceny: "Услуги и цены",
@@ -76,8 +77,9 @@ const copy = {
 
 <PageHead title={copy.title} lead={copy.lead} />
 
+<LegalNav locale={locale} />
 <section>
-  <div class="wrap">
+  <div class="wrap house-law">
     <dl>
       <div><dt>{copy.seller}</dt><dd>{copy.name}</dd></div>
       <div><dt>{copy.tax}</dt><dd>{prodavec.rnokpp}</dd></div>
