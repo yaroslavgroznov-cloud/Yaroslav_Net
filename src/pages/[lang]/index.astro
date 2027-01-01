@@ -12,6 +12,7 @@ import RodShow from "../../components/RodShow.astro";
 import AdamShow from "../../components/AdamShow.astro";
 import EstateShow from "../../components/EstateShow.astro";
 import SvyazShow from "../../components/SvyazShow.astro";
+import StudiyaShow from "../../components/StudiyaShow.astro";
 import Trust from "../../components/Trust.astro";
 import TurSection from "../../components/TurSection.astro";
 import Contacts from "../../components/Contacts.astro";
@@ -28,11 +29,12 @@ const t = dict(locale);
   <Header locale={locale} t={t} hall />
   <main id="main">
     <Hero locale={locale} t={t} />
-    <News t={t} />
+    <News t={t} locale={locale} />
     <Manifest t={t} />
     <RodShow locale={locale} t={t} />
     <AdamShow locale={locale} t={t} />
     <EstateShow locale={locale} t={t} />
+    <StudiyaShow locale={locale} />
     <SvyazShow locale={locale} />
     <Trust locale={locale} t={t} />
     <Projects t={t} locale={locale} />

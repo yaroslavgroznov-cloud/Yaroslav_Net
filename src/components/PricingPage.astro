@@ -1,9 +1,9 @@
 ---
 import { pick } from "../i18n";
-import { prefixOf } from "../i18n/locales";
+import { pravoPrefix, prefixOf } from "../i18n/locales";
 // Цены РОДа (утверждены 14.12.2026): облачный узел семьи и узел дома. Числа — lib/rod-pricing.ts, тексты — i18n/rod-pricing.json.
 // Бета: кнопки «Заявка» — письмо, как у кнопки беты на странице РОДа; купить здесь пока нельзя, и страница это говорит.
-import { PLANS, usd, offers } from "../lib/rod-pricing";
+import { PLANS, cena, offers } from "../lib/rod-pricing";
 import prodavec from "../legal/prodavec.json";
 import SellerNotice from "./SellerNotice.astro";
 import type { Locale } from "../i18n/locales";
@@ -23,7 +23,7 @@ const ld = {
   operatingSystem: "Linux",
   inLanguage: locale,
   publisher: { "@id": "https://groznov.net/#org" },
-  offers: offers(names, p.jsonld_desc, `https://groznov.net${prefix}/rod/pricing`),
+  offers: offers(names, p.jsonld_desc, `https://groznov.net${prefix}/rod/pricing`, locale === "uk"),
 };
 const footer = pick(prodavec.footer, locale);
 ---
@@ -49,8 +49,8 @@ const footer = pick(prodavec.footer, locale);
         {hosted.map((x) => (
           <li class="plan">
             <h3>{p.plans[x.id].name}</h3>
-            <p class="price"><span class="nw">{usd(x.month, locale)}</span> <small>{p.per_month}</small></p>
-            <p class="alt">{p.or} <span class="nw">{usd(x.year!, locale)}</span> {p.per_year}</p>
+            <p class="price"><span class="nw">{cena(x.month, locale)}</span> <small>{p.per_month}</small></p>
+            <p class="alt">{p.or} <span class="nw">{cena(x.year!, locale)}</span> {p.per_year}</p>
             <ul class="feat">{p.plans[x.id].features.map((f: string) => <li>{f}</li>)}</ul>
             <a class="btn-house cta-button" href={mail(p.plans[x.id].name)} aria-label={`${p.request}: ${p.plans[x.id].name}`}>{p.request}</a>
           </li>
@@ -68,8 +68,8 @@ const footer = pick(prodavec.footer, locale);
         {boxes.map((x) => (
           <li class="plan">
             <h3>{p.plans[x.id].name}</h3>
-            <p class="price"><span class="nw">{usd(x.once!, locale)}</span> <small>{p.once}</small></p>
-            <p class="alt">{p.plus} {p.plans[x.id].extra} <span class="nw">{usd(x.month, locale)}</span> {p.per_month}{x.year && <>{' '}{p.or}{' '}<span class="nw">{usd(x.year, locale)}</span>{' '}{p.per_year}</>}</p>
+            <p class="price"><span class="nw">{cena(x.once!, locale)}</span> <small>{p.once}</small></p>
+            <p class="alt">{p.plus} {p.plans[x.id].extra} <span class="nw">{cena(x.month, locale)}</span> {p.per_month}{x.year && <>{' '}{p.or}{' '}<span class="nw">{cena(x.year, locale)}</span>{' '}{p.per_year}</>}</p>
             <ul class="feat">{p.plans[x.id].features.map((f: string) => <li>{f}</li>)}</ul>
             {p.plans[x.id].note && <p class="note">{p.plans[x.id].note}</p>}
             <a class="btn-house cta-button" href={mail(p.plans[x.id].name)} aria-label={`${p.request}: ${p.plans[x.id].name}`}>{p.request}</a>
@@ -92,8 +92,10 @@ const footer = pick(prodavec.footer, locale);
 
   <section class="beta hall">
     <div class="wrap legal">
-      <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b} <a class="link" href={`${prefix}/rod/terms`}>{p.terms_link}</a> · <a class="link" href={`${prefix}/rod/privacy`}>{p.privacy_link}</a></p>
+      <p class="prices">{p.prices_a}<a class="link" href={p.refund_href}>{p.refund_link}</a>{p.prices_b} <a class="link" href={`${pravoPrefix(locale)}/rod/terms`}>{p.terms_link}</a> · <a class="link" href={`${pravoPrefix(locale)}/rod/privacy`}>{p.privacy_link}</a></p>
       <p class="seller"><SellerNotice text={footer} /></p>
+      {locale === "uk" && <p><a class="link" href="/uk/tarify#oplata">Оплата, доставка та повернення</a>
+        <img class="bank-mark" src="/liqpay.svg" width="154" height="32" alt="LiqPay" /></p>}
       <p><a class="link" href={back}>{p.back}</a></p>
     </div>
   </section>

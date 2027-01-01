@@ -33,6 +33,9 @@ for imya, f, k in (("rod", "rod", "ROD, a private home system for family archive
 d = chitat("src/i18n/svyaz.json")
 perevod("svyaz", d["en"], d["ru"], "src/i18n/mir/svyaz", "House Messenger, an encrypted family messenger that is announced but NOT open yet: announcement page and a clickable demo. Plain, warm, exact. Never promise more than the source says (calls come later, no independent security review, not on sale). `b` = button labels, short. `signs` = names of emoji. Vera (sister), Dad, Alex, Uncle Pavel are characters: transliterate. Matrix, Synapse, Element, Estate, Linux, Pro stay in Latin script. The messenger's own name must be exactly the one used on this site: " + str(dict(re.findall(r'(\w+): "(.*?)"', (K / "src/lib/house-resources.ts").read_text().split("svyazLabel")[1].split("};")[0]))))
 
+d = chitat("src/i18n/studiya.json")
+perevod("studiya", d["en"], d["ru"], "src/i18n/mir/studiya", "MOZG DOMA Studio, an online studio on the House's own machine: page on the House site. Plain, warm, exact, never promise more than the source says. MOZG DOMA stays in Latin script; the studio itself speaks only Ukrainian, Russian and English; film = short video; `cta`, `more` = short button labels")
+
 # Подписи рядом с кодом: pick({ ru, uk, en }) в компонентах; ключ перевода — английская строка
 podpisi, smysl = {}, {}
 stroka = r'"((?:[^"\\\\]|\\\\.)*)"'
@@ -57,6 +60,11 @@ svod = kuski("src/data/svod/svod.md")
 perevod("svod", svod, {}, "src/i18n/mir/svod", "The Code of Laws of the House of Groznov: a philosophical code, source language here is RUSSIAN. Solemn, precise, plain. Кривда/Krivda, Maat, The Kybalion stay as terms (transliterate, gloss as in source). Father/Mother of the House, Kin (Род). Keep markdown markers, tables, numbering. GLOSSARY, obligatory, take the column of the target language, inflect as grammar needs, never use a word that means God for the Creator of the House: " + (K / "scripts/svod_terminy.json").read_text(), MIR + ["en", "uk"], ("--razmer", "9000"))
 perevod("kratko", kuski("src/data/svod/svod_kratko_en.md"), {}, "src/i18n/mir/kratko", "short form of the Code of Laws of the House: solemn, precise, plain; keep markdown and list markers. GLOSSARY: " + (K / "scripts/svod_terminy.json").read_text(), MIR)
 
+# Свод правил двустороннего обмена между домами: шапка и текст по абзацам
+sh = chitat("src/data/obmen/shapka.json")
+perevod("obmen", {"shapka": sh["en"], "tekst": kuski("src/data/obmen/en.md")}, {"shapka": sh["ru"], "tekst": kuski("src/data/obmen/ru.md")}, "src/i18n/mir/obmen",
+        "public rules by which houses that run their own AI exchange checked lessons. Plain, warm, exact, short sentences; these are rules, so never soften or strengthen a promise. 'house' = a family, workshop or team with its own AI and a responsible person: use the ordinary word for a home/household, the same one everywhere. 'assistants' = AI assistants. Keep markdown markers, list numbers and the number 369")
+
 # Сад на сто лет
 slova = {k: json.loads("[" + v + "]") for k, v in re.findall(r"^(\w+):\[(.*)\],?$", re.sub(r"'((?:[^'\\]|\\.)*)'", lambda m: json.dumps(m[1].replace("\\'", "'"), ensure_ascii=False), (K / "public/garden/words.js").read_text()), re.M)}
 perevod("sad", {k: v[2] for k, v in slova.items()}, {k: v[0] for k, v in slova.items()}, "src/i18n/mir/sad", "browser game about an apple tree and four generations of a family; '|' separates variants: keep exactly the same number of '|' and the same order")
@@ -68,6 +76,8 @@ if "--check" not in sys.argv:
         for k, v in slova.items():
             if d[k].count("|") != v[2].count("|"): bedy += 1; print("САД: число вариантов", l, k)
         (K / "public/garden/mir").mkdir(exist_ok=True); (K / f"public/garden/mir/{l}.js").write_text("export default " + json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    for l in MIR:
+        d = chitat(f"src/i18n/mir/obmen/{l}.json")["tekst"]; (K / f"src/data/obmen/{l}.md").write_text("\n\n".join(d[k] for k in sorted(d)) + "\n")
     for l in MIR + ["en", "uk"]:
         d = chitat(f"src/i18n/mir/svod/{l}.json"); (K / f"src/data/svod/svod_{l}.md").write_text("\n\n".join(d[k] for k in sorted(d)) + "\n")
     for l in MIR:

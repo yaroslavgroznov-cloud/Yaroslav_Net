@@ -1,0 +1,28 @@
+---
+// Паспорт продукта: пять ответов (слово Творца 31.12.2026). Текст — канон Стека _control/pasporta.
+import { pasporta } from "../i18n";
+import type { Locale } from "../i18n/locales";
+interface Props { locale: Locale; id: keyof ReturnType<typeof pasporta>["p"] }
+const { locale, id } = Astro.props;
+const { ui, p } = pasporta(locale);
+const x = p[id] as (typeof p)["studiya"];
+---
+
+<dl class="pasport">
+  <div><dt>{ui.q_what}</dt><dd>{x.what}</dd></div>
+  <div><dt>{ui.q_how}</dt><dd><ol>{x.how.map((s) => <li>{s}</li>)}</ol></dd></div>
+  <div><dt>{ui.q_links}</dt><dd>{x.links}</dd></div>
+  <div><dt>{ui.q_net}</dt><dd>{x.net}</dd></div>
+  <div><dt>{ui.q_you}</dt><dd>{x.you}</dd></div>
+  {x.now && <div><dt>{ui.q_now}</dt><dd>{x.now}</dd></div>}
+</dl>
+
+<style>
+  .pasport { margin: 0; }
+  .pasport > div { display: grid; gap: .35rem 2.5rem; padding: 1.1rem 0; border-top: 1px solid var(--color-ochre); }
+  dt { font-size: 1.1875rem; line-height: 1.4; color: var(--color-heading); font-weight: 600; }
+  dd { margin: 0; font-size: 1.1875rem; line-height: 1.55; max-width: 42rem; }
+  ol { margin: 0; padding-inline-start: 1.3rem; list-style: decimal; }
+  li + li { margin-top: .25rem; }
+  @media (min-width: 800px) { .pasport > div { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); } }
+</style>

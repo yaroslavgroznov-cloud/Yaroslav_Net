@@ -1,14 +1,18 @@
 ---
 import type { Locale } from "../i18n/locales";
 import { houseProjects } from "../lib/house-projects";
+import { pasporta } from "../i18n";
+import { prefixOf } from "../i18n/locales";
 interface Props { t: any; locale: Locale; }
 const { t, locale } = Astro.props;
 const rows = houseProjects(t, locale);
+const { ui } = pasporta(locale);
 ---
 
 <section id="projects" class="more scroll-mt-24" aria-labelledby="projects-title">
   <div class="wrap">
     <h2 id="projects-title" class="display">{t.home.more.title}</h2>
+    <p class="how">{ui.all_lead} <a href={`${prefixOf(locale)}/how`}>{ui.all_title}</a></p>
     <ul>
       {rows.map((row) => (
         <li>
@@ -28,5 +32,6 @@ const rows = houseProjects(t, locale);
   h3 a { display: inline-block; color: var(--color-heading); text-underline-offset: .25em; padding-block: .15rem; }
   h3 a span { color: var(--color-gold-deep); }
   p { font-size: 1.125rem; line-height: 1.55; max-width: 40rem; }
+  .how { margin-top: 1.25rem; }
   @media (min-width: 760px) { li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); } }
 </style>

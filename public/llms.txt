@@ -38,6 +38,12 @@ admission, not before.
 
 ## News
 
+- 31 December 2026: MOZG DOMA Studio is open: https://studio.groznov.net/en/. One phrase becomes a film with
+  voice and music, computed on the House's own machine. The same account has chat, pictures, speech, music and
+  documents. The studio speaks Ukrainian, Russian and English. Guests get trial credits; prices are a draft and
+  payments are closed. About it: https://groznov.net/studio
+- 31 December 2026: every product of the House now answers the same five questions: what it is, how to use it,
+  what it is connected to, what leaves for the network and what the person decides: https://groznov.net/how
 - 27 December 2026: House Messenger is announced: https://groznov.net/svyaz. It runs on the House's own server,
   built on Matrix, Synapse and Element, with messages, voice notes, photos and files encrypted on the device. It is
   not open yet: no sign-up, no sale, no pre-orders, no opening date. Its security has not been independently
@@ -58,6 +64,14 @@ admission, not before.
 
 A practical guide for any family: https://groznov.net/guide
 
+## Exchange between houses
+
+Ten rules by which houses with their own AI exchange checked lessons, each deciding for itself:
+https://groznov.net/obmen. The bridge that carries the exchange was
+built and opened on 31 December 2026. A lesson arrives as a signed file and waits until a person has read it; text from outside never
+enters an assistant's memory. No other house is on the bridge yet, and the House does not accept lessons sent uninvited: write to
+house@groznov.net first. Public keys: https://groznov.net/most/vizitka.json. Format: https://groznov.net/most/format.txt
+
 ## Languages
 
 English at the root; Russian, Ukrainian, Belarusian, German, French, Spanish, Yiddish, Arabic, Hindi and
@@ -66,6 +80,7 @@ translations not yet proofread by native speakers. The Code of Laws: https://gro
 
 ## Other projects of the House
 
+- MOZG DOMA Studio, an online studio: https://studio.groznov.net/en/
 - [ROD](https://groznov.net/rod) — a home system for the whole family: the family archive, the memory of
   its people and its affairs, kept on the family's own computer. Beta, Linux only for now.
 - [Adam Groznov](https://adam.groznov.uk/) — the digital firstborn of the House. For family,

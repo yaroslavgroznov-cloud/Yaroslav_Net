@@ -1,0 +1,27 @@
+---
+import type { Locale } from "../i18n/locales";
+import PageHead from "./PageHead.astro";
+import { shapka } from "../data/obmen/shapka";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = shapka(locale);
+const teksty = import.meta.glob<any>("../data/obmen/*.md", { eager: true });
+const { Content } = teksty[`../data/obmen/${locale}.md`];
+---
+
+<PageHead title={s.title} lead={s.lead} eyebrow={s.versiya} />
+
+<section>
+  <article class="wrap obmen"><Content /></article>
+</section>
+
+<style>
+  .obmen { padding-top: clamp(1rem, 3vw, 2rem); max-width: 52rem; font-size: 1.1875rem; line-height: 1.65; }
+  .obmen :global(h2) { font-size: var(--step-3); line-height: 1.15; margin: 3rem 0 1rem; color: var(--color-heading); }
+  .obmen :global(:is(p, ul, ol)) { margin: .9rem 0; }
+  .obmen :global(:is(ul, ol)) { padding-inline-start: 1.6rem; }
+  .obmen :global(ul) { list-style: disc; }
+  .obmen :global(ol) { list-style: decimal; }
+  .obmen :global(li) { margin: .45rem 0; }
+  .obmen :global(ol li) { margin: .8rem 0; }
+</style>

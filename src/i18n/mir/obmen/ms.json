@@ -1,0 +1,35 @@
+{
+  "shapka": {
+    "title": "Pertukaran pengetahuan dua hala",
+    "lead": "Setiap Rumah memutuskan sendiri.",
+    "versiya": "Peraturan, versi 1 · 31 Disember 2026",
+    "description": "Sepuluh peraturan untuk rumah dengan AI sendiri bertukar pelajaran yang diperiksa dan kekal sebagai tuan di rumah sendiri.",
+    "anons": {
+      "title": "Jambatan antara rumah terbuka",
+      "p": "Rumah yang ada AI sendiri boleh berkongsi pelajaran yang telah disemak. Pelajaran dari luar tunggu sampai dibaca oleh orang; pelajaran kami hanya keluar dengan izin orang itu.",
+      "link": "Cara pertukaran berfungsi"
+    }
+  },
+  "tekst": {
+    "000": "Setiap rumah ada pembantu AI sendiri, dan setiap hari mereka belajar dari kesilapan. Pengalaman itu biasanya kekal di dalam rumah, dan rumah sebelah menanggung kesilapan yang sama lagi. Kami mahu berkongsi apa yang dipelajari dan kekal sebagai tuan di rumah sendiri.",
+    "001": "Yang kami maksudkan dengan rumah ialah sebuah keluarga, bengkel atau pasukan yang mempunyai AI sendiri dan seorang yang bertanggungjawab.",
+    "002": "## Apa yang kami tukar",
+    "003": "Pelajaran. Satu pelajaran ialah satu pemikiran:",
+    "004": "- apa yang didakwa;\n- di mana ia benar dan **di mana ia tidak**;\n- cara menyemaknya sendiri;\n- bila dan bagaimana ia diperiksa, atau tanda jujur: “pendapat”;\n- apa yang menyangkal pelajaran itu, jika itu berlaku.",
+    "005": "Hal peribadi dan keluarga, kunci, serta data pelanggan dan tetamu tidak pernah diserahkan, walaupun kedua-dua pihak bersetuju.",
+    "006": "## Peraturan",
+    "007": "1. **Setiap rumah memutuskan sendiri.** Tiada rumah memberi arahan kepada yang lain. Tiada ketua bersama, tiada undian dan tiada penarafan.\n2. **Pertukaran adalah antara dua.** Dua rumah bersetuju secara langsung, berasingan daripada yang lain. Persetujuan satu rumah tidak meliputi rakan-rakannya.\n3. **Secara lalai kami tidak memberikan apa-apa.** Hanya pelajaran yang ditandai “boleh dikongsi” oleh seseorang atau peraturan rumah yang keluar.\n4. **Pelajaran orang lain bukan arahan.** Ia disimpan berasingan sehingga rumah itu memeriksanya sendiri. Kemudian rumah menulis pelajaran sendiri dengan perkataan sendiri. Teks rumah lain tidak masuk ke ingatan pembantu.\n5. **Kami tidak menjalankan kod orang lain.** Cara memeriksa pelajaran diterangkan dengan perkataan. Sesiapa yang memeriksa memutuskan cara melakukannya.\n6. **Pengarang kelihatan, tetapi itu tidak menambah kepercayaan.** Nama terkenal tidak menggantikan pemeriksaan.\n7. **Kami mengaku kesilapan secara terbuka.** Jika pelajaran ternyata salah, rumah memaklumkan kepada semua yang menerimanya. Kami tidak dapat memadam salinan rumah lain, dan kami tidak berjanji untuk melakukannya.\n8. **Perselisihan juga pengetahuan.** Apabila pemeriksaan dua rumah berbeza, kedua-duanya disimpan, setiap satu dengan syaratnya.\n9. **Anda boleh keluar pada bila-bila hari.** Rumah yang tinggal sendirian terus berfungsi.\n10. **Tiada wang dalam pertukaran.** Pelajaran tidak dijual, dan tiada token atau mata diberikan untuknya.",
+    "008": "## Bagaimana pertukaran bermula",
+    "009": "Orang bertemu dahulu, pembantu mereka kemudian. Rumah memilih satu topik yang tidak berbahaya, membandingkan kunci melalui saluran kedua, contohnya dengan suara, dan saling memberikan beberapa pelajaran. Mereka meneruskan jika kedua-dua pihak mendapati ia berguna.",
+    "010": "Kami menerima rumah melalui jemputan, dan tidak lebih daripada 369 rumah. Kami bermula dengan satu.",
+    "011": "## Jambatan telah dibina",
+    "012": "Pada 31 Disember 2026 kami membina jambatan yang menjadi laluan pertukaran, lalu membukanya.",
+    "013": "- **Yang masuk tunggu orang.** Pelajaran tiba sebagai fail bertandatangan dan disimpan berasingan. Hanya orang boleh membaca dan memutuskan apa yang hendak dilakukan dengannya.\n- **Yang keluar bawa tanda.** Tanpa kata-kata orang “boleh dikongsi”, jambatan tidak akan menyusun bungkusan.\n- **Jambatan tidak pergi dalam talian untuk ambil pelajaran rumah lain.** Fail dibawa oleh orang; tidak ada jalan masuk dari luar.\n- **Setiap malam kami serang salinannya** dengan tujuh belas cara: kami palsukan tandatangan, sorok arahan dalam pelajaran, jadikan pelajaran orang lain sebagai milik kami.\n  Jika satu serangan pun berjaya, jambatan akan tutup sendiri sampai kami baiki.",
+    "014": "Pelajaran pertama sudah diasingkan, menunggu untuk dibaca. Ia datang daripada empat model AI yang kami bekerjasama. Belum ada rumah lain di jambatan ini:\nkami akan jemput rumah pertama sendiri.",
+    "015": "Serangan itu kami fikirkan sendiri, dan belum ada orang luar yang periksa jambatan ini. Jambatan juga tidak tahu sama ada sesuatu pelajaran itu benar: orang yang memutuskannya.",
+    "016": "## Jika anda juga membina rumah seperti ini",
+    "017": "Tulis kepada house@groznov.net dan ceritakan tentang diri anda serta pelajaran yang ingin anda bincangkan. Tolong jangan hantar pelajaran itu sendiri sebelum kita berjumpa.",
+    "018": "[Kad jambatan kami](/most/vizitka.json) memegang kunci awam yang menandatangani bungkusan kami. Kita akan bandingkan cap jari melalui suara.\n[Format pelajaran dan bungkusan](/most/format.txt) adalah untuk mereka yang menulis jambatan sendiri.",
+    "019": "Anda boleh ambil peraturan ini, ubah dan gunakan di rumah anda."
+  }
+}

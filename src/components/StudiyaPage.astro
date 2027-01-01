@@ -1,0 +1,67 @@
+---
+// Студия «МОЗГ ДОМА»: страница узла studio.groznov.net на материнском сайте (слово Творца 31.12.2026).
+// Ролик и кадры — настоящая работа студии, копия mozg_doma/app/static/primer.
+import { pasporta, studiyaCopy } from "../i18n";
+import { prefixOf, type Locale } from "../i18n/locales";
+import { studiyaUrl } from "../lib/house-resources";
+import Pasport from "./Pasport.astro";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = studiyaCopy(locale), { ui, p } = pasporta(locale), url = studiyaUrl(locale);
+// Имя студии не рвём по строкам.
+const name = p.studiya.name.replace(/(МОЗГ|МОЗОК|MOZG) /, "$1\u00a0");
+---
+
+<section class="hero hall">
+  <div class="wrap g">
+    <div>
+      <h1>{name}</h1>
+      <p class="lead-in">{s.lead}</p>
+      <p class="acts"><a class="btn-house btn-house--gold" href={url}>{s.cta}</a><a class="link" href="#how">{s.more}</a></p>
+      <p class="hint">{s.cta_note}</p>
+    </div>
+    <figure>
+      <video controls preload="none" playsinline poster="/studio/kadr_0.webp" width="1280" height="720" aria-label={s.phrase}>
+        <source src="/studio/rolik.webm" type="video/webm" /><source src="/studio/rolik.mp4" type="video/mp4" />
+      </video>
+      <figcaption>{s.film}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section aria-labelledby="st-what">
+  <div class="wrap">
+    <h2 class="display" id="st-what">{s.what.title}</h2>
+    <ul class="what">{s.what.items.map((i) => <li><h3>{i.h}</h3><p>{i.p}</p></li>)}</ul>
+  </div>
+</section>
+
+<section class="tint scroll-mt-24" id="how" aria-labelledby="st-how">
+  <div class="wrap">
+    <h2 class="display" id="st-how">{s.pass}</h2>
+    <div class="pass"><Pasport locale={locale} id="studiya" /></div>
+    <p class="acts"><a class="btn-house" href={url}>{s.cta}</a><a class="link" href={`${prefixOf(locale)}/how`}>{ui.all}</a></p>
+  </div>
+</section>
+
+<style>
+  .hero { margin-top: calc(-1 * var(--header-h)); background: var(--color-hall); }
+  .hero .wrap { padding-top: calc(var(--header-h) + clamp(2.5rem, 6vw, 5.5rem)); padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+  .g { display: grid; gap: 3rem 6%; align-items: center; }
+  .g > * { min-width: 0; }
+  h1 { font-size: var(--step-5); line-height: 1.02; letter-spacing: -.025em; text-wrap: balance; color: var(--color-hero-heading); }
+  .lead-in { margin: 1.75rem 0 2rem; max-width: 34rem; font-size: var(--step-1); line-height: 1.5; color: var(--color-hero-lead); }
+  .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+  .link { font-size: 1.1875rem; padding-block: .6rem; }
+  .hint { margin-top: 1rem; font-size: 1.0625rem; color: var(--color-sepia); max-width: 32rem; }
+  figure { margin: 0; }
+  video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #101B38; }
+  figcaption { margin-top: .9rem; font-size: 1.0625rem; line-height: 1.5; color: var(--color-sepia); }
+  .what { list-style: none; margin: clamp(2rem, 5vw, 3.5rem) 0 0; padding: 0; display: grid; gap: 0 4rem; }
+  .what li { padding: 1.5rem 0 1.75rem; border-top: 1px solid var(--color-ochre); }
+  h3 { font-size: var(--step-2); line-height: 1.2; }
+  .what p { margin-top: .5rem; font-size: 1.1875rem; line-height: 1.55; max-width: 36rem; }
+  .pass { margin: clamp(1.75rem, 4vw, 3rem) 0 2rem; }
+  @media (min-width: 700px) { .what { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1000px) { .g { grid-template-columns: 1fr 1.15fr; } }
+</style>

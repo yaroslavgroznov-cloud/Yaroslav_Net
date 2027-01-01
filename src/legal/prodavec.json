@@ -1,134 +1,731 @@
 {
- "_opisanie": "Канон продавца для всех продуктовых витрин Дома (ТЗ-СС-2026-12-13 v3, Б-5). Править только здесь; копии раздаёт razdat.py, сверяет ДОЗОР prodavec_copies. Переход на Delaware C-Corp — смена значений здесь.",
- "versiya": "2026-12-14b",
- "prodavec": {
-  "en": "Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna",
-  "uk": "ФОП Колмикова Юлія Валеріївна",
-  "ru": "ФОП Колмикова Юлия Валериевна"
- },
- "strana": {
-  "en": "Ukraine",
-  "uk": "Україна",
-  "ru": "Украина"
- },
- "pravo": {
-  "en": "the law of Ukraine",
-  "uk": "право України",
-  "ru": "право Украины"
- },
- "mor": "Paddle.com Market Limited",
- "support_email": "support@groznov.net",
- "billing_email": "billing@groznov.net",
- "footer": {
-  "en": "Sold by Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Ukraine. Card payments are processed by Paddle.com Market Limited, our Merchant of Record. Support: support@groznov.net · Billing: billing@groznov.net",
-  "uk": "Продавець: ФОП Колмикова Юлія Валеріївна, Україна. Оплату карткою обробляє Paddle.com Market Limited — наш Merchant of Record. Підтримка: support@groznov.net · Оплата: billing@groznov.net",
-  "ru": "Продавец: ФОП Колмикова Юлия Валериевна, Украина. Оплату картой обрабатывает Paddle.com Market Limited — наш Merchant of Record. Поддержка: support@groznov.net · Оплата: billing@groznov.net"
- },
- "refund": {
-  "en": {
-   "title": "Refund & Cancellation Policy",
-   "updated": "Effective as of 14 December 2026.",
-   "sections": [
-    {
-     "h": "Cancellation",
-     "ps": [
-      "Cancel anytime in Settings → Billing or via the link in your Paddle receipt. Access continues until the end of the paid period."
-     ]
-    },
-    {
-     "h": "Refunds",
-     "ps": [
-      "Within 14 days of your first payment you get a full refund of everything you have not used yet: sessions that have not started, the unused prepaid balance, and a subscription period you have not used.",
-      "A session that has already started (you have exchanged messages or voice with the AI) is not refundable — that service has been delivered.",
-      "A renewal charged by mistake is refunded in full if you ask within 48 hours. A failure on our side is refunded in full or the service is provided again — your choice.",
-      "Card payments are refunded by Paddle as Merchant of Record under the Paddle Refund Policy; your statutory rights are not affected."
-     ]
-    },
-    {
-     "h": "Cryptocurrency payments",
-     "ps": [
-      "We also accept cryptocurrency (USDT on TRON, TON, and other coins via NOWPayments). Such payments are made directly to the seller, not through Paddle.",
-      "The same rules apply: within 14 days of payment the unused part is refunded. The refund is made in the same coin and network you paid with, to an address you give us, in the amount of the unused part of what we received; the network fee is deducted. We do not refund to a different coin or at a changed exchange rate.",
-      "Send the transaction hash and the refund address to billing@groznov.net. Requests are processed within 5 business days."
-     ]
-    },
-    {
-     "h": "Seller and contact",
-     "ps": [
-      "Sold by Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Ukraine. Card payments are processed by Paddle.com Market Limited, our Merchant of Record. Refund requests: billing@groznov.net."
-     ]
-    }
-   ]
+  "_opisanie": "Канон продавца и цен для всех продуктовых витрин Дома (ТЗ-СС-2026-12-13 v3, Б-5; цены в гривне и оплата — 29.12.2026, LiqPay). Править только здесь; копии раздаёт razdat.py, сверяет ДОЗОР prodavec_copies. Переход на Delaware C-Corp — смена значений здесь. grn — твёрдая гривневая цена для каждой долларовой: доллар × курс НБУ, округление до 2 000 — до 10, до 20 000 — до 50, до 200 000 — до 100, дальше до 1 000. Сменить курс: razdat.py --kurs 45.10 (пересчитает grn и tovary).",
+  "versiya": "2026-12-29",
+  "prodavec": {
+    "en": "Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna",
+    "uk": "ФОП Колмикова Юлія Валеріївна",
+    "ru": "ФОП Колмикова Юлия Валериевна"
   },
-  "uk": {
-   "title": "Політика повернень і скасування",
-   "updated": "Чинна редакція від 14 грудня 2026 р.",
-   "sections": [
-    {
-     "h": "Скасування",
-     "ps": [
-      "Скасувати можна будь-коли в Налаштуваннях → Оплата або за посиланням у квитанції Paddle. Доступ зберігається до кінця оплаченого періоду."
-     ]
-    },
-    {
-     "h": "Повернення",
-     "ps": [
-      "Протягом 14 днів від першого платежу ми повністю повертаємо все, чим ви ще не скористалися: нерозпочаті сесії, невикористаний залишок передоплати та невикористаний період підписки.",
-      "Сесія, яка вже розпочалася (відбувся обмін повідомленнями чи голосом з ШІ), не повертається — послугу надано.",
-      "Помилково списане продовження повертаємо повністю, якщо запит надійшов протягом 48 годин. Збій з нашого боку — повне повернення або повторне надання послуги на ваш вибір.",
-      "Оплату карткою повертає Paddle як Merchant of Record згідно з Paddle Refund Policy; ваші права за законом не обмежуються."
-     ]
-    },
-    {
-     "h": "Оплата криптовалютою",
-     "ps": [
-      "Ми приймаємо й криптовалюту (USDT у мережі TRON, TON та інші монети через NOWPayments). Такий платіж іде напряму продавцю, не через Paddle.",
-      "Діють ті самі правила: протягом 14 днів від оплати повертається невикористана частина. Повернення — тією ж монетою і в тій самій мережі, на адресу, яку ви вкажете, у сумі невикористаної частини отриманого; комісію мережі утримуємо. В іншу монету чи за зміненим курсом не повертаємо.",
-      "Надішліть хеш транзакції та адресу для повернення на billing@groznov.net. Запит розглядаємо протягом 5 робочих днів."
-     ]
-    },
-    {
-     "h": "Продавець і контакт",
-     "ps": [
-      "Продавець: ФОП Колмикова Юлія Валеріївна, Україна. Оплату карткою обробляє Paddle.com Market Limited — наш Merchant of Record. Запити на повернення: billing@groznov.net."
-     ]
-    }
-   ]
+  "strana": {
+    "en": "Ukraine",
+    "uk": "Україна",
+    "ru": "Украина"
   },
-  "ru": {
-   "title": "Политика возвратов и отмены",
-   "updated": "Действующая редакция от 14 декабря 2026 г.",
-   "sections": [
-    {
-     "h": "Отмена",
-     "ps": [
-      "Отменить можно в любой момент в Настройках → Оплата или по ссылке в квитанции Paddle. Доступ сохраняется до конца оплаченного периода."
-     ]
+  "pravo": {
+    "en": "the law of Ukraine",
+    "uk": "право України",
+    "ru": "право Украины"
+  },
+  "brend": "House of Groznov",
+  "rnokpp": "2717224886",
+  "adresa": {
+    "uk": "Україна, 61057, Харківська обл., м. Харків, вул. Сумська, буд. 7/9, кв. 4",
+    "ru": "Украина, 61057, Харьковская обл., г. Харьков, ул. Сумская, д. 7/9, кв. 4",
+    "en": "7/9 Sumska St, apt. 4, Kharkiv, Kharkiv region, 61057, Ukraine"
+  },
+  "telefon": "+380 97 616 00 01",
+  "ekvajr": {
+    "uk": "LiqPay (АТ КБ «ПриватБанк»)",
+    "ru": "LiqPay (АО КБ «ПриватБанк»)",
+    "en": "LiqPay (JSC CB PrivatBank)"
+  },
+  "mor": "Paddle.com Market Limited",
+  "support_email": "support@groznov.net",
+  "billing_email": "billing@groznov.net",
+  "footer": {
+    "en": "Sold by Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Tax ID 2717224886. Address: 7/9 Sumska St, apt. 4, Kharkiv, Kharkiv region, 61057, Ukraine. Phone: +380 97 616 00 01. Card payments are processed by Paddle.com Market Limited, our Merchant of Record. Support: support@groznov.net · Billing: billing@groznov.net",
+    "uk": "Продавець: ФОП Колмикова Юлія Валеріївна, РНОКПП 2717224886. Адреса: Україна, 61057, Харківська обл., м. Харків, вул. Сумська, буд. 7/9, кв. 4. Телефон: +380 97 616 00 01. Ціни та розрахунки в гривнях. Підтримка: support@groznov.net · Оплата: billing@groznov.net",
+    "ru": "Продавец: ФОП Колмикова Юлия Валериевна, РНОКПП 2717224886. Адрес: Украина, 61057, Харьковская обл., г. Харьков, ул. Сумская, д. 7/9, кв. 4. Телефон: +380 97 616 00 01. Оплату картой обрабатывает Paddle.com Market Limited — наш Merchant of Record. Поддержка: support@groznov.net · Оплата: billing@groznov.net"
+  },
+  "refund": {
+    "en": {
+      "title": "Refund & Cancellation Policy",
+      "updated": "Effective as of 14 December 2026.",
+      "sections": [
+        {
+          "h": "Cancellation",
+          "ps": [
+            "Cancel anytime in Settings → Billing or via the link in your Paddle receipt. Access continues until the end of the paid period."
+          ]
+        },
+        {
+          "h": "Refunds",
+          "ps": [
+            "Within 14 days of your first payment you get a full refund of everything you have not used yet: sessions that have not started, the unused prepaid balance, and a subscription period you have not used.",
+            "A session that has already started (you have exchanged messages or voice with the AI) is not refundable — that service has been delivered.",
+            "A renewal charged by mistake is refunded in full if you ask within 48 hours. A failure on our side is refunded in full or the service is provided again — your choice.",
+            "Card payments are refunded by Paddle as Merchant of Record under the Paddle Refund Policy; your statutory rights are not affected."
+          ]
+        },
+        {
+          "h": "Cryptocurrency payments",
+          "ps": [
+            "We also accept cryptocurrency (USDT on TRON, TON, and other coins via NOWPayments). Such payments are made directly to the seller, not through Paddle.",
+            "The same rules apply: within 14 days of payment the unused part is refunded. The refund is made in the same coin and network you paid with, to an address you give us, in the amount of the unused part of what we received; the network fee is deducted. We do not refund to a different coin or at a changed exchange rate.",
+            "Send the transaction hash and the refund address to billing@groznov.net. Requests are processed within 5 business days."
+          ]
+        },
+        {
+          "h": "Seller and contact",
+          "ps": [
+            "Sold by Sole Proprietor (FOP) Kolmykova Yuliia Valeriivna, Ukraine. Card payments are processed by Paddle.com Market Limited, our Merchant of Record. Refund requests: billing@groznov.net.",
+            "Tax ID 2717224886. Address: 7/9 Sumska St, apt. 4, Kharkiv, Kharkiv region, 61057, Ukraine. Phone: +380 97 616 00 01."
+          ]
+        }
+      ]
     },
-    {
-     "h": "Возвраты",
-     "ps": [
-      "В течение 14 дней с первого платежа мы полностью возвращаем всё, чем вы ещё не воспользовались: не начатые сессии, неиспользованный остаток предоплаты и неиспользованный период подписки.",
-      "Сессия, которая уже началась (состоялся обмен сообщениями или голосом с ИИ), не возвращается — услуга оказана.",
-      "Ошибочно списанное продление возвращаем полностью, если запрос поступил в течение 48 часов. Сбой с нашей стороны — полный возврат или повторное оказание услуги на ваш выбор.",
-      "Оплату картой возвращает Paddle как Merchant of Record по Paddle Refund Policy; ваши права по закону не ограничиваются."
-     ]
+    "uk": {
+      "title": "Політика повернень і скасування",
+      "updated": "Чинна редакція від 29 грудня 2026 р.",
+      "sections": [
+        {
+          "h": "Скасування",
+          "ps": [
+            "Скасувати підписку можна будь-коли: у налаштуваннях сервісу або листом на billing@groznov.net. Доступ зберігається до кінця оплаченого періоду, нових списань не буде."
+          ]
+        },
+        {
+          "h": "Повернення",
+          "ps": [
+            "Протягом 14 днів від першого платежу ми повністю повертаємо все, чим ви ще не скористалися: нерозпочаті сесії, невикористаний залишок передоплати та невикористаний період підписки.",
+            "Сесія, яка вже розпочалася (відбувся обмін повідомленнями чи голосом з ШІ), не повертається — послугу надано.",
+            "Помилково списане продовження повертаємо повністю, якщо запит надійшов протягом 48 годин. Збій з нашого боку — повне повернення або повторне надання послуги на ваш вибір.",
+            "Сервер, що входить у «Вузол Роду», — це товар: його повернення й обмін відбуваються за Законом України «Про захист прав споживачів»."
+          ]
+        },
+        {
+          "h": "Як повертаємо гроші",
+          "ps": [
+            "Напишіть на billing@groznov.net: номер замовлення, дату й суму платежу. Запит розглядаємо протягом 5 робочих днів.",
+            "Гроші повертаємо тим самим способом, яким надійшла оплата: на ту саму картку або на рахунок платника. Ваші права за законом не обмежуються."
+          ]
+        },
+        {
+          "h": "Продавець і контакт",
+          "ps": [
+            "Продавець: ФОП Колмикова Юлія Валеріївна, РНОКПП 2717224886. Адреса: Україна, 61057, Харківська обл., м. Харків, вул. Сумська, буд. 7/9, кв. 4. Телефон: +380 97 616 00 01. Запити на повернення: billing@groznov.net."
+          ]
+        }
+      ]
     },
-    {
-     "h": "Оплата криптовалютой",
-     "ps": [
-      "Мы принимаем и криптовалюту (USDT в сети TRON, TON и другие монеты через NOWPayments). Такой платёж идёт напрямую продавцу, не через Paddle.",
-      "Действуют те же правила: в течение 14 дней с оплаты возвращается неиспользованная часть. Возврат — той же монетой и в той же сети, на адрес, который вы укажете, в сумме неиспользованной части полученного; комиссию сети удерживаем. В другую монету или по изменившемуся курсу не возвращаем.",
-      "Пришлите хеш транзакции и адрес для возврата на billing@groznov.net. Запрос рассматриваем в течение 5 рабочих дней."
-     ]
-    },
-    {
-     "h": "Продавец и контакт",
-     "ps": [
-      "Продавец: ФОП Колмикова Юлия Валериевна, Украина. Оплату картой обрабатывает Paddle.com Market Limited — наш Merchant of Record. Запросы на возврат: billing@groznov.net."
-     ]
+    "ru": {
+      "title": "Политика возвратов и отмены",
+      "updated": "Действующая редакция от 14 декабря 2026 г.",
+      "sections": [
+        {
+          "h": "Отмена",
+          "ps": [
+            "Отменить можно в любой момент в Настройках → Оплата или по ссылке в квитанции Paddle. Доступ сохраняется до конца оплаченного периода."
+          ]
+        },
+        {
+          "h": "Возвраты",
+          "ps": [
+            "В течение 14 дней с первого платежа мы полностью возвращаем всё, чем вы ещё не воспользовались: не начатые сессии, неиспользованный остаток предоплаты и неиспользованный период подписки.",
+            "Сессия, которая уже началась (состоялся обмен сообщениями или голосом с ИИ), не возвращается — услуга оказана.",
+            "Ошибочно списанное продление возвращаем полностью, если запрос поступил в течение 48 часов. Сбой с нашей стороны — полный возврат или повторное оказание услуги на ваш выбор.",
+            "Оплату картой возвращает Paddle как Merchant of Record по Paddle Refund Policy; ваши права по закону не ограничиваются."
+          ]
+        },
+        {
+          "h": "Оплата криптовалютой",
+          "ps": [
+            "Мы принимаем и криптовалюту (USDT в сети TRON, TON и другие монеты через NOWPayments). Такой платёж идёт напрямую продавцу, не через Paddle.",
+            "Действуют те же правила: в течение 14 дней с оплаты возвращается неиспользованная часть. Возврат — той же монетой и в той же сети, на адрес, который вы укажете, в сумме неиспользованной части полученного; комиссию сети удерживаем. В другую монету или по изменившемуся курсу не возвращаем.",
+            "Пришлите хеш транзакции и адрес для возврата на billing@groznov.net. Запрос рассматриваем в течение 5 рабочих дней."
+          ]
+        },
+        {
+          "h": "Продавец и контакт",
+          "ps": [
+            "Продавец: ФОП Колмикова Юлия Валериевна, Украина. Оплату картой обрабатывает Paddle.com Market Limited — наш Merchant of Record. Запросы на возврат: billing@groznov.net.",
+            "РНОКПП 2717224886. Адрес: Украина, 61057, Харьковская обл., г. Харьков, ул. Сумская, д. 7/9, кв. 4. Телефон: +380 97 616 00 01."
+          ]
+        }
+      ]
     }
-   ]
+  },
+  "kurs": {
+    "nbu": 45.1048,
+    "data": "2026-12-30"
+  },
+  "grn": {
+    "5.99": 270,
+    "9": 410,
+    "9.99": 450,
+    "10": 450,
+    "11.99": 540,
+    "13": 590,
+    "14.99": 680,
+    "19": 860,
+    "24": 1080,
+    "24.99": 1130,
+    "39": 1760,
+    "49": 2200,
+    "59": 2650,
+    "79": 3550,
+    "95": 4300,
+    "99": 4450,
+    "129": 5800,
+    "249": 11250,
+    "390": 17600,
+    "490": 22100,
+    "590": 26600,
+    "790": 35600,
+    "890": 40100,
+    "950": 42800,
+    "2900": 130800,
+    "4900": 221000,
+    "8700": 392000
+  },
+  "oplata": {
+    "uk": [
+      {
+        "h": "Оплата",
+        "ps": [
+          "Усі ціни вказані в гривнях.",
+          "Щоб замовити послугу, натисніть кнопку біля тарифу або напишіть на billing@groznov.net. Ми надішлемо рахунок, оплата — переказом на рахунок ФОП.",
+          "Оплату карткою Visa та Mastercard через LiqPay (АТ КБ «ПриватБанк») підключаємо. Дані картки вводяться на захищеній сторінці LiqPay: ми їх не бачимо й не зберігаємо."
+        ]
+      },
+      {
+        "h": "Надання послуг",
+        "ps": [
+          "Послуги надаються онлайн. Доступ відкриваємо на вашу електронну пошту протягом одного робочого дня після зарахування оплати."
+        ]
+      },
+      {
+        "h": "РІД і сервер",
+        "ps": [
+          "РІД працює в бета-версії, тому дату початку погоджуємо з вами письмово до оплати. Для сервера так само до оплати погоджуємо строк і спосіб доставки по Україні."
+        ],
+        "dlya": "rod"
+      },
+      {
+        "h": "Повернення коштів",
+        "ps": [
+          "Протягом 14 днів від першого платежу повертаємо гроші за все, чим ви не скористалися, на ту саму картку або рахунок платника. Напишіть на billing@groznov.net."
+        ]
+      }
+    ],
+    "ru": [
+      {
+        "h": "Оплата",
+        "ps": [
+          "Цены указаны в гривне, рядом — цена в долларах для гостей из других стран.",
+          "Чтобы заказать услугу, нажмите кнопку у тарифа или напишите на billing@groznov.net. Мы пришлём счёт.",
+          "Для Украины подключаем оплату картами Visa и Mastercard через LiqPay (АО КБ «ПриватБанк»). Данные карты вводятся на защищённой странице LiqPay: мы их не видим и не храним."
+        ]
+      },
+      {
+        "h": "Оказание услуг",
+        "ps": [
+          "Услуги оказываются онлайн. Доступ открываем на вашу электронную почту в течение одного рабочего дня после зачисления оплаты."
+        ]
+      },
+      {
+        "h": "РОД и сервер",
+        "ps": [
+          "РОД работает в бета-версии, поэтому дату начала согласуем с вами письменно до оплаты. Для сервера так же до оплаты согласуем срок и способ доставки."
+        ],
+        "dlya": "rod"
+      },
+      {
+        "h": "Возврат денег",
+        "ps": [
+          "В течение 14 дней с первого платежа возвращаем деньги за всё, чем вы не воспользовались. Напишите на billing@groznov.net."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Payment",
+        "ps": [
+          "Prices are in Ukrainian hryvnia, with the US dollar price for customers in other countries.",
+          "To order, use the button next to a plan or write to billing@groznov.net. We will send you an invoice.",
+          "For Ukraine we are connecting Visa and Mastercard payments through LiqPay (JSC CB PrivatBank). Card details are entered on LiqPay's secure page: we never see or store them."
+        ]
+      },
+      {
+        "h": "How services are provided",
+        "ps": [
+          "Services are provided online. We open access to your e-mail within one business day after the payment arrives."
+        ]
+      },
+      {
+        "h": "ROD and the server",
+        "ps": [
+          "ROD is in beta, so we agree the start date with you in writing before you pay. For a server we also agree the delivery time and method before payment."
+        ],
+        "dlya": "rod"
+      },
+      {
+        "h": "Refunds",
+        "ps": [
+          "Within 14 days of your first payment we refund everything you have not used. Write to billing@groznov.net."
+        ]
+      }
+    ]
+  },
+  "tovary": [
+    {
+      "id": "adam",
+      "url": {
+        "uk": "https://adam.groznov.uk/uk/pricing",
+        "ru": "https://adam.groznov.uk/pricing",
+        "en": "https://adam.groznov.uk/en/pricing"
+      },
+      "name": {
+        "uk": "Адам",
+        "ru": "Адам",
+        "en": "Adam"
+      },
+      "desc": {
+        "uk": "Онлайн-сервіс спілкування зі штучним інтелектом: текст і голос, памʼять про попередні розмови. Це програма, а не лікар, юрист чи психотерапевт.",
+        "ru": "Онлайн-сервис общения с искусственным интеллектом: текст и голос, память о прежних разговорах. Это программа, а не врач, юрист или психотерапевт.",
+        "en": "An online AI conversation service: text and voice, with memory of earlier talks. It is software, not a doctor, lawyer or therapist."
+      },
+      "items": [
+        {
+          "id": "session",
+          "name": {
+            "uk": "Сесія",
+            "ru": "Сессия",
+            "en": "Session"
+          },
+          "desc": {
+            "uk": "Одна розмова в одному кабінеті, текстом",
+            "ru": "Один разговор в одном кабинете, текстом",
+            "en": "One conversation in one room, text only"
+          },
+          "usd": 5.99,
+          "uah": 270,
+          "period": "once"
+        },
+        {
+          "id": "theme",
+          "name": {
+            "uk": "Тема",
+            "ru": "Тема",
+            "en": "Theme"
+          },
+          "desc": {
+            "uk": "Один кабінет без ліку сесій, з голосом",
+            "ru": "Один кабинет без счёта сессий, с голосом",
+            "en": "One room with unlimited sessions and voice"
+          },
+          "usd": 14.99,
+          "uah": 680,
+          "period": "month"
+        },
+        {
+          "id": "all",
+          "name": {
+            "uk": "All-Access",
+            "ru": "All-Access",
+            "en": "All-Access"
+          },
+          "desc": {
+            "uk": "Усі відкриті кабінети, пісні й голос",
+            "ru": "Все открытые кабинеты, песни и голос",
+            "en": "All open rooms, songs and voice"
+          },
+          "usd": 24.99,
+          "uah": 1130,
+          "period": "month"
+        },
+        {
+          "id": "x",
+          "name": {
+            "uk": "X",
+            "ru": "X",
+            "en": "X"
+          },
+          "desc": {
+            "uk": "Усе з All-Access без обмежень ритму, пріоритет у години навантаження",
+            "ru": "Всё из All-Access без ограничений ритма, приоритет в часы нагрузки",
+            "en": "Everything in All-Access with no pace limits and priority at busy hours"
+          },
+          "usd": 99,
+          "uah": 4450,
+          "period": "month"
+        }
+      ]
+    },
+    {
+      "id": "rod",
+      "url": {
+        "uk": "https://groznov.net/uk/rod/pricing",
+        "ru": "https://groznov.net/ru/rod/pricing",
+        "en": "https://groznov.net/rod/pricing"
+      },
+      "name": {
+        "uk": "РІД",
+        "ru": "РОД",
+        "en": "ROD"
+      },
+      "desc": {
+        "uk": "Програма для родинного архіву: фото, документи, дерево роду, справи родини. Бета-версія, родини підключаємо за заявкою.",
+        "ru": "Программа для семейного архива: фото, документы, древо рода, дела семьи. Бета-версия, семьи подключаем по заявке.",
+        "en": "Software for a family archive: photos, documents, family tree and tasks. Beta, families are connected on request."
+      },
+      "items": [
+        {
+          "id": "hearth",
+          "name": {
+            "uk": "Вогнище",
+            "ru": "Очаг",
+            "en": "Hearth"
+          },
+          "desc": {
+            "uk": "Хмарний вузол: до 6 людей, 100 ГБ",
+            "ru": "Облачный узел: до 6 человек, 100 ГБ",
+            "en": "Cloud node: up to 6 people, 100 GB"
+          },
+          "usd": 9.99,
+          "uah": 450,
+          "period": "month"
+        },
+        {
+          "id": "family",
+          "name": {
+            "uk": "Рід",
+            "ru": "Род",
+            "en": "Family"
+          },
+          "desc": {
+            "uk": "Хмарний вузол: до 15 людей, 500 ГБ",
+            "ru": "Облачный узел: до 15 человек, 500 ГБ",
+            "en": "Cloud node: up to 15 people, 500 GB"
+          },
+          "usd": 24.99,
+          "uah": 1130,
+          "period": "month"
+        },
+        {
+          "id": "dynasty",
+          "name": {
+            "uk": "Династія",
+            "ru": "Династия",
+            "en": "Dynasty"
+          },
+          "desc": {
+            "uk": "Хмарний вузол: до 40 людей, 1 ТБ",
+            "ru": "Облачный узел: до 40 человек, 1 ТБ",
+            "en": "Cloud node: up to 40 people, 1 TB"
+          },
+          "usd": 59,
+          "uah": 2650,
+          "period": "month"
+        },
+        {
+          "id": "own",
+          "name": {
+            "uk": "Ліцензія на власне залізо",
+            "ru": "Лицензия на своё железо",
+            "en": "Licence for your own hardware"
+          },
+          "desc": {
+            "uk": "Програма на вашому компʼютері, безстроково",
+            "ru": "Программа на вашем компьютере, бессрочно",
+            "en": "Software on your computer, perpetual"
+          },
+          "usd": 890,
+          "uah": 40100,
+          "period": "once"
+        },
+        {
+          "id": "home",
+          "name": {
+            "uk": "Вузол Роду",
+            "ru": "Узел Рода",
+            "en": "Home Node"
+          },
+          "desc": {
+            "uk": "Сервер із встановленою програмою",
+            "ru": "Сервер с установленной программой",
+            "en": "Server with the software installed"
+          },
+          "usd": 4900,
+          "uah": 221000,
+          "period": "once"
+        },
+        {
+          "id": "twin",
+          "name": {
+            "uk": "Подвійний вузол",
+            "ru": "Двойной узел",
+            "en": "Twin Node"
+          },
+          "desc": {
+            "uk": "Два сервери у двох домівках із взаємною копією",
+            "ru": "Два сервера в двух домах со взаимной копией",
+            "en": "Two servers in two homes, each a copy of the other"
+          },
+          "usd": 8700,
+          "uah": 392000,
+          "period": "once"
+        }
+      ]
+    },
+    {
+      "id": "estate",
+      "url": {
+        "uk": "https://estate.groznov.net/uk/pricing",
+        "ru": "https://estate.groznov.net/ru/pricing",
+        "en": "https://estate.groznov.net/pricing"
+      },
+      "name": {
+        "uk": "Основа Estate",
+        "ru": "Основа Estate",
+        "en": "Osnova Estate"
+      },
+      "desc": {
+        "uk": "Онлайн-журнал рішень і досліджень: записи з датами, пошук, книга в PDF. Кредит — одне оформлення запису штучним інтелектом.",
+        "ru": "Онлайн-журнал решений и исследований: записи с датами, поиск, книга в PDF. Кредит — одно оформление записи искусственным интеллектом.",
+        "en": "An online journal of decisions and research: dated records, search, a PDF book. One credit is one AI-formatted record."
+      },
+      "items": [
+        {
+          "id": "pro_month",
+          "name": {
+            "uk": "Estate Pro, місяць",
+            "ru": "Estate Pro, месяц",
+            "en": "Estate Pro, monthly"
+          },
+          "desc": {
+            "uk": "30 оформлень щомісяця, кола, історія версій",
+            "ru": "30 оформлений в месяц, круги, история версий",
+            "en": "30 formatted records a month, circles, version history"
+          },
+          "usd": 9,
+          "uah": 410,
+          "period": "month"
+        },
+        {
+          "id": "pro_year",
+          "name": {
+            "uk": "Estate Pro, рік",
+            "ru": "Estate Pro, год",
+            "en": "Estate Pro, yearly"
+          },
+          "desc": {
+            "uk": "Те саме, оплата за рік",
+            "ru": "То же, оплата за год",
+            "en": "The same, paid yearly"
+          },
+          "usd": 79,
+          "uah": 3550,
+          "period": "year"
+        },
+        {
+          "id": "credits_20",
+          "name": {
+            "uk": "20 кредитів",
+            "ru": "20 кредитов",
+            "en": "20 credits"
+          },
+          "desc": {
+            "uk": "Разовий пакет, не згорає",
+            "ru": "Разовый пакет, не сгорает",
+            "en": "One-off pack, does not expire"
+          },
+          "usd": 10,
+          "uah": 450,
+          "period": "once"
+        },
+        {
+          "id": "credits_100",
+          "name": {
+            "uk": "100 кредитів",
+            "ru": "100 кредитов",
+            "en": "100 credits"
+          },
+          "desc": {
+            "uk": "Разовий пакет, не згорає",
+            "ru": "Разовый пакет, не сгорает",
+            "en": "One-off pack, does not expire"
+          },
+          "usd": 24,
+          "uah": 1080,
+          "period": "once"
+        },
+        {
+          "id": "credits_500",
+          "name": {
+            "uk": "Великий літопис",
+            "ru": "Большая летопись",
+            "en": "Large chronicle"
+          },
+          "desc": {
+            "uk": "500 кредитів без автоподовження",
+            "ru": "500 кредитов без автопродления",
+            "en": "500 credits, no renewal"
+          },
+          "usd": 79,
+          "uah": 3550,
+          "period": "once"
+        }
+      ]
+    },
+    {
+      "id": "vector",
+      "url": {
+        "uk": "https://www.oracle-vector.com/uk/access",
+        "ru": "https://www.oracle-vector.com/ru/access",
+        "en": "https://www.oracle-vector.com/en/access"
+      },
+      "name": {
+        "uk": "Вектор",
+        "ru": "Вектор",
+        "en": "Vector"
+      },
+      "desc": {
+        "uk": "Підписка на аналітичні звіти за відкритими джерелами. Нові звіти двічі на добу.",
+        "ru": "Подписка на аналитические отчёты по открытым источникам. Новые отчёты дважды в сутки.",
+        "en": "A subscription to analytical reports based on open sources. New reports twice a day."
+      },
+      "items": [
+        {
+          "id": "pro",
+          "name": {
+            "uk": "Pro",
+            "ru": "Pro",
+            "en": "Pro"
+          },
+          "desc": {
+            "uk": "Повні тексти звітів і весь архів, для однієї людини",
+            "ru": "Полные тексты отчётов и весь архив, для одного человека",
+            "en": "Full reports and the whole archive, one person"
+          },
+          "usd": 129,
+          "uah": 5800,
+          "period": "year"
+        },
+        {
+          "id": "radar",
+          "name": {
+            "uk": "Radar",
+            "ru": "Radar",
+            "en": "Radar"
+          },
+          "desc": {
+            "uk": "Закритий Telegram-канал зі звітами й тижневим дайджестом",
+            "ru": "Закрытый Telegram-канал с отчётами и недельным дайджестом",
+            "en": "Private Telegram channel with reports and a weekly digest"
+          },
+          "usd": 95,
+          "uah": 4300,
+          "period": "month"
+        },
+        {
+          "id": "staff",
+          "name": {
+            "uk": "Staff",
+            "ru": "Staff",
+            "en": "Staff"
+          },
+          "desc": {
+            "uk": "До 5 місць для організації",
+            "ru": "До 5 мест для организации",
+            "en": "Up to 5 seats for an organisation"
+          },
+          "usd": 790,
+          "uah": 35600,
+          "period": "month"
+        },
+        {
+          "id": "advisor",
+          "name": {
+            "uk": "Advisor",
+            "ru": "Advisor",
+            "en": "Advisor"
+          },
+          "desc": {
+            "uk": "Звіти на замовлення, ціна від",
+            "ru": "Отчёты на заказ, цена от",
+            "en": "Reports to order, price from"
+          },
+          "usd": 2900,
+          "uah": 130800,
+          "period": "month",
+          "vid": true
+        }
+      ]
+    },
+    {
+      "id": "rupor",
+      "url": {
+        "uk": "https://www.rupor.media/uk/access",
+        "ru": "https://www.rupor.media/ru/access",
+        "en": "https://www.rupor.media/en/access"
+      },
+      "name": {
+        "uk": "Рупор",
+        "ru": "Рупор",
+        "en": "Rupor"
+      },
+      "desc": {
+        "uk": "Підписка на онлайн-медіа: повні тексти щоденних зведень про Україну і світ.",
+        "ru": "Подписка на онлайн-медиа: полные тексты ежедневных сводок об Украине и мире.",
+        "en": "A subscription to an online media outlet: full daily briefings on Ukraine and the world."
+      },
+      "items": [
+        {
+          "id": "press",
+          "name": {
+            "uk": "Преса",
+            "ru": "Пресса",
+            "en": "Press"
+          },
+          "desc": {
+            "uk": "Повні тексти й архів, для однієї людини",
+            "ru": "Полные тексты и архив, для одного человека",
+            "en": "Full texts and the archive, one person"
+          },
+          "usd": 39,
+          "uah": 1760,
+          "period": "year"
+        },
+        {
+          "id": "newsroom",
+          "name": {
+            "uk": "Редакція",
+            "ru": "Редакция",
+            "en": "Newsroom"
+          },
+          "desc": {
+            "uk": "Доступ для редакції",
+            "ru": "Доступ для редакции",
+            "en": "Access for a newsroom"
+          },
+          "usd": 99,
+          "uah": 4450,
+          "period": "month"
+        }
+      ]
+    }
+  ],
+  "zamovyty": {
+    "uk": "Замовити",
+    "ru": "Заказать",
+    "en": "Order"
+  },
+  "period": {
+    "uk": {
+      "once": "разово",
+      "month": "на місяць",
+      "year": "на рік"
+    },
+    "ru": {
+      "once": "разово",
+      "month": "в месяц",
+      "year": "в год"
+    },
+    "en": {
+      "once": "one-off",
+      "month": "per month",
+      "year": "per year"
+    }
   }
- }
 }

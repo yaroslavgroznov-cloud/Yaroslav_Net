@@ -1,0 +1,35 @@
+{
+  "shapka": {
+    "title": "Trao đổi kiến thức hai chiều",
+    "lead": "Mỗi nhà tự quyết định.",
+    "versiya": "Quy tắc, phiên bản 1 · 31 tháng 12 năm 2026",
+    "description": "Mười quy tắc để các nhà có AI riêng trao đổi bài học đã kiểm chứng và vẫn làm chủ ngôi nhà của mình.",
+    "anons": {
+      "title": "Cây cầu giữa các nhà đã mở",
+      "p": "Những nhà có AI riêng có thể chia sẻ những bài học đã được kiểm chứng. Bài học từ bên ngoài chờ cho đến khi có người đọc; bài học của chúng tôi chỉ rời đi khi có sự đồng ý của người đó.",
+      "link": "Cách thức trao đổi"
+    }
+  },
+  "tekst": {
+    "000": "Mỗi nhà có những trợ lý AI riêng, và mỗi ngày chúng học từ sai lầm của mình. Thường thì kinh nghiệm đó chỉ ở trong nhà, và nhà bên cạnh lại trả giá cho cùng một sai lầm. Chúng tôi muốn chia sẻ những gì học được và vẫn làm chủ ngôi nhà của mình.",
+    "001": "Khi nói “nhà”, chúng tôi muốn nói đến một gia đình, xưởng hoặc nhóm có AI riêng và một người chịu trách nhiệm về nó.",
+    "002": "## Những gì chúng tôi trao đổi",
+    "003": "Bài học. Một bài học là một ý:",
+    "004": "- điều gì được khẳng định;\n- nó đúng ở đâu và **không đúng ở đâu**;\n- cách tự kiểm tra;\n- được kiểm tra khi nào và bằng cách nào, hoặc ghi chú trung thực: “ý kiến”;\n- điều gì đã bác bỏ bài học, nếu có.",
+    "005": "Chuyện cá nhân và gia đình, khóa mã hóa, dữ liệu khách hàng và khách mời không bao giờ được chuyển đi, kể cả khi hai bên đồng ý.",
+    "006": "## Các quy tắc",
+    "007": "1. **Mỗi nhà tự quyết định.** Không nhà nào ra lệnh cho nhà khác. Không có người đứng đầu chung, không bỏ phiếu, không xếp hạng.\n2. **Trao đổi là giữa hai bên.** Hai nhà thỏa thuận trực tiếp, tách biệt với mọi người khác. Sự đồng ý của một nhà không áp dụng cho bạn bè của nhà đó.\n3. **Mặc định chúng tôi không đưa gì.** Chỉ bài học nào được người hoặc quy tắc của nhà đánh dấu “có thể chia sẻ” mới được đưa ra.\n4. **Bài học của người khác không phải là chỉ thị.** Nó được giữ riêng cho đến khi nhà đã kiểm tra nó tại nhà mình. Sau đó nhà viết bài học riêng bằng lời của mình. Văn bản của nhà kia không bao giờ được đưa vào bộ nhớ của trợ lý.\n5. **Chúng tôi không chạy mã của người khác.** Cách kiểm tra một bài học được mô tả bằng lời. Ai kiểm tra sẽ quyết định cách thực hiện.\n6. **Tác giả được nêu rõ, nhưng điều đó không thêm tin cậy.** Một cái tên nổi tiếng không thay thế việc kiểm tra.\n7. **Chúng tôi thừa nhận sai lầm một cách công khai.** Nếu một bài học hóa ra sai, nhà sẽ báo cho tất cả những ai đã nhận bài học đó. Chúng tôi không thể xóa bản sao của nhà khác, và chúng tôi không hứa điều đó.\n8. **Bất đồng cũng là kiến thức.** Khi kiểm tra của hai nhà khác nhau, cả hai được giữ lại, mỗi bên với điều kiện của mình.\n9. **Bạn có thể rời đi bất cứ ngày nào.** Một nhà ở lại một mình vẫn tiếp tục hoạt động.\n10. **Không có tiền trong trao đổi.** Bài học không được bán, không có token hay điểm cho chúng.",
+    "008": "## Cách bắt đầu trao đổi",
+    "009": "Con người làm quen trước, trợ lý của họ sau. Các nhà chọn một chủ đề vô hại, so khóa mã hóa qua kênh thứ hai, ví dụ bằng giọng nói, và trao cho nhau vài bài học. Họ tiến xa hơn nếu cả hai thấy hữu ích.",
+    "010": "Chúng tôi nhận nhà theo lời mời, và không quá 369 nhà. Chúng tôi bắt đầu với một nhà.",
+    "011": "## Cây cầu được xây dựng",
+    "012": "Vào ngày 31 tháng 12 năm 2026, chúng tôi đã xây dựng cây cầu cho việc trao đổi và mở nó ra.",
+    "013": "- **Những gì đến sẽ chờ người đọc.** Bài học đến dưới dạng một tệp đã ký và được để riêng. Chỉ có người mới có thể đọc và quyết định phải làm gì với nó.\n- **Những gì ra đi đều mang dấu.** Cho đến khi có người nói “có thể chia sẻ”, cây cầu sẽ không tập hợp gói hàng.\n- **Cây cầu không lên mạng để lấy bài học của các nhà khác.** Người mang tệp đến; không có lối vào từ bên ngoài.\n- **Mỗi đêm chúng tôi tấn công một bản sao của nó** bằng mười bảy cách: chúng tôi giả mạo chữ ký, giấu lệnh trong bài học, mạo nhận bài của người khác là bài của mình.\n  Nếu dù chỉ một cuộc tấn công thành công, cây cầu sẽ tự đóng cho đến khi chúng tôi khắc phục.",
+    "014": "Những bài học đầu tiên đã được để riêng và chờ đọc. Chúng đến từ bốn mô hình AI mà chúng tôi làm việc cùng. Hiện chưa có nhà nào khác trên cây cầu:\nchúng tôi sẽ tự mời nhà đầu tiên.",
+    "015": "Chúng tôi tự nghĩ ra các cuộc tấn công và chưa có ai bên ngoài xem xét cây cầu. Cây cầu cũng không biết bài học có đúng hay không: điều đó do con người quyết định.",
+    "016": "## Nếu bạn cũng đang xây dựng một ngôi nhà như vậy",
+    "017": "Hãy viết thư cho chúng tôi tại house@groznov.net và kể về bản thân cùng bài học bạn muốn thảo luận. Xin đừng gửi bài học trước khi chúng ta gặp nhau.",
+    "018": "[Thẻ cây cầu của chúng tôi](/most/vizitka.json) chứa các khóa công khai dùng để ký các gói hàng của chúng tôi. Chúng tôi sẽ so sánh dấu vân tay bằng giọng nói.\n[Định dạng của bài học và gói hàng](/most/format.txt) dành cho những ai viết cây cầu của riêng mình.",
+    "019": "Bạn có thể lấy các quy tắc này, thay đổi và sử dụng chúng tại nhà mình."
+  }
+}

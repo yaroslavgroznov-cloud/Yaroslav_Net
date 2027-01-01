@@ -1,0 +1,33 @@
+{
+  "meta": "Studio MOZG DOMA: film jadi dari satu frasa",
+  "description": "Studio Wangsa Groznov. Satu frasa menjadi film dengan suara dan musik, dihitung oleh mesin Wangsa sendiri. Dalam akun yang sama tersedia chat, gambar, ucapan, musik, dan dokumen.",
+  "lead": "Tulis satu frasa dan dapatkan film jadi dengan suara dan musik. Akun yang sama juga memiliki chat, gambar, dan dokumen.",
+  "cta": "Buka studio",
+  "more": "Cara kerjanya",
+  "cta_note": "Studio berbicara dalam bahasa Ukraina, Rusia, dan Inggris. Untuk mencobanya, Anda memerlukan email dan kata sandi.",
+  "phrase": "Bagaimana mercusuar melempar sinarnya sejauh dua puluh mil",
+  "film": "Studio membuat film ini dari satu frasa. Mesin Wangsa menulis naskah, membuat bingkai, suara, dan musik. Narasi dalam bahasa Rusia.",
+  "what": {
+    "title": "Yang dilakukan orang di sini",
+    "items": [
+      {
+        "h": "Film",
+        "p": "Naskah, bingkai, suara, musik, dan penyuntingan dari satu frasa. Anda dapat menyaksikan setiap tahap saat berlangsung."
+      },
+      {
+        "h": "Chat",
+        "p": "Menjawab pertanyaan, membaca berkas Anda, menghitung, dan menulis dokumen. Saat mencari di web, sumber ditampilkan di samping jawaban."
+      },
+      {
+        "h": "Bengkel",
+        "p": "Gambar, ucapan, musik, model 3D, atau transkrip rekaman, masing-masing dibuat terpisah."
+      },
+      {
+        "h": "Catatan karya",
+        "p": "Karya jadi menyertakan catatan tentang apa yang membuatnya dan kapan. Anda dapat memeriksa catatan itu di halaman terpisah."
+      }
+    ]
+  },
+  "pass": "Sebelum Anda mulai",
+  "card": "Membuat film dari satu frasa. Akun yang sama memiliki chat, gambar, ucapan, musik, dan dokumen."
+}

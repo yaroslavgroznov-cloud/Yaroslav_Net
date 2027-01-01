@@ -1,0 +1,130 @@
+---
+// Все платные услуги Дома на одной странице: описание, цена, оплата, оказание, возврат, продавец.
+// Требования LiqPay (liqpay.ua/information/requirements): полный перечень с ценами в гривне и правила рядом.
+import type { Locale } from "../i18n/locales";
+import { pravoPrefix } from "../i18n/locales";
+import { TOVARY, grn, pravoLocale } from "../lib/ceny";
+import { PLANS, usd } from "../lib/rod-pricing";
+import prodavec from "../legal/prodavec.json";
+import SellerNotice from "./SellerNotice.astro";
+import PageHead from "./PageHead.astro";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const l = pravoLocale(locale);
+const pravo = pravoPrefix(locale);
+const s = {
+  uk: { title: "Послуги і ціни", lead: "Програми та підписки, які продає ФОП Колмикова Ю. В. під брендом House of Groznov.", vid: "від ", more: "Докладніше", refund: "Політика повернення", seller: "Продавець", req: "Реквізити" },
+  ru: { title: "Услуги и цены", lead: "Программы и подписки, которые продаёт ФОП Колмикова Ю. В. под брендом House of Groznov.", vid: "от ", more: "Подробнее", refund: "Политика возврата", seller: "Продавец", req: "Реквизиты" },
+  en: { title: "Services and prices", lead: "Software and subscriptions sold by FOP Kolmykova Y. V. under the House of Groznov brand.", vid: "from ", more: "Details", refund: "Refund policy", seller: "Seller", req: "Seller details" },
+}[l];
+const documents: Record<string, string[]> = {
+  adam: ["https://adam.groznov.uk/terms", "https://adam.groznov.uk/privacy", "https://adam.groznov.uk/refund"],
+  rod: ["/uk/rod/terms", "/uk/rod/privacy", "/uk/refund"],
+  estate: ["https://estate.groznov.net/uk/legal", "https://estate.groznov.net/uk/legal/privacy", "https://estate.groznov.net/uk/legal/refunds"],
+  vector: ["terms", "privacy", "refund"].map(path => "https://www.oracle-vector.com/uk/" + path),
+  rupor: ["terms", "privacy", "refund"].map(path => "https://www.rupor.media/uk/" + path),
+};
+// Не дублируем цены за год и обслуживание оборудования в отдельном прайсе.
+const catalog = TOVARY.map(t => {
+  if (t.id === "vector") {
+    const radar = t.items.find(i => i.id === "radar")!;
+    const team = { uk: "Команда до 5 місць", ru: "Команда до 5 мест", en: "Team of up to 5" };
+    return { ...t, items: t.items.flatMap(i => i !== radar ? [i] : [
+      radar, { ...radar, name: { ...radar.name, [l]: "Radar · " + team[l] }, desc: team, usd: 390, uah: prodavec.grn["390"] },
+      { ...radar, usd: 950, uah: prodavec.grn["950"], period: "year" as const },
+    ]) };
+  }
+  return t.id !== "rod" ? t : { ...t, items: t.items.flatMap(i => {
+  const plan = PLANS.find(p => p.id === i.id);
+  if (!plan || (plan.once ?? plan.month) !== i.usd) throw new Error("ROD: " + i.id);
+  const extra = plan.kind === "hosted" ? "" : i.id === "own"
+    ? { uk: "Оновлення", ru: "Обновления", en: "Updates" }[l]
+    : { uk: "Опіка", ru: "Опека", en: "Care" }[l];
+  const variant = (amount: number, period: "month" | "year") => {
+    const uah = (prodavec.grn as Record<string, number>)[String(amount)];
+    if (!uah) throw new Error("ROD UAH: " + i.id);
+    const name = extra ? { ...i.name, [l]: extra + " · " + i.name[l] } : i.name;
+    const desc = extra ? { ...i.desc, [l]: {
+      uk: "Окрема послуга для власників відповідного тарифу РІД",
+      ru: "Отдельная услуга для владельцев соответствующего тарифа РОД",
+      en: "Separate service for owners of the corresponding ROD plan",
+    }[l] } : i.desc;
+    return { ...i, name, desc, usd: amount, uah, period };
+  };
+  return [i, ...(extra ? [variant(plan.month, "month")] : []), ...(plan.year ? [variant(plan.year, "year")] : [])];
+  }) };
+});
+const zakaz = (tovar: string, plan: string, cost: string) =>
+  `mailto:${prodavec.billing_email}?subject=${encodeURIComponent(`${tovar}: ${plan} — ${cost}`)}`;
+const price = (i: typeof TOVARY[number]["items"][number]) =>
+  `${i.vid ? s.vid : ""}${grn(i.uah)} ${prodavec.period[l][i.period]}`;
+const ld = {
+  "@context": "https://schema.org", "@type": "OfferCatalog", name: s.title, inLanguage: l,
+  itemListElement: catalog.flatMap((t) => t.items.map((i) => ({
+    "@type": "Offer", name: `${t.name[l]} — ${i.name[l]} · ${prodavec.period[l][i.period]}`, description: i.desc[l], price: i.uah, priceCurrency: "UAH", url: t.url[l],
+  }))),
+};
+const prodavecTekst = l === "uk" ? prodavec.footer.uk : prodavec.refund[l].sections.at(-1)!.ps.at(-1)!;
+---
+
+<PageHead title={s.title} lead={s.lead} />
+<nav class="wrap catalog-nav" aria-label={s.title}>
+  {catalog.map(t => <a href={`#${t.id}`}>{t.name[l]}</a>)}
+  <a href="#oplata">{prodavec.oplata[l][0].h}</a>
+</nav>
+
+{catalog.map((t, n) => (
+  <section id={t.id} class:list={["scroll-mt-24", { tint: n % 2 === 0 }]}>
+    <div class="wrap">
+      <h2 class="display">{t.name[l]}</h2>
+      <p class="desc">{t.desc[l]} <a class="link" href={t.url[l]}>{s.more}</a></p>
+      {l === "uk" && <nav class="doc-links" aria-label={`Документи: ${t.name.uk}`}>
+        {documents[t.id].map((url, i) => <a class="link" href={url}>{["Умови", "Конфіденційність", "Повернення"][i]}</a>)}
+      </nav>}
+      <ul>
+        {t.items.map((i) => (
+          <li>
+            <div><h3>{i.name[l]}</h3><p>{i.desc[l]}</p></div>
+            <p class="price"><span>{i.vid && s.vid}{grn(i.uah)}</span> <small>{prodavec.period[l][i.period]}{l !== "uk" && ` · ${usd(i.usd, l)}`}</small></p>
+            <a class="btn-house" href={zakaz(t.name[l], i.name[l], price(i))} aria-label={`${prodavec.zamovyty[l]}: ${t.name[l]}, ${i.name[l]}, ${price(i)}`}>{prodavec.zamovyty[l]}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+))}
+
+<section id="oplata" class="scroll-mt-24">
+  <div class="wrap rules">
+    {prodavec.oplata[l].map((r) => <div><h2>{r.h}</h2>{r.ps.map((p) => <p>{p}</p>)}</div>)}
+    <div>
+      <h2>{s.seller}</h2>
+      <p><SellerNotice text={prodavecTekst} /></p>
+      <p><a class="link" href={`${pravo}/rekvizyty`}>{s.req}</a> · <a class="link" href={`${pravo}/refund`}>{s.refund}</a></p>
+      <p><a class="link" href={`mailto:${prodavec.billing_email}`}>{prodavec.billing_email}</a></p>
+      {l === "uk" && <p>У листі вкажіть пошту для доступу. Не надсилайте дані картки. Сервери замовляються окремо за рахунком, без оплати карткою через LiqPay. <a class="link" href="/uk/rod/terms">Умови РІД</a> · <a class="link" href="/uk/rod/privacy">Конфіденційність РІД</a></p>}
+      <img class="bank-mark" src="/liqpay.svg" alt="LiqPay" width="154" height="32" />
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+
+<style>
+  .doc-links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .5rem; }
+  .doc-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.125rem; }
+  .desc { margin-top: 1rem; max-width: 46rem; font-size: 1.1875rem; line-height: 1.6; }
+  ul { list-style: none; margin: 1.75rem 0 0; padding: 0; }
+  li { display: grid; gap: .6rem 2rem; align-items: center; padding: 1.1rem 0; border-top: 1px solid color-mix(in srgb, var(--color-gold) 45%, transparent); }
+  h3 { font-size: var(--step-1); line-height: 1.25; }
+  li div p { margin: .2rem 0 0; font-size: 1.0625rem; line-height: 1.5; color: var(--color-sepia); }
+  .price { margin: 0; color: var(--color-heading); }
+  .price span { font-size: var(--step-2); white-space: nowrap; }
+  .price small { font-size: 1rem; color: var(--color-sepia); }
+  .btn-house { justify-self: start; }
+  .rules { display: grid; gap: 2rem 3.5rem; }
+  .rules h2 { font-size: var(--step-2); line-height: 1.2; color: var(--color-heading); }
+  .rules p { margin: .7rem 0 0; font-size: 1.0625rem; line-height: 1.6; }
+  @media (min-width: 800px) { li { grid-template-columns: 1fr 15rem auto; } .rules { grid-template-columns: 1fr 1fr; } }
+</style>

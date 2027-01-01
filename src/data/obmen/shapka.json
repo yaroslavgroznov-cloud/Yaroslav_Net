@@ -1,0 +1,35 @@
+{
+ "ru": {
+  "title": "Двусторонний обмен знанием",
+  "lead": "Центр решений — Дом.",
+  "versiya": "Свод правил, версия 1 · 31 декабря 2026",
+  "description": "Десять правил, по которым дома с собственным ИИ обмениваются проверенными уроками и остаются хозяевами у себя.",
+  "anons": {
+   "title": "Мост между домами открыт",
+   "p": "Дома со своим ИИ могут делиться проверенными уроками. Чужой урок ждёт, пока его прочтёт человек; наш уходит только с его согласия.",
+   "link": "Как устроен обмен"
+  }
+ },
+ "uk": {
+  "title": "Двосторонній обмін знанням",
+  "lead": "Центр рішень — Дім.",
+  "versiya": "Звід правил, версія 1 · 31 грудня 2026",
+  "description": "Десять правил, за якими доми з власним ШІ обмінюються перевіреними уроками й лишаються господарями в себе.",
+  "anons": {
+   "title": "Міст між домами відкрито",
+   "p": "Доми зі своїм ШІ можуть ділитися перевіреними уроками. Чужий урок чекає, доки його прочитає людина; наш іде лише з її згоди.",
+   "link": "Як влаштовано обмін"
+  }
+ },
+ "en": {
+  "title": "Two-way exchange of knowledge",
+  "lead": "Each House decides for itself.",
+  "versiya": "Rules, version 1 · 31 December 2026",
+  "description": "Ten rules by which houses with their own AI exchange checked lessons and remain masters in their own home.",
+  "anons": {
+   "title": "The bridge between houses is open",
+   "p": "Houses with their own AI can share checked lessons. A lesson from outside waits until a person has read it; ours leaves only with that person's consent.",
+   "link": "How the exchange works"
+  }
+ }
+}

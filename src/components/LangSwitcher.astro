@@ -22,6 +22,11 @@ const tail = path === "/" ? "" : path;
 <script is:inline>
   document.addEventListener("click", function (e) {
     document.querySelectorAll("details.lang[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+    var a = e.target && e.target.closest ? e.target.closest("details.lang a[hreflang]") : null;
+    if (!a) return;
+    var tag = a.getAttribute("hreflang") || "";
+    var lang = tag === "zh-Hans" ? "zh" : tag;
+    if (lang) document.cookie = "house_lang=" + lang + ";path=/;max-age=31536000;samesite=lax";
   });
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;

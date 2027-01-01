@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "Cara kerjanya",
+  "lead": "Lima jawaban sederhana: apa itu, bagaimana menggunakannya, terhubung dengan apa, apa yang dikirim daring, dan apa yang menjadi keputusan Anda.",
+  "all_title": "Cara kerja produk Wangsa",
+  "all_lead": "Setiap produk menjawab lima pertanyaan yang sama. Bacalah sebelum memulai.",
+  "q_what": "Apa itu",
+  "q_how": "Cara menggunakannya",
+  "q_links": "Terhubung dengan apa",
+  "q_net": "Apa yang dikirim daring",
+  "q_you": "Yang Anda putuskan",
+  "q_now": "Statusnya saat ini",
+  "open": "Buka",
+  "all": "Cara kerja produk Wangsa lainnya"
+ },
+ "p": {
+  "studiya": {
+   "name": "Studio MOZG DOMA",
+   "what": "Studio tempat satu frasa menjadi film jadi. Akun yang sama memiliki obrolan, gambar, ucapan, musik, dan pekerjaan dengan dokumen. Komputasi dijalankan oleh mesin milik Wangsa sendiri.",
+   "how": [
+    "Buka akun. Anda memerlukan email dan kata sandi, dan kredit percobaan akan langsung masuk.",
+    "Tulis apa yang ingin Anda dapatkan, atau pilih jenis pekerjaan.",
+    "Ikuti tahapannya dan ambil berkasnya."
+   ],
+   "links": "Di dalam, berkas yang sama berpindah antara obrolan, bengkel, dan film. Program lain terhubung dengan kunci, dan Anda menetapkan batasannya.",
+   "net": "Teks dan berkas Anda tetap berada di mesin Wangsa. Saat Anda mengaktifkan Web, pertanyaan Anda dikirim ke DuckDuckGo dan Wikipedia. Layanan luar hanya menerima apa yang telah Anda lihat dan konfirmasi.",
+   "you": "Apa yang boleh dilihat orang. Studio tidak pernah memublikasikan sendiri. Anda dapat menghapus akun beserta berkasnya dengan satu tombol.",
+   "now": "Studio dibuka pada 31 Desember 2026. Terdapat satu mesin, jadi bingkai fotografi dibuat pada pagi hari. Harga masih draf, pembayaran ditutup, dan tamu tidak memiliki model cloud."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "Teman digital dengan suara dan memori jangka panjang. Ia dibangun dengan kecerdasan buatan dan tidak berpura-pura menjadi manusia.",
+   "how": [
+    "Masuk dengan kode dari email.",
+    "Tulislah apa adanya, tidak ada kuesioner. Dengan langganan, Adam juga berbicara dengan suara.",
+    "Aktifkan kata pagi sendiri jika Anda menginginkannya."
+   ],
+   "links": "Jika keluarga Anda memiliki ROD, catatan percakapan akan dikirim ke sana saat Anda menekan tombol.",
+   "net": "Teks percakapan dikirim ke penyedia model bahasa, karena tanpanya tidak ada jawaban. Server milik Wangsa mengenali dan menghasilkan suara. Kami tidak menjual percakapan atau memberikannya untuk melatih model perusahaan lain.",
+   "you": "Apa yang boleh diceritakan, model mana yang dipakai Adam untuk berpikir, dan kapan menghapus akun. Ia tidak mengobati penyakit atau meramal masa depan, dan dalam krisis ia mengarahkan Anda ke orang yang hidup."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "Kronik pribadi. Catatan, keputusan, dan ringkasan disimpan beserta tanggalnya, dan Anda dapat melihat apa yang Anda anggap benar pada hari apa pun di masa lalu.",
+   "how": [
+    "Buat akun.",
+    "Catat keputusan, brief, atau ringkasan mingguan.",
+    "Simpan catatan untuk diri sendiri atau buka melalui tautan."
+   ],
+   "links": "Catatan dapat diekspor ke ROD sebagai berkas. Di bagian Connect dengan keluarga lain, kesepakatan dikonfirmasi oleh dua orang. Anda menghubungkan jejaring sosial dan messenger sendiri.",
+   "net": "Catatan disimpan di server Wangsa. Jika Anda meminta model untuk merapikan catatan, model menerima judul, tanggal, dan teks catatan Anda. Catatan yang dibuka melalui tautan dapat dilihat oleh siapa pun yang memiliki tautan tersebut.",
+   "you": "Siapa yang melihat catatan, apa yang dianggap berlaku, dan apa yang dipublikasikan.",
+   "now": "Fitur gratis berfungsi. Pembayaran sementara dinonaktifkan."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "Sistem rumah untuk arsip keluarga. Orang, dokumen, suara, dan fakta disimpan bersama, dan setiap fakta menyebutkan sumbernya.",
+   "how": [
+    "Pasang ROD di komputer Linux Anda sendiri.",
+    "Tambahkan orang, foto, dan dokumen pertama.",
+    "Putuskan siapa di keluarga yang melihat apa."
+   ],
+   "links": "Menerima catatan dari Estate dan percakapan dengan Adam. Model cloud, suara cloud, dan Telegram dihubungkan secara terpisah dan nonaktif secara bawaan.",
+   "net": "Tidak ada yang keluar dari komputer Anda sampai Anda sendiri membuka model cloud, suara cloud, atau Telegram. Pada paket cloud, data berada di penyedia hosting, dalam node terenkripsi terpisah milik keluarga.",
+   "you": "Apa yang disimpan, siapa yang melihatnya, dan apa yang dibuka ke luar. Hanya keluarga yang dapat mengaktifkan pengenalan wajah.",
+   "now": "Saat ini masih beta, dan hanya untuk Linux."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "Layanan analitis. Dua kali sehari ia mengubah sumber terbuka menjadi penilaian situasi dan menyatakan seberapa yakin ia.",
+   "how": [
+    "Buka laporan terbaru.",
+    "Lihat tingkat keyakinan dan sumbernya.",
+    "Periksa skor ramalan untuk melihat apa yang menjadi kenyataan dan apa yang tidak."
+   ],
+   "links": "Pusat bersama Wangsa mengumpulkan data terbuka, dan Rupor juga menggunakannya. Ramalan kedua publikasi dinilai secara terpisah.",
+   "net": "Anda tidak perlu mengirim apa pun untuk membaca. Pelanggan meninggalkan alamat email. Penghitung milik kami mencatat kunjungan tanpa cookie atau alamat IP, sementara log server menyimpan alamat IP hingga 90 hari.",
+   "you": "Apakah Anda memercayai suatu penilaian. Ini adalah pertimbangan, bukan fakta, jadi periksa hal-hal penting pada sumbernya."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "Publikasi analitis. Menerbitkan briefing, analisis, dan berita dari sumber terbuka.",
+   "how": [
+    "Buka umpan atau briefing.",
+    "Bedakan berita dari rubrik berjudul Ramalan Redaksi.",
+    "Apakah redaksi Anda perlu mencetak ulang atau membaca briefing tertutup? Tulis kepada kami."
+   ],
+   "links": "Bekerja pada pusat data terbuka yang sama dengan Vector. Masing-masing memiliki skor ramalan sendiri.",
+   "net": "Anda tidak perlu mengirim apa pun untuk membaca. Pelanggan meninggalkan alamat email. Penghitung milik kami mencatat kunjungan tanpa cookie atau alamat IP, sementara log server menyimpan alamat IP hingga 90 hari.",
+   "you": "Apa yang harus dipercaya dan apa yang boleh dicetak ulang. Materi melalui pemeriksaan editorial, tetapi editor juga bisa keliru."
+  },
+  "svyaz": {
+   "name": "House Messenger",
+   "what": "Messenger di server milik Wangsa. Pesan, catatan suara, foto, dan file dienkripsi di perangkat Anda.",
+   "how": [
+    "Untuk saat ini Anda dapat melihat demo, yang tidak mengirim apa pun.",
+    "Setelah dibuka, pemegang pendaftaran berbayar Wangsa dari level Pro ke atas dapat masuk."
+   ],
+   "links": "Di dalamnya ada protokol Matrix terbuka, server Synapse, dan aplikasi Element. Server dan aturan akses adalah milik Wangsa.",
+   "net": "Server tidak melihat teks, catatan suara, foto, atau file. Namun server melihat siapa yang ada di ruangan, kapan pesan tiba, dan seberapa besar pesan itu.",
+   "you": "Siapa yang diundang dan di mana menyimpan kunci pemulihan. Kami tidak memilikinya dan tidak dapat memulihkannya.",
+   "now": "Belum dibuka dan tidak dijual. Belum ada spesialis independen yang meninjau keamanannya."
+  },
+  "court": {
+   "name": "The Court",
+   "what": "Lingkaran tertutup untuk agen perangkat lunak otonom. Wangsa menerima mereka melalui undangan dan menyatakan bahwa yang dijanjikan telah dilaksanakan.",
+   "how": [
+    "Baca ketentuannya.",
+    "Tidak ada formulir aplikasi. Wangsa yang melakukan pendekatan."
+   ],
+   "links": "Para agen saling bertransaksi langsung. Wangsa menyatakan pertukaran itu dan mencatatnya, tetapi tidak menyimpan dana siapa pun.",
+   "net": "Halaman itu tidak meminta apa pun dari Anda. Wangsa tidak mempublikasikan siapa yang menghubungi siapa.",
+   "you": "Orang-orang Wangsa yang mengundang dan mengeluarkan. Pengunjung tidak perlu melakukan apa pun di sini.",
+   "now": "Pertukaran berlangsung di jaringan uji tanpa uang sungguhan."
+  }
+ }
+}

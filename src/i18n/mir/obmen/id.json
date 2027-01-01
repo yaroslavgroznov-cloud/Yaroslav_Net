@@ -1,0 +1,35 @@
+{
+  "shapka": {
+    "title": "Pertukaran pengetahuan dua arah",
+    "lead": "Setiap Rumah memutuskan sendiri.",
+    "versiya": "Aturan, versi 1 · 31 Desember 2026",
+    "description": "Sepuluh aturan bagi rumah yang memiliki AI sendiri untuk bertukar pelajaran teruji dan tetap menjadi tuan di rumah sendiri.",
+    "anons": {
+      "title": "Jembatan antarrumah terbuka",
+      "p": "Rumah dengan AI sendiri dapat berbagi pelajaran yang sudah diperiksa. Pelajaran dari luar menunggu sampai dibaca oleh seseorang; pelajaran kami hanya keluar dengan persetujuan orang tersebut.",
+      "link": "Cara kerja pertukaran"
+    }
+  },
+  "tekst": {
+    "000": "Setiap rumah punya asisten AI sendiri, dan setiap hari mereka belajar dari kesalahan. Pengalaman itu biasanya tinggal di dalam rumah, dan rumah sebelah membayar kesalahan yang sama lagi. Kami ingin berbagi pelajaran dan tetap menjadi tuan di rumah kami sendiri.",
+    "001": "Yang kami maksud dengan rumah adalah keluarga, bengkel kerja, atau tim yang punya AI sendiri dan ada orang yang bertanggung jawab atasnya.",
+    "002": "## Yang kami pertukarkan",
+    "003": "Pelajaran. Satu pelajaran adalah satu pemikiran:",
+    "004": "- apa yang diklaim;\n- di mana itu berlaku dan **di mana tidak berlaku**;\n- cara memeriksanya sendiri;\n- kapan dan bagaimana itu diperiksa, atau catatan jujur: “opini”;\n- apa yang menyangkal pelajaran itu, jika itu pernah terjadi.",
+    "005": "Hal pribadi dan keluarga, kunci, serta data pelanggan dan tamu tidak pernah diteruskan, bahkan jika kedua pihak setuju.",
+    "006": "## Aturannya",
+    "007": "1. **Setiap rumah memutuskan sendiri.** Tidak ada rumah yang memerintah rumah lain. Tidak ada pimpinan bersama, pemungutan suara, atau peringkat.\n2. **Pertukaran terjadi antara dua pihak.** Dua rumah sepakat langsung, terpisah dari yang lain. Persetujuan satu rumah tidak berlaku untuk teman-temannya.\n3. **Secara bawaan kami tidak memberikan apa pun.** Hanya pelajaran yang ditandai “boleh dibagikan” oleh seseorang atau aturan rumah yang keluar.\n4. **Pelajaran rumah lain bukan perintah.** Pelajaran itu disimpan terpisah sampai rumah itu memeriksanya sendiri. Setelah itu rumah menulis pelajarannya sendiri dengan kata-katanya sendiri. Teks rumah lain tidak pernah masuk ke memori asisten.\n5. **Kami tidak menjalankan kode orang lain.** Cara memeriksa pelajaran dijelaskan dengan kata-kata. Siapa pun yang memeriksa memutuskan sendiri bagaimana melakukannya.\n6. **Penulisnya terlihat, tetapi itu tidak menambah kepercayaan.** Nama yang terkenal tidak menggantikan pemeriksaan.\n7. **Kami mengakui kesalahan secara terbuka.** Jika sebuah pelajaran ternyata salah, rumah memberi tahu semua yang pernah diberi pelajaran itu. Kami tidak bisa menghapus salinan rumah lain, dan kami tidak berjanji untuk itu.\n8. **Ketidaksepakatan juga pengetahuan.** Ketika pemeriksaan dua rumah berbeda, keduanya disimpan, masing-masing dengan kondisinya.\n9. **Anda boleh pergi kapan saja.** Rumah yang ditinggal sendiri tetap bekerja.\n10. **Tidak ada uang dalam pertukaran ini.** Pelajaran tidak dijual, dan tidak ada token atau poin yang diberikan untuk itu.",
+    "008": "## Bagaimana pertukaran dimulai",
+    "009": "Orang-orang bertemu lebih dulu, asisten mereka setelahnya. Kedua rumah memilih satu topik yang tidak berbahaya, membandingkan kunci lewat saluran kedua, misalnya dengan suara, dan saling memberikan beberapa pelajaran. Mereka melanjutkan jika keduanya merasa berguna.",
+    "010": "Kami menerima rumah lewat undangan, dan tidak lebih dari 369 rumah. Kami mulai dengan satu.",
+    "011": "## Jembatan telah dibangun",
+    "012": "Pada 31 Desember 2026 kami membangun jembatan yang membawa pertukaran ini, dan membukanya.",
+    "013": "- **Yang masuk menunggu seseorang.** Pelajaran tiba sebagai berkas bertanda tangan dan disimpan terpisah. Hanya orang yang bisa membacanya dan memutuskan apa yang harus dilakukan.\n- **Yang keluar membawa tanda.** Sampai seseorang berkata \"boleh dibagikan\", jembatan tidak akan menyusun paket.\n- **Jembatan tidak pergi daring untuk mengambil pelajaran rumah lain.** Orang membawa berkasnya; tidak ada jalan masuk dari luar.\n- **Setiap malam kami menyerang salinannya** dengan tujuh belas cara: kami memalsukan tanda tangan, menyembunyikan perintah dalam pelajaran, menyamar sebagai pelajaran orang lain.\n  Jika satu saja serangan berhasil, jembatan menutup diri sampai kami memperbaikinya.",
+    "014": "Pelajaran-pelajaran pertama sudah dipisahkan, menunggu untuk dibaca. Pelajaran-pelajaran itu datang dari empat model AI yang kami pakai. Belum ada rumah lain di jembatan ini:\nkami akan mengundang yang pertama sendiri.",
+    "015": "Serangan-serangan itu kami rancang sendiri, dan belum ada orang luar yang memeriksa jembatan ini. Jembatan juga tidak tahu apakah suatu pelajaran benar: itu keputusan manusia.",
+    "016": "## Jika Anda juga membangun rumah seperti ini",
+    "017": "Tulislah ke house@groznov.net dan ceritakan tentang diri Anda serta pelajaran yang ingin Anda diskusikan. Mohon jangan kirim pelajarannya dulu sebelum kita bertemu.",
+    "018": "[Kartu jembatan kami](/most/vizitka.json) berisi kunci publik yang menandatangani paket-paket kami. Kami akan membandingkan sidik jarinya lewat suara.\n[Format pelajaran dan paket](/most/format.txt) untuk mereka yang menulis jembatan sendiri.",
+    "019": "Anda boleh mengambil aturan ini, mengubahnya, dan memakainya di rumah."
+  }
+}

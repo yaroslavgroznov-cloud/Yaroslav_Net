@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "include": [
+    "/",
+    "/about",
+    "/anthem",
+    "/court",
+    "/guide",
+    "/how",
+    "/letter",
+    "/obmen",
+    "/oracle",
+    "/refund",
+    "/rekvizyty",
+    "/rod",
+    "/rod/pricing",
+    "/rod/privacy",
+    "/rod/terms",
+    "/sad",
+    "/studio",
+    "/support",
+    "/svod",
+    "/svyaz",
+    "/svyaz/tour",
+    "/tarify",
+    "/triada"
+  ],
+  "exclude": []
+}

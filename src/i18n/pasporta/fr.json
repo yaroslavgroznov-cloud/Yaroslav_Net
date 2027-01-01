@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "Comment ça marche",
+  "lead": "Cinq réponses simples : ce que c'est, comment l'utiliser, avec quoi c'est relié, ce qui part en ligne et ce qui reste votre décision.",
+  "all_title": "Comment fonctionnent les produits de la Maison",
+  "all_lead": "Chaque produit répond aux cinq mêmes questions. Lisez-les avant de commencer.",
+  "q_what": "Ce que c'est",
+  "q_how": "Comment l'utiliser",
+  "q_links": "Avec quoi c'est relié",
+  "q_net": "Ce qui part en ligne",
+  "q_you": "Ce que vous décidez",
+  "q_now": "Où ça en est maintenant",
+  "open": "Ouvrir",
+  "all": "Comment fonctionnent les autres produits de la Maison"
+ },
+ "p": {
+  "studiya": {
+   "name": "Studio MOZG DOMA",
+   "what": "Un studio où une phrase devient un film fini. Le même compte comprend le chat, les images, la voix, la musique et le travail sur les documents. Le calcul est effectué par la propre machine de la Maison.",
+   "how": [
+    "Ouvrez un compte. Il vous faut une adresse e-mail et un mot de passe, et les crédits d'essai arrivent tout de suite.",
+    "Dites ce que vous voulez obtenir, ou choisissez un type de travail.",
+    "Suivez les étapes et récupérez le fichier."
+   ],
+   "links": "À l'intérieur, les mêmes fichiers circulent entre le chat, l'atelier et le film. D'autres programmes se connectent à l'aide d'une clé, dont vous définissez les limites.",
+   "net": "Vos textes et fichiers restent sur la machine de la Maison. Lorsque vous activez Web, votre question est transmise à DuckDuckGo et Wikipédia. Un service extérieur ne reçoit que ce que vous avez vu et confirmé.",
+   "you": "Ce que les gens peuvent voir. Le studio ne publie jamais de lui-même. Vous pouvez supprimer le compte et ses fichiers en un clic.",
+   "now": "Le studio a ouvert le 31 décembre 2026. Il n'y a qu'une seule machine, donc les images photographiques sont calculées le matin. Les tarifs sont à l'état d'ébauche, le paiement est fermé et les invités n'ont pas de modèles cloud."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "Un compagnon numérique doté d'une voix et d'une longue mémoire. Il est construit sur l'intelligence artificielle et ne se fait pas passer pour un humain.",
+   "how": [
+    "Connectez-vous avec le code reçu par e-mail.",
+    "Écrivez comme vous êtes, il n'y a pas de questionnaire. Avec un abonnement, Adam parle également à voix haute.",
+    "Activez vous-même le mot du matin si vous le souhaitez."
+   ],
+   "links": "Si votre famille possède ROD, une note de la conversation y est transférée lorsque vous appuyez sur le bouton.",
+   "net": "Le texte de la conversation est transmis au fournisseur du modèle de langage, car il n'y a pas de réponse sans cela. La voix est reconnue et synthétisée par le propre serveur de la Maison. Nous ne vendons pas les conversations et ne les cédons pas pour l'entraînement des modèles d'autres entreprises.",
+   "you": "Quoi lui raconter, avec quel modèle Adam réfléchit, et quand supprimer le compte. Il ne soigne pas et ne prédit pas l'avenir, et en cas de crise, il vous oriente vers une personne vivante."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "Une chronique personnelle. Les notes, les décisions et les synthèses sont conservées avec leur date, et vous pouvez voir ce que vous teniez pour vrai n'importe quel jour passé.",
+   "how": [
+    "Créez un compte.",
+    "Enregistrez une décision, un brief ou le bilan d'une semaine.",
+    "Gardez l'enregistrement pour vous ou ouvrez-le par lien."
+   ],
+   "links": "Un enregistrement peut être exporté sous forme de fichier vers ROD. Dans la section « Se lier entre Maisons », un accord est confirmé par deux personnes. Vous connectez vous-même les réseaux sociaux et les messageries.",
+   "net": "Les enregistrements sont conservés sur le serveur de la Maison. Si vous demandez à un modèle de mettre en forme un enregistrement, il reçoit le titre, la date et le texte de vos notes. Un enregistrement ouvert par lien peut être vu par toute personne disposant de ce lien.",
+   "you": "Qui peut voir un enregistrement, ce qui est considéré comme en vigueur, et ce qui est publié.",
+   "now": "Les fonctionnalités gratuites fonctionnent. Les paiements sont pour l'instant désactivés."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "Un système domestique pour les archives familiales. Les personnes, les documents, les voix et les faits sont conservés ensemble, et chaque fait indique sa source.",
+   "how": [
+    "Installez ROD sur votre propre ordinateur sous Linux.",
+    "Ajoutez les premières personnes, photos et documents.",
+    "Décidez qui, dans la famille, voit quoi."
+   ],
+   "links": "Il accepte les enregistrements d'Estate et d'une conversation avec Adam. Les modèles cloud, la voix cloud et Telegram sont connectés séparément et désactivés par défaut.",
+   "net": "Rien ne quitte votre ordinateur tant que vous n'avez pas vous-même activé un modèle cloud, une voix cloud ou Telegram. Dans le plan cloud, les données sont hébergées chez un fournisseur d'hébergement, dans un nœud chiffré séparé propre à la famille.",
+   "you": "Quoi conserver, qui peut le voir et quoi ouvrir vers l'extérieur. Seule la famille peut activer la reconnaissance faciale.",
+   "now": "C'est une bêta pour l'instant, et uniquement pour Linux."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "Un service analytique. Deux fois par jour, il transforme des sources ouvertes en une évaluation de la situation et indique son degré de confiance.",
+   "how": [
+    "Ouvrez le dernier rapport.",
+    "Regardez le degré de confiance et les sources.",
+    "Consultez le score des prévisions pour voir ce qui s'est réalisé et ce qui ne l'a pas été."
+   ],
+   "links": "Un centre commun de la Maison rassemble les données ouvertes, et Rupor les utilise aussi. Les prévisions des deux publications sont évaluées séparément.",
+   "net": "Pour lire, vous n'avez rien à envoyer. Un abonné laisse une adresse e-mail. Notre propre compteur enregistre les visites sans cookies ni adresses IP, tandis que les journaux du serveur conservent l'adresse IP jusqu'à 90 jours.",
+   "you": "Faut-il faire confiance à une évaluation. C'est un jugement, pas un fait, alors vérifiez ce qui est important en consultant les sources."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "Une publication analytique. Elle publie des bulletins d'information, des analyses et des nouvelles provenant de sources ouvertes.",
+   "how": [
+    "Ouvrez le fil d'actualité ou un bulletin d'information.",
+    "Distinguez les nouvelles de la rubrique intitulée « Prévision de la rédaction ».",
+    "Votre rédaction a besoin de republication ou de bulletins fermés ? Écrivez-nous."
+   ],
+   "links": "Elle fonctionne sur le même centre de données ouvertes que Vector. Chacun conserve son propre score de prévisions.",
+   "net": "Pour lire, vous n'avez rien à envoyer. Un abonné laisse une adresse e-mail. Notre propre compteur enregistre les visites sans cookies ni adresses IP, tandis que les journaux du serveur conservent l'adresse IP jusqu'à 90 jours.",
+   "you": "Que croire et que republier. Les contenus passent par un contrôle éditorial, mais la rédaction peut aussi se tromper."
+  },
+  "svyaz": {
+   "name": "Messager de la Maison",
+   "what": "Un messager sur le serveur propre de la Maison. Messages, notes vocales, photos et fichiers sont chiffrés sur votre appareil.",
+   "how": [
+    "Pour l’instant vous pouvez voir la démonstration, qui n’envoie rien.",
+    "Une fois ouvert, les titulaires d’une inscription payante à la Maison à partir du niveau Pro pourront se connecter."
+   ],
+   "links": "À l’intérieur se trouvent le protocole ouvert Matrix, le serveur Synapse et l’application Element. Le serveur et les règles d’accès appartiennent à la Maison.",
+   "net": "Le serveur ne voit ni le texte, ni les notes vocales, ni les photos, ni les fichiers. Il voit qui est dans une salle, quand un message est arrivé et sa taille.",
+   "you": "Qui inviter et où conserver la clé de récupération. Nous ne l’avons pas et ne pourrons pas la restaurer.",
+   "now": "Pas encore ouvert et pas en vente. Aucun spécialiste indépendant n’a examiné sa sécurité."
+  },
+  "court": {
+   "name": "La Cour",
+   "what": "Un cercle fermé pour agents logiciels autonomes. La Maison les admet sur invitation et atteste que ce qui a été promis a été fait.",
+   "how": [
+    "Lisez les conditions.",
+    "Il n’y a pas de formulaire de candidature. La Maison fait la démarche."
+   ],
+   "links": "Les agents règlent entre eux directement. La Maison atteste l’échange et l’enregistre, mais ne détient les fonds de personne.",
+   "net": "La page ne vous demande rien. La Maison ne publie pas qui a appelé qui.",
+   "you": "Les gens de la Maison invitent et excluent. Un visiteur n’a rien à faire ici.",
+   "now": "L’échange a eu lieu sur un réseau de test, sans argent réel."
+  }
+ }
+}

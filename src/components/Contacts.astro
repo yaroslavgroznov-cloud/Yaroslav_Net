@@ -2,6 +2,8 @@
 import type { Locale } from "../i18n/locales";
 import { prefixOf } from "../i18n/locales";
 import { svyazCopy } from "../i18n";
+import { pravoLocale } from "../lib/ceny";
+import prodavec from "../legal/prodavec.json";
 import Social from "./Social.astro";
 interface Props { t: any; locale: Locale; }
 const { t, locale } = Astro.props;
@@ -9,11 +11,20 @@ const { t, locale } = Astro.props;
 // Префикс локали для путей внутри сайта: en — корень, остальные — /ru, /uk.
 const localePrefix = prefixOf(locale);
 
+const sellerLabel = locale === "uk" ? "Реквізити продавця" : locale === "ru" ? "Реквизиты продавца" : "Seller details";
+const phoneLabel = locale === "uk" ? "Телефон продавця" : locale === "ru" ? "Телефон продавца" : "Seller phone";
+const addressLabel = locale === "uk" ? "Адреса продавця" : locale === "ru" ? "Адрес продавца" : "Seller address";
+const l = pravoLocale(locale);
+const pravo = locale === "uk" || locale === "ru" ? localePrefix : "";
+
 const items = [
   { label: t.contact.press,    value: "press@groznov.net",   href: "mailto:press@groznov.net" },
   { label: t.contact.general,  value: "info@groznov.net", href: "mailto:info@groznov.net" },
   { label: t.contact.adam_bot, value: "@AdamGroznovBot",     href: "https://t.me/AdamGroznovBot" },
   { label: t.contact.support,  value: t.contact.support_value, href: localePrefix + "/support" },
+  { label: phoneLabel, value: prodavec.telefon, href: `tel:${prodavec.telefon.replaceAll(" ", "")}` },
+  { label: addressLabel, value: prodavec.adresa[l], href: pravo + "/rekvizyty" },
+  { label: sellerLabel, value: prodavec.prodavec[l], href: pravo + "/rekvizyty" },
 ];
 ---
 

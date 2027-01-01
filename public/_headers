@@ -4,3 +4,41 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Content-Security-Policy: frame-ancestors 'self' https://*.groznov.net
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Preserve invoice and support links for customers without JavaScript.
+/tarify
+  Cache-Control: no-transform
+/rod/pricing
+  Cache-Control: no-transform
+/rekvizyty
+  Cache-Control: no-transform
+/refund
+  Cache-Control: no-transform
+/rod/terms
+  Cache-Control: no-transform
+/rod/privacy
+  Cache-Control: no-transform
+/uk/tarify
+  Cache-Control: no-transform
+/uk/rod/pricing
+  Cache-Control: no-transform
+/uk/rekvizyty
+  Cache-Control: no-transform
+/uk/refund
+  Cache-Control: no-transform
+/uk/rod/terms
+  Cache-Control: no-transform
+/uk/rod/privacy
+  Cache-Control: no-transform
+/ru/tarify
+  Cache-Control: no-transform
+/ru/rod/pricing
+  Cache-Control: no-transform
+/ru/rekvizyty
+  Cache-Control: no-transform
+/ru/refund
+  Cache-Control: no-transform
+/ru/rod/terms
+  Cache-Control: no-transform
+/ru/rod/privacy
+  Cache-Control: no-transform

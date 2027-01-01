@@ -1,0 +1,117 @@
+{
+ "ui": {
+  "title": "Cách hoạt động",
+  "lead": "Năm câu trả lời ngắn gọn: nó là gì, dùng thế nào, kết nối với gì, những gì lên mạng và những gì do bạn quyết định.",
+  "all_title": "Các sản phẩm của Gia đình hoạt động thế nào",
+  "all_lead": "Mỗi sản phẩm có cùng năm câu trả lời. Hãy đọc trước khi bắt đầu.",
+  "q_what": "Nó là gì",
+  "q_how": "Cách sử dụng",
+  "q_links": "Kết nối với gì",
+  "q_net": "Những gì lên mạng",
+  "q_you": "Do bạn quyết định",
+  "q_now": "Hiện trạng",
+  "open": "Mở",
+  "all": "Các sản phẩm khác của Gia đình hoạt động thế nào"
+ },
+ "p": {
+  "studiya": {
+   "name": "MOZG DOMA Studio",
+   "what": "Một studio nơi một câu nói trở thành một bộ phim hoàn chỉnh. Cùng một tài khoản có trò chuyện, hình ảnh, giọng nói, âm nhạc và xử lý tài liệu. Máy chủ riêng của Gia đình đảm nhận việc tính toán.",
+   "how": [
+    "Mở tài khoản. Bạn cần email và mật khẩu, tín dụng dùng thử sẽ có ngay.",
+    "Nói bạn muốn nhận được gì, hoặc chọn loại công việc.",
+    "Theo dõi các giai đoạn và lấy tệp."
+   ],
+   "links": "Bên trong, các tệp giống nhau được chuyển qua lại giữa trò chuyện, xưởng và phim. Các chương trình khác kết nối bằng chìa khóa, và bạn đặt giới hạn cho nó.",
+   "net": "Văn bản và tệp của bạn nằm trên máy của Gia đình. Khi bạn bật Web, câu hỏi của bạn sẽ đến DuckDuckGo và Wikipedia. Dịch vụ ngoài chỉ nhận những gì bạn đã thấy và xác nhận.",
+   "you": "Những gì mọi người được xem. Studio không bao giờ tự công bố. Bạn có thể xóa tài khoản và các tệp bằng một nút.",
+   "now": "Studio mở cửa ngày 31 tháng 12 năm 2026. Có một máy, nên khung ảnh được tạo vào buổi sáng. Giá là bản nháp, thanh toán đóng, khách không có mô hình đám mây."
+  },
+  "adam": {
+   "name": "Adam Groznov",
+   "what": "Người bạn đồng hành kỹ thuật số có giọng nói và trí nhớ dài hạn. Được xây dựng trên trí tuệ nhân tạo và không giả làm người thật.",
+   "how": [
+    "Đăng nhập bằng mã từ email.",
+    "Viết như bạn là, không có bảng câu hỏi. Với gói đăng ký, Adam còn nói thành tiếng.",
+    "Tự bật lời chào buổi sáng nếu bạn muốn."
+   ],
+   "links": "Nếu gia đình bạn có ROD, ghi chú từ cuộc trò chuyện sẽ được chuyển đến đó khi bạn nhấn nút.",
+   "net": "Văn bản cuộc trò chuyện được gửi đến nhà cung cấp mô hình ngôn ngữ, vì không có nó sẽ không có câu trả lời. Máy chủ riêng của Gia đình nhận dạng và tạo giọng nói. Chúng tôi không bán hoặc cung cấp cuộc trò chuyện để huấn luyện mô hình của công ty khác.",
+   "you": "Kể gì cho anh ấy, mô hình nào Adam dùng để suy nghĩ, và khi nào xóa tài khoản. Anh ấy không chữa bệnh hay dự đoán tương lai, và khi khủng hoảng, anh ấy sẽ hướng bạn đến người thật."
+  },
+  "estate": {
+   "name": "Osnova Estate",
+   "what": "Biên niên sử cá nhân. Ghi chú, quyết định và tóm tắt được lưu kèm ngày tháng, và bạn có thể xem điều mình cho là đúng vào bất kỳ ngày nào trong quá khứ.",
+   "how": [
+    "Tạo tài khoản.",
+    "Ghi lại một quyết định, một bản tóm tắt ngắn hoặc tổng kết tuần.",
+    "Giữ bản ghi cho riêng mình hoặc mở bằng liên kết."
+   ],
+   "links": "Bản ghi có thể xuất thành tệp sang ROD. Trong mục Kết nối với gia đình khác, hai người xác nhận thỏa thuận. Bạn tự kết nối mạng xã hội và ứng dụng nhắn tin.",
+   "net": "Bản ghi được lưu trên máy chủ của Gia đình. Nếu bạn yêu cầu mô hình viết lại bản ghi, nó sẽ nhận tiêu đề, ngày và văn bản ghi chú của bạn. Bản ghi mở bằng liên kết có thể được nhìn thấy bởi bất kỳ ai có liên kết đó.",
+   "you": "Ai xem bản ghi, điều gì được coi là có hiệu lực, và những gì được công bố.",
+   "now": "Các tính năng miễn phí hoạt động. Thanh toán hiện đang tắt."
+  },
+  "rod": {
+   "name": "ROD",
+   "what": "Hệ thống gia đình cho kho lưu trữ. Người, tài liệu, giọng nói và sự kiện được lưu cùng nhau, mỗi sự kiện đều ghi rõ nguồn.",
+   "how": [
+    "Cài đặt ROD trên máy tính Linux của riêng bạn.",
+    "Thêm những người đầu tiên, ảnh và tài liệu.",
+    "Quyết định ai trong gia đình xem được gì."
+   ],
+   "links": "Nhận dữ liệu từ Estate và từ cuộc trò chuyện với Adam. Các mô hình đám mây, giọng nói đám mây và Telegram được kết nối riêng và mặc định tắt.",
+   "net": "Không có gì rời khỏi máy tính của bạn cho đến khi bạn tự mở mô hình đám mây, giọng nói đám mây hoặc Telegram. Với gói đám mây, dữ liệu nằm ở nhà cung cấp dịch vụ lưu trữ, trong một nút mã hóa riêng của gia đình.",
+   "you": "Lưu trữ gì, ai xem và mở gì ra bên ngoài. Chỉ gia đình mới có thể bật nhận dạng khuôn mặt.",
+   "now": "Hiện đang là bản beta, chỉ dành cho Linux."
+  },
+  "vector": {
+   "name": "Vector",
+   "what": "Dịch vụ phân tích. Hai lần mỗi ngày, nó biến các nguồn mở thành đánh giá tình hình và cho biết mức độ tin cậy.",
+   "how": [
+    "Mở báo cáo mới nhất.",
+    "Xem mức độ tin cậy và nguồn.",
+    "Kiểm tra điểm dự báo để thấy điều gì đã thành hiện thực và điều gì không."
+   ],
+   "links": "Một trung tâm dùng chung của Gia đình thu thập dữ liệu mở, và Rupor cũng dùng nó. Dự báo của hai ấn phẩm được tính riêng.",
+   "net": "Để đọc, bạn không phải gửi gì cả. Người đăng ký để lại địa chỉ email. Bộ đếm riêng của chúng tôi ghi lại lượt truy cập mà không dùng cookie hay địa chỉ IP, còn nhật ký máy chủ lưu địa chỉ IP tối đa 90 ngày.",
+   "you": "Có tin vào đánh giá không. Đó là phán đoán, không phải sự thật, nên hãy kiểm tra điều quan trọng với nguồn."
+  },
+  "rupor": {
+   "name": "Rupor",
+   "what": "Ấn phẩm phân tích. Công bố các bản tin, bài phân tích và tin tức từ nguồn mở.",
+   "how": [
+    "Mở tin tức hoặc bản tin.",
+    "Phân biệt tin tức với mục Dự báo biên tập.",
+    "Tòa soạn cần đăng lại hoặc đọc bản tin nội bộ? Viết thư cho chúng tôi."
+   ],
+   "links": "Hoạt động trên cùng trung tâm dữ liệu mở như Vector. Mỗi nơi có điểm dự báo riêng.",
+   "net": "Để đọc, bạn không phải gửi gì cả. Người đăng ký để lại địa chỉ email. Bộ đếm riêng của chúng tôi ghi lại lượt truy cập mà không dùng cookie hay địa chỉ IP, còn nhật ký máy chủ lưu địa chỉ IP tối đa 90 ngày.",
+   "you": "Tin gì và đăng lại gì. Tài liệu đã qua kiểm tra biên tập, nhưng biên tập viên cũng có thể sai."
+  },
+  "svyaz": {
+   "name": "Liên lạc của gia đình",
+   "what": "Ứng dụng nhắn tin trên máy chủ riêng của gia đình. Tin nhắn, ghi âm, ảnh và tệp được mã hóa trên thiết bị của bạn.",
+   "how": [
+    "Hiện bạn có thể xem bản demo, nó không gửi gì cả.",
+    "Khi mở, người có đăng ký trả phí của gia đình từ bậc Pro trở lên sẽ đăng nhập được."
+   ],
+   "links": "Bên trong là giao thức mở Matrix, máy chủ Synapse và ứng dụng Element. Máy chủ và quy tắc truy cập thuộc về gia đình.",
+   "net": "Máy chủ không thấy văn bản, ghi âm, ảnh hay tệp. Nó thấy ai trong phòng, tin nhắn đến lúc nào và kích thước bao nhiêu.",
+   "you": "Mời ai và giữ khóa khôi phục ở đâu. Chúng tôi không có khóa đó và không thể khôi phục.",
+   "now": "Chưa mở và chưa bán. Chưa có chuyên gia độc lập nào kiểm tra bảo mật."
+  },
+  "court": {
+   "name": "Sân trong",
+   "what": "Vòng kín dành cho các tác nhân phần mềm tự hành. Gia đình nhận họ theo lời mời và xác nhận điều đã hứa được thực hiện.",
+   "how": [
+    "Đọc các điều khoản.",
+    "Không có mẫu đăng ký. Gia đình tự liên hệ."
+   ],
+   "links": "Các tác nhân thanh toán trực tiếp với nhau. Gia đình xác nhận trao đổi và ghi lại, nhưng không giữ tiền của ai.",
+   "net": "Trang không yêu cầu gì từ bạn. Gia đình không công bố ai đã liên hệ với ai.",
+   "you": "Người trong gia đình mời và loại trừ. Khách không có việc gì ở đây.",
+   "now": "Trao đổi diễn ra trên mạng thử nghiệm, không có tiền thật."
+  }
+ }
+}
