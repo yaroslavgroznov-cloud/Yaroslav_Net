@@ -21,10 +21,10 @@ const privacy = pick({ en: "ROD Privacy Policy", ru: "РОД: конфиденц
 const tarify = pick({ en: "Services and prices", ru: "Услуги и цены", uk: "Послуги і ціни" }, locale);
 const sellerPage = locale === "uk" ? "Реквізити продавця" : locale === "ru" ? "Реквизиты продавца" : "Seller details";
 const seller = pick(prodavec.footer, locale);
-// Охват Paddle (слово Творца 16.12): через Paddle продаётся только РОД. Строка местная, не канон продавца.
+// Охват Paddle (выбор Творца 29.12): через Paddle продаются РОД и Estate. Строка местная, не канон продавца.
 const paddleScope = pick({
-  en: "Only ROD is sold through Paddle: its cloud plans, licences and service. Other House projects shown on this site are not sold through Paddle.",
-  ru: "Через Paddle продаётся только РОД: его облачные планы, лицензии и сервис. Другие проекты Дома на этом сайте через Paddle не продаются.",
+  en: "ROD and Estate are sold through Paddle: ROD cloud plans, licences and service, and Estate credits on estate.groznov.net. Other House projects shown on this site are not sold through Paddle.",
+  ru: "Через Paddle продаются РОД и Estate: облачные планы, лицензии и сервис РОДа и кредиты Estate на estate.groznov.net. Другие проекты Дома на этом сайте через Paddle не продаются.",
   uk: "",
 }, locale);
 const pass = pasporta(locale);
